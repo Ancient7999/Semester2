@@ -1,0 +1,328 @@
+{
+  "id": "chem-practical-lab13-unknown-organic",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 13 – Identification of an Unknown Organic Compound",
+  "formSize": 19,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP13001",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "An unknown organic compound gives effervescence with NaHCO₃. Which step is followed?",
+        "options": [
+          "Step 1",
+          "Step 2",
+          "Step 3",
+          "Step 4"
+        ],
+        "correct": 0,
+        "explain": "The unknown organic compound is first mixed with NaHCO₃ in a test tube. Effervescence shows that a free carboxylic acid is present, so the scheme moves to Step 1."
+      },
+      {
+        "id": "CHP13002",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "What does no effervescence with NaHCO₃ indicate about the unknown organic compound?",
+        "options": [
+          "A salt of an acid",
+          "A free carboxylic acid",
+          "A phenol",
+          "An aldehyde"
+        ],
+        "correct": 0,
+        "explain": "If no effervescence occurs with NaHCO₃, the compound is a salt of an acid and the scheme moves to Step 2. Step 2 uses a salt solution made from the compound and water with neutral FeCl₃."
+      },
+      {
+        "id": "CHP13003",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "In Step 1, a neutral solution gives a violet colour with neutral FeCl₃. Which acid is identified?",
+        "options": [
+          "Salicylic acid",
+          "Benzoic acid",
+          "Phthalic acid",
+          "Tartaric acid"
+        ],
+        "correct": 0,
+        "explain": "In Step 1, the neutral solution is made from the compound and NH₄OH and tested with neutral FeCl₃. A violet colour identifies salicylic acid."
+      },
+      {
+        "id": "CHP13004",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "In Step 1, a buff colour with neutral FeCl₃ identifies which acid?",
+        "options": [
+          "Benzoic acid",
+          "Phthalic acid",
+          "Salicylic acid",
+          "Oxalic acid"
+        ],
+        "correct": 0,
+        "explain": "In Step 1, a buff coloured result with neutral FeCl₃ identifies benzoic acid. No colour with neutral FeCl₃ leads to Step 3."
+      },
+      {
+        "id": "CHP13005",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "In Step 1, a reddish brown colour with neutral FeCl₃ identifies which acid?",
+        "options": [
+          "Phthalic acid",
+          "Benzoic acid",
+          "Salicylic acid",
+          "Tartaric acid"
+        ],
+        "correct": 0,
+        "explain": "In Step 1, a reddish brown colour with neutral FeCl₃ identifies phthalic acid. Buff indicates benzoic acid and violet indicates salicylic acid."
+      },
+      {
+        "id": "CHP13006",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "In Step 3, a white precipitate with CaCl₂ that is soluble in acetic acid identifies which acid?",
+        "options": [
+          "Tartaric acid",
+          "Oxalic acid",
+          "Benzoic acid",
+          "Salicylic acid"
+        ],
+        "correct": 0,
+        "explain": "Step 3 uses the neutral solution with CaCl₂. A white precipitate that is soluble in acetic acid identifies tartaric acid, while an insoluble precipitate identifies oxalic acid."
+      },
+      {
+        "id": "CHP13007",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "In Step 3, a white precipitate with CaCl₂ that is insoluble in acetic acid identifies which acid?",
+        "options": [
+          "Oxalic acid",
+          "Tartaric acid",
+          "Phthalic acid",
+          "Benzoic acid"
+        ],
+        "correct": 0,
+        "explain": "Step 3 uses the neutral solution with CaCl₂. A white precipitate that is insoluble in acetic acid identifies oxalic acid, while a soluble precipitate identifies tartaric acid."
+      },
+      {
+        "id": "CHP13008",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "In Step 2, a salt solution gives a violet colour with neutral FeCl₃. Which salt is indicated?",
+        "options": [
+          "Salicylate salt",
+          "Benzoate salt",
+          "Tartrate salt",
+          "Oxalate salt"
+        ],
+        "correct": 0,
+        "explain": "In Step 2, the salt solution is made from the compound and water and tested with neutral FeCl₃. A violet colour indicates a salicylate salt."
+      },
+      {
+        "id": "CHP13009",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "In Step 2, a buff colour with neutral FeCl₃ indicates which salt?",
+        "options": [
+          "Benzoate salt",
+          "Salicylate salt",
+          "Tartrate salt",
+          "Oxalate salt"
+        ],
+        "correct": 0,
+        "explain": "In Step 2, a buff colour with neutral FeCl₃ indicates a benzoate salt. No colour leads to Step 4."
+      },
+      {
+        "id": "CHP13010",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "In Step 4, a salt solution with CaCl₂ gives a white precipitate soluble in acetic acid. Which salt is present?",
+        "options": [
+          "Tartrate salt",
+          "Oxalate salt",
+          "Benzoate salt",
+          "Salicylate salt"
+        ],
+        "correct": 0,
+        "explain": "In Step 4, the salt solution is tested with CaCl₂. A white precipitate that is soluble in acetic acid identifies a tartrate salt."
+      },
+      {
+        "id": "CHP13011",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "In Step 4, a white precipitate with CaCl₂ that is insoluble in acetic acid indicates which salt?",
+        "options": [
+          "Oxalate salt",
+          "Tartrate salt",
+          "Benzoate salt",
+          "Salicylate salt"
+        ],
+        "correct": 0,
+        "explain": "In Step 4, a white precipitate with CaCl₂ that is insoluble in acetic acid identifies an oxalate salt. A soluble precipitate would identify a tartrate salt."
+      },
+      {
+        "id": "CHP13012",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "After a benzoate or salicylate salt is identified, which test distinguishes an ammonium salt from a metallic salt?",
+        "options": [
+          "Grinding test",
+          "Flame test",
+          "FeCl₃ test",
+          "CaCl₂ test"
+        ],
+        "correct": 0,
+        "explain": "After a benzoate or salicylate salt is identified, the compound is ground with Na₂CO₃ solution on the palm and smelled. A smell of ammonia indicates an ammonium salt, while no smell indicates a metallic salt."
+      },
+      {
+        "id": "CHP13013",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "A compound is ground with Na₂CO₃ solution on the palm and gives an ammonia smell. Which type of salt is it?",
+        "options": [
+          "Ammonium salt",
+          "Metallic salt",
+          "Tartrate salt",
+          "Salicylate salt"
+        ],
+        "correct": 0,
+        "explain": "The compound is ground with Na₂CO₃ solution on the palm and smelled. A smell of ammonia identifies an ammonium salt."
+      },
+      {
+        "id": "CHP13014",
+        "type": "mcq",
+        "cat": "CHP_Lab13",
+        "q": "A compound is ground with Na₂CO₃ solution on the palm and gives no ammonia smell. Which type of salt is it?",
+        "options": [
+          "Metallic salt",
+          "Ammonium salt",
+          "Oxalate salt",
+          "Benzoate salt"
+        ],
+        "correct": 0,
+        "explain": "The compound is ground with Na₂CO₃ solution on the palm and smelled. No smell of ammonia indicates a metallic salt."
+      },
+      {
+        "id": "CHP13015",
+        "type": "matching",
+        "cat": "CHP_Lab13",
+        "q": "Link each compound to the result that identifies it in the organic flowchart.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Benzoic"
+          },
+          {
+            "id": "2",
+            "text": "Phthalic"
+          },
+          {
+            "id": "3",
+            "text": "Salicylic"
+          },
+          {
+            "id": "4",
+            "text": "Tartaric"
+          },
+          {
+            "id": "5",
+            "text": "Oxalic"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Buff colour with neutral FeCl₃"
+          },
+          {
+            "id": "B",
+            "text": "Reddish brown colour with neutral FeCl₃"
+          },
+          {
+            "id": "C",
+            "text": "Violet colour with neutral FeCl₃"
+          },
+          {
+            "id": "D",
+            "text": "White precipitate soluble in acetic acid"
+          },
+          {
+            "id": "E",
+            "text": "White precipitate insoluble in acetic acid"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "Neutral FeCl₃ gives a buff colour with benzoic, reddish brown with phthalic and violet with salicylic. With CaCl₂, tartaric gives a white precipitate soluble in acetic acid and oxalic gives one that is insoluble."
+      },
+      {
+        "id": "CHP13016",
+        "type": "stepped",
+        "cat": "CHP_Lab13",
+        "q": "An unknown organic compound gives no effervescence with NaHCO₃. Its salt solution gives a violet colour with neutral FeCl₃, and the grinding test gives a smell of ammonia.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which anion is indicated by the violet colour?",
+            "options": [
+              "Salicylate",
+              "Benzoate",
+              "Tartrate",
+              "Oxalate"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The violet colour indicates a salicylate salt. What does the smell of ammonia show?",
+            "options": [
+              "Ammonium salt",
+              "Metallic salt",
+              "Tartrate salt",
+              "Oxalate salt"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "No effervescence with NaHCO₃ means the compound is a salt of an acid, so Step 2 is followed. A violet colour with neutral FeCl₃ indicates a salicylate salt, and the smell of ammonia in the grinding test shows that it is an ammonium salt."
+      },
+      {
+        "id": "CHP13017",
+        "type": "saq",
+        "cat": "CHP_Lab13",
+        "q": "Which compound gives a reddish brown colour with neutral FeCl₃ in the organic flowchart?",
+        "answer": "Phthalic acid",
+        "accept": [
+          "Phthalic acid"
+        ],
+        "explain": "In Step 1 of the organic flowchart, a reddish brown colour with neutral FeCl₃ identifies phthalic acid. Benzoic acid gives a buff colour and salicylic acid gives a violet colour."
+      },
+    {
+      "id": "CHP13018",
+      "type": "mcq",
+      "cat": "CHP_Lab13",
+      "q": "In Step 1, the neutral solution gives no colour with neutral FeCl₃. Which step is followed next?",
+      "options": ["Step 3", "Step 2", "Step 4", "Step 1 again"],
+      "correct": 0,
+      "explain": "In the organic flowchart, no colour in Step 1 with neutral FeCl₃ leads to Step 3. Step 3 tests the neutral solution with CaCl₂, where a white precipitate soluble in acetic acid indicates tartaric acid."
+    },
+    {
+      "id": "CHP13019",
+      "type": "mcq",
+      "cat": "CHP_Lab13",
+      "q": "In Step 2, the salt solution gives no colour with neutral FeCl₃. Which step is followed next?",
+      "options": ["Step 4", "Step 1", "Step 3", "Step 2 again"],
+      "correct": 0,
+      "explain": "In the organic flowchart, no colour in Step 2 with neutral FeCl₃ leads to Step 4. Step 4 tests the salt solution with CaCl₂, where a white precipitate soluble in acetic acid indicates a tartrate salt."
+    }
+    ]
+  }
+}

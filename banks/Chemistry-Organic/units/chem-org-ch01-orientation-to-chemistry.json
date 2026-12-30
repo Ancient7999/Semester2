@@ -1,0 +1,1372 @@
+{
+  "id": "chem-org-ch01-orientation-to-chemistry",
+  "subject": "Chemistry – Organic",
+  "subjectId": "chemistry_organic",
+  "title": "Chapter 1 – Orientation to Chemistry",
+  "formSize": 76,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHO01001",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Organic chemistry is the study of compounds that contain which element?",
+        "options": [
+          "Carbon",
+          "Silicon",
+          "Sodium",
+          "Calcium"
+        ],
+        "correct": 0,
+        "explain": "Organic chemistry is the study of carbon-containing compounds. Organic molecules are built mainly from carbon and hydrogen, together with a few other elements."
+      },
+      {
+        "id": "CHO01002",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which pair lists drugs that are organic molecules?",
+        "options": [
+          "Penicillin and aspirin",
+          "Glucose and fructose",
+          "Water and sodium chloride",
+          "Calcium and potassium"
+        ],
+        "correct": 0,
+        "explain": "Penicillin, aspirin, paracetamol and an Alzheimer's drug are examples of organic molecules used to treat disease. Glucose and fructose are carbohydrates that cells use as fuel."
+      },
+      {
+        "id": "CHO01003",
+        "type": "multi",
+        "cat": "CHO_Ch01",
+        "q": "Which listed items are organic molecules or structures essential to life?",
+        "options": [
+          "Cell membrane",
+          "Enzymes",
+          "Glucose",
+          "Sodium chloride",
+          "Water",
+          "Carbon dioxide"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Cell membranes, enzymes and carbohydrates such as glucose are organic structures essential to life. Sodium chloride, water and carbon dioxide are not organic molecules."
+      },
+      {
+        "id": "CHO01004",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which property of carbon helps explain the very large number of organic compounds?",
+        "options": [
+          "Carbon forms stable covalent bonds with itself.",
+          "Carbon forms ionic bonds with oxygen and other nonmetals.",
+          "Carbon shows a fixed valency of three in its compounds.",
+          "Carbon cannot form double or triple bonds with other atoms."
+        ],
+        "correct": 0,
+        "explain": "Carbon forms stable covalent bonds with other carbon atoms in linear, branched or cyclic arrangements. It also forms stable bonds to O, N, S and halogens and can form double or triple bonds to carbon."
+      },
+      {
+        "id": "CHO01005",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Carbon forms stable bonds with which set of elements to create functional groups?",
+        "options": [
+          "O, N, S and halogens",
+          "He, Ne, Ar and krypton",
+          "Na, K, Mg and calcium",
+          "Fe, Cu, Zn and silver"
+        ],
+        "correct": 0,
+        "explain": "Carbon bonds readily to oxygen, nitrogen, sulfur and halogens, which gives functional groups such as alcohols, aldehydes, ketones, esters, ethers and amines. The noble gases and the metals listed do not form these stable covalent functional groups with carbon."
+      },
+      {
+        "id": "CHO01006",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which class of organic compounds contains a benzene ring?",
+        "options": [
+          "Aromatic",
+          "Aliphatic",
+          "Open-chain",
+          "Saturated"
+        ],
+        "correct": 0,
+        "explain": "Aromatic compounds contain a benzene ring in their structure. Aliphatic compounds do not contain a benzene ring."
+      },
+      {
+        "id": "CHO01007",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which term describes a cyclic compound whose ring is made only of carbon atoms?",
+        "options": [
+          "Homocyclic",
+          "Heterocyclic",
+          "Open-chain",
+          "Saturated"
+        ],
+        "correct": 0,
+        "explain": "A homocyclic ring contains only carbon atoms. A heterocyclic ring contains at least one atom other than carbon, such as nitrogen or oxygen."
+      },
+      {
+        "id": "CHO01008",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "A cyclic compound with a nitrogen atom inside its ring is classified as what?",
+        "options": [
+          "Heterocyclic",
+          "Homocyclic",
+          "Open-chain",
+          "Saturated"
+        ],
+        "correct": 0,
+        "explain": "A heterocyclic compound has at least one atom other than carbon as part of its ring. A homocyclic ring is made only of carbon atoms."
+      },
+      {
+        "id": "CHO01009",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "A hydrocarbon in which every carbon-carbon bond is single is called what?",
+        "options": [
+          "Saturated",
+          "Unsaturated",
+          "Aromatic",
+          "Cyclic"
+        ],
+        "correct": 0,
+        "explain": "Saturated hydrocarbons contain only single bonds between carbon atoms. Unsaturated hydrocarbons contain at least one double or triple carbon-carbon bond."
+      },
+      {
+        "id": "CHO01010",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which family of hydrocarbons contains one or more carbon-carbon double bonds?",
+        "options": [
+          "Alkenes",
+          "Alkanes",
+          "Alkynes",
+          "Cycloalkanes"
+        ],
+        "correct": 0,
+        "explain": "Alkenes contain one or more carbon-carbon double bonds. Alkanes and cycloalkanes contain only single bonds, and alkynes contain a triple bond."
+      },
+      {
+        "id": "CHO01011",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which functional group is present in a carboxylic acid?",
+        "options": [
+          "–COOH",
+          "–OH",
+          "–CHO",
+          "–NH₂"
+        ],
+        "correct": 0,
+        "explain": "A carboxylic acid contains the carboxyl group –COOH. A hydroxyl group –OH belongs to an alcohol, and –CHO belongs to an aldehyde."
+      },
+      {
+        "id": "CHO01012",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which functional group characterizes an aldehyde?",
+        "options": [
+          "–CHO",
+          "–CO–",
+          "–COOH",
+          "–OH"
+        ],
+        "correct": 0,
+        "explain": "An aldehyde contains the –CHO group, in which the carbonyl carbon is bonded to at least one hydrogen. A ketone contains –CO– within the chain."
+      },
+      {
+        "id": "CHO01013",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which functional group characterizes a ketone?",
+        "options": [
+          "–CO–",
+          "–CHO",
+          "–COOH",
+          "–O–"
+        ],
+        "correct": 0,
+        "explain": "A ketone contains a carbonyl group –CO– attached to two carbon groups. An ether contains –O– between two carbon groups."
+      },
+      {
+        "id": "CHO01014",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which class of compound has the general structure R–O–R?",
+        "options": [
+          "Ether",
+          "Ester",
+          "Alcohol",
+          "Ketone"
+        ],
+        "correct": 0,
+        "explain": "An ether has an oxygen atom bonded to two alkyl or aryl groups, R–O–R. An ester has a –COO– group instead."
+      },
+      {
+        "id": "CHO01015",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "CH₃COCH₃ belongs to which functional group class?",
+        "options": [
+          "Ketone",
+          "Aldehyde",
+          "Ester",
+          "Ether"
+        ],
+        "correct": 0,
+        "explain": "CH₃COCH₃ is acetone, a ketone with a carbonyl group between two methyl groups. Its common use is as a nail polish remover."
+      },
+      {
+        "id": "CHO01016",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which compound is used as a biological preservative?",
+        "options": [
+          "Formaldehyde",
+          "Acetamide",
+          "Methyl acetate",
+          "Ethyl chloride"
+        ],
+        "correct": 0,
+        "explain": "Formaldehyde, HCHO, is an aldehyde used as a biological preservative. Acetamide is an amide and methyl acetate is an ester."
+      },
+      {
+        "id": "CHO01017",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which functional group is present in CH₃CONH₂?",
+        "options": [
+          "Amide",
+          "Amine",
+          "Ester",
+          "Ketone"
+        ],
+        "correct": 0,
+        "explain": "CH₃CONH₂ contains a carbonyl carbon bonded to NH₂, which is the amide group. An amine has the nitrogen attached to carbon groups but no carbonyl."
+      },
+      {
+        "id": "CHO01018",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Diethyl ether is used medically as what?",
+        "options": [
+          "General anesthetic",
+          "Local anesthetic",
+          "Biological preservative",
+          "Nail polish remover"
+        ],
+        "correct": 0,
+        "explain": "Diethyl ether, C₂H₅OC₂H₅, is listed as a general anesthetic. Acetone is the nail polish remover in the same series of examples."
+      },
+      {
+        "id": "CHO01019",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which compound is described as a precursor of polythene?",
+        "options": [
+          "Ethylene",
+          "Acetylene",
+          "Ethanol",
+          "Ethyl chloride"
+        ],
+        "correct": 0,
+        "explain": "Ethylene, CH₂=CH₂, is the alkene listed as the precursor of polythene. Acetylene is the simplest alkyne."
+      },
+      {
+        "id": "CHO01020",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which compound is listed as a nail polish remover?",
+        "options": [
+          "Acetone",
+          "Ethanol",
+          "Acetic acid",
+          "Methyl acetate"
+        ],
+        "correct": 0,
+        "explain": "Acetone, CH₃COCH₃, is a ketone used as a nail polish remover. Ethanol is a beverage alcohol and acetic acid is the acid of vinegar."
+      },
+      {
+        "id": "CHO01021",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which acid is the active component of vinegar?",
+        "options": [
+          "Acetic acid",
+          "Formic acid",
+          "Propionic acid",
+          "Benzoic acid"
+        ],
+        "correct": 0,
+        "explain": "Acetic acid, CH₃COOH, is the carboxylic acid present in vinegar. The other acids are named in later chapters."
+      },
+      {
+        "id": "CHO01022",
+        "type": "multi",
+        "cat": "CHO_Ch01",
+        "q": "Which listed compounds are matched with a correct use in the functional-group table?",
+        "options": [
+          "Ethanol as a beverage alcohol",
+          "Acetone as a nail polish remover",
+          "Diethyl ether as a general anesthetic",
+          "Formaldehyde as a local anesthetic",
+          "Acetic acid as a biological preservative",
+          "Ethylene as a precursor of polythene"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          5
+        ],
+        "explain": "Ethanol, acetone, diethyl ether and ethylene are listed with those uses. Formaldehyde is a biological preservative, not a local anesthetic, and acetic acid is the acid of vinegar."
+      },
+      {
+        "id": "CHO01023",
+        "type": "matching",
+        "cat": "CHO_Ch01",
+        "q": "Match each functional-group class with its general structure.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Alcohol"
+          },
+          {
+            "id": "2",
+            "text": "Aldehyde"
+          },
+          {
+            "id": "3",
+            "text": "Carboxylic acid"
+          },
+          {
+            "id": "4",
+            "text": "Amine"
+          },
+          {
+            "id": "5",
+            "text": "Ether"
+          },
+          {
+            "id": "6",
+            "text": "Ester"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "R–CHO"
+          },
+          {
+            "id": "B",
+            "text": "R–O–R"
+          },
+          {
+            "id": "C",
+            "text": "R–OH"
+          },
+          {
+            "id": "D",
+            "text": "R–COOR"
+          },
+          {
+            "id": "E",
+            "text": "R–NH₂"
+          },
+          {
+            "id": "F",
+            "text": "R–COOH"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "A",
+          "3": "F",
+          "4": "E",
+          "5": "B",
+          "6": "D"
+        },
+        "explain": "An alcohol is R–OH, an aldehyde is R–CHO and a carboxylic acid is R–COOH. An amine is R–NH₂, an ether is R–O–R and an ester is R–COOR."
+      },
+      {
+        "id": "CHO01024",
+        "type": "matching",
+        "cat": "CHO_Ch01",
+        "q": "Match each compound with its listed use.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Diethyl ether"
+          },
+          {
+            "id": "2",
+            "text": "Formaldehyde"
+          },
+          {
+            "id": "3",
+            "text": "Acetic acid"
+          },
+          {
+            "id": "4",
+            "text": "Acetone"
+          },
+          {
+            "id": "5",
+            "text": "Ethylene"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Vinegar"
+          },
+          {
+            "id": "B",
+            "text": "Nail polish remover"
+          },
+          {
+            "id": "C",
+            "text": "General anesthetic"
+          },
+          {
+            "id": "D",
+            "text": "Precursor of polythene"
+          },
+          {
+            "id": "E",
+            "text": "Biological preservative"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "E",
+          "3": "A",
+          "4": "B",
+          "5": "D"
+        },
+        "explain": "Diethyl ether is a general anesthetic, formaldehyde is a biological preservative and acetic acid gives vinegar. Acetone removes nail polish and ethylene is the precursor of polythene."
+      },
+      {
+        "id": "CHO01025",
+        "type": "matching",
+        "cat": "CHO_Ch01",
+        "q": "Match each classification term with its meaning.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Aliphatic"
+          },
+          {
+            "id": "2",
+            "text": "Aromatic"
+          },
+          {
+            "id": "3",
+            "text": "Homocyclic"
+          },
+          {
+            "id": "4",
+            "text": "Heterocyclic"
+          },
+          {
+            "id": "5",
+            "text": "Saturated"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Compound without a benzene ring"
+          },
+          {
+            "id": "B",
+            "text": "Ring made only of carbon atoms"
+          },
+          {
+            "id": "C",
+            "text": "Compound containing a benzene ring"
+          },
+          {
+            "id": "D",
+            "text": "Ring with one atom that is not carbon"
+          },
+          {
+            "id": "E",
+            "text": "Compound whose bonds are all single"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "C",
+          "3": "B",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "Aliphatic compounds lack a benzene ring, whereas aromatic compounds contain one. Homocyclic rings are made only of carbon, heterocyclic rings contain another atom, and saturated compounds have only single bonds."
+      },
+      {
+        "id": "CHO01026",
+        "type": "saq",
+        "cat": "CHO_Ch01",
+        "q": "Which functional group is present in CH₃CH₂OH?",
+        "answer": "Hydroxyl",
+        "accept": [
+          "Hydroxyl group",
+          "Hydroxyl",
+          "–OH"
+        ],
+        "explain": "CH₃CH₂OH is ethanol, an alcohol, so its functional group is the hydroxyl group –OH. The hydrogen is bonded to an oxygen that is attached to a carbon chain."
+      },
+      {
+        "id": "CHO01027",
+        "type": "saq",
+        "cat": "CHO_Ch01",
+        "q": "Name the class of organic compound that contains –COOH.",
+        "answer": "Carboxylic acid",
+        "accept": [
+          "Carboxylic acid",
+          "Carboxylic acids"
+        ],
+        "explain": "A compound with a –COOH group is a carboxylic acid. The group is made of a carbonyl group and a hydroxyl group on the same carbon."
+      },
+      {
+        "id": "CHO01028",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which general formula belongs to a saturated alkane?",
+        "options": [
+          "CₙH₂ₙ₊₂",
+          "CₙH₂ₙ",
+          "CₙH₂ₙ₋₂",
+          "CₙH₂ₙ₊₁"
+        ],
+        "correct": 0,
+        "explain": "The general formula of an alkane is CₙH₂ₙ₊₂. Alkenes have CₙH₂ₙ and alkynes have CₙH₂ₙ₋₂."
+      },
+      {
+        "id": "CHO01029",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What is the bond angle around each carbon atom in methane?",
+        "options": [
+          "109.5°",
+          "120°",
+          "180°",
+          "104°"
+        ],
+        "correct": 0,
+        "explain": "Each carbon in methane is bonded to four atoms, giving a tetrahedral shape with a bond angle of about 109.5°. Angles of 120° and 180° belong to alkene and alkyne carbons."
+      },
+      {
+        "id": "CHO01030",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What shape is found at the carbon atom of methane?",
+        "options": [
+          "Tetrahedral",
+          "Trigonal planar",
+          "Linear",
+          "Bent"
+        ],
+        "correct": 0,
+        "explain": "Carbon with four single bonds is tetrahedral, as in methane. Trigonal planar and linear describe carbons with double and triple bonds."
+      },
+      {
+        "id": "CHO01031",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Butter contains approximately what percentage of saturated fatty acids?",
+        "options": [
+          "61%",
+          "33%",
+          "50%",
+          "80%"
+        ],
+        "correct": 0,
+        "explain": "Butter contains about 61% saturated fatty acids and 33% mono- and polyunsaturated acids. Solid fats generally contain a higher proportion of saturated fatty acids than oils."
+      },
+      {
+        "id": "CHO01032",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which formula represents decane?",
+        "options": [
+          "C₁₀H₂₂",
+          "C₁₀H₂₀",
+          "C₉H₂₀",
+          "C₁₁H₂₄"
+        ],
+        "correct": 0,
+        "explain": "Decane is the ten-carbon alkane, C₁₀H₂₂. A ten-carbon alkene would have the formula C₁₀H₂₀."
+      },
+      {
+        "id": "CHO01033",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What is the name of the ten-carbon alkane?",
+        "options": [
+          "Decane",
+          "Nonane",
+          "Octane",
+          "Undecane"
+        ],
+        "correct": 0,
+        "explain": "The first ten alkanes are methane, ethane, propane, butane, pentane, hexane, heptane, octane, nonane and decane. Decane has ten carbon atoms."
+      },
+      {
+        "id": "CHO01034",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which alkane has the molecular formula C₆H₁₄?",
+        "options": [
+          "Hexane",
+          "Heptane",
+          "Pentane",
+          "Octane"
+        ],
+        "correct": 0,
+        "explain": "Hexane has six carbons and the formula C₆H₁₄. Adding one carbon gives heptane, C₇H₁₆."
+      },
+      {
+        "id": "CHO01035",
+        "type": "matching",
+        "cat": "CHO_Ch01",
+        "q": "Match each alkane name with its molecular formula.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Methane"
+          },
+          {
+            "id": "2",
+            "text": "Ethane"
+          },
+          {
+            "id": "3",
+            "text": "Propane"
+          },
+          {
+            "id": "4",
+            "text": "Hexane"
+          },
+          {
+            "id": "5",
+            "text": "Decane"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "C₂H₆"
+          },
+          {
+            "id": "B",
+            "text": "C₆H₁₄"
+          },
+          {
+            "id": "C",
+            "text": "CH₄"
+          },
+          {
+            "id": "D",
+            "text": "C₁₀H₂₂"
+          },
+          {
+            "id": "E",
+            "text": "C₃H₈"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "A",
+          "3": "E",
+          "4": "B",
+          "5": "D"
+        },
+        "explain": "Methane is CH₄, ethane is C₂H₆ and propane is C₃H₈. Hexane is C₆H₁₄ and decane is C₁₀H₂₂."
+      },
+      {
+        "id": "CHO01036",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Common names such as formic acid and wood alcohol are based on what?",
+        "options": [
+          "The source of the material",
+          "The IUPAC structural rules",
+          "The number of carbon atoms",
+          "The melting point of the compound"
+        ],
+        "correct": 0,
+        "explain": "Common names arose before structures were known and often come from the source of the material, such as formic acid meaning ant acid and methanol meaning wood alcohol. IUPAC names are the systematic alternative that relates a name to structure."
+      },
+      {
+        "id": "CHO01037",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What does the acronym IUPAC stand for?",
+        "options": [
+          "It is the International Union of Pure and Applied Chemists.",
+          "It is the International Union of Practical and Applied Chemists.",
+          "It is the International United Physicians and Analytical Chemists.",
+          "It is the International Union of Pure and Analytical Clinicians."
+        ],
+        "correct": 0,
+        "explain": "IUPAC is the International Union of Pure and Applied Chemists. This body developed the systematic nomenclature that relates names to molecular structure."
+      },
+      {
+        "id": "CHO01038",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "IUPAC nomenclature relates the name of a compound to what?",
+        "options": [
+          "Its molecular structure",
+          "Its taste and odour",
+          "Its boiling point",
+          "Its source in nature"
+        ],
+        "correct": 0,
+        "explain": "The IUPAC system relates names of compounds to molecular structure. Common names, by contrast, often recall the source of the material."
+      },
+      {
+        "id": "CHO01039",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "When naming an alkane, which chain is chosen as the parent?",
+        "options": [
+          "Longest continuous carbon chain",
+          "Shortest continuous carbon chain",
+          "Chain with the most branches",
+          "Chain written on the left side"
+        ],
+        "correct": 0,
+        "explain": "The parent name comes from the longest continuous chain of carbon atoms. Its length gives the root name, such as hex- for six carbons."
+      },
+      {
+        "id": "CHO01040",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Numbering an alkane chain begins at the end that gives what?",
+        "options": [
+          "Lowest numbers to attached groups",
+          "Highest numbers to attached groups",
+          "Longest possible chain length",
+          "Most branches in the name"
+        ],
+        "correct": 0,
+        "explain": "The chain is numbered from the end that gives the lowest possible numbers to the attached groups. The group positions are then written before the root name."
+      },
+      {
+        "id": "CHO01041",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which suffix replaces -ane when an alkane group acts as a substituent?",
+        "options": [
+          "-yl",
+          "-ene",
+          "-yne",
+          "-oic"
+        ],
+        "correct": 0,
+        "explain": "The -ane suffix of the parent alkane changes to -yl to name an attached alkyl group. For example, methane gives the methyl group."
+      },
+      {
+        "id": "CHO01042",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which prefix indicates three identical substituent groups?",
+        "options": [
+          "Tri-",
+          "Di-",
+          "Tetra-",
+          "Mono-"
+        ],
+        "correct": 0,
+        "explain": "Di-, tri- and tetra- indicate two, three and four identical groups. Three methyl groups therefore appear as trimethyl."
+      },
+      {
+        "id": "CHO01043",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What prefix is added to the ring carbon count when naming a cycloalkane?",
+        "options": [
+          "Cyclo-",
+          "Alkyl-",
+          "Iso-",
+          "Ortho-"
+        ],
+        "correct": 0,
+        "explain": "A cycloalkane is named from the number of carbons in its ring with the prefix cyclo- and the suffix -ane. For example, a three-carbon ring is cyclopropane."
+      },
+      {
+        "id": "CHO01044",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What is the correct IUPAC name for CH₃CH₂CH(CH₃)CH₂CH₂CH₃?",
+        "options": [
+          "3-Methylhexane",
+          "4-Methylhexane",
+          "2-Methylhexane",
+          "3-Methylpentane"
+        ],
+        "correct": 0,
+        "explain": "The longest chain has six carbons, which gives hexane. Numbering from the end nearest the branch places the methyl group on carbon 3."
+      },
+      {
+        "id": "CHO01045",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What is the correct IUPAC name for (CH₃)₃C–CH₂–CH₃?",
+        "options": [
+          "2,2-Dimethylbutane",
+          "2,3-Dimethylbutane",
+          "3,3-Dimethylbutane",
+          "2,2-Dimethylpentane"
+        ],
+        "correct": 0,
+        "explain": "The longest chain has four carbons, giving butane, and two methyl groups sit on carbon 2. The name is therefore 2,2-dimethylbutane."
+      },
+      {
+        "id": "CHO01046",
+        "type": "stepped",
+        "cat": "CHO_Ch01",
+        "q": "Consider the name 5-ethyl-2,2,4-trimethylheptane.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What is the number of carbons in the parent chain of 5-ethyl-2,2,4-trimethylheptane?",
+            "options": [
+              "Seven carbons",
+              "Six carbons",
+              "Eight carbons",
+              "Five carbons"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The parent chain of 5-ethyl-2,2,4-trimethylheptane has seven carbons. How many ethyl groups are attached?",
+            "options": [
+              "One ethyl group",
+              "Two ethyl groups",
+              "Three ethyl groups",
+              "Four ethyl groups"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "In 5-ethyl-2,2,4-trimethylheptane, which locants carry the three methyl groups when one ethyl group is present?",
+            "options": [
+              "2, 2 and 4",
+              "2, 3 and 4",
+              "2, 4 and 5",
+              "2, 2 and 3"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The parent name heptane means a seven-carbon chain. One ethyl group and three methyl groups are attached, and the methyl locants in the name are 2, 2 and 4."
+      },
+      {
+        "id": "CHO01047",
+        "type": "saq",
+        "cat": "CHO_Ch01",
+        "q": "Give the IUPAC name of CH₃CH₂CH₂CH₃.",
+        "answer": "Butane",
+        "accept": [
+          "Butane",
+          "n-Butane"
+        ],
+        "explain": "CH₃CH₂CH₂CH₃ is a straight chain of four carbons with only single bonds, so it is butane. Its molecular formula is C₄H₁₀."
+      },
+      {
+        "id": "CHO01048",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What products are formed when an alkane burns in excess oxygen?",
+        "options": [
+          "CO₂ and H₂O",
+          "CO and H₂O",
+          "C and H₂O",
+          "CH₃OH and H₂"
+        ],
+        "correct": 0,
+        "explain": "Complete combustion of an alkane in excess oxygen produces carbon dioxide and water. The reaction also releases heat, for example 212 kcal per mole of methane."
+      },
+      {
+        "id": "CHO01049",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "How much heat is released by the complete combustion of one mole of methane?",
+        "options": [
+          "212 kcal",
+          "212 cal",
+          "44 kcal",
+          "109 kcal"
+        ],
+        "correct": 0,
+        "explain": "The equation CH₄ + 2O₂ → CO₂ + 2H₂O releases 212 kcal per mole of methane. The energy is released as heat."
+      },
+      {
+        "id": "CHO01050",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What type of reaction is CH₄ + Cl₂ → CH₃Cl + HCl?",
+        "options": [
+          "Substitution",
+          "Addition",
+          "Elimination",
+          "Condensation"
+        ],
+        "correct": 0,
+        "explain": "In this reaction a chlorine atom replaces a hydrogen atom on methane, so it is a substitution. Alkanes characteristically undergo substitution rather than addition."
+      },
+      {
+        "id": "CHO01051",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which conditions are needed for the halogenation of an alkane?",
+        "options": [
+          "Heat or light",
+          "Aqueous sodium hydroxide",
+          "Acidified potassium permanganate",
+          "Catalytic hydrogenation"
+        ],
+        "correct": 0,
+        "explain": "The halogenation of an alkane needs heat or light. A hydrogen atom is then replaced by a halogen atom."
+      },
+      {
+        "id": "CHO01052",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Cyclohexane reacts with chlorine under light to give which products?",
+        "options": [
+          "Chlorocyclohexane and HCl",
+          "Chlorocyclohexene and H₂",
+          "1,2-Dichlorocyclohexane",
+          "Cyclohexene and HCl"
+        ],
+        "correct": 0,
+        "explain": "Chlorine replaces one hydrogen on the cyclohexane ring, giving chlorocyclohexane and hydrogen chloride. This is a substitution reaction, not an addition."
+      },
+      {
+        "id": "CHO01053",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What is the organic product when ethane reacts with bromine in light?",
+        "options": [
+          "Bromoethane",
+          "Bromomethane",
+          "1,2-Dibromoethane",
+          "Ethene"
+        ],
+        "correct": 0,
+        "explain": "Bromination substitutes one hydrogen atom of ethane with bromine, producing bromoethane and HBr. Addition across a double bond does not occur because ethane is saturated."
+      },
+      {
+        "id": "CHO01054",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which statement about the halogenation of alkanes is correct?",
+        "options": [
+          "A hydrogen atom is replaced by a halogen.",
+          "A halogen is added across a double bond.",
+          "Water is removed from two alcohol molecules.",
+          "A hydrogen atom is removed to form a double bond."
+        ],
+        "correct": 0,
+        "explain": "Halogenation of an alkane is a substitution: a hydrogen atom is replaced by a halogen atom, giving a halide and HX. Addition describes the reaction of alkenes and alkynes instead."
+      },
+      {
+        "id": "CHO01055",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which agent deadens feeling in only part of the body?",
+        "options": [
+          "Local anesthetic",
+          "General anesthetic",
+          "Analgesic",
+          "Antipyretic"
+        ],
+        "correct": 0,
+        "explain": "A local anesthetic deadens feeling in just the region where it is applied. A general anesthetic affects the entire body and causes loss of consciousness."
+      },
+      {
+        "id": "CHO01056",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which agent affects the entire body and produces loss of consciousness?",
+        "options": [
+          "General anesthetic",
+          "Local anesthetic",
+          "Analgesic",
+          "Antipyretic"
+        ],
+        "correct": 0,
+        "explain": "A general anesthetic acts on the whole body, and inhaling one can rapidly cause loss of consciousness. A local anesthetic only blocks feeling in a limited area."
+      },
+      {
+        "id": "CHO01057",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which compound was used as both a local and a general anesthetic?",
+        "options": [
+          "Trichloromethane",
+          "Chloroethane",
+          "Chloromethane",
+          "Halothane"
+        ],
+        "correct": 0,
+        "explain": "Trichloromethane, also called chloroform, was used as both a local and a general anesthetic. It is no longer used because it is carcinogenic."
+      },
+      {
+        "id": "CHO01058",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Why is trichloromethane no longer used as a general anesthetic?",
+        "options": [
+          "It is carcinogenic.",
+          "It is highly flammable.",
+          "It has a strong odour.",
+          "It is too weak to cause unconsciousness."
+        ],
+        "correct": 0,
+        "explain": "Trichloromethane, or chloroform, was withdrawn because it is carcinogenic. Halothane later replaced it as a widely used safe general anesthetic."
+      },
+      {
+        "id": "CHO01059",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which pair lists two local anesthetics?",
+        "options": [
+          "Chloroethane and chloromethane",
+          "Chloroform and halothane",
+          "Ethanol and methanol",
+          "Diethyl ether and halothane"
+        ],
+        "correct": 0,
+        "explain": "Chloroethane and chloromethane are listed as local anesthetics. Halothane and diethyl ether are general anesthetics."
+      },
+      {
+        "id": "CHO01060",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Halothane is widely used as which type of agent?",
+        "options": [
+          "General anesthetic",
+          "Local anesthetic",
+          "Analgesic",
+          "Antipyretic"
+        ],
+        "correct": 0,
+        "explain": "Halothane is a safe general anesthetic that is widely used. Its IUPAC name is 2-bromo-2-chloro-1,1,1-trifluoroethane."
+      },
+      {
+        "id": "CHO01061",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What is the IUPAC name of halothane?",
+        "options": [
+          "2-Bromo-2-chloro-1,1,1-trifluoroethane",
+          "1-Bromo-1-chloro-2,2,2-trifluoroethane",
+          "2-Bromo-2-chloro-1,1,1-trifluoromethane",
+          "2-Chloro-2-bromo-1,1,1-trifluoropropane"
+        ],
+        "correct": 0,
+        "explain": "Halothane is 2-bromo-2-chloro-1,1,1-trifluoroethane. The two-carbon chain carries bromine and chlorine at carbon 2 and three fluorines at carbon 1."
+      },
+      {
+        "id": "CHO01062",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which general formula represents an alkene?",
+        "options": [
+          "CₙH₂ₙ",
+          "CₙH₂ₙ₊₂",
+          "CₙH₂ₙ₋₂",
+          "CₙH₂ₙ₊₁"
+        ],
+        "correct": 0,
+        "explain": "An alkene with one double bond has the general formula CₙH₂ₙ. It has two fewer hydrogens than the corresponding alkane."
+      },
+      {
+        "id": "CHO01063",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which general formula represents an alkyne?",
+        "options": [
+          "CₙH₂ₙ₋₂",
+          "CₙH₂ₙ",
+          "CₙH₂ₙ₊₂",
+          "CₙH₂ₙ₊₁"
+        ],
+        "correct": 0,
+        "explain": "An alkyne with one triple bond has the general formula CₙH₂ₙ₋₂. It has four fewer hydrogens than the corresponding alkane."
+      },
+      {
+        "id": "CHO01064",
+        "type": "matching",
+        "cat": "CHO_Ch01",
+        "q": "Match each hydrocarbon class with its formula or feature.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Alkane"
+          },
+          {
+            "id": "2",
+            "text": "Alkene"
+          },
+          {
+            "id": "3",
+            "text": "Alkyne"
+          },
+          {
+            "id": "4",
+            "text": "Aromatic hydrocarbon"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "CₙH₂ₙ₋₂"
+          },
+          {
+            "id": "B",
+            "text": "CₙH₂ₙ₊₂"
+          },
+          {
+            "id": "C",
+            "text": "CₙH₂ₙ"
+          },
+          {
+            "id": "D",
+            "text": "Contains a benzene ring"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "C",
+          "3": "A",
+          "4": "D"
+        },
+        "explain": "Alkanes are CₙH₂ₙ₊₂, alkenes are CₙH₂ₙ and alkynes are CₙH₂ₙ₋₂. Aromatic hydrocarbons contain a benzene ring."
+      },
+      {
+        "id": "CHO01065",
+        "type": "stepped",
+        "cat": "CHO_Ch01",
+        "q": "Compare the shape and bond angle at carbon in ethene and ethyne.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What is the geometry around each carbon in ethene?",
+            "options": [
+              "Trigonal planar",
+              "Tetrahedral",
+              "Linear",
+              "Bent"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "In the trigonal planar ethene molecule, what bond angle is found at each carbon?",
+            "options": [
+              "120°",
+              "109.5°",
+              "180°",
+              "104°"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Ethyne, unlike trigonal planar ethene, has what geometry around each carbon?",
+            "options": [
+              "Linear",
+              "Trigonal planar",
+              "Tetrahedral",
+              "Bent"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "What bond angle is present in linear ethyne?",
+            "options": [
+              "180°",
+              "120°",
+              "109.5°",
+              "104°"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "A carbon with one double bond and two single bonds is trigonal planar with angles near 120°, as in ethene. A carbon with a triple bond and one single bond is linear with an angle of 180°, as in ethyne."
+      },
+      {
+        "id": "CHO01066",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Olive oil contains which monounsaturated fatty acid?",
+        "options": [
+          "Oleic acid",
+          "Butanoic acid",
+          "Lactic acid",
+          "Methanoic acid"
+        ],
+        "correct": 0,
+        "explain": "Olive oil contains oleic acid, a monounsaturated fatty acid. Monounsaturated means that the chain has one carbon-carbon double bond."
+      },
+      {
+        "id": "CHO01067",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which compound is used as a fruit-ripening agent?",
+        "options": [
+          "Ethene",
+          "Ethyne",
+          "Methane",
+          "Benzene"
+        ],
+        "correct": 0,
+        "explain": "Ethene, or ethylene, is used to ripen bananas. It is the simplest alkene."
+      },
+      {
+        "id": "CHO01068",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What is the common name of ethene?",
+        "options": [
+          "Ethylene",
+          "Acetylene",
+          "Ethane",
+          "Ethyne"
+        ],
+        "correct": 0,
+        "explain": "Ethene is commonly called ethylene. Acetylene is the common name of ethyne."
+      },
+      {
+        "id": "CHO01069",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Vitamin A is described as which kind of unsaturated hydrocarbon?",
+        "options": [
+          "A nine-carbon conjugated chain",
+          "A benzene ring",
+          "A saturated cyclic alkane",
+          "A five-carbon alkyne"
+        ],
+        "correct": 0,
+        "explain": "Vitamin A is described as a nine-carbon conjugated unsaturated hydrocarbon chain. Vitamin K, by contrast, contains a benzene ring."
+      },
+      {
+        "id": "CHO01070",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Which vitamin contains a benzene ring in its structure?",
+        "options": [
+          "Vitamin K",
+          "Vitamin A",
+          "Vitamin C"
+        ],
+        "correct": 0,
+        "explain": "Vitamin K contains a benzene ring. Vitamin A is a conjugated unsaturated hydrocarbon chain without a benzene ring."
+      },
+      {
+        "id": "CHO01071",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Parsalmide is used clinically as what?",
+        "options": [
+          "Pain reliever",
+          "Antihypertensive",
+          "Antihistamine",
+          "General anesthetic"
+        ],
+        "correct": 0,
+        "explain": "Parsalmide is an alkyne-containing drug used as a pain reliever. Pargyline, another alkyne, is used as an antihypertensive."
+      },
+      {
+        "id": "CHO01072",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "Pargyline is used clinically as what?",
+        "options": [
+          "Antihypertensive",
+          "Pain reliever",
+          "Antihistamine",
+          "General anesthetic"
+        ],
+        "correct": 0,
+        "explain": "Pargyline is an alkyne-containing drug used as an antihypertensive. Parsalmide is the alkyne listed as a pain reliever."
+      },
+      {
+        "id": "CHO01073",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What is the IUPAC name of (CH₃)₃C–C(CH₃)₃?",
+        "options": [
+          "2,2,3,3-Tetramethylbutane",
+          "2,2,3-Trimethylpentane",
+          "3,3,4,4-Tetramethylbutane",
+          "2,2,3,3-Tetramethylpentane"
+        ],
+        "correct": 0,
+        "explain": "The longest chain contains four carbons, with two methyl groups on each of the two middle carbons, so the name is 2,2,3,3-tetramethylbutane. Each of the two middle carbons therefore carries two methyl groups."
+      },
+      {
+        "id": "CHO01074",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "How many carbon atoms are in the parent chain of 7-bromo-2-chloro-3-methyloctane?",
+        "options": [
+          "Eight",
+          "Six",
+          "Seven",
+          "Nine"
+        ],
+        "correct": 0,
+        "explain": "The parent name octane means an eight-carbon chain. The bromo, chloro and methyl substituents are numbered along that octane chain."
+      },
+      {
+        "id": "CHO01075",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What is the IUPAC name of a three-membered carbon ring bearing one methyl group?",
+        "options": [
+          "Methylcyclopropane",
+          "Methylcyclobutane",
+          "1-Methylcyclopropane",
+          "Methylcyclopentane"
+        ],
+        "correct": 0,
+        "explain": "A three-carbon ring is cyclopropane, and the attached CH₃ group is named as a methyl prefix on the ring, giving methylcyclopropane. No locant is needed because the ring is symmetric."
+      },
+      {
+        "id": "CHO01076",
+        "type": "mcq",
+        "cat": "CHO_Ch01",
+        "q": "What is the IUPAC name of CH₃CH(CH₃)CH(CH₃)CH₂CH₃?",
+        "options": [
+          "2,3-Dimethylpentane",
+          "2,3-Dimethylhexane",
+          "3,4-Dimethylpentane",
+          "2,4-Dimethylpentane"
+        ],
+        "correct": 0,
+        "explain": "The longest chain has five carbons (pentane), and methyl groups sit on carbons 2 and 3. Numbering from the end nearer the substituents gives 2,3-dimethylpentane."
+      }
+    ]
+  }
+}

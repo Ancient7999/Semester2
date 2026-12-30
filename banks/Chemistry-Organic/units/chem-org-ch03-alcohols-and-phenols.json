@@ -1,0 +1,971 @@
+{
+  "id": "chem-org-ch03-alcohols-and-phenols",
+  "subject": "Chemistry – Organic",
+  "subjectId": "chemistry_organic",
+  "title": "Chapter 3 – Alcohols and Phenols",
+  "formSize": 63,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHO03001",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which functional group characterizes the sugars that satisfy our sweet tooth?",
+        "options": [
+          "Hydroxyl group",
+          "Carboxyl group",
+          "Amino group",
+          "Amide group"
+        ],
+        "correct": 0,
+        "explain": "The sugars in our diet are alcohols characterized by the presence of hydroxyl groups –OH. The same group is important in the structures of fats and proteins."
+      },
+      {
+        "id": "CHO03002",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Table sugar (sucrose) is formed by combining which two monosaccharides?",
+        "options": [
+          "Glucose and fructose",
+          "Glucose and galactose",
+          "Fructose and ribose",
+          "Maltose and lactose"
+        ],
+        "correct": 0,
+        "explain": "Sucrose is obtained by combining glucose and fructose. Aspartame is a sugar-free substitute for sugar."
+      },
+      {
+        "id": "CHO03003",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Aspartame is available as what?",
+        "options": [
+          "A sugar-free substitute",
+          "A biological preservative",
+          "A local anesthetic",
+          "An oxidizing agent"
+        ],
+        "correct": 0,
+        "explain": "Aspartame is a sugar substitute that is available as a sugar-free product. The sugars it replaces are alcohols rich in hydroxyl groups."
+      },
+      {
+        "id": "CHO03004",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "In phenols, the alkyl group of an alcohol is replaced by what?",
+        "options": [
+          "A benzene ring",
+          "A carboxyl group",
+          "An amine group",
+          "A second hydroxyl group"
+        ],
+        "correct": 0,
+        "explain": "A phenol is obtained when the alkyl group of an alcohol is replaced by a benzene ring. The hydroxyl group stays attached to that ring."
+      },
+      {
+        "id": "CHO03005",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which functional group defines an alcohol?",
+        "options": [
+          "R–OH",
+          "R–CHO",
+          "R–COOH",
+          "R–O–R"
+        ],
+        "correct": 0,
+        "explain": "An alcohol contains the R–OH group and takes the suffix -ol. R–O–R is an ether and R–CHO is an aldehyde."
+      },
+      {
+        "id": "CHO03006",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "The R–O–H bond angle in an alcohol is approximately what?",
+        "options": [
+          "104°",
+          "109.5°",
+          "120°",
+          "180°"
+        ],
+        "correct": 0,
+        "explain": "The R–O–H portion of an alcohol resembles water, whose H–O–H angle is about 104°. The angle is close to 104° in alcohols as well."
+      },
+      {
+        "id": "CHO03007",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "The carbon attached to the –OH group of an alcohol is called what?",
+        "options": [
+          "Carbinol carbon",
+          "Carbonyl carbon",
+          "Anomeric carbon",
+          "Terminal carbon"
+        ],
+        "correct": 0,
+        "explain": "The carbon bearing the –OH group is the carbinol carbon. Alcohols are classified as primary, secondary or tertiary by the number of alkyl groups on this carbon."
+      },
+      {
+        "id": "CHO03008",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which alcohol is classified as tertiary?",
+        "options": [
+          "2-Methyl-2-propanol",
+          "2-Propanol (isopropyl alcohol)",
+          "Ethanol (ethyl alcohol)",
+          "Methanol (methyl alcohol)"
+        ],
+        "correct": 0,
+        "explain": "In 2-methyl-2-propanol the carbinol carbon carries three methyl groups, so it is tertiary. 2-Propanol is secondary and ethanol is primary."
+      },
+      {
+        "id": "CHO03009",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which alcohol is classified as secondary?",
+        "options": [
+          "2-Propanol",
+          "Ethanol",
+          "2-Methyl-2-propanol",
+          "Methanol"
+        ],
+        "correct": 0,
+        "explain": "In 2-propanol the carbinol carbon is attached to two methyl groups, so it is secondary. Ethanol and methanol are primary alcohols."
+      },
+      {
+        "id": "CHO03010",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which term describes an alcohol with three hydroxyl groups?",
+        "options": [
+          "Trihydric",
+          "Dihydric",
+          "Monohydric",
+          "Tetrahydric"
+        ],
+        "correct": 0,
+        "explain": "An alcohol with three –OH groups is trihydric, such as glycerol. Glycol is a dihydric alcohol with two hydroxyl groups."
+      },
+      {
+        "id": "CHO03011",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which alcohol is trihydric?",
+        "options": [
+          "Glycerol",
+          "Ethanol",
+          "Glycol",
+          "Methanol"
+        ],
+        "correct": 0,
+        "explain": "Glycerol has three hydroxyl groups, so it is trihydric. Ethanol is monohydric and glycol is dihydric."
+      },
+      {
+        "id": "CHO03012",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Why does ethanol boil at a much higher temperature than propane of similar molar mass?",
+        "options": [
+          "Alcohols form intermolecular hydrogen bonds.",
+          "Alcohols are nonpolar molecules.",
+          "Propane forms stronger hydrogen bonds.",
+          "Ethanol has a much larger molar mass."
+        ],
+        "correct": 0,
+        "explain": "The polar –OH group gives ethanol strong intermolecular hydrogen bonds. Propane is nonpolar and boils at −42°C, whereas ethanol boils at 78°C."
+      },
+      {
+        "id": "CHO03013",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Why are alcohols more soluble than alkanes of similar size?",
+        "options": [
+          "The polar hydroxyl group hydrogen bonds with water.",
+          "They are nonpolar molecules with no polar group at all.",
+          "They contain single bonds throughout the entire molecule.",
+          "They have a higher carbon-to-oxygen ratio than alkanes do."
+        ],
+        "correct": 0,
+        "explain": "The hydroxyl group is polar and forms hydrogen bonds with water. Alkanes lack such a group and are much less soluble."
+      },
+      {
+        "id": "CHO03014",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Why is heptanol almost insoluble in water while methanol is highly soluble?",
+        "options": [
+          "The long carbon chain is largely hydrophobic.",
+          "Heptanol lacks a hydroxyl group entirely.",
+          "Methanol carries no hydroxyl group at all.",
+          "Heptanol dissolves as an ionic salt."
+        ],
+        "correct": 0,
+        "explain": "In heptanol the hydrophobic carbon chain is long relative to the single hydrophilic –OH group, so solubility is very low. In methanol the small carbon chain leaves the –OH group dominant."
+      },
+      {
+        "id": "CHO03015",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "When naming an alcohol, from which end is the chain numbered?",
+        "options": [
+          "The end nearer the –OH group.",
+          "The end nearer the longest branch.",
+          "The end with more methyl groups.",
+          "The left end of the drawn chain."
+        ],
+        "correct": 0,
+        "explain": "The chain is numbered to give the –OH group the lowest possible locant. The longest chain must also contain the carbon attached to the –OH group."
+      },
+      {
+        "id": "CHO03016",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is the correct IUPAC name of CH₃CH(OH)CH₃?",
+        "options": [
+          "2-Propanol",
+          "1-Propanol",
+          "Propanal",
+          "Propanone"
+        ],
+        "correct": 0,
+        "explain": "The three-carbon chain carries an –OH group at carbon 2, so the name is 2-propanol. Its common name is isopropyl alcohol."
+      },
+      {
+        "id": "CHO03017",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is the IUPAC name of CH₃CH₂CH(OH)CH₃?",
+        "options": [
+          "2-Butanol",
+          "1-Butanol",
+          "2-Butanone",
+          "Butane"
+        ],
+        "correct": 0,
+        "explain": "The four-carbon chain has the –OH group on carbon 2, giving 2-butanol. Its common name is sec-butyl alcohol."
+      },
+      {
+        "id": "CHO03018",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is the IUPAC name of wood alcohol?",
+        "options": [
+          "Methanol",
+          "Ethanol",
+          "2-Propanol",
+          "1-Propanol"
+        ],
+        "correct": 0,
+        "explain": "Wood alcohol is methanol, CH₃OH. It is called wood alcohol because it is obtained by heating wood in the absence of air."
+      },
+      {
+        "id": "CHO03019",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which alcohol is commonly called rubbing alcohol?",
+        "options": [
+          "2-Propanol",
+          "Methanol",
+          "Ethanol",
+          "Glycerol"
+        ],
+        "correct": 0,
+        "explain": "2-Propanol, or isopropyl alcohol, is commonly called rubbing alcohol. It is used as an antiseptic before and after injections or blood tests."
+      },
+      {
+        "id": "CHO03020",
+        "type": "matching",
+        "cat": "CHO_Ch03",
+        "q": "Match each alcohol name with its condensed formula.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Methanol"
+          },
+          {
+            "id": "2",
+            "text": "Ethanol"
+          },
+          {
+            "id": "3",
+            "text": "2-Propanol"
+          },
+          {
+            "id": "4",
+            "text": "1-Butanol"
+          },
+          {
+            "id": "5",
+            "text": "2-Methyl-2-propanol"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "CH₃CH₂OH"
+          },
+          {
+            "id": "B",
+            "text": "(CH₃)₃COH"
+          },
+          {
+            "id": "C",
+            "text": "CH₃OH"
+          },
+          {
+            "id": "D",
+            "text": "CH₃CH₂CH₂CH₂OH"
+          },
+          {
+            "id": "E",
+            "text": "CH₃CH(OH)CH₃"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "A",
+          "3": "E",
+          "4": "D",
+          "5": "B"
+        },
+        "explain": "Methanol is CH₃OH and ethanol is CH₃CH₂OH. 2-Propanol is CH₃CH(OH)CH₃, 1-butanol is CH₃CH₂CH₂CH₂OH and 2-methyl-2-propanol is (CH₃)₃COH."
+      },
+      {
+        "id": "CHO03021",
+        "type": "saq",
+        "cat": "CHO_Ch03",
+        "q": "What is the common name of 2-propanol?",
+        "answer": "Isopropyl alcohol",
+        "accept": [
+          "Isopropyl alcohol",
+          "Isopropanol",
+          "Rubbing alcohol"
+        ],
+        "explain": "2-Propanol is commonly called isopropyl alcohol or rubbing alcohol. It is used as an antiseptic and skin-drying agent."
+      },
+      {
+        "id": "CHO03022",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Methanol is called wood alcohol because it is obtained how?",
+        "options": [
+          "By heating wood in the absence of air.",
+          "By fermenting fruit sugars with yeast.",
+          "By distilling petroleum hydrocarbons.",
+          "By oxidizing ethanol with KMnO₄."
+        ],
+        "correct": 0,
+        "explain": "Methanol is obtained by heating wood in the absence of air, hence the name wood alcohol. It is toxic and can cause blindness or death if ingested."
+      },
+      {
+        "id": "CHO03023",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which effect can follow ingestion of methanol?",
+        "options": [
+          "Blindness and possibly death",
+          "A mild sedative effect",
+          "A safe sugar substitute",
+          "Improved eyesight"
+        ],
+        "correct": 0,
+        "explain": "Methanol is toxic and can cause blindness and even death if ingested. It is also used as a fuel for racing cars."
+      },
+      {
+        "id": "CHO03024",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which alcohol is viscous, sweet-tasting and non-toxic, and used in cosmetics?",
+        "options": [
+          "Glycerol",
+          "Methanol",
+          "2-Propanol",
+          "Ethanol"
+        ],
+        "correct": 0,
+        "explain": "Glycerol, or 1,2,3-propanetriol, is a viscous, sweet-tasting, non-toxic liquid. It is used in cosmetics, pharmaceuticals and lubricants."
+      },
+      {
+        "id": "CHO03025",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which statement about 2-propanol is correct?",
+        "options": [
+          "It is toxic when ingested",
+          "It is non-toxic when ingested",
+          "It is the sugar substitute aspartame",
+          "It is obtained by heating wood"
+        ],
+        "correct": 0,
+        "explain": "2-Propanol is used as rubbing alcohol but is toxic when ingested. It also serves as an astringent and industrial solvent."
+      },
+      {
+        "id": "CHO03026",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Ethanol in alcoholic beverages comes from the fermentation of what?",
+        "options": [
+          "Carbohydrates such as sugars and starches.",
+          "Petroleum hydrocarbons such as alkanes.",
+          "Wood heated strongly without any air.",
+          "Oxidized glycerol from fats and oils."
+        ],
+        "correct": 0,
+        "explain": "Ethanol in alcoholic beverages comes from fermentation of carbohydrates such as sugars and starches. Glucose fermentation gives ethanol and carbon dioxide."
+      },
+      {
+        "id": "CHO03027",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which exposure during pregnancy can cause the syndrome of mental retardation, poor growth and facial malformations in the newborn?",
+        "options": [
+          "Alcohol use by a pregnant woman.",
+          "Excess glycerol in the diet.",
+          "Inhaling diethyl ether.",
+          "A lack of sugar in the diet."
+        ],
+        "correct": 0,
+        "explain": "Fetal alcohol syndrome results from the use of alcoholic beverages by a pregnant woman. Ethanol crosses to the developing fetus and causes a reproducible set of abnormalities."
+      },
+      {
+        "id": "CHO03028",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which feature is part of fetal alcohol syndrome?",
+        "options": [
+          "Mental retardation",
+          "Weight gain",
+          "Hair loss",
+          "Tall stature"
+        ],
+        "correct": 0,
+        "explain": "Fetal alcohol syndrome includes mental retardation, poor growth before and after birth, and facial malformations. It is caused by maternal alcohol use during pregnancy."
+      },
+      {
+        "id": "CHO03029",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which reaction prepares an alcohol by adding water to an alkene?",
+        "options": [
+          "Hydration",
+          "Hydrogenation",
+          "Dehydration",
+          "Oxidation"
+        ],
+        "correct": 0,
+        "explain": "Hydration is the addition of water to the carbon-carbon double bond of an alkene, producing an alcohol. An acid such as H₂SO₄ is used as catalyst."
+      },
+      {
+        "id": "CHO03030",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which catalyst is used when hydrating an alkene to an alcohol?",
+        "options": [
+          "H₂SO₄",
+          "Ni",
+          "FeCl₃",
+          "NaOH"
+        ],
+        "correct": 0,
+        "explain": "Hydration of an alkene uses an acid catalyst such as H₂SO₄. Hydrogenation of an aldehyde or ketone instead uses H₂ with Ni."
+      },
+      {
+        "id": "CHO03031",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Hydrogenation of an aldehyde gives which type of alcohol?",
+        "options": [
+          "Primary",
+          "Secondary",
+          "Tertiary",
+          "Dihydric"
+        ],
+        "correct": 0,
+        "explain": "Reduction of an aldehyde gives a primary alcohol; for example CH₃CHO gives CH₃CH₂OH. Ketones give secondary alcohols."
+      },
+      {
+        "id": "CHO03032",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Hydrogenation of a ketone gives which type of alcohol?",
+        "options": [
+          "Secondary",
+          "Primary",
+          "Tertiary",
+          "Monohydric"
+        ],
+        "correct": 0,
+        "explain": "Reduction of a ketone gives a secondary alcohol; for example CH₃COCH₃ gives CH₃CH(OH)CH₃. Aldehydes give primary alcohols."
+      },
+      {
+        "id": "CHO03033",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What type of reaction converts an alcohol into an alkene?",
+        "options": [
+          "Elimination",
+          "Addition",
+          "Oxidation",
+          "Esterification"
+        ],
+        "correct": 0,
+        "explain": "Dehydration of an alcohol is an elimination: a water molecule is lost and a carbon-carbon double bond forms. H₂SO₄ is used for the reaction."
+      },
+      {
+        "id": "CHO03034",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is removed from an alcohol during dehydration?",
+        "options": [
+          "A water molecule",
+          "A hydrogen molecule",
+          "A carbon dioxide molecule",
+          "An oxygen molecule"
+        ],
+        "correct": 0,
+        "explain": "Dehydration removes the –OH group and a hydrogen atom from the adjacent carbon as water. The leftover bond becomes a double bond."
+      },
+      {
+        "id": "CHO03035",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "According to Zaitsev's rule, which alkene is the major product of elimination?",
+        "options": [
+          "The alkene with the most alkyl groups on its double-bond carbons.",
+          "The alkene with the fewest alkyl groups on its double-bond carbons.",
+          "The terminal alkene with the least substitution.",
+          "The alkene with an –OH group still attached."
+        ],
+        "correct": 0,
+        "explain": "Zaitsev's rule says that the alkene with the greatest number of alkyl groups on the double-bond carbons is the major product. Equivalently, hydrogen is removed from the carbon with fewer hydrogens."
+      },
+      {
+        "id": "CHO03036",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Dehydration of 2-butanol gives which major alkene?",
+        "options": [
+          "2-Butene",
+          "1-Butene",
+          "2-Butyne",
+          "Butane"
+        ],
+        "correct": 0,
+        "explain": "2-Butanol loses water to give 2-butene as the major product and 1-butene as the minor product. Zaitsev's rule favours the more substituted 2-butene."
+      },
+      {
+        "id": "CHO03037",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which alkene is the major product from dehydration of 2-methyl-2-butanol?",
+        "options": [
+          "2-Methyl-2-butene",
+          "2-Methyl-1-butene",
+          "3-Methyl-1-butene",
+          "2-Butene"
+        ],
+        "correct": 0,
+        "explain": "Loss of water from 2-methyl-2-butanol gives 2-methyl-2-butene as the major product. The more substituted alkene is favoured by Zaitsev's rule."
+      },
+      {
+        "id": "CHO03038",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Dehydration of 3-methyl-2-pentanol gives which major product?",
+        "options": [
+          "3-Methyl-2-pentene",
+          "3-Methyl-1-pentene",
+          "2-Methyl-2-pentene",
+          "3-Methylpentane"
+        ],
+        "correct": 0,
+        "explain": "Water is removed from C2 and a hydrogen from C3, the carbon with fewer hydrogens. This gives 3-methyl-2-pentene as the major product."
+      },
+      {
+        "id": "CHO03039",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "In Zaitsev elimination, from which carbon is a hydrogen removed?",
+        "options": [
+          "The carbon with fewer hydrogens",
+          "The carbon with more hydrogens",
+          "The carbon bearing the –OH group",
+          "The terminal methyl carbon"
+        ],
+        "correct": 0,
+        "explain": "Zaitsev's elimination rule removes hydrogen from the carbon atom with fewer hydrogens. That places the double bond at the more substituted position."
+      },
+      {
+        "id": "CHO03040",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is the product of oxidation of a secondary alcohol?",
+        "options": [
+          "A ketone",
+          "An aldehyde",
+          "A carboxylic acid",
+          "An ester"
+        ],
+        "correct": 0,
+        "explain": "Oxidation of a secondary alcohol gives a ketone; for example 2-propanol gives propanone. A tertiary alcohol has no carbinol hydrogen and does not react."
+      },
+      {
+        "id": "CHO03041",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is the final product of complete oxidation of a primary alcohol?",
+        "options": [
+          "A carboxylic acid",
+          "A ketone",
+          "An alcohol",
+          "An alkene"
+        ],
+        "correct": 0,
+        "explain": "A primary alcohol is oxidized first to an aldehyde and then to a carboxylic acid. Methanol, for example, gives methanal and then methanoic acid."
+      },
+      {
+        "id": "CHO03042",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Why do tertiary alcohols resist oxidation?",
+        "options": [
+          "They lack a hydrogen on the carbinol carbon.",
+          "They contain too many hydroxyl groups.",
+          "They have no carbon chain.",
+          "They already contain a carbonyl group."
+        ],
+        "correct": 0,
+        "explain": "Oxidation removes a hydrogen from the hydroxyl group and a second hydrogen from the carbinol carbon. A tertiary alcohol has no hydrogen on the carbinol carbon, so it does not react."
+      },
+      {
+        "id": "CHO03043",
+        "type": "stepped",
+        "cat": "CHO_Ch03",
+        "q": "Consider the oxidation of CH₃CH₂OH with KMnO₄.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What is the first product formed when CH₃CH₂OH is oxidized?",
+            "options": [
+              "Ethanal",
+              "Ethanoic acid",
+              "Ethene",
+              "Ethane"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Further oxidation of ethanal with KMnO₄ gives which product?",
+            "options": [
+              "Ethanoic acid",
+              "Ethanol",
+              "Ethene",
+              "Ethane"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "How many carbon atoms are in ethanoic acid?",
+            "options": [
+              "Two",
+              "One",
+              "Three",
+              "Four"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "A primary alcohol is first oxidized to an aldehyde, so ethanol gives ethanal. Further oxidation gives the carboxylic acid ethanoic acid, which has two carbon atoms."
+      },
+      {
+        "id": "CHO03044",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is the product of oxidation of 2-butanol with KMnO₄?",
+        "options": [
+          "2-Butanone",
+          "Butanal",
+          "Butanoic acid",
+          "Butene"
+        ],
+        "correct": 0,
+        "explain": "2-Butanol is a secondary alcohol, so oxidation gives the ketone 2-butanone. A primary alcohol would give an aldehyde or a carboxylic acid instead."
+      },
+      {
+        "id": "CHO03045",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What happens when 2-methyl-2-propanol is treated with KMnO₄?",
+        "options": [
+          "No reaction occurs",
+          "Propanone forms",
+          "2-Methylpropanal forms",
+          "2-Methylpropanoic acid forms"
+        ],
+        "correct": 0,
+        "explain": "2-Methyl-2-propanol is a tertiary alcohol, so it does not react with KMnO₄. There is no hydrogen on its carbinol carbon to remove."
+      },
+      {
+        "id": "CHO03046",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which reagent is commonly used to oxidize an alcohol?",
+        "options": [
+          "KMnO₄ with OH⁻",
+          "H₂ with Ni",
+          "H₂SO₄ with heat",
+          "Cl₂ in light"
+        ],
+        "correct": 0,
+        "explain": "KMnO₄ in basic solution and H₂CrO₄ are common oxidizing agents for alcohols. H₂/Ni is a reducing agent."
+      },
+      {
+        "id": "CHO03047",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is a phenol?",
+        "options": [
+          "A compound with –OH attached to a benzene ring.",
+          "A compound with –OH attached to an alkane chain.",
+          "A compound with two –OH groups on adjacent carbons.",
+          "An ether with two benzene rings."
+        ],
+        "correct": 0,
+        "explain": "In phenols the hydroxyl group is attached directly to a benzene ring. They are polar like alcohols because of that hydroxyl group."
+      },
+      {
+        "id": "CHO03048",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which phenolic compound gives the flavour of mint?",
+        "options": [
+          "Thymol",
+          "Carvacrol",
+          "BHT",
+          "Aniline"
+        ],
+        "correct": 0,
+        "explain": "Thymol is the phenol found in mint, while carvacrol is associated with savory. BHT is a food preservative."
+      },
+      {
+        "id": "CHO03049",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is BHT used as?",
+        "options": [
+          "A food preservative",
+          "A general anesthetic",
+          "A nail polish remover",
+          "A sugar substitute"
+        ],
+        "correct": 0,
+        "explain": "BHT, butylated hydroxytoluene, is a phenolic food preservative. Phenols are also used as germicides, antiseptics and disinfectants."
+      },
+      {
+        "id": "CHO03050",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is the general structure of an ether?",
+        "options": [
+          "R–O–R",
+          "R–OH",
+          "R–COOH",
+          "R–CO–R"
+        ],
+        "correct": 0,
+        "explain": "An ether has the general formula R–O–R, with an oxygen atom between two carbon groups. It is structurally related to an alcohol, R–O–H."
+      },
+      {
+        "id": "CHO03051",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Why do ethers have lower boiling points than alcohols of similar molar mass?",
+        "options": [
+          "They lack an –OH group for hydrogen bonding.",
+          "Their C–O bonds make them nonpolar.",
+          "They form strong ionic bonds between molecules.",
+          "They contain a carbonyl group that blocks bonding."
+        ],
+        "correct": 0,
+        "explain": "Ether molecules are polar because of the C–O bonds, but they have no –OH group, so they cannot hydrogen bond to each other. Their boiling points are therefore lower than those of alcohols."
+      },
+      {
+        "id": "CHO03052",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which compound has the highest boiling point?",
+        "options": [
+          "1-Propanol",
+          "Methoxyethane",
+          "Butane",
+          "Ethane"
+        ],
+        "correct": 0,
+        "explain": "1-Propanol forms hydrogen bonds, so it boils at 97.2°C. Methoxyethane, an ether, boils at 7.9°C and butane at −0.5°C."
+      },
+      {
+        "id": "CHO03053",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "In IUPAC names for ethers, what is the –OR group called?",
+        "options": [
+          "Alkoxy group",
+          "Alkyl group",
+          "Hydroxyl group",
+          "Carbonyl group"
+        ],
+        "correct": 0,
+        "explain": "The simpler alkyl group is named as an alkoxy group, such as methoxy (–OCH₃) or ethoxy (–OC₂H₅). The other alkyl group is named as the hydrocarbon parent."
+      },
+      {
+        "id": "CHO03054",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is the IUPAC name of CH₃OCH₂CH₂CH₃?",
+        "options": [
+          "1-Methoxypropane",
+          "Methoxyethane",
+          "3-Methoxypropane",
+          "1-Ethoxypropane"
+        ],
+        "correct": 0,
+        "explain": "The three-carbon chain is propane, and the –OCH₃ group on carbon 1 is methoxy. The IUPAC name is therefore 1-methoxypropane."
+      },
+      {
+        "id": "CHO03055",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is the IUPAC name of CH₃CH₂OCH₂CH₃?",
+        "options": [
+          "Ethoxyethane",
+          "Methoxyethane",
+          "Ethoxypropane",
+          "Ethanol"
+        ],
+        "correct": 0,
+        "explain": "The parent chain is ethane and the –OCH₂CH₃ group is ethoxy, giving ethoxyethane. Diethyl ether is its common name."
+      },
+      {
+        "id": "CHO03056",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "How are ethers prepared from alcohols?",
+        "options": [
+          "Condensation with removal of water.",
+          "Addition of water to an alkene.",
+          "Oxidation with KMnO₄.",
+          "Hydrogenation with H₂ and Ni."
+        ],
+        "correct": 0,
+        "explain": "Ethers are prepared by a condensation reaction: water is removed between two alcohol molecules. Heat and acid are required."
+      },
+      {
+        "id": "CHO03057",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which conditions are required for ether formation from two alcohols?",
+        "options": [
+          "Heat and acid",
+          "Light and chlorine",
+          "Aqueous base and cold",
+          "Nickel and hydrogen"
+        ],
+        "correct": 0,
+        "explain": "The condensation of two alcohols to an ether requires heat and acid. Water is eliminated between the two alcohol molecules."
+      },
+      {
+        "id": "CHO03058",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "What is the product when two molecules of methanol condense?",
+        "options": [
+          "Dimethyl ether and water",
+          "Diethyl ether and water",
+          "Ethanol and water",
+          "Methanal and hydrogen"
+        ],
+        "correct": 0,
+        "explain": "Methanol condenses with methanol to give dimethyl ether plus water: CH₃OH + CH₃OH → CH₃OCH₃ + H₂O. The oxygen links the two methyl groups."
+      },
+      {
+        "id": "CHO03059",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which compound was the first general anesthetic used?",
+        "options": [
+          "Diethyl ether",
+          "Desflurane",
+          "Sevoflurane",
+          "Isoflurane"
+        ],
+        "correct": 0,
+        "explain": "Diethyl ether was the first general anesthetic used. Halogenated ethers such as desflurane, sevoflurane and isoflurane are also general anesthetics."
+      },
+      {
+        "id": "CHO03060",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Why are halogenated ethers preferred to diethyl ether as anesthetics?",
+        "options": [
+          "They are less flammable",
+          "They are more flammable",
+          "They have no odour",
+          "They are solids at room temperature"
+        ],
+        "correct": 0,
+        "explain": "Halogenated ethers are less flammable than diethyl ether, so they are safer to use and store. Desflurane, sevoflurane and isoflurane are common examples."
+      },
+      {
+        "id": "CHO03061",
+        "type": "mcq",
+        "cat": "CHO_Ch03",
+        "q": "Which is a halogenated ether used as a general anesthetic?",
+        "options": [
+          "Sevoflurane",
+          "Diethyl ether",
+          "Glycerol",
+          "Thymol"
+        ],
+        "correct": 0,
+        "explain": "Sevoflurane is a halogenated ether used as a general anesthetic, together with desflurane and isoflurane. Diethyl ether was the first general anesthetic but is much more flammable."
+      },
+      {
+        "id": "CHO03062",
+        "type": "multi",
+        "cat": "CHO_Ch03",
+        "q": "Which reactions can prepare an alcohol?",
+        "options": [
+          "Hydration of an alkene",
+          "Hydrogenation of an aldehyde",
+          "Hydrogenation of a ketone",
+          "Dehydration of an alcohol",
+          "Oxidation of a ketone",
+          "Combustion of an alkane"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Hydration of an alkene adds water across the double bond to give an alcohol. Hydrogenation of an aldehyde gives a primary alcohol and hydrogenation of a ketone gives a secondary alcohol."
+      },
+      {
+        "id": "CHO03063",
+        "type": "saq",
+        "cat": "CHO_Ch03",
+        "q": "Name the major product of the dehydration of 2-butanol.",
+        "answer": "2-Butene",
+        "accept": [
+          "2-Butene",
+          "But-2-ene"
+        ],
+        "explain": "2-Butanol dehydrates to give 2-butene as the major product and 1-butene as the minor product. Zaitsev's rule favours 2-butene, the more substituted alkene."
+      }
+    ]
+  }
+}

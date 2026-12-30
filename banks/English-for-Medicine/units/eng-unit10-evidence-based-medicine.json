@@ -1,0 +1,850 @@
+{
+  "id": "eng-unit10-evidence-based-medicine",
+  "subject": "English for Medicine",
+  "subjectId": "english_for_medicine",
+  "title": "Unit 10 – Evidence-Based Medicine",
+  "formSize": 50,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "ENG10001",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "What is evidence-based medicine?",
+        "options": [
+          "Using current best research in decisions about patient care.",
+          "Treating patients mainly on the basis of personal experience.",
+          "Relying mainly on the patient's own opinion of treatment.",
+          "Using every new treatment before any research has been done."
+        ],
+        "correct": 0,
+        "explain": "Evidence-based medicine (EBM) is the explicit use of current best evidence, or proof, in decisions about the care provided to patients. The evidence comes from trials, experiments, surveys and tests."
+      },
+      {
+        "id": "ENG10002",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "What does the unit say EBM explicitly uses when deciding on patient care?",
+        "options": [
+          "Current best evidence",
+          "Personal clinical experience",
+          "The patient's own preference",
+          "Hospital financial data"
+        ],
+        "correct": 0,
+        "explain": "EBM explicitly uses current best evidence, or proof, in decisions about patient care. The proof comes from trials, experiments, surveys and tests."
+      },
+      {
+        "id": "ENG10003",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term means hiding the true nature of a treatment from a participant?",
+        "options": [
+          "Blinding",
+          "Control",
+          "Validation",
+          "Significance"
+        ],
+        "correct": 0,
+        "explain": "Blinding is hiding the true nature of a treatment from a participant, and it can be single-blinding or double-blinding. Control relates to a group used to measure placebo effects."
+      },
+      {
+        "id": "ENG10004",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term relates to a process or group used to measure placebo effects in a trial?",
+        "options": [
+          "Control",
+          "Data",
+          "Evidence",
+          "Intervention"
+        ],
+        "correct": 0,
+        "explain": "Control relates to a process or group used to measure any placebo effects in a trial. Data is statistical information and evidence is facts that help to prove something."
+      },
+      {
+        "id": "ENG10005",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term means statistical information?",
+        "options": [
+          "Data",
+          "Evidence",
+          "Placebo",
+          "Trial design"
+        ],
+        "correct": 0,
+        "explain": "Data is statistical information collected in a trial. Evidence is the facts or physical signs that help to prove something."
+      },
+      {
+        "id": "ENG10006",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term means facts or physical signs that help to prove something?",
+        "options": [
+          "Evidence",
+          "Data",
+          "Significance",
+          "Validation"
+        ],
+        "correct": 0,
+        "explain": "Evidence is facts or physical signs that help to prove something. Data is the statistical information from which evidence may come."
+      },
+      {
+        "id": "ENG10007",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term means the act of interfering in something in order to reach a better end?",
+        "options": [
+          "Intervention",
+          "Control",
+          "Meta-analysis",
+          "Randomize"
+        ],
+        "correct": 0,
+        "explain": "Intervention is the act of interfering in something in order to reach a better end, and it can be a treatment or a medicine. A meta-analysis combines the results of several studies."
+      },
+      {
+        "id": "ENG10008",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term means an analysis that combines the results of several studies?",
+        "options": [
+          "Meta-analysis",
+          "Systematic review",
+          "Trial design",
+          "Placebo effect"
+        ],
+        "correct": 0,
+        "explain": "A meta-analysis combines the results of several studies, analysing data from different trials as if they were one large trial. A systematic review evaluates all the data for a particular intervention."
+      },
+      {
+        "id": "ENG10009",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term means a treatment or intervention with no active ingredient, usually sugar pills?",
+        "options": [
+          "Placebo",
+          "Control",
+          "Blinding",
+          "Intervention"
+        ],
+        "correct": 0,
+        "explain": "A placebo is a treatment or intervention which does not contain an active ingredient, usually sugar pills. It is given to the control group."
+      },
+      {
+        "id": "ENG10010",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which verb means to arrange without a pattern, for example to put participants randomly into groups?",
+        "options": [
+          "Randomize",
+          "Validate",
+          "Control",
+          "Blind"
+        ],
+        "correct": 0,
+        "explain": "Randomize means to arrange without a pattern, for example to put participants randomly into groups. Validate means to prove something is correct."
+      },
+      {
+        "id": "ENG10011",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term means importance?",
+        "options": [
+          "Significance",
+          "Evidence",
+          "Data",
+          "Validation"
+        ],
+        "correct": 0,
+        "explain": "Significance means importance, as in the statistical significance of a trial result. Validation is the act of proving something correct."
+      },
+      {
+        "id": "ENG10012",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which verb means to prove something is correct or to make sure a trial measures what it is meant to measure?",
+        "options": [
+          "Validate",
+          "Randomize",
+          "Control",
+          "Blind"
+        ],
+        "correct": 0,
+        "explain": "Validate means to prove something is correct, or to make sure that a trial measures what is meant to be measured. Randomize means to arrange participants into groups without a pattern."
+      },
+      {
+        "id": "ENG10013",
+        "type": "matching",
+        "cat": "ENG_Unit10",
+        "q": "Match each term with its meaning.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Blinding"
+          },
+          {
+            "id": "2",
+            "text": "Placebo"
+          },
+          {
+            "id": "3",
+            "text": "Randomize"
+          },
+          {
+            "id": "4",
+            "text": "Meta-analysis"
+          },
+          {
+            "id": "5",
+            "text": "Validate"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Proving a trial measures what it is meant to measure"
+          },
+          {
+            "id": "B",
+            "text": "A treatment without an active ingredient"
+          },
+          {
+            "id": "C",
+            "text": "Hiding the true nature of a treatment from a participant"
+          },
+          {
+            "id": "D",
+            "text": "Arranging participants into groups without a pattern"
+          },
+          {
+            "id": "E",
+            "text": "Combining the results of several studies into one summary"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "B",
+          "3": "D",
+          "4": "E",
+          "5": "A"
+        },
+        "explain": "Blinding hides the true nature of a treatment from a participant, and a placebo has no active ingredient. Randomize means arranging participants without a pattern, a meta-analysis combines results of several studies, and validate means proving a trial measures what it should."
+      },
+      {
+        "id": "ENG10014",
+        "type": "matching",
+        "cat": "ENG_Unit10",
+        "q": "Match each trial term with its meaning.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Double-blind"
+          },
+          {
+            "id": "2",
+            "text": "Placebo effect"
+          },
+          {
+            "id": "3",
+            "text": "Treatment group"
+          },
+          {
+            "id": "4",
+            "text": "Control group"
+          },
+          {
+            "id": "5",
+            "text": "Active ingredient"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Participants and doctors unaware of the real treatment"
+          },
+          {
+            "id": "B",
+            "text": "Improvement caused by belief in the treatment"
+          },
+          {
+            "id": "C",
+            "text": "Arm of the trial given the real medicine"
+          },
+          {
+            "id": "D",
+            "text": "Arm of the trial given the dummy"
+          },
+          {
+            "id": "E",
+            "text": "Component with the beneficial effect"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "In a double-blind trial both participants and doctors are unaware of the real treatment. The placebo effect is improvement caused by belief, the treatment group receives the real medicine, the control group receives the dummy, and the active ingredient is the component with the beneficial effect."
+      },
+      {
+        "id": "ENG10015",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term names the study design in which participants are randomly put into groups and controls are used?",
+        "options": [
+          "Randomized controlled trial",
+          "Systematic review of the evidence",
+          "Meta-analysis of several studies",
+          "Placebo-controlled single-blind study"
+        ],
+        "correct": 0,
+        "explain": "A randomized controlled trial is a trial in which participants are randomly put into groups and controls are used. A systematic review evaluates all the data for a particular intervention."
+      },
+      {
+        "id": "ENG10016",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term means allocated to a group at random, without any pattern?",
+        "options": [
+          "Randomly assigned",
+          "Double-blind",
+          "Trial design",
+          "Active ingredient"
+        ],
+        "correct": 0,
+        "explain": "Randomly assigned means allocated to a group at random, without any pattern. Trial design is the way a trial is structured."
+      },
+      {
+        "id": "ENG10017",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term means the way a study is structured to maximise the chance of measuring the effect of an intervention?",
+        "options": [
+          "Trial design",
+          "Trial outcome",
+          "Systematic review",
+          "Placebo effect"
+        ],
+        "correct": 0,
+        "explain": "Trial design is the way in which a trial is structured to maximise the opportunity of measuring the effect of the intervention. A systematic review evaluates all the data for an intervention."
+      },
+      {
+        "id": "ENG10018",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "What is a systematic review?",
+        "options": [
+          "An evaluation of the results of all the data for a particular intervention.",
+          "An analysis of data from a number of trials as if they were one large trial.",
+          "A group that receives the placebo in a trial.",
+          "An improvement caused by belief in the treatment."
+        ],
+        "correct": 0,
+        "explain": "A systematic review is an evaluation of the results of all the data for a particular intervention. A meta-analysis analyses data from several trials as if they were one large trial."
+      },
+      {
+        "id": "ENG10019",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "What is a meta-analysis?",
+        "options": [
+          "An analysis of data from several trials as if they were one large trial.",
+          "An evaluation of the results of all the data for a particular intervention.",
+          "A trial where participants are randomly assigned to groups.",
+          "A group in a trial that receives the real medicine."
+        ],
+        "correct": 0,
+        "explain": "A meta-analysis is an analysis of data from a number of different trials, as if they were one large trial, to determine overall trends. A systematic review evaluates all the data for a particular intervention."
+      },
+      {
+        "id": "ENG10020",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which participants in a trial receive the real medicine?",
+        "options": [
+          "Treatment group",
+          "Control group",
+          "Meta-analysis",
+          "Placebo effect"
+        ],
+        "correct": 0,
+        "explain": "The treatment group receives the real treatment or medicine in a trial. The control group receives the placebo."
+      },
+      {
+        "id": "ENG10021",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which participants in a trial are given the inactive dummy?",
+        "options": [
+          "Control group",
+          "Treatment group",
+          "Active ingredient",
+          "Placebo effect"
+        ],
+        "correct": 0,
+        "explain": "The control group receives the placebo, which has no active ingredient. The treatment group receives the real medicine."
+      },
+      {
+        "id": "ENG10022",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "What is the placebo effect?",
+        "options": [
+          "An improvement in a condition caused by the patient's belief in the treatment.",
+          "The beneficial effect of the active ingredient in a medicine.",
+          "The way in which a clinical trial is structured.",
+          "The evaluation of the results of all the data for an intervention."
+        ],
+        "correct": 0,
+        "explain": "The placebo effect is an improvement in a condition caused by the patient's belief in the treatment. The active ingredient, in contrast, is the component of the medicine with the beneficial effect."
+      },
+      {
+        "id": "ENG10023",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which term is the component of a medicine that has the beneficial effect?",
+        "options": [
+          "Active ingredient",
+          "Placebo effect",
+          "Trial design",
+          "Control group"
+        ],
+        "correct": 0,
+        "explain": "The active ingredient is the component of the treatment or medicine which has the beneficial effect on the recipient. A placebo contains no active ingredient."
+      },
+      {
+        "id": "ENG10024",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "What does double-blind mean in a trial?",
+        "options": [
+          "Participants and doctors are unaware of which treatment is real.",
+          "The participants are told in advance which treatment they receive.",
+          "The doctors decide in advance who receives which treatment.",
+          "The placebo is given to everyone who takes part in the trial."
+        ],
+        "correct": 0,
+        "explain": "Double-blind means that the participants and the doctors are unaware which is the real treatment and which is the placebo. In this way the trial is protected from bias."
+      },
+      {
+        "id": "ENG10025",
+        "type": "multi",
+        "cat": "ENG_Unit10",
+        "q": "Which statements about a randomized controlled trial are correct? Select all that apply.",
+        "options": [
+          "Participants are randomly put into groups.",
+          "Controls are used in the trial.",
+          "The control group receives the real medicine.",
+          "The treatment group receives the active treatment.",
+          "The trial studies the effectiveness of a treatment."
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "explain": "In a randomized controlled trial, participants are randomly put into groups and controls are used. The treatment group receives the real treatment, while the control group receives the placebo, and the trial studies the effectiveness of a treatment or intervention."
+      },
+      {
+        "id": "ENG10026",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which marked word is a stronger way of saying increase?",
+        "options": [
+          "Rocket",
+          "Plummet",
+          "Slump",
+          "Collapse"
+        ],
+        "correct": 0,
+        "explain": "Rocket and soar are marked ways of saying rise or increase. Plummet, slump and collapse are marked ways of saying fall or decrease."
+      },
+      {
+        "id": "ENG10027",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which marked word is a stronger way of saying decrease?",
+        "options": [
+          "Plummet",
+          "Rocket",
+          "Soar",
+          "Increase"
+        ],
+        "correct": 0,
+        "explain": "Plummet is a marked way of saying fall or decrease, along with plunge, slump and collapse. Rocket and soar are marked ways of saying increase."
+      },
+      {
+        "id": "ENG10028",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which pair of marked words means good?",
+        "options": [
+          "Brilliant and superb",
+          "Enormous and huge",
+          "Insignificant and minimal",
+          "Collapse and slump"
+        ],
+        "correct": 0,
+        "explain": "Brilliant, outstanding, superb and tremendous are marked adjectives meaning good. Enormous and huge mean big, while insignificant and minimal mean small."
+      },
+      {
+        "id": "ENG10029",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which pair of marked adjectives means big or large?",
+        "options": [
+          "Enormous and huge",
+          "Brilliant and superb",
+          "Insignificant and minimal",
+          "Rocket and soar"
+        ],
+        "correct": 0,
+        "explain": "Enormous, huge, massive, significant and tremendous are marked adjectives meaning big or large. Brilliant and superb mean good."
+      },
+      {
+        "id": "ENG10030",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which pair of marked adjectives means small?",
+        "options": [
+          "Insignificant and minimal",
+          "Enormous and massive",
+          "Brilliant and outstanding",
+          "Collapse and plummet"
+        ],
+        "correct": 0,
+        "explain": "Insignificant and minimal are marked adjectives meaning small. Enormous and massive mean big, and brilliant and outstanding mean good."
+      },
+      {
+        "id": "ENG10031",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which marked adjective means slow and lengthy?",
+        "options": [
+          "Prolonged",
+          "Prompt",
+          "Abrupt",
+          "Brief"
+        ],
+        "correct": 0,
+        "explain": "Prolonged is the marked word paired with slow and lengthy. It describes something that lasts longer than usual."
+      },
+      {
+        "id": "ENG10032",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "PTSD cases were 10% in group A and 10.2% in group B. Which word best describes the difference?",
+        "options": [
+          "Insignificant",
+          "Tremendous",
+          "Outstanding",
+          "Superb"
+        ],
+        "correct": 0,
+        "explain": "A difference between 10% and 10.2% is insignificant, or minimal. Tremendous, outstanding and superb are marked words for something big or good."
+      },
+      {
+        "id": "ENG10033",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which verb completes: 'Patients who have a stroke might ___ suddenly'?",
+        "options": [
+          "Collapse",
+          "Soar",
+          "Rocket",
+          "Rise"
+        ],
+        "correct": 0,
+        "explain": "Collapse is the marked verb used in the example about patients who have a stroke. Soar, rocket and rise describe an increase and do not fit the sentence."
+      },
+      {
+        "id": "ENG10034",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which word completes: 'The results of the trial were ___; they can be beneficial for future studies'?",
+        "options": [
+          "Significant",
+          "Insignificant",
+          "Minimal",
+          "Small"
+        ],
+        "correct": 0,
+        "explain": "Significant is the marked word that fits, together with brilliant, outstanding, superb and tremendous. Insignificant, minimal and small would contradict the idea that the results are beneficial."
+      },
+      {
+        "id": "ENG10035",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "What is the part of speech of randomize?",
+        "options": [
+          "Verb",
+          "Noun",
+          "Adjective",
+          "Adverb"
+        ],
+        "correct": 0,
+        "explain": "Randomize is a verb in the unit word list. Blinding, control and data are nouns."
+      },
+      {
+        "id": "ENG10036",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which of these nouns is uncountable?",
+        "options": [
+          "Evidence",
+          "Placebo",
+          "Meta-analysis",
+          "Trial design"
+        ],
+        "correct": 0,
+        "explain": "Evidence is uncountable, like data, blinding and significance. Placebo and meta-analysis are countable nouns."
+      },
+      {
+        "id": "ENG10037",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which word is a verb in the unit list?",
+        "options": [
+          "Validate",
+          "Significance",
+          "Blinding",
+          "Data"
+        ],
+        "correct": 0,
+        "explain": "Validate is a verb. Significance and blinding are nouns, and data is a noun meaning statistical information."
+      },
+      {
+        "id": "ENG10038",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which is the correct collocation?",
+        "options": [
+          "Placebo effect",
+          "Placebo result",
+          "Placebo reaction",
+          "Placebo outcome"
+        ],
+        "correct": 0,
+        "explain": "Placebo effect is the correct collocation for an improvement caused by the patient's belief in the treatment. It is one of the two-word expressions of the unit."
+      },
+      {
+        "id": "ENG10039",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which word correctly completes: 'Participants were ___ assigned to the two groups'?",
+        "options": [
+          "Randomly",
+          "Random",
+          "Randomize",
+          "Randomness"
+        ],
+        "correct": 0,
+        "explain": "Randomly is the adverb needed before assigned, as in randomly assigned. Randomize is the verb and random is an adjective."
+      },
+      {
+        "id": "ENG10040",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which word correctly completes: 'The trial was ___ so neither the doctors nor the patients knew the real treatment'?",
+        "options": [
+          "Double-blind",
+          "Double-blinded",
+          "Double-blindly",
+          "Double blindness"
+        ],
+        "correct": 0,
+        "explain": "Double-blind is the adjective used to describe a trial where both participants and doctors are unaware of the real treatment. Double-blindly and double blindness are not the unit forms."
+      },
+      {
+        "id": "ENG10041",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Why are controls used in a randomized controlled trial?",
+        "options": [
+          "To measure the effect of the active intervention.",
+          "To hide the treatment from the doctors.",
+          "To increase the number of participants.",
+          "To replace the need for informed consent."
+        ],
+        "correct": 0,
+        "explain": "A control group is used to ensure that the effects of the active intervention are measured. It receives the placebo and provides the comparison for the treatment group."
+      },
+      {
+        "id": "ENG10042",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Participants in a randomized controlled trial are similar in which respects?",
+        "options": [
+          "Age, gender and background",
+          "Height, weight and blood group",
+          "Nationality, language and income",
+          "Diet, exercise and sleep"
+        ],
+        "correct": 0,
+        "explain": "Participants in the two groups are matched for the same age, gender, background and similar factors. This makes the comparison between the groups fairer."
+      },
+      {
+        "id": "ENG10043",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "What is the aim of a randomized controlled trial?",
+        "options": [
+          "To study the effectiveness of a treatment or an intervention.",
+          "To describe the natural history of a particular disease.",
+          "To monitor the financial performance of a hospital.",
+          "To train new doctors in communication skills."
+        ],
+        "correct": 0,
+        "explain": "A randomized controlled trial aims to study the effectiveness of a treatment or intervention. Participants are randomly assigned to a treatment group or a control group."
+      },
+      {
+        "id": "ENG10044",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "In the definition of EBM, what does explicit mean?",
+        "options": [
+          "Obvious and clear",
+          "Vague and hidden",
+          "Tentative and unsure",
+          "Complex and lengthy"
+        ],
+        "correct": 0,
+        "explain": "Explicit means obvious and clear. EBM makes explicit use of current best evidence when decisions are made about patient care."
+      },
+      {
+        "id": "ENG10045",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which three sources of proof are named in the EBM definition?",
+        "options": [
+          "Trials, surveys and tests",
+          "Books, lectures and websites",
+          "Opinions, beliefs and guesses",
+          "Costs, profits and savings"
+        ],
+        "correct": 0,
+        "explain": "The evidence in EBM comes from trials or experiments, surveys and tests. These sources are used in decisions about the care provided to patients."
+      },
+      {
+        "id": "ENG10046",
+        "type": "matching",
+        "cat": "ENG_Unit10",
+        "q": "Match each neutral word with its marked equivalent.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Increase"
+          },
+          {
+            "id": "2",
+            "text": "Decrease"
+          },
+          {
+            "id": "3",
+            "text": "Big"
+          },
+          {
+            "id": "4",
+            "text": "Good"
+          },
+          {
+            "id": "5",
+            "text": "Small"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Soar"
+          },
+          {
+            "id": "B",
+            "text": "Plummet"
+          },
+          {
+            "id": "C",
+            "text": "Enormous"
+          },
+          {
+            "id": "D",
+            "text": "Outstanding"
+          },
+          {
+            "id": "E",
+            "text": "Minimal"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "Increase becomes soar, decrease becomes plummet, big becomes enormous, good becomes outstanding, and small becomes minimal. These marked words make a claim stronger than the neutral word."
+      },
+      {
+        "id": "ENG10047",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which neutral word is paired with the marked adjective prolonged?",
+        "options": [
+          "Slow and lengthy",
+          "Big and large",
+          "Good and brilliant",
+          "Rise and soar"
+        ],
+        "correct": 0,
+        "explain": "Prolonged is paired with slow and lengthy. Its meaning is that something lasts for a long time."
+      },
+      {
+        "id": "ENG10048",
+        "type": "mcq",
+        "cat": "ENG_Unit10",
+        "q": "Which noun corresponds to the adjective significant?",
+        "options": [
+          "Significance",
+          "Significant",
+          "Significantly",
+          "Signal"
+        ],
+        "correct": 0,
+        "explain": "Significance is the noun formed from significant. Significantly is an adverb and signal is a different word."
+      },
+      {
+        "id": "ENG10049",
+        "type": "saq",
+        "cat": "ENG_Unit10",
+        "q": "Which verb in the unit list means to arrange participants into groups without a pattern?",
+        "answer": "Randomize",
+        "accept": [
+          "Randomize",
+          "randomize",
+          "Randomise",
+          "randomise"
+        ],
+        "explain": "Randomize means to arrange without a pattern, such as putting participants randomly into groups. The adjective random describes the same idea."
+      },
+      {
+        "id": "ENG10050",
+        "type": "saq",
+        "cat": "ENG_Unit10",
+        "q": "Which noun in the unit list means the act of interfering in something to reach a better end?",
+        "answer": "Intervention",
+        "accept": [
+          "Intervention",
+          "intervention"
+        ],
+        "explain": "Intervention is the act of interfering in something in order to reach a better end, and it can be a treatment or medicine. The verb related to it is intervene."
+      }
+    ]
+  }
+}

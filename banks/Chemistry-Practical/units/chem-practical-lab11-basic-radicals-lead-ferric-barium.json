@@ -1,0 +1,372 @@
+{
+  "id": "chem-practical-lab11-basic-radicals-lead-ferric-barium",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 11 – Identification of Basic Radicals: Lead, Ferric and Barium",
+  "formSize": 23,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP11001",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "The common cations or basic radicals are divided into how many groups?",
+        "options": [
+          "Six",
+          "Four",
+          "Three",
+          "Eight"
+        ],
+        "correct": 0,
+        "explain": "The common cations or basic radicals are divided into six groups. Each group reacts with its group reagent and is precipitated as chlorides, sulphides, hydroxides or carbonates."
+      },
+      {
+        "id": "CHP11002",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "Which group reagent is used for Group I basic radicals?",
+        "options": [
+          "Dilute HCl",
+          "Dilute HCl and H₂S",
+          "NH₄Cl and NH₄OH",
+          "Ammonium carbonate"
+        ],
+        "correct": 0,
+        "explain": "Group I basic radicals are precipitated by dilute HCl as chlorides. The Group I cations include Ag⁺ and Pb²⁺, which form AgCl and PbCl₂ respectively."
+      },
+      {
+        "id": "CHP11003",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "Which group reagent precipitates Fe³⁺ and Al³⁺ as hydroxides?",
+        "options": [
+          "NH₄Cl and NH₄OH",
+          "Dilute HCl",
+          "Dilute HCl and H₂S",
+          "NH₄Cl and NH₄OH with H₂S"
+        ],
+        "correct": 0,
+        "explain": "Group III cations are precipitated as hydroxides by NH₄Cl and NH₄OH. Fe³⁺ and Al³⁺ form Fe(OH)₃ and Al(OH)₃ respectively."
+      },
+      {
+        "id": "CHP11004",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "Which flame colour confirms the presence of Ba²⁺?",
+        "options": [
+          "Apple green",
+          "Brick red",
+          "Golden yellow",
+          "Violet"
+        ],
+        "correct": 0,
+        "explain": "Barium salts give a yellowish green or apple green flame in the flame test. Calcium salts give a brick red flame and sodium salts a golden yellow flame."
+      },
+      {
+        "id": "CHP11005",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "A lead salt solution gives a white precipitate with dilute HCl. This shows that which group is present?",
+        "options": [
+          "Group I",
+          "Group II",
+          "Group III",
+          "Group V"
+        ],
+        "correct": 0,
+        "explain": "A white precipitate with dilute HCl shows that a Group I basic radical is present. Lead is a Group I cation and is precipitated as PbCl₂."
+      },
+      {
+        "id": "CHP11006",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "Lead is confirmed by a yellow precipitate with which reagent in acetic acid?",
+        "options": [
+          "K₂CrO₄",
+          "KI",
+          "K₄Fe(CN)₆",
+          "NH₄CNS"
+        ],
+        "correct": 0,
+        "explain": "Salt solution with acetic acid and K₂CrO₄ gives a yellow precipitate, which confirms Pb²⁺. Lead also gives a yellow precipitate with KI that is soluble in hot water."
+      },
+      {
+        "id": "CHP11007",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "A lead salt solution with KI gives a yellow precipitate. What happens on cooling?",
+        "options": [
+          "Golden spangles reappear",
+          "Deep blue precipitate forms",
+          "Blood red colour develops",
+          "White precipitate dissolves"
+        ],
+        "correct": 0,
+        "explain": "The yellow precipitate with KI is soluble in hot water but reappears on cooling as golden spangles. This confirms lead."
+      },
+      {
+        "id": "CHP11008",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "Lead is used as an established shielding material against which radiation?",
+        "options": [
+          "X-rays",
+          "Ultraviolet rays",
+          "Infrared rays",
+          "Microwaves"
+        ],
+        "correct": 0,
+        "explain": "Lead is used as an established shielding material from radiation in nuclear science and in X-ray rooms. Lead poisoning usually follows months or years of exposure to small amounts of lead."
+      },
+      {
+        "id": "CHP11009",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "A ferric salt gives a dark green precipitate with NH₄Cl and NH₄OH. Which group is indicated?",
+        "options": [
+          "Group III",
+          "Group I",
+          "Group II",
+          "Group IV"
+        ],
+        "correct": 0,
+        "explain": "Salt solution with solid NH₄Cl and excess NH₄OH gives a dark green precipitate, showing that a Group III basic radical is present. This precipitate indicates Fe³⁺."
+      },
+      {
+        "id": "CHP11010",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "A ferric salt solution with K₄Fe(CN)₆ gives which result?",
+        "options": [
+          "Deep blue precipitate",
+          "Blood red colour",
+          "Reddish brown precipitate",
+          "Yellow precipitate"
+        ],
+        "correct": 0,
+        "explain": "Salt solution with K₄Fe(CN)₆ solution gives a deep blue precipitate, indicating Fe³⁺. Fe³⁺ also gives a reddish brown precipitate with NaOH solution."
+      },
+      {
+        "id": "CHP11011",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "Which reagent gives a blood red colour with Fe³⁺?",
+        "options": [
+          "NH₄CNS",
+          "NaOH",
+          "K₄Fe(CN)₆",
+          "K₂CrO₄"
+        ],
+        "correct": 0,
+        "explain": "Salt solution with NH₄CNS solution gives a blood red colour, indicating Fe³⁺. This is one of the confirmatory tests for ferric ions."
+      },
+      {
+        "id": "CHP11012",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "About what percentage of the body's iron is present in haemoglobin?",
+        "options": [
+          "65%",
+          "4%",
+          "25%",
+          "95%"
+        ],
+        "correct": 0,
+        "explain": "The total quantity of iron in the body is about 4 grams, and about 65% of it is present in haemoglobin of red blood cells. Ferrous ions can be easily oxidised to ferric ions in open air."
+      },
+      {
+        "id": "CHP11013",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "A barium salt gives a white precipitate with NH₄Cl, NH₄OH and (NH₄)₂CO₃. Which group is present?",
+        "options": [
+          "Group V",
+          "Group III",
+          "Group IV",
+          "Group VI"
+        ],
+        "correct": 0,
+        "explain": "A white precipitate with NH₄Cl, NH₄OH and (NH₄)₂CO₃ shows that a Group V cation is present. Group V cations include Ba²⁺ and Ca²⁺, which are precipitated as carbonates."
+      },
+      {
+        "id": "CHP11014",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "A barium salt solution with K₂CrO₄ gives which precipitate?",
+        "options": [
+          "Yellow precipitate",
+          "White precipitate",
+          "Deep blue precipitate",
+          "Reddish brown precipitate"
+        ],
+        "correct": 0,
+        "explain": "Salt solution with K₂CrO₄ gives a yellow precipitate, which indicates Ba²⁺. The flame test on a steel spatula then confirms barium with an apple green flame."
+      },
+      {
+        "id": "CHP11015",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "During a barium swallow study, the patient drinks approximately how much contrast medium?",
+        "options": [
+          "200 ml",
+          "20 ml",
+          "500 ml",
+          "1000 ml"
+        ],
+        "correct": 0,
+        "explain": "During the investigation, the patient drinks approximately 200 ml of contrast media, barium sulphate, which is safe. Barium sulphate strongly absorbs X-ray radiation."
+      },
+      {
+        "id": "CHP11016",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "Which compound absorbs X-rays and is used as a contrasting agent in barium swallow studies?",
+        "options": [
+          "Barium sulphate",
+          "Barium carbonate",
+          "Barium chloride",
+          "Barium chromate"
+        ],
+        "correct": 0,
+        "explain": "Barium sulphate (BaSO₄) absorbs X-rays and is used as a contrasting agent. It coats the inside walls of the pharynx and esophagus so that these areas and the swallowing motion are visible on X-ray film."
+      },
+      {
+        "id": "CHP11017",
+        "type": "matching",
+        "cat": "CHP_Lab11",
+        "q": "Link each element to its medical importance.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Lead"
+          },
+          {
+            "id": "2",
+            "text": "Iron"
+          },
+          {
+            "id": "3",
+            "text": "Copper"
+          },
+          {
+            "id": "4",
+            "text": "Barium"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Radiation shielding"
+          },
+          {
+            "id": "B",
+            "text": "Haemoglobin in red blood cells"
+          },
+          {
+            "id": "C",
+            "text": "Wilson's disease"
+          },
+          {
+            "id": "D",
+            "text": "X-ray contrast agent"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D"
+        },
+        "explain": "Lead is used for radiation shielding, and about 65% of body iron is present in haemoglobin. Excess copper accumulates in Wilson's disease, while barium sulphate is used as an X-ray contrast agent."
+      },
+      {
+        "id": "CHP11018",
+        "type": "stepped",
+        "cat": "CHP_Lab11",
+        "q": "A salt solution remains clear with dilute HCl and with HCl + H₂S, then forms a dark green solid with NH₄Cl + NH₄OH.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which Group III cation is present?",
+            "options": [
+              "Fe³⁺",
+              "Al³⁺",
+              "Ba²⁺",
+              "Pb²⁺"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "To confirm Fe³⁺, K₄Fe(CN)₆ solution is added. What is observed?",
+            "options": [
+              "Deep blue precipitate",
+              "Blood red colour",
+              "Reddish brown precipitate",
+              "Yellow precipitate"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "No precipitate with dilute HCl or HCl + H₂S shows that Group I and Group II cations are absent. A dark green precipitate with NH₄Cl and NH₄OH indicates Fe³⁺, which gives a deep blue precipitate with K₄Fe(CN)₆."
+      },
+      {
+        "id": "CHP11019",
+        "type": "saq",
+        "cat": "CHP_Lab11",
+        "q": "Which reagent is added to lead solution in acetic acid to give a yellow precipitate?",
+        "answer": "K₂CrO₄",
+        "accept": [
+          "K₂CrO₄",
+          "K2CrO4",
+          "Potassium chromate"
+        ],
+        "explain": "Salt solution with acetic acid and potassium chromate gives a yellow precipitate. This observation confirms Pb²⁺."
+      },
+      {
+        "id": "CHP11020",
+        "type": "mcq",
+        "cat": "CHP_Lab11",
+        "q": "Excess copper accumulation in the cornea, liver, kidneys and brain occurs in which disorder?",
+        "options": [
+          "Wilson's disease",
+          "Lead poisoning",
+          "Iron deficiency anaemia",
+          "Eclampsia"
+        ],
+        "correct": 0,
+        "explain": "Wilson's disease is a genetic disorder in which excess copper cannot be removed from the body and accumulates in the cornea, liver, kidneys and brain. Copper aids in the absorption of iron from the intestine and is critical for haemoglobin formation."
+      },
+    {
+      "id": "CHP11021",
+      "type": "mcq",
+      "cat": "CHP_Lab11",
+      "q": "Which group reagent precipitates Group IV cations as sulphides?",
+      "options": ["NH₄Cl + NH₄OH + H₂S", "Dilute HCl + H₂S", "NH₄Cl + NH₄OH", "NH₄Cl + NH₄OH + (NH₄)₂CO₃"],
+      "correct": 0,
+      "explain": "Group IV cations are precipitated as sulphides by NH₄Cl + NH₄OH + H₂S. Zinc and manganese ions belong to Group IV."
+    },
+    {
+      "id": "CHP11022",
+      "type": "mcq",
+      "cat": "CHP_Lab11",
+      "q": "Which pair of cations belongs to Group IV basic radicals?",
+      "options": ["Zn²⁺ and Mn²⁺", "Cd²⁺ and Cu²⁺", "Fe³⁺ and Al³⁺", "Ba²⁺ and Ca²⁺"],
+      "correct": 0,
+      "explain": "Group IV basic radicals are Zn²⁺ and Mn²⁺, which are precipitated as ZnS and MnS. Cadmium and copper belong to Group II, and iron and aluminium to Group III."
+    },
+    {
+      "id": "CHP11023",
+      "type": "mcq",
+      "cat": "CHP_Lab11",
+      "q": "Which pair of cations belongs to Group II basic radicals?",
+      "options": ["Cd²⁺ and Cu²⁺", "Zn²⁺ and Mn²⁺", "Ag⁺ and Pb²⁺", "Fe³⁺ and Al³⁺"],
+      "correct": 0,
+      "explain": "Group II basic radicals are Cd²⁺ and Cu²⁺, precipitated as CdS and CuS by dilute HCl + H₂S. Silver and lead, by contrast, belong to Group I and are precipitated as chlorides by dilute HCl."
+    }
+    ]
+  }
+}

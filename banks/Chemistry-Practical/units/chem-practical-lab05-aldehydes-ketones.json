@@ -1,0 +1,483 @@
+{
+  "id": "chem-practical-lab05-aldehydes-ketones",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 5 – Identification of Aldehydes and Ketones",
+  "formSize": 28,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP05001",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which functional group do aldehydes and ketones share?",
+        "options": [
+          "Carbonyl",
+          "Hydroxyl",
+          "Carboxyl",
+          "Amino"
+        ],
+        "correct": 0,
+        "explain": "Aldehydes and ketones are collectively known as carbonyl compounds because both contain a carbonyl group. Aldehydes have –CHO and ketones have –CO–."
+      },
+      {
+        "id": "CHP05002",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which functional group is present in an aldehyde?",
+        "options": [
+          "–CHO",
+          "–CO–",
+          "–COOH",
+          "–OH"
+        ],
+        "correct": 0,
+        "explain": "–CHO is the aldehyde functional group, and its carbonyl group occupies the terminal position of the chain. In RCHO, an alkyl R gives an aliphatic aldehyde while an aryl R gives an aromatic aldehyde."
+      },
+      {
+        "id": "CHP05003",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which functional group is present in a ketone?",
+        "options": [
+          "–CO–",
+          "–CHO",
+          "–COOH",
+          "–OH"
+        ],
+        "correct": 0,
+        "explain": "–CO– is the ketone functional group. In R-CO-R, if R is hydrogen or alkyl the compound is an aliphatic ketone, and if R is aryl it is an aromatic ketone."
+      },
+      {
+        "id": "CHP05004",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which compound is an aromatic aldehyde?",
+        "options": [
+          "Benzaldehyde",
+          "Acetaldehyde",
+          "Formaldehyde",
+          "Acetone"
+        ],
+        "correct": 0,
+        "explain": "Benzaldehyde (C₆H₅CHO) has an aryl group attached to the carbonyl carbon, so it is an aromatic aldehyde. Formaldehyde and acetaldehyde are aliphatic aldehydes."
+      },
+      {
+        "id": "CHP05005",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which compound is an aromatic ketone?",
+        "options": [
+          "Acetophenone",
+          "Acetone",
+          "Acetaldehyde",
+          "Benzaldehyde"
+        ],
+        "correct": 0,
+        "explain": "Acetophenone (C₆H₅COCH₃), also called phenyl methyl ketone, contains an aryl group and is an aromatic ketone. Acetone (CH₃COCH₃) is an aliphatic ketone."
+      },
+      {
+        "id": "CHP05006",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Formalin contains what percentage of formaldehyde by weight?",
+        "options": [
+          "37%",
+          "10%",
+          "25%",
+          "50%"
+        ],
+        "correct": 0,
+        "explain": "Formalin is 37% formaldehyde by weight and is used to preserve biological specimens. It is also used as a tissue fixative for pathology and histology."
+      },
+      {
+        "id": "CHP05007",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Formalin is used for which purpose in pathology and histology?",
+        "options": [
+          "Tissue fixation and specimen preservation.",
+          "Flavouring cherry and almond products.",
+          "Inducing sleep before surgery.",
+          "Neutralising acid in the stomach."
+        ],
+        "correct": 0,
+        "explain": "Formalin is used as a tissue fixative for pathology and histology and for the preservation of biological specimens. It is 37% formaldehyde by weight."
+      },
+      {
+        "id": "CHP05008",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Acetaldehyde is used in the preparation of which hypnotic?",
+        "options": [
+          "Paraldehyde",
+          "Urotropine",
+          "Benzaldehyde",
+          "Acetone"
+        ],
+        "correct": 0,
+        "explain": "Acetaldehyde is used in the preparation of paraldehyde, which is used as a hypnotic. Benzaldehyde is used as a flavouring agent."
+      },
+      {
+        "id": "CHP05009",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Benzaldehyde is used for which purpose?",
+        "options": [
+          "Flavouring agent",
+          "Tissue fixative",
+          "Hypnotic",
+          "Antiseptic"
+        ],
+        "correct": 0,
+        "explain": "Benzaldehyde is used as a flavouring agent and is a common component of products with cherry or almond flavour. Acetaldehyde gives paraldehyde, a hypnotic."
+      },
+      {
+        "id": "CHP05010",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which reagent is used in Brady's test?",
+        "options": [
+          "2,4-Dinitrophenylhydrazine",
+          "Schiff's reagent",
+          "Tollen's reagent",
+          "Sodium nitroprusside"
+        ],
+        "correct": 0,
+        "explain": "Brady's test, also called the 2,4-DNP test, uses 2,4-dinitrophenylhydrazine solution. A yellow or orange precipitate shows an aldehyde or a ketone."
+      },
+      {
+        "id": "CHP05011",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which test gives an immediate pink colour with an aldehyde?",
+        "options": [
+          "Schiff's test",
+          "Brady's test",
+          "Tollen's test",
+          "Iodoform test"
+        ],
+        "correct": 0,
+        "explain": "In Schiff's test, 1–2 ml of Schiff's reagent is added to the substance and shaken. An immediate pink colour shows that an aldehyde is present."
+      },
+      {
+        "id": "CHP05012",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "What is observed when an aldehyde is warmed with Tollen's reagent?",
+        "options": [
+          "Silver mirror around the tube",
+          "Yellow or orange precipitate",
+          "Pink colour immediately",
+          "Violet colour solution"
+        ],
+        "correct": 0,
+        "explain": "Tollen's reagent is reduced by an aldehyde to metallic silver on warming in a water bath. The silver deposits as a mirror around the test tube, confirming the aldehyde."
+      },
+      {
+        "id": "CHP05013",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which reagent is added dropwise until the black precipitate dissolves in Tollen's reagent preparation?",
+        "options": [
+          "Ammonium hydroxide",
+          "Sodium hydroxide",
+          "Silver nitrate",
+          "Hydrochloric acid"
+        ],
+        "correct": 0,
+        "explain": "Tollen's reagent is made by adding 8 drops of 10% NaOH to 2 ml AgNO₃ solution. Ammonium hydroxide is then added dropwise with constant mixing until the black precipitate dissolves."
+      },
+      {
+        "id": "CHP05014",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "What is observed when acetone is warmed with Tollen's reagent?",
+        "options": [
+          "No silver mirror",
+          "A silver mirror around the tube",
+          "A yellow precipitate",
+          "A violet colour"
+        ],
+        "correct": 0,
+        "explain": "Acetone is a ketone and gives no silver mirror with Tollen's reagent. A silver mirror is characteristic of an aldehyde."
+      },
+      {
+        "id": "CHP05015",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which test gives a violet colour solution with a ketone?",
+        "options": [
+          "Meta-dinitrobenzene test",
+          "Sodium nitroprusside test",
+          "Schiff's test",
+          "Tollen's test"
+        ],
+        "correct": 0,
+        "explain": "In the m-dinitrobenzene test, the substance is shaken with 1–2 ml of m-dinitrobenzene to give a violet colour solution. This indicates that a ketone is present."
+      },
+      {
+        "id": "CHP05016",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which reagent gives a red colour with a ketone after adding NaOH?",
+        "options": [
+          "Sodium nitroprusside",
+          "2,4-Dinitrophenylhydrazine",
+          "Schiff's reagent",
+          "Silver nitrate"
+        ],
+        "correct": 0,
+        "explain": "In the sodium nitroprusside test, 3 ml of fresh sodium nitroprusside solution is mixed with NaOH and the substance. A red colour confirms a ketone."
+      },
+      {
+        "id": "CHP05017",
+        "type": "stepped",
+        "cat": "CHP_Lab05",
+        "q": "A student prepares Tollen's reagent to test for an aldehyde.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many drops of 10% NaOH are added to 2 ml AgNO₃ solution?",
+            "options": [
+              "8 drops",
+              "2 drops",
+              "4 drops",
+              "20 drops"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After adding 8 drops of NaOH, which reagent is added dropwise until the black precipitate dissolves?",
+            "options": [
+              "Ammonium hydroxide",
+              "Sodium hydroxide",
+              "Silver nitrate",
+              "Hydrochloric acid"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "After ammonium hydroxide is added, the mixture is warmed with an aldehyde. What is observed?",
+            "options": [
+              "A silver mirror on the tube",
+              "A yellow or orange precipitate",
+              "A pink colour immediately",
+              "No visible change"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Tollen's reagent is prepared by adding 8 drops of 10% NaOH to 2 ml AgNO₃ solution and then adding ammonium hydroxide dropwise until the black precipitate dissolves. Warming this reagent with an aldehyde in a water bath produces a silver mirror on the test tube."
+      },
+      {
+        "id": "CHP05018",
+        "type": "matching",
+        "cat": "CHP_Lab05",
+        "q": "Link each carbonyl test to its characteristic observation.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Brady's test"
+          },
+          {
+            "id": "2",
+            "text": "Schiff's test"
+          },
+          {
+            "id": "3",
+            "text": "Tollen's test"
+          },
+          {
+            "id": "4",
+            "text": "m-Dinitrobenzene test"
+          },
+          {
+            "id": "5",
+            "text": "Sodium nitroprusside test"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Yellow or orange precipitate"
+          },
+          {
+            "id": "B",
+            "text": "Pink colour immediately"
+          },
+          {
+            "id": "C",
+            "text": "Silver mirror on the tube"
+          },
+          {
+            "id": "D",
+            "text": "Violet solution with ketone"
+          },
+          {
+            "id": "E",
+            "text": "Red colour with ketone"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "Brady's test gives a yellow or orange precipitate, Schiff's test gives an immediate pink colour, and Tollen's test gives a silver mirror. The m-dinitrobenzene test gives a violet solution and sodium nitroprusside gives a red colour with a ketone."
+      },
+      {
+        "id": "CHP05019",
+        "type": "multi",
+        "cat": "CHP_Lab05",
+        "q": "Which properties or uses are listed for aqueous formaldehyde?",
+        "options": [
+          "Bactericidal",
+          "Tuberculocidal",
+          "Fungicidal",
+          "Virucidal",
+          "Sporicidal",
+          "Used as a flavouring agent"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "explain": "Aqueous formaldehyde is bactericidal, tuberculocidal, fungicidal, virucidal and sporicidal. It is used to preserve specimens, as a tissue fixative and in the preparation of urotropine; a flavouring agent is a use of benzaldehyde."
+      },
+      {
+        "id": "CHP05020",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which test gives a violet colour with a carbohydrate when α-naphthol is used?",
+        "options": [
+          "Molisch's test",
+          "Fehling's test",
+          "Tollen's test",
+          "Biuret test"
+        ],
+        "correct": 0,
+        "explain": "In Molisch's test, the substance is mixed with 10% alcoholic α-naphthol solution and a violet colour product appears. This indicates that a carbohydrate is present."
+      },
+      {
+        "id": "CHP05021",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "In Fehling's test, a reducing sugar changes the deep blue colour to which colour?",
+        "options": [
+          "Red",
+          "Green",
+          "Violet",
+          "Colourless"
+        ],
+        "correct": 0,
+        "explain": "When a reducing sugar is heated with Fehling's A and B solutions, the deep blue colour changes to red. This red precipitate indicates the presence of reducing sugars."
+      },
+      {
+        "id": "CHP05022",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which sugar gives a silver mirror with Tollen's reagent in this laboratory?",
+        "options": [
+          "Glucose",
+          "Fructose",
+          "Sucrose",
+          "Starch"
+        ],
+        "correct": 0,
+        "explain": "An aldose such as glucose gives a silver mirror with Tollen's reagent. The ketose fructose gives no silver mirror."
+      },
+      {
+        "id": "CHP05023",
+        "type": "mcq",
+        "cat": "CHP_Lab05",
+        "q": "Which sugar is classified as a non-reducing sugar?",
+        "options": [
+          "Sucrose",
+          "Glucose",
+          "Fructose",
+          "Maltose"
+        ],
+        "correct": 0,
+        "explain": "Sucrose cannot reduce Tollen's, Benedict's or Fehling's reagents, so it is a non-reducing sugar. All monosaccharides and most disaccharides are reducing sugars."
+      },
+      {
+        "id": "CHP05024",
+        "type": "stepped",
+        "cat": "CHP_Lab05",
+        "q": "A student tests a glucose solution with Fehling's reagent.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What colour change is observed on heating?",
+            "options": [
+              "Deep blue to red",
+              "Colourless to pink",
+              "Violet to yellow",
+              "Green to blue"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "A change from deep blue to red shows the presence of which type of sugar?",
+            "options": [
+              "Reducing sugars",
+              "Non-reducing sugars",
+              "Sucrose",
+              "Starch"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "On heating with Fehling's A and B solutions, a reducing sugar changes the deep blue colour to red. Glucose is a reducing sugar because it has a free aldehyde group."
+      },
+    {
+      "id": "CHP05025",
+      "type": "mcq",
+      "cat": "CHP_Lab05",
+      "q": "Acetone is used as a solvent in the synthesis of which products?",
+      "options": ["Drugs", "Soaps", "Fertilisers", "Glass"],
+      "correct": 0,
+      "explain": "Acetone is used as a solvent in the synthesis of drugs. It is also found in nail polish remover, where its vapour can irritate the throat and nasal passage."
+    },
+    {
+      "id": "CHP05026",
+      "type": "mcq",
+      "cat": "CHP_Lab05",
+      "q": "Exposure to acetone may trigger which condition?",
+      "options": ["Asthmatic attacks", "Iron deficiency anaemia", "Calcium oxalate kidney stones", "Liver cirrhosis"],
+      "correct": 0,
+      "explain": "Acetone is one of the major triggering agents of asthmatic attacks. Its vapour can cause severe irritation to the throat and nasal passage and may affect breathing."
+    },
+    {
+      "id": "CHP05027",
+      "type": "mcq",
+      "cat": "CHP_Lab05",
+      "q": "Which pair correctly gives the polyhydroxy aldehyde and the polyhydroxy ketone named in the definition of carbohydrates?",
+      "options": ["Glucose and fructose", "Fructose and glucose", "Sucrose and glucose", "Starch and fructose"],
+      "correct": 0,
+      "explain": "Generally carbohydrates are defined as polyhydroxy aldehydes (glucose) or polyhydroxy ketones (fructose), or compounds that produce such products on hydrolysis. Carbohydrates are also called saccharides."
+    },
+    {
+      "id": "CHP05028",
+      "type": "mcq",
+      "cat": "CHP_Lab05",
+      "q": "Aqueous formaldehyde is used in the preparation of which medicine?",
+      "options": ["Urotropine", "Paraldehyde", "Aspirin", "Benzyl benzoate"],
+      "correct": 0,
+      "explain": "Aqueous formaldehyde is used in the preparation of urotropine, which is used as a medicine. It is also a tissue fixative and is used to preserve biological specimens."
+    }
+    ]
+  }
+}

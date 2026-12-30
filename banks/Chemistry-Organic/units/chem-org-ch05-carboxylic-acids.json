@@ -1,0 +1,758 @@
+{
+  "id": "chem-org-ch05-carboxylic-acids",
+  "subject": "Chemistry – Organic",
+  "subjectId": "chemistry_organic",
+  "title": "Chapter 5 – Carboxylic Acids",
+  "formSize": 48,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHO05001",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which functional group is present in carboxylic acids?",
+        "options": [
+          "Carboxyl group",
+          "Hydroxyl group",
+          "Aldehyde group",
+          "Amide group"
+        ],
+        "correct": 0,
+        "explain": "Carboxylic acids contain the –COOH group, called the carboxy group. It is made up of a carbonyl unit and a hydroxyl unit on the same carbon."
+      },
+      {
+        "id": "CHO05002",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "The term carboxylic is derived from which two structural units?",
+        "options": [
+          "Carbonyl and hydroxyl",
+          "Carbonyl and amino",
+          "Hydroxyl and amine",
+          "Carbon and hydrogen"
+        ],
+        "correct": 0,
+        "explain": "The name carboxylic comes from the carbonyl and hydroxyl units that together make –COOH. The same carbon carries the C=O and the O–H."
+      },
+      {
+        "id": "CHO05003",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which suffix is used in IUPAC names for a carboxylic acid?",
+        "options": [
+          "-oic acid",
+          "-al",
+          "-one",
+          "-ol"
+        ],
+        "correct": 0,
+        "explain": "The -e of the root name is dropped and -oic acid is added, as in ethanoic acid. A ketone uses -one and an aldehyde uses -al."
+      },
+      {
+        "id": "CHO05004",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Why are carboxylic acids acidic in water?",
+        "options": [
+          "They dissociate to release protons",
+          "They accept protons from water",
+          "They contain a carbonyl group",
+          "They are long-chain hydrocarbons"
+        ],
+        "correct": 0,
+        "explain": "The word acid shows that these compounds are acidic: they dissociate in water to release protons. They behave as proton donors in acid-base reactions."
+      },
+      {
+        "id": "CHO05005",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which carbon of a carboxylic acid is numbered 1?",
+        "options": [
+          "The carboxyl carbon.",
+          "The carbon next to the carboxyl group.",
+          "The terminal methyl carbon.",
+          "The most substituted carbon."
+        ],
+        "correct": 0,
+        "explain": "The –COOH group is given the number 1 when naming a carboxylic acid. The remaining carbons of the longest chain are then numbered from that end."
+      },
+      {
+        "id": "CHO05006",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which acid gives Swiss cheese its tangy flavour?",
+        "options": [
+          "Propanoic acid",
+          "Ethanoic acid",
+          "Butanoic acid",
+          "Methanoic acid"
+        ],
+        "correct": 0,
+        "explain": "Propanoic acid, CH₃CH₂COOH, gives the tangy flavour of Swiss cheese. Ethanoic acid is the acid of vinegar."
+      },
+      {
+        "id": "CHO05007",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "What name is given to long-chain carboxylic acids?",
+        "options": [
+          "Fatty acids",
+          "Amino acids",
+          "Lactic acids",
+          "Carbonic acids"
+        ],
+        "correct": 0,
+        "explain": "Long-chain carboxylic acids are called fatty acids. They are important components of biological membranes and of triglycerides."
+      },
+      {
+        "id": "CHO05008",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Olive oil and the fat in meat are examples of what?",
+        "options": [
+          "Triglycerides",
+          "Fatty acid chlorides",
+          "Amides",
+          "Acid anhydrides"
+        ],
+        "correct": 0,
+        "explain": "Olive oil and meat fat are triglycerides. They are esters formed when long-chain fatty acids react with glycerol."
+      },
+      {
+        "id": "CHO05009",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which ester is associated with the flavour of bananas?",
+        "options": [
+          "2-Methylbutyl ethanoate",
+          "Methylthiobutanoate",
+          "Methyl acetate",
+          "Ethyl chloride"
+        ],
+        "correct": 0,
+        "explain": "2-Methylbutyl ethanoate is the ester associated with the flavour of bananas. Methylthiobutanoate is associated with strawberries."
+      },
+      {
+        "id": "CHO05010",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which ester is associated with the flavour of strawberries?",
+        "options": [
+          "Methylthiobutanoate",
+          "2-Methylbutyl ethanoate",
+          "Methyl acetate",
+          "Diethyl ether"
+        ],
+        "correct": 0,
+        "explain": "Methylthiobutanoate is associated with strawberries, while 2-methylbutyl ethanoate is associated with bananas. Both are esters of carboxylic acids."
+      },
+      {
+        "id": "CHO05011",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Lactic acid is described as what?",
+        "options": [
+          "A metabolic product built up in muscles and blood.",
+          "A tissue preservative used for embalming dead bodies.",
+          "A general anesthetic used during long surgery.",
+          "A flavouring ester obtained from ripe bananas."
+        ],
+        "correct": 0,
+        "explain": "Lactic acid is a metabolic product that builds up in muscles and blood. It is a carboxylic acid containing a hydroxyl group."
+      },
+      {
+        "id": "CHO05012",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Butanoic acid is used to treat which condition?",
+        "options": [
+          "Sickle cell anemia",
+          "Malaria",
+          "Diabetes",
+          "Hypertension"
+        ],
+        "correct": 0,
+        "explain": "Butanoic acid is used to treat sickle cell anemia. The same acid is also responsible for the smell of rancid butter."
+      },
+      {
+        "id": "CHO05013",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which compound is an acid anhydride derivative of a carboxylic acid?",
+        "options": [
+          "RCOOCOR",
+          "RCONH₂",
+          "RCOCl",
+          "RCOOR"
+        ],
+        "correct": 0,
+        "explain": "The acid anhydride has the formula RCOOCOR, with two acyl groups joined through an oxygen. RCONH₂ is an amide and RCOCl is an acid chloride."
+      },
+      {
+        "id": "CHO05014",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which derivative of a carboxylic acid has the formula RCONH₂?",
+        "options": [
+          "Amide",
+          "Acid chloride",
+          "Ester",
+          "Acid anhydride"
+        ],
+        "correct": 0,
+        "explain": "RCONH₂ is an amide, formed by replacing the –OH of the acid with –NH₂. RCOCl is the acid chloride."
+      },
+      {
+        "id": "CHO05015",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Methanoic acid is used by ants as what?",
+        "options": [
+          "A chemical defence",
+          "A food preservative",
+          "A structural material",
+          "A solvent"
+        ],
+        "correct": 0,
+        "explain": "Methanoic acid, HCOOH, is used as a chemical defence by ants and causes the burning sensation of the ant bite. It is the simplest carboxylic acid."
+      },
+      {
+        "id": "CHO05016",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which acid causes the stench of rancid butter and gas gangrene?",
+        "options": [
+          "Butanoic acid",
+          "Propanoic acid",
+          "Ethanoic acid",
+          "Methanoic acid"
+        ],
+        "correct": 0,
+        "explain": "Butanoic acid, CH₃CH₂CH₂COOH, causes the stench associated with rancid butter and gas gangrene. Propanoic acid is the tangy acid of Swiss cheese."
+      },
+      {
+        "id": "CHO05017",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which acid is found in vinegar?",
+        "options": [
+          "Ethanoic acid",
+          "Propanoic acid",
+          "Butanoic acid",
+          "Methanoic acid"
+        ],
+        "correct": 0,
+        "explain": "Ethanoic acid, CH₃COOH, is the acid found in vinegar and is also called acetic acid. It is produced by oxidation of ethanol."
+      },
+      {
+        "id": "CHO05018",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Why do carboxylic acids boil at higher temperatures than alcohols of similar molar mass?",
+        "options": [
+          "Dimeric hydrogen bonding through two polar groups.",
+          "Dispersion forces between short hydrocarbon chains.",
+          "Dipole-dipole attraction from carbon atoms.",
+          "Ionic bonding between carboxylate ions in the liquid."
+        ],
+        "correct": 0,
+        "explain": "The carboxyl group has two polar groups, carbonyl and hydroxyl, and forms strong hydrogen bonds. Two acid molecules pair through two hydrogen bonds to give a dimer."
+      },
+      {
+        "id": "CHO05019",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "What term describes the hydrogen-bonded pair of carboxylic acid molecules?",
+        "options": [
+          "Dimer",
+          "Monomer",
+          "Polymer",
+          "Trimer"
+        ],
+        "correct": 0,
+        "explain": "Carboxylic acids hydrogen bond to one another to form a dimeric hydrogen-bonded pair, called a dimer. This strong association raises their boiling points."
+      },
+      {
+        "id": "CHO05020",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which compound has the highest boiling point?",
+        "options": [
+          "Ethanoic acid",
+          "1-Propanol",
+          "Propanone",
+          "Butane"
+        ],
+        "correct": 0,
+        "explain": "Ethanoic acid boils at 118°C because of its dimeric hydrogen bonding. 1-Propanol boils at 97.2°C and propanone at 56°C."
+      },
+      {
+        "id": "CHO05021",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "What is the correct order of boiling points from lowest to highest?",
+        "options": [
+          "Alkane < ether < aldehyde < ketone < amine < alcohol < carboxylic acid.",
+          "Carboxylic acid < alcohol < amine < ketone < aldehyde < ether < alkane.",
+          "Alkane < aldehyde < ketone < alcohol < carboxylic acid < ether < amine.",
+          "Ether < alkane < ketone < aldehyde < alcohol < amine < carboxylic acid."
+        ],
+        "correct": 0,
+        "explain": "The order from lowest to highest is alkane < ether < aldehyde < ketone < amine < alcohol < carboxylic acid. Carboxylic acids are highest because they form dimeric hydrogen bonds."
+      },
+      {
+        "id": "CHO05022",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "What is the boiling point of ethanoic acid?",
+        "options": [
+          "118°C",
+          "97.2°C",
+          "56°C",
+          "0.5°C"
+        ],
+        "correct": 0,
+        "explain": "Ethanoic acid boils at 118°C, the highest value in the comparison table. 1-Propanol boils at 97.2°C and propanone at 56°C."
+      },
+      {
+        "id": "CHO05023",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "How does the solubility of carboxylic acids change as carbon content increases?",
+        "options": [
+          "It decreases as the molecule becomes more hydrocarbon-like.",
+          "It increases as more carbon is added to the chain.",
+          "It stays exactly the same regardless of chain length.",
+          "It increases because the acid becomes more polar with each carbon."
+        ],
+        "correct": 0,
+        "explain": "Solubility decreases as the carbon content rises because the molecule becomes more hydrocarbon-like and less polar. The hydrophobic character increases while the hydrophilic character decreases."
+      },
+      {
+        "id": "CHO05024",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Why do small carboxylic acids dissolve readily?",
+        "options": [
+          "They form hydrogen bonds with water.",
+          "They are nonpolar.",
+          "They have high molar mass.",
+          "They contain carbon and hydrogen but no oxygen."
+        ],
+        "correct": 0,
+        "explain": "The carboxyl group forms hydrogen bonds with water, so small carboxylic acids dissolve readily. As the carbon chain grows, the hydrocarbon-like part makes the acid less soluble."
+      },
+      {
+        "id": "CHO05025",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "What is the IUPAC name of CH₃CH₂COOH?",
+        "options": [
+          "Propanoic acid",
+          "Ethanoic acid",
+          "Butanoic acid",
+          "Propanal"
+        ],
+        "correct": 0,
+        "explain": "The three-carbon chain ends in –COOH, so the compound is propanoic acid. Its common name is propionic acid."
+      },
+      {
+        "id": "CHO05026",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "What is the IUPAC name of CH₃CH(CH₃)CH₂COOH?",
+        "options": [
+          "3-Methylbutanoic acid",
+          "2-Methylbutanoic acid",
+          "3-Methylbutanal",
+          "3-Methylpropanoic acid"
+        ],
+        "correct": 0,
+        "explain": "The four-carbon chain is numbered from the carboxyl carbon as C1, and the methyl group is on C3. The name is 3-methylbutanoic acid."
+      },
+      {
+        "id": "CHO05027",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "What is the IUPAC name of HOOCCH₂CH₂CH₂CH₂COOH?",
+        "options": [
+          "Hexanedioic acid",
+          "Hexanoic acid",
+          "Pentanedioic acid",
+          "Hexanedial"
+        ],
+        "correct": 0,
+        "explain": "Both ends of the six-carbon chain carry –COOH groups, so the compound is hexanedioic acid. The carbon atoms of both carboxyl groups are included in the count."
+      },
+      {
+        "id": "CHO05028",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "How many carbon atoms are in propanedioic acid?",
+        "options": [
+          "Three",
+          "Two",
+          "Four",
+          "Five"
+        ],
+        "correct": 0,
+        "explain": "Propanedioic acid has a three-carbon chain with a –COOH group at each end, HOOCCH₂COOH. The root propan- gives the count of three."
+      },
+      {
+        "id": "CHO05029",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "What is the correct name of CH₃CH(OH)COOH?",
+        "options": [
+          "2-Hydroxypropanoic acid",
+          "3-Hydroxypropanoic acid",
+          "2-Hydroxypropanal",
+          "2-Oxopropanoic acid"
+        ],
+        "correct": 0,
+        "explain": "The carboxyl carbon is C1, the middle carbon carries an –OH group and is C2, and the methyl carbon is C3. The compound is 2-hydroxypropanoic acid, also called lactic acid."
+      },
+      {
+        "id": "CHO05030",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "How many carbons are in the parent chain of 2-bromo-3-chloro-4-methylhexanoic acid?",
+        "options": [
+          "Six",
+          "Five",
+          "Seven",
+          "Four"
+        ],
+        "correct": 0,
+        "explain": "The root hex- shows a six-carbon parent chain. The carboxyl carbon is C1, with bromine at C2, chlorine at C3 and a methyl group at C4."
+      },
+      {
+        "id": "CHO05031",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "What is the correct name for a cyclohexane ring bearing –COOH groups at carbons 1 and 4?",
+        "options": [
+          "1,4-Cyclohexanedicarboxylic acid",
+          "1,4-Cyclohexanedioic acid",
+          "Cyclohexane-1,4-diol",
+          "1,4-Dimethylcyclohexane"
+        ],
+        "correct": 0,
+        "explain": "A cyclohexane ring with two carboxyl groups at positions 1 and 4 is 1,4-cyclohexanedicarboxylic acid. Both –COOH carbons are numbered outside the ring carbon count in the name."
+      },
+      {
+        "id": "CHO05032",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "When a molecule contains both –COOH and –OH, which one receives the suffix?",
+        "options": [
+          "Carboxyl group",
+          "Hydroxyl group",
+          "Both groups receive suffixes",
+          "Neither group is named"
+        ],
+        "correct": 0,
+        "explain": "The carboxylic acid group has the highest priority of the groups listed, so it is named with the suffix -oic acid. The –OH group is then named by the prefix hydroxy-."
+      },
+      {
+        "id": "CHO05033",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "In a compound with both an aldehyde and a carboxylic acid group, what prefix names the aldehyde group?",
+        "options": [
+          "Oxo",
+          "Hydroxy",
+          "Amino",
+          "Carboxy"
+        ],
+        "correct": 0,
+        "explain": "The carboxylic acid takes the suffix, and an aldehyde group present as a secondary group is named with the prefix oxo-. The carboxyl group itself would be carboxy- if it were not the principal group."
+      },
+      {
+        "id": "CHO05034",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which prefix denotes an –OH group in a polyfunctional carboxylic acid name?",
+        "options": [
+          "Hydroxy",
+          "Oxo",
+          "Amino",
+          "Carboxy"
+        ],
+        "correct": 0,
+        "explain": "An alcohol group is named by the prefix hydroxy- when a carboxylic acid takes the suffix. For example, CH₃CH(OH)COOH is 2-hydroxypropanoic acid."
+      },
+      {
+        "id": "CHO05035",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which group has the highest naming priority in a polyfunctional molecule?",
+        "options": [
+          "Carboxylic acid",
+          "Aldehyde",
+          "Ketone",
+          "Alcohol"
+        ],
+        "correct": 0,
+        "explain": "Carboxylic acid has the highest priority and is named with the suffix; all other groups become prefixes. The aldehyde and ketone come next in the priority order."
+      },
+      {
+        "id": "CHO05036",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which is the correct prefix for an amine group when –COOH is the suffix?",
+        "options": [
+          "Amino",
+          "Amine",
+          "Hydroxy",
+          "Oxo"
+        ],
+        "correct": 0,
+        "explain": "An amine group is named by the prefix amino- when a carboxylic acid is the principal group. The suffix form would be -amine when no higher-priority group is present."
+      },
+      {
+        "id": "CHO05037",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which method is used to prepare carboxylic acids from primary alcohols?",
+        "options": [
+          "Oxidation with KMnO₄ or K₂CrO₄",
+          "Reduction with H₂ and Ni",
+          "Hydration with H₂SO₄",
+          "Halogenation with Cl₂"
+        ],
+        "correct": 0,
+        "explain": "Primary alcohols are oxidized with KMnO₄ or K₂CrO₄ first to aldehydes and then to carboxylic acids. The acid is the end product of oxidation."
+      },
+      {
+        "id": "CHO05038",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which sequence describes the preparation of acetic acid from ethanol?",
+        "options": [
+          "Ethanol → ethanal → ethanoic acid",
+          "Ethanol → ethene → ethanoic acid",
+          "Ethanol → ethane → ethanoic acid",
+          "Ethanol → propanal → propanoic acid"
+        ],
+        "correct": 0,
+        "explain": "Oxidation converts ethanol first to ethanal and then to ethanoic acid. This is the commercial route to the acetic acid found in vinegar."
+      },
+      {
+        "id": "CHO05039",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Ethanal can be oxidized directly to ethanoic acid using which substance?",
+        "options": [
+          "Tollen's reagent",
+          "H₂ with Ni",
+          "NaOH",
+          "Cl₂ in light"
+        ],
+        "correct": 0,
+        "explain": "Tollen's reagent oxidizes aldehydes to carboxylic acids, so ethanal gives ethanoic acid. Ketones do not react with Tollen's reagent."
+      },
+      {
+        "id": "CHO05040",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "What is the product of the reaction of CH₃COOH with NaOH?",
+        "options": [
+          "CH₃COO⁻Na⁺ and H₂O",
+          "CH₃COONa and H₂",
+          "CH₃OH and NaOH",
+          "CH₃CHO and H₂O"
+        ],
+        "correct": 0,
+        "explain": "The acid transfers a proton to hydroxide to give sodium acetate and water: CH₃COOH + NaOH → CH₃COO⁻Na⁺ + H₂O. This is an acid-base neutralization."
+      },
+      {
+        "id": "CHO05041",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "What type of reaction occurs when a carboxylic acid reacts with sodium hydroxide?",
+        "options": [
+          "Acid-base neutralization",
+          "Elimination reaction",
+          "Addition reaction",
+          "Hydrogenation reaction"
+        ],
+        "correct": 0,
+        "explain": "A carboxylic acid is a proton donor and NaOH is a strong base, so the reaction is an acid-base neutralization. Water and the sodium carboxylate salt are formed."
+      },
+      {
+        "id": "CHO05042",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Which salt forms when propanoic acid reacts with NaOH?",
+        "options": [
+          "Sodium propanoate",
+          "Sodium ethanoate",
+          "Propane",
+          "Sodium propoxide"
+        ],
+        "correct": 0,
+        "explain": "Propanoic acid is neutralized by NaOH to give sodium propanoate and water. The same type of reaction converts benzoic acid to sodium benzoate."
+      },
+      {
+        "id": "CHO05043",
+        "type": "mcq",
+        "cat": "CHO_Ch05",
+        "q": "Carboxylic acids react with alcohols to form which class of compounds?",
+        "options": [
+          "Esters",
+          "Amides",
+          "Acid chlorides",
+          "Alkanes"
+        ],
+        "correct": 0,
+        "explain": "Carboxylic acids react with alcohols to form esters; long-chain fatty acids react with glycerol to give triglycerides. The reaction requires an acid catalyst."
+      },
+      {
+        "id": "CHO05044",
+        "type": "stepped",
+        "cat": "CHO_Ch05",
+        "q": "Consider the acid CH₃CH₂CH(CH₃)CH₂COOH.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many carbons are in the longest chain containing the carboxyl carbon of CH₃CH₂CH(CH₃)CH₂COOH?",
+            "options": [
+              "Five carbons",
+              "Four carbons",
+              "Six carbons",
+              "Three carbons"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The acid CH₃CH₂CH(CH₃)CH₂COOH has five carbons in its chain. What is the locant of the methyl group when the carboxyl carbon is C1?",
+            "options": [
+              "3",
+              "2",
+              "4",
+              "1"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "What is the IUPAC name of the acid with five carbons and a methyl group at carbon 3?",
+            "options": [
+              "3-Methylpentanoic acid",
+              "2-Methylpentanoic acid",
+              "3-Methylbutanoic acid",
+              "3-Methylpentanal"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The carboxyl carbon is C1, so the longest chain containing it has five carbons. The methyl branch on carbon 3 gives 3-methylpentanoic acid."
+      },
+      {
+        "id": "CHO05045",
+        "type": "matching",
+        "cat": "CHO_Ch05",
+        "q": "Match each carboxylic acid name with its formula.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Methanoic acid"
+          },
+          {
+            "id": "2",
+            "text": "Ethanoic acid"
+          },
+          {
+            "id": "3",
+            "text": "Propanoic acid"
+          },
+          {
+            "id": "4",
+            "text": "Butanoic acid"
+          },
+          {
+            "id": "5",
+            "text": "Benzoic acid"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "CH₃CH₂CH₂COOH"
+          },
+          {
+            "id": "B",
+            "text": "HCOOH"
+          },
+          {
+            "id": "C",
+            "text": "C₆H₅COOH"
+          },
+          {
+            "id": "D",
+            "text": "CH₃CH₂COOH"
+          },
+          {
+            "id": "E",
+            "text": "CH₃COOH"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "E",
+          "3": "D",
+          "4": "A",
+          "5": "C"
+        },
+        "explain": "Methanoic acid is HCOOH and ethanoic acid is CH₃COOH. Propanoic acid is CH₃CH₂COOH, butanoic acid is CH₃CH₂CH₂COOH and benzoic acid is C₆H₅COOH."
+      },
+      {
+        "id": "CHO05046",
+        "type": "multi",
+        "cat": "CHO_Ch05",
+        "q": "Which listed acids are dicarboxylic acids?",
+        "options": [
+          "Propanedioic acid",
+          "Hexanedioic acid",
+          "Ethanoic acid",
+          "Butanoic acid",
+          "Propanoic acid",
+          "Methanoic acid"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explain": "Propanedioic acid and hexanedioic acid contain two –COOH groups, one at each end of the chain. The other listed acids are monocarboxylic acids."
+      },
+      {
+        "id": "CHO05047",
+        "type": "saq",
+        "cat": "CHO_Ch05",
+        "q": "Name the salt formed when benzoic acid reacts with NaOH.",
+        "answer": "Sodium benzoate",
+        "accept": [
+          "Sodium benzoate"
+        ],
+        "explain": "Benzoic acid is neutralized by NaOH to give sodium benzoate and water. The benzoate ion is C₆H₅COO⁻."
+      },
+      {
+        "id": "CHO05048",
+        "type": "saq",
+        "cat": "CHO_Ch05",
+        "q": "What is the common name of the carboxylic acid present in vinegar?",
+        "answer": "Acetic acid",
+        "accept": [
+          "Acetic acid",
+          "Ethanoic acid"
+        ],
+        "explain": "Vinegar contains ethanoic acid, commonly called acetic acid. It is produced by oxidation of ethanol through ethanal."
+      }
+    ]
+  }
+}

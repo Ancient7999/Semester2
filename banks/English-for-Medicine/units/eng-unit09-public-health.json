@@ -1,0 +1,888 @@
+{
+  "id": "eng-unit09-public-health",
+  "subject": "English for Medicine",
+  "subjectId": "english_for_medicine",
+  "title": "Unit 9 – Non-Clinical Setting: Public Health",
+  "formSize": 62,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "ENG09001",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "What is the main aim of public health?",
+        "options": [
+          "Preventing disease and promoting a healthy lifestyle.",
+          "Treating individual patients in hospital wards.",
+          "Providing emergency surgery after an accident.",
+          "Managing a hospital's financial accounts."
+        ],
+        "correct": 0,
+        "explain": "Public health aims at the prevention of disease and the promotion of a healthy lifestyle. It focuses on the health of the whole community rather than on treating one individual."
+      },
+      {
+        "id": "ENG09002",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "How does public health differ from clinical medicine?",
+        "options": [
+          "It improves the health of the community as a whole.",
+          "It treats the individual patient in front of it.",
+          "It deals mainly with genetic diseases.",
+          "It replaces most hospital services."
+        ],
+        "correct": 0,
+        "explain": "Public health improves the health of a community as a whole rather than treating one individual. This is why it is called a non-clinical setting."
+      },
+      {
+        "id": "ENG09003",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "How does the WHO define health?",
+        "options": [
+          "Complete physical, mental and social well-being",
+          "The absence of disease or infirmity",
+          "The ability to work without pain",
+          "A normal body temperature and pulse"
+        ],
+        "correct": 0,
+        "explain": "The WHO defines health as a state of complete physical, mental and social well-being, not just the absence of disease or infirmity. Public health therefore looks beyond physical illness."
+      },
+      {
+        "id": "ENG09004",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "What does public health focus on rather than treating disease?",
+        "options": [
+          "Preventing disease",
+          "Operating on disease",
+          "Diagnosing disease in hospital",
+          "Prescribing disease medication"
+        ],
+        "correct": 0,
+        "explain": "Public health focuses on preventing disease rather than treating it. This is a central contrast in the public-health listening material."
+      },
+      {
+        "id": "ENG09005",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which two public health issues are discussed in the unit listening?",
+        "options": [
+          "Obesity and climate change",
+          "Asthma and road traffic",
+          "Malaria and smallpox",
+          "Smoking and alcohol"
+        ],
+        "correct": 0,
+        "explain": "The unit listening discusses obesity and climate change as public health issues. Both have direct and indirect effects on the health of whole populations."
+      },
+      {
+        "id": "ENG09006",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "How is body mass index calculated?",
+        "options": [
+          "Weight in kilograms divided by height in metres squared.",
+          "Height in metres multiplied by weight in kilograms.",
+          "Weight in kilograms added to height in metres.",
+          "Height in centimetres divided by weight in kilograms."
+        ],
+        "correct": 0,
+        "explain": "BMI is weight in kilograms divided by height in metres squared. It is used to classify people as overweight or obese."
+      },
+      {
+        "id": "ENG09007",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "A BMI of 25 or more classifies a person as which?",
+        "options": [
+          "Overweight",
+          "Obese",
+          "Underweight",
+          "Normal weight"
+        ],
+        "correct": 0,
+        "explain": "A BMI of 25 or more is classed as overweight. Obesity starts at a BMI of 30 or more."
+      },
+      {
+        "id": "ENG09008",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which BMI value marks obesity?",
+        "options": [
+          "30 or more",
+          "25 or more",
+          "20 or more",
+          "40 or more"
+        ],
+        "correct": 0,
+        "explain": "Obesity is a BMI of 30 or more, while a BMI of 25 or more is overweight. A BMI above 30 is also described as the state of being extremely overweight."
+      },
+      {
+        "id": "ENG09009",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "According to the WHO 2015 figures, how many adults were overweight?",
+        "options": [
+          "2.3 billion",
+          "700 million",
+          "70 million",
+          "230 million"
+        ],
+        "correct": 0,
+        "explain": "WHO figures from 2015 reported 2.3 billion overweight adults and 700 million obese adults. These numbers show the scale of the obesity problem."
+      },
+      {
+        "id": "ENG09010",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "According to the WHO, how many adults were obese in 2015?",
+        "options": [
+          "700 million",
+          "2.3 billion",
+          "70 million",
+          "7 million"
+        ],
+        "correct": 0,
+        "explain": "About 700 million adults were obese in the WHO figures from 2015, alongside 2.3 billion overweight adults. Obesity was once seen mainly in high-income countries but is now rising in low and middle-income countries."
+      },
+      {
+        "id": "ENG09011",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Where is obesity now increasingly found?",
+        "options": [
+          "Low and middle-income countries",
+          "High-income countries mostly",
+          "Mainly among elderly people",
+          "Mainly in rural villages"
+        ],
+        "correct": 0,
+        "explain": "Obesity was previously associated with high-income countries but is now increasing in low and middle-income countries. It is largely preventable."
+      },
+      {
+        "id": "ENG09012",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which of these is a cause of obesity mentioned in the unit?",
+        "options": [
+          "High energy-dense foods and little physical activity.",
+          "Low energy foods and daily exercise.",
+          "Regular meals and many sports classes.",
+          "A balanced diet and cycling to work."
+        ],
+        "correct": 0,
+        "explain": "Obesity is caused by high energy-dense foods, low nutritional foodstuffs and little physical activity. Many modes of transport and urbanisation also reduce activity."
+      },
+      {
+        "id": "ENG09013",
+        "type": "multi",
+        "cat": "ENG_Unit09",
+        "q": "Which causes of obesity are mentioned in the unit? Select all that apply.",
+        "options": [
+          "High energy-dense foods",
+          "Little physical activity",
+          "Urbanisation",
+          "Many modes of transport",
+          "Low-fat foods and daily exercise"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explain": "The unit lists high energy-dense foods, low nutritional foodstuffs, little physical activity, many modes of transport and urbanisation as causes of obesity. Low-fat foods and daily exercise are not causes."
+      },
+      {
+        "id": "ENG09014",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which set of health risks is linked to obesity?",
+        "options": [
+          "Cardiovascular diseases, type II diabetes and colon cancer.",
+          "Infectious diarrhoea, measles and smallpox.",
+          "Pulmonary emphysema and viral pneumonia.",
+          "Migraine, epilepsy and Parkinson's disease."
+        ],
+        "correct": 0,
+        "explain": "Obesity raises the risk of cardiovascular diseases, type II diabetes and colon cancer. It is also linked to musculoskeletal disorders and breast cancer."
+      },
+      {
+        "id": "ENG09015",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "What can obesity in childhood lead to later in life?",
+        "options": [
+          "Premature death and disability as an adult.",
+          "Guaranteed normal weight in adulthood.",
+          "A lower risk of cardiovascular disease.",
+          "Immunity against diabetes."
+        ],
+        "correct": 0,
+        "explain": "Obese children are at risk of premature death and disability as adults. Child obesity is therefore a serious public health concern."
+      },
+      {
+        "id": "ENG09016",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which groups are named as responsible for tackling obesity?",
+        "options": [
+          "The food industry, marketing and legislation",
+          "Mostly parents and school teachers",
+          "Mostly hospitals and clinics",
+          "Mostly the children themselves"
+        ],
+        "correct": 0,
+        "explain": "The unit calls for responsibility from the food industry, limits on marketing and action through legislation. Parents and schools also help, but the range of solutions is broader."
+      },
+      {
+        "id": "ENG09017",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which statement about obesity in the unit is correct?",
+        "options": [
+          "Obesity is largely preventable",
+          "Obesity is an infectious disease",
+          "Obesity is not preventable",
+          "Obesity affects mainly high-income countries"
+        ],
+        "correct": 0,
+        "explain": "Obesity is described as largely preventable. Its main causes are dietary energy density and low physical activity, together with urbanisation."
+      },
+      {
+        "id": "ENG09018",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which are described as effects of climate change?",
+        "options": [
+          "Direct and indirect, physical and psychological",
+          "Mainly direct physical effects in adults",
+          "Mainly genetic effects passed to children",
+          "Mainly economic effects on poor families"
+        ],
+        "correct": 0,
+        "explain": "Climate change has direct and indirect effects that may be physical or psychological. Heatwaves and flooding are examples of direct physical effects."
+      },
+      {
+        "id": "ENG09019",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which are psychological effects of climate change mentioned in the unit?",
+        "options": [
+          "Depression, stress and anxiety",
+          "Malnutrition and starvation",
+          "Cholera and typhoid",
+          "Heat stroke and dehydration"
+        ],
+        "correct": 0,
+        "explain": "The unit lists depression, stress and anxiety as psychological effects of climate change. Malnutrition, dehydration and vector-borne disease are physical effects."
+      },
+      {
+        "id": "ENG09020",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which weather events are linked to climate change in the unit?",
+        "options": [
+          "Heatwaves, flooding, drought and reduced winter temperature.",
+          "Mainly earthquakes and volcanic eruptions in winter.",
+          "Mainly industrial accidents in factories.",
+          "Mainly changes in solar radiation."
+        ],
+        "correct": 0,
+        "explain": "Heatwaves, flooding, drought and reduced winter temperature are among the weather effects of climate change. They may increase dehydration and vector-borne infections."
+      },
+      {
+        "id": "ENG09021",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which healthy eating practice is recommended in the reading?",
+        "options": [
+          "Limiting snacks and sugary drinks",
+          "Giving chocolate as a reward",
+          "Eating at school canteens",
+          "Counting calories once a year"
+        ],
+        "correct": 0,
+        "explain": "The reading recommends limiting snacks and sugary drinks and discouraging chocolate or sweets as rewards. Healthy eating should be learned at home and at school."
+      },
+      {
+        "id": "ENG09022",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "What is the main source of healthy eating habits for children?",
+        "options": [
+          "Parents and carers as role models",
+          "School nurses and community doctors",
+          "The food industry itself",
+          "Hospital laboratories"
+        ],
+        "correct": 0,
+        "explain": "Parents and carers act as examples, and family habits and routines shape children's eating. Sports classes, physical activity at home and leisure centres also help."
+      },
+      {
+        "id": "ENG09023",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which problem do overweight children often face at school?",
+        "options": [
+          "Bullying and teasing",
+          "Free sports classes",
+          "Higher academic grades",
+          "Regular school meals"
+        ],
+        "correct": 0,
+        "explain": "Overweight children can be bullied or teased at school, which lowers self-esteem. They may also have negative psychological effects and poorer physical health."
+      },
+      {
+        "id": "ENG09024",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which term means the complete destruction of something?",
+        "options": [
+          "Eradication",
+          "Elimination",
+          "Transmission",
+          "Epidemic"
+        ],
+        "correct": 0,
+        "explain": "Eradication is the complete destruction of something, as in the eradication of a disease. Elimination is the removal or stopping of something."
+      },
+      {
+        "id": "ENG09025",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which term means the widespread occurrence of an infectious disease?",
+        "options": [
+          "Epidemic",
+          "Eradication",
+          "Legislation",
+          "Pollutant"
+        ],
+        "correct": 0,
+        "explain": "An epidemic is the widespread occurrence of an infectious disease. Smallpox was a disease with a high fatality rate that vaccination helped to eradicate."
+      },
+      {
+        "id": "ENG09026",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which term means collective laws?",
+        "options": [
+          "Legislation",
+          "Eradication",
+          "Phenomenon",
+          "Fatality"
+        ],
+        "correct": 0,
+        "explain": "Legislation is collective laws, such as laws on marketing to prevent obesity. It is one of the measures named in the unit."
+      },
+      {
+        "id": "ENG09027",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "What is osteoarthritis?",
+        "options": [
+          "Degeneration of joint cartilage causing pain and stiffness.",
+          "An open sore on the lining of the stomach.",
+          "An abnormally high body temperature.",
+          "A bacterial food poisoning."
+        ],
+        "correct": 0,
+        "explain": "Osteoarthritis is degeneration of joint cartilage that causes pain and stiffness. It is also one of the health risks linked to obesity."
+      },
+      {
+        "id": "ENG09028",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "What is emphysema?",
+        "options": [
+          "A lung condition in which air sacs are damaged and enlarged.",
+          "An infection of the lining of the stomach and gut.",
+          "A disease that weakens the heart muscle over time.",
+          "A disorder of the immune system in young children."
+        ],
+        "correct": 0,
+        "explain": "Emphysema is a condition in which the air sacs of the lungs are damaged and enlarged. It causes shortness of breath and is linked to smoking."
+      },
+      {
+        "id": "ENG09029",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which term means a situation or fact that is observable?",
+        "options": [
+          "Phenomenon",
+          "Pollutant",
+          "Legislation",
+          "Salmonella"
+        ],
+        "correct": 0,
+        "explain": "A phenomenon is a situation or fact that is observable. A pollutant is a substance that causes contamination."
+      },
+      {
+        "id": "ENG09030",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which term means a substance that causes contamination?",
+        "options": [
+          "Pollutant",
+          "Phenomenon",
+          "Eradication",
+          "Epidemic"
+        ],
+        "correct": 0,
+        "explain": "A pollutant is a substance that causes contamination of air, water or soil. It is an environmental cause of ill health."
+      },
+      {
+        "id": "ENG09031",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "What is salmonella?",
+        "options": [
+          "A bacterial infectious gastrointestinal disease",
+          "A viral disease of the lungs",
+          "A mode of transmission by mosquitoes",
+          "A measure of body fat"
+        ],
+        "correct": 0,
+        "explain": "Salmonella is a bacterial infectious gastrointestinal disease, a form of food poisoning. It is used as an example of an infectious disease in public health."
+      },
+      {
+        "id": "ENG09032",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which term means abnormally high body temperature caused by failure of heat-regulating mechanisms?",
+        "options": [
+          "Hyperthermia",
+          "Hypothermia",
+          "Hypertension",
+          "Hyperthyroidism"
+        ],
+        "correct": 0,
+        "explain": "Hyperthermia is abnormally high body temperature caused by failure of heat-regulating mechanisms. Severe hyperthermia is called heat stroke."
+      },
+      {
+        "id": "ENG09033",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "What are vector-borne diseases?",
+        "options": [
+          "Illnesses transmitted by parasites, viruses or bacteria via vectors.",
+          "Illnesses spread directly from person to person by touch.",
+          "Diseases caused by a lack of vitamins in the diet.",
+          "Diseases caused by degeneration of joint cartilage."
+        ],
+        "correct": 0,
+        "explain": "Vector-borne diseases are human illnesses caused by parasites, viruses or bacteria transmitted by vectors such as mosquitoes. They are a concern as climate change alters the range of the vectors."
+      },
+      {
+        "id": "ENG09034",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "What is heat stroke?",
+        "options": [
+          "Severe hyperthermia",
+          "A long period of low rainfall",
+          "A bacterial food poisoning",
+          "A form of occupational injury"
+        ],
+        "correct": 0,
+        "explain": "Heat stroke is severe hyperthermia. It is one of the health risks of heatwaves linked to climate change."
+      },
+      {
+        "id": "ENG09035",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which adverb is matched with 'in fact'?",
+        "options": [
+          "Actually",
+          "Usually",
+          "Generally",
+          "Crucially"
+        ],
+        "correct": 0,
+        "explain": "Actually is matched with in fact. Usually means most of the time, generally means in general, and crucially means importantly."
+      },
+      {
+        "id": "ENG09036",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which adverb means 'most of the time'?",
+        "options": [
+          "Usually",
+          "Actually",
+          "Generally",
+          "Fundamentally"
+        ],
+        "correct": 0,
+        "explain": "Usually means most of the time. Generally means in general, and actually means in fact."
+      },
+      {
+        "id": "ENG09037",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which adverb means 'in general'?",
+        "options": [
+          "Generally",
+          "Usually",
+          "Actually",
+          "Crucially"
+        ],
+        "correct": 0,
+        "explain": "Generally means in general. Usually means most of the time and actually means in fact."
+      },
+      {
+        "id": "ENG09038",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which adverb means 'importantly'?",
+        "options": [
+          "Crucially",
+          "Usually",
+          "Actually",
+          "Fundamentally"
+        ],
+        "correct": 0,
+        "explain": "Crucially means importantly. Fundamentally means basically, usually means most of the time and actually means in fact."
+      },
+      {
+        "id": "ENG09039",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which adverb means 'basically'?",
+        "options": [
+          "Fundamentally",
+          "Crucially",
+          "Usually",
+          "Actually"
+        ],
+        "correct": 0,
+        "explain": "Fundamentally means basically. Crucially means importantly and usually means most of the time."
+      },
+      {
+        "id": "ENG09040",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which adjective matches the noun obesity?",
+        "options": [
+          "Obese",
+          "Obesity",
+          "Obesely",
+          "Obeseness"
+        ],
+        "correct": 0,
+        "explain": "Obesity is a noun and obese is its related adjective, as in obese patients. Medical is an adjective whose related noun is medication."
+      },
+      {
+        "id": "ENG09041",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which noun is formed from the verb calculate?",
+        "options": [
+          "Calculation",
+          "Calculating",
+          "Calculated",
+          "Calculator"
+        ],
+        "correct": 0,
+        "explain": "Calculation is the noun formed from calculate. A calculator is the device, and calculating is a verb form."
+      },
+      {
+        "id": "ENG09042",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which word correctly completes: 'The prevention of disease is ___'?",
+        "options": [
+          "Preventable",
+          "Prevention",
+          "Preventative",
+          "Preventing"
+        ],
+        "correct": 0,
+        "explain": "Preventable is the adjective meaning able to be prevented, as in preventable diseases. Preventative is also an adjective but describes what prevents illness, as in preventative medicine."
+      },
+      {
+        "id": "ENG09043",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which adjective means 'able to be transmitted'?",
+        "options": [
+          "Transmissible",
+          "Transmission",
+          "Transmitted",
+          "Transmit"
+        ],
+        "correct": 0,
+        "explain": "Transmissible is the adjective meaning able to be transmitted. Transmission is the noun, and transmitted is the past form of the verb."
+      },
+      {
+        "id": "ENG09044",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which noun is paired with the adjective fatal?",
+        "options": [
+          "Fatality",
+          "Fatalism",
+          "Fatalistic",
+          "Fatalise"
+        ],
+        "correct": 0,
+        "explain": "Fatality is the noun paired with the adjective fatal. Fatalistic is an adjective describing an attitude of acceptance."
+      },
+      {
+        "id": "ENG09045",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "What is the noun form of the verb eradicate?",
+        "options": [
+          "Eradication",
+          "Eradicator",
+          "Eradicated",
+          "Eradicating"
+        ],
+        "correct": 0,
+        "explain": "Eradication is the noun form of the verb eradicate. An eradicator is a person or thing that eradicates."
+      },
+      {
+        "id": "ENG09046",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which word is the adjective form of infect?",
+        "options": [
+          "Infectious",
+          "Infection",
+          "Infecting",
+          "Infected"
+        ],
+        "correct": 0,
+        "explain": "Infectious is the adjective meaning able to cause infection. Infection is the noun and infecting is a verb form."
+      },
+      {
+        "id": "ENG09047",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which word is the noun form of eliminate?",
+        "options": [
+          "Elimination",
+          "Eliminator",
+          "Eliminated",
+          "Eliminating"
+        ],
+        "correct": 0,
+        "explain": "Elimination is the noun form of eliminate. An eliminator is a person or thing that eliminates."
+      },
+      {
+        "id": "ENG09048",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which phrase introduces a reason that supports a point?",
+        "options": [
+          "On the grounds that",
+          "To some extent",
+          "The real question is",
+          "On the other hand"
+        ],
+        "correct": 0,
+        "explain": "On the grounds that is used to give a reason for a point. To some extent agrees only partly with a point."
+      },
+      {
+        "id": "ENG09049",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which phrase shows that you agree with a point only in part?",
+        "options": [
+          "To some extent",
+          "On the grounds that",
+          "That would be great, except",
+          "Many people think"
+        ],
+        "correct": 0,
+        "explain": "To some extent is used to agree only partly with a point. On the grounds that gives a reason for a point."
+      },
+      {
+        "id": "ENG09050",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which phrase signals a problem with another person's idea?",
+        "options": [
+          "That would be great, except.",
+          "On the one hand, as we have seen.",
+          "To start with the first point.",
+          "In terms of the point we discussed."
+        ],
+        "correct": 0,
+        "explain": "That would be great, except is used to mention a problem with someone else's idea. On the one hand compares two ideas."
+      },
+      {
+        "id": "ENG09051",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which phrase draws attention to the key point?",
+        "options": [
+          "The real question is",
+          "On the other hand",
+          "To some extent",
+          "Many people think"
+        ],
+        "correct": 0,
+        "explain": "The real question is is used to focus on an important point. Many people think is used to mention an idea."
+      },
+      {
+        "id": "ENG09052",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which phrase sets two ideas side by side?",
+        "options": [
+          "On the other hand",
+          "On the grounds that",
+          "In a case like this",
+          "In terms of"
+        ],
+        "correct": 0,
+        "explain": "On the other hand is used to compare two ideas, just like on the one hand. On the grounds that gives a reason."
+      },
+      {
+        "id": "ENG09053",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which phrase names the standpoint from which a topic is viewed?",
+        "options": [
+          "From the point of view of",
+          "On the grounds that",
+          "In this sort of situation",
+          "To start with"
+        ],
+        "correct": 0,
+        "explain": "From the point of view of introduces the perspective from which a topic is considered. To start with begins talking about several points."
+      },
+      {
+        "id": "ENG09054",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which phrase is used to mention an idea the speaker may not agree with?",
+        "options": [
+          "It could be argued that",
+          "Research has shown that",
+          "So it should be clear that",
+          "The real question is"
+        ],
+        "correct": 0,
+        "explain": "It could be argued that introduces an idea the speaker may not agree with. Research has shown that introduces evidence and so it should be clear that draws a conclusion."
+      },
+      {
+        "id": "ENG09055",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which phrase is used to explain the aspect of a topic being focused on?",
+        "options": [
+          "In terms of",
+          "On the grounds that",
+          "To some extent",
+          "That would be great, except"
+        ],
+        "correct": 0,
+        "explain": "In terms of introduces the aspect of a topic on which the speaker is focusing. On the grounds that gives a reason for a point."
+      },
+      {
+        "id": "ENG09056",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which phrase signals that a conclusion is being drawn?",
+        "options": [
+          "So it should be clear that",
+          "Many people think",
+          "On the one hand",
+          "Increasingly, we find that"
+        ],
+        "correct": 0,
+        "explain": "So it should be clear that is used to draw a conclusion. Many people think introduces an idea held by others."
+      },
+      {
+        "id": "ENG09057",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which term means an injury related to work?",
+        "options": [
+          "Occupational injury",
+          "Health hazard",
+          "Gender gap",
+          "Vector-borne disease"
+        ],
+        "correct": 0,
+        "explain": "An occupational injury is a work-related injury, such as an injury that occurs in the workplace. A health hazard is a danger to health, and the gender gap is a disparity between men and women."
+      },
+      {
+        "id": "ENG09058",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which term describes a difference between men and women?",
+        "options": [
+          "Gender gap",
+          "Health hazard",
+          "Life expectancy",
+          "Sanitation"
+        ],
+        "correct": 0,
+        "explain": "The gender gap is the main disparity between men and women in a health or social measure. Health hazard, life expectancy and sanitation are different public-health terms."
+      },
+      {
+        "id": "ENG09059",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which term means the safe disposal of human waste?",
+        "options": [
+          "Sanitation",
+          "Contamination",
+          "Radiation",
+          "Vaccination"
+        ],
+        "correct": 0,
+        "explain": "Sanitation is the safe disposal of human waste. It is a key public-health measure, especially after disasters."
+      },
+      {
+        "id": "ENG09060",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which is an example of a public health issue?",
+        "options": [
+          "Overweight",
+          "Breast cancer",
+          "Heat stroke",
+          "Vector-borne disease"
+        ],
+        "correct": 0,
+        "explain": "Overweight is classed as an issue in public health. Breast cancer, heat stroke and vector-borne diseases are classed as diseases in the unit exercise."
+      },
+      {
+        "id": "ENG09061",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which is classed as a disease rather than an issue in public health?",
+        "options": [
+          "Breast cancer",
+          "Gender gap",
+          "Overweight",
+          "Health risks"
+        ],
+        "correct": 0,
+        "explain": "Breast cancer is classed as a disease. Gender gap, overweight and health risks are classed as issues in public health."
+      },
+      {
+        "id": "ENG09062",
+        "type": "mcq",
+        "cat": "ENG_Unit09",
+        "q": "Which is an example of a healthy solution?",
+        "options": [
+          "Family planning",
+          "Breast cancer",
+          "Heat stroke",
+          "Childhood obesity"
+        ],
+        "correct": 0,
+        "explain": "Family planning is classed as a healthy solution, together with calculating calories, physical activity and taking vitamins. Breast cancer, heat stroke and childhood obesity are diseases."
+      }
+    ]
+  }
+}

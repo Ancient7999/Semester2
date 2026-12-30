@@ -1,0 +1,878 @@
+{
+  "id": "eng-unit12-the-future-of-medicine",
+  "subject": "English for Medicine",
+  "subjectId": "english_for_medicine",
+  "title": "Unit 12 – The Future of Medicine",
+  "formSize": 53,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "ENG12001",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which prefix means colour?",
+        "options": [
+          "Chrom-",
+          "Path-",
+          "Pan-",
+          "Gen-"
+        ],
+        "correct": 0,
+        "explain": "Chrom- is the prefix meaning colour, as in chromosome, literally a coloured body. Path- means disease and pan- means all."
+      },
+      {
+        "id": "ENG12002",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which prefix means small or one billionth part?",
+        "options": [
+          "Nano-",
+          "Pan-",
+          "Co-",
+          "Gen-"
+        ],
+        "correct": 0,
+        "explain": "Nano- is the prefix meaning small or one billionth part, as in nanotechnology. Pan- means all."
+      },
+      {
+        "id": "ENG12003",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which prefix means all?",
+        "options": [
+          "Pan-",
+          "Path-",
+          "Pharma-",
+          "Dys-"
+        ],
+        "correct": 0,
+        "explain": "Pan- is the prefix meaning all, as in pandemic, which affects all people around the world. Path- means disease."
+      },
+      {
+        "id": "ENG12004",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which prefix means disease?",
+        "options": [
+          "Path-",
+          "Gen-",
+          "Chrom-",
+          "Co-"
+        ],
+        "correct": 0,
+        "explain": "Path- is the prefix meaning disease, as in pathogen and pathology. Gen- means birth or origin."
+      },
+      {
+        "id": "ENG12005",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which prefix means drug?",
+        "options": [
+          "Pharma-",
+          "Pan-",
+          "Nano-",
+          "Dys-"
+        ],
+        "correct": 0,
+        "explain": "Pharma- is the prefix meaning drug, as in pharmacogenomics and pharmacology. Pan- means all."
+      },
+      {
+        "id": "ENG12006",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which prefix means bad or abnormal?",
+        "options": [
+          "Dys-",
+          "Gen-",
+          "Co-",
+          "Pan-"
+        ],
+        "correct": 0,
+        "explain": "Dys- is the prefix meaning bad or abnormal, as in dysfunctional and dysregulated. Co- means together."
+      },
+      {
+        "id": "ENG12007",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which prefix means birth or origin?",
+        "options": [
+          "Gen-",
+          "Dys-",
+          "Nano-",
+          "Path-"
+        ],
+        "correct": 0,
+        "explain": "Gen- is the prefix meaning birth or origin, as in genetics and generate. Dys- means bad or abnormal."
+      },
+      {
+        "id": "ENG12008",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which prefix means together?",
+        "options": [
+          "Co-",
+          "Pan-",
+          "Nano-",
+          "Gen-"
+        ],
+        "correct": 0,
+        "explain": "Co- is the prefix meaning together, as in co-worker or coexist. Pan- means all."
+      },
+      {
+        "id": "ENG12009",
+        "type": "matching",
+        "cat": "ENG_Unit12",
+        "q": "Match each prefix with its meaning.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Nano-"
+          },
+          {
+            "id": "2",
+            "text": "Pan-"
+          },
+          {
+            "id": "3",
+            "text": "Path-"
+          },
+          {
+            "id": "4",
+            "text": "Pharma-"
+          },
+          {
+            "id": "5",
+            "text": "Dys-"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Bad or abnormal"
+          },
+          {
+            "id": "B",
+            "text": "All"
+          },
+          {
+            "id": "C",
+            "text": "Small"
+          },
+          {
+            "id": "D",
+            "text": "Disease"
+          },
+          {
+            "id": "E",
+            "text": "Drug"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "B",
+          "3": "D",
+          "4": "E",
+          "5": "A"
+        },
+        "explain": "Nano- means small, pan- means all, path- means disease, pharma- means drug, and dys- means bad or abnormal. These building blocks help explain words such as nanomedicine, pandemic, pathogen and pharmacogenomics."
+      },
+      {
+        "id": "ENG12010",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "How many chromosomes does a typical human cell contain?",
+        "options": [
+          "46",
+          "23",
+          "22",
+          "92"
+        ],
+        "correct": 0,
+        "explain": "A typical human cell contains 46 chromosomes, which come in 23 pairs. One chromosome of each pair is inherited from each parent."
+      },
+      {
+        "id": "ENG12011",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "How many chromosomes does a child inherit from each parent?",
+        "options": [
+          "23",
+          "46",
+          "22",
+          "44"
+        ],
+        "correct": 0,
+        "explain": "A child inherits 23 chromosomes from each parent, making 46 in total. They are arranged in 23 pairs."
+      },
+      {
+        "id": "ENG12012",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is a gene?",
+        "options": [
+          "A unit of heredity passed from parents to offspring.",
+          "A complete set of chromosomes in a cell.",
+          "A type of white blood cell.",
+          "A protein that carries oxygen in the blood."
+        ],
+        "correct": 0,
+        "explain": "A gene is a unit of heredity that is passed from parents to offspring, made of a segment of DNA. The complete set of an organism's genetic material is its genome."
+      },
+      {
+        "id": "ENG12013",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is the genome?",
+        "options": [
+          "The complete set of genetic material in an organism.",
+          "A single segment of DNA that codes for one protein.",
+          "The total number of chromosomes in one parent.",
+          "A laboratory technique for copying DNA."
+        ],
+        "correct": 0,
+        "explain": "The genome is the complete set of genetic material in an organism, including all of its genes. The human genome is made of about three billion base pairs."
+      },
+      {
+        "id": "ENG12014",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "How many base pairs make up the human genome?",
+        "options": [
+          "About three billion",
+          "About three million",
+          "About thirty thousand",
+          "About three hundred"
+        ],
+        "correct": 0,
+        "explain": "The human genome has about three billion base pairs. The Human Genome Project set out to sequence them all."
+      },
+      {
+        "id": "ENG12015",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Approximately how many protein-coding genes does the human genome contain?",
+        "options": [
+          "Around 20,000 to 25,000",
+          "Around 3 billion",
+          "Around 46",
+          "Around 500"
+        ],
+        "correct": 0,
+        "explain": "The human genome contains around 20,000 to 25,000 protein-coding genes. Most of the genome does not code for proteins."
+      },
+      {
+        "id": "ENG12016",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is a mutation?",
+        "options": [
+          "A change in the DNA sequence",
+          "A pair of matching chromosomes",
+          "A protein produced by a gene",
+          "A type of stem cell"
+        ],
+        "correct": 0,
+        "explain": "A mutation is a change in the DNA sequence, which may or may not change the protein produced. Some mutations are linked to disease."
+      },
+      {
+        "id": "ENG12017",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is heredity?",
+        "options": [
+          "The passing of characteristics from parents to offspring.",
+          "The study of how drugs affect the body.",
+          "The complete set of genes in a population.",
+          "The use of nano-sized devices in surgery."
+        ],
+        "correct": 0,
+        "explain": "Heredity is the passing of characteristics from parents to offspring through genes. The study of heredity is called genetics."
+      },
+      {
+        "id": "ENG12018",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does encode mean in genetics?",
+        "options": [
+          "To carry the instructions for making a protein.",
+          "To cut a gene out of a chromosome.",
+          "To count the number of chromosomes.",
+          "To treat a disease with medicine."
+        ],
+        "correct": 0,
+        "explain": "A gene encodes, or carries the instructions for, a protein. The four DNA bases spell out these instructions."
+      },
+      {
+        "id": "ENG12019",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is genomics?",
+        "options": [
+          "The study of the whole genome.",
+          "The study of single genes.",
+          "The use of stem cells in therapy.",
+          "The study of how drugs are manufactured."
+        ],
+        "correct": 0,
+        "explain": "Genomics is the study of the whole genome, including how its parts interact. Pharmacogenomics is the study of how genes affect the response to drugs."
+      },
+      {
+        "id": "ENG12020",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is pharmacogenomics?",
+        "options": [
+          "The study of how genes affect a person's response to drugs.",
+          "The study of how drugs are made in a laboratory.",
+          "The use of nanotechnology to deliver drugs.",
+          "The study of inherited diseases in families."
+        ],
+        "correct": 0,
+        "explain": "Pharmacogenomics is the study of how genes affect a person's response to drugs. It aims to tailor medicines to the individual."
+      },
+      {
+        "id": "ENG12021",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is nanotechnology?",
+        "options": [
+          "Science and technology at the nanoscale.",
+          "The study of genes and heredity.",
+          "The use of stem cells to replace tissue.",
+          "The study of drugs and their effects."
+        ],
+        "correct": 0,
+        "explain": "Nanotechnology is science and technology at the nanoscale, the scale of atoms and molecules. Nanomedicine applies it to diagnosis and treatment."
+      },
+      {
+        "id": "ENG12022",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is nanomedicine?",
+        "options": [
+          "The application of nanotechnology in medicine.",
+          "The study of genetic variation between populations.",
+          "The treatment of disease with stem cells.",
+          "The use of a pandemic response plan."
+        ],
+        "correct": 0,
+        "explain": "Nanomedicine is the application of nanotechnology in medicine, for example in targeted drug delivery and diagnostics. It works at the tiny scale of atoms and molecules."
+      },
+      {
+        "id": "ENG12023",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is a pathogen?",
+        "options": [
+          "A microorganism that can cause disease.",
+          "A protein that carries oxygen.",
+          "A cell that can become any other cell.",
+          "A drug used against viruses."
+        ],
+        "correct": 0,
+        "explain": "A pathogen is a microorganism that can cause disease, such as a virus or a bacterium. A pandemic is a worldwide spread of an infectious disease caused by a pathogen."
+      },
+      {
+        "id": "ENG12024",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is a pandemic?",
+        "options": [
+          "A worldwide spread of a disease.",
+          "A mild illness found in one family.",
+          "A disease found mainly in animals.",
+          "A hospital department for infections."
+        ],
+        "correct": 0,
+        "explain": "A pandemic is a worldwide spread of a disease affecting many people. A pathogen is the microorganism that causes the disease."
+      },
+      {
+        "id": "ENG12025",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does correlate mean?",
+        "options": [
+          "To have a mutual relationship.",
+          "To prove a cause beyond doubt.",
+          "To change the sequence of a gene.",
+          "To reduce the size of a tumour."
+        ],
+        "correct": 0,
+        "explain": "To correlate means to have a mutual relationship, as when two variables change together. A correlation does not by itself prove causation."
+      },
+      {
+        "id": "ENG12026",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does dysfunctional mean?",
+        "options": [
+          "Not working properly.",
+          "Working better than expected.",
+          "Having a strong effect on a gene.",
+          "Passed from parent to child."
+        ],
+        "correct": 0,
+        "explain": "Dysfunctional means not working properly, as when a gene is dysfunctional and its protein no longer works. The prefix dys- means bad or abnormal."
+      },
+      {
+        "id": "ENG12027",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is a stem cell?",
+        "options": [
+          "An unspecialised cell that can become other cell types.",
+          "A cell that carries oxygen in the blood.",
+          "A cell that fights infection.",
+          "A cell that has stopped dividing."
+        ],
+        "correct": 0,
+        "explain": "A stem cell is an unspecialised cell that can replicate and differentiate into other cell types. Stem cells are found in bone marrow and in embryos."
+      },
+      {
+        "id": "ENG12028",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does stigma mean?",
+        "options": [
+          "A mark of disgrace or shame",
+          "A legal right to an invention",
+          "A type of gene mutation",
+          "A laboratory instrument"
+        ],
+        "correct": 0,
+        "explain": "Stigma is a mark of disgrace or shame attached to a person or condition. Genetic information may expose people to stigma and discrimination."
+      },
+      {
+        "id": "ENG12029",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is a patent?",
+        "options": [
+          "An exclusive legal right to an invention.",
+          "A test that identifies a genetic condition.",
+          "A database of DNA sequences.",
+          "A type of stem cell."
+        ],
+        "correct": 0,
+        "explain": "A patent is an exclusive legal right to an invention, such as a new drug or genetic test. Patents on genes raise ethical and economic questions."
+      },
+      {
+        "id": "ENG12030",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does customize mean?",
+        "options": [
+          "To change something to suit an individual.",
+          "To copy a gene many times.",
+          "To remove a gene from a cell.",
+          "To measure the activity of a gene."
+        ],
+        "correct": 0,
+        "explain": "To customize means to change something to suit an individual, as when treatment is customized to a patient's genetic profile. The study of genetic responses to drugs is pharmacogenomics."
+      },
+      {
+        "id": "ENG12031",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does molecular mean?",
+        "options": [
+          "Relating to molecules",
+          "Relating to families",
+          "Relating to viruses",
+          "Relating to the whole organism"
+        ],
+        "correct": 0,
+        "explain": "Molecular means relating to molecules, as in molecular biology or molecular testing. Molecules are made of atoms joined together."
+      },
+      {
+        "id": "ENG12032",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does emphasize mean?",
+        "options": [
+          "To give special importance to something.",
+          "To make something smaller.",
+          "To change the function of a gene.",
+          "To copy DNA in the laboratory."
+        ],
+        "correct": 0,
+        "explain": "To emphasize means to give special importance to something. The unit texts emphasize the ethical questions raised by genetics."
+      },
+      {
+        "id": "ENG12033",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does susceptibility mean?",
+        "options": [
+          "The likelihood of being affected by something.",
+          "The complete resistance to a disease.",
+          "The ability to pass a trait to children.",
+          "The speed of drug elimination."
+        ],
+        "correct": 0,
+        "explain": "Susceptibility is the likelihood of being affected by a condition, for example genetic susceptibility to a disease. It is not the same as having the disease already."
+      },
+      {
+        "id": "ENG12034",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does accessible mean?",
+        "options": [
+          "Easy to reach or use",
+          "Costing a lot of money",
+          "Taking a long time",
+          "Not working properly"
+        ],
+        "correct": 0,
+        "explain": "Accessible means easy to reach or use. New genetic technologies are becoming more accessible, which raises questions about equality of access."
+      },
+      {
+        "id": "ENG12035",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does ambitious mean?",
+        "options": [
+          "Having a strong desire to succeed",
+          "Taking a lot of time",
+          "Being easy to reach",
+          "Having a bad or abnormal function"
+        ],
+        "correct": 0,
+        "explain": "Ambitious means having a strong desire to succeed, as in an ambitious research programme. Time-consuming means taking a lot of time."
+      },
+      {
+        "id": "ENG12036",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does time-consuming mean?",
+        "options": [
+          "Taking a lot of time",
+          "Having a strong desire to succeed",
+          "Being easy to reach",
+          "Relating to molecules"
+        ],
+        "correct": 0,
+        "explain": "Time-consuming means taking a lot of time, as in a time-consuming sequencing process. Ambitious means having a strong desire to succeed."
+      },
+      {
+        "id": "ENG12037",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does generate mean?",
+        "options": [
+          "To produce",
+          "To limit",
+          "To divide",
+          "To replace"
+        ],
+        "correct": 0,
+        "explain": "Generate means to produce, as in generate data or generate electricity. The saliva sample generates enough DNA for sequencing."
+      },
+      {
+        "id": "ENG12038",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What are segments?",
+        "options": [
+          "Parts into which something is divided",
+          "Machines used in a laboratory",
+          "Genes that cause cancer",
+          "Instructions for a treatment"
+        ],
+        "correct": 0,
+        "explain": "Segments are parts into which something is divided, such as segments of DNA. A segment of a gene may be repeated many times."
+      },
+      {
+        "id": "ENG12039",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does component mean?",
+        "options": [
+          "A part of a larger whole",
+          "An entire organism",
+          "A type of disease",
+          "A legal restriction"
+        ],
+        "correct": 0,
+        "explain": "A component is a part of a larger whole, such as a component of a cell or of a treatment. Complex systems consist of many components."
+      },
+      {
+        "id": "ENG12040",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does complex mean?",
+        "options": [
+          "Complicated, with many connected parts.",
+          "Simple and easy to understand at a glance.",
+          "Small in size.",
+          "Relating to one gene."
+        ],
+        "correct": 0,
+        "explain": "Complex means complicated or made up of many connected parts. The human genome is a complex system of interacting components."
+      },
+      {
+        "id": "ENG12041",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What does global mean?",
+        "options": [
+          "Worldwide",
+          "National",
+          "Local",
+          "Family members"
+        ],
+        "correct": 0,
+        "explain": "Global means worldwide. A pandemic is a global public health problem, and genomics research is increasingly global."
+      },
+      {
+        "id": "ENG12042",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What are restrictions?",
+        "options": [
+          "Limits placed on what may be done.",
+          "Advantages of a new treatment.",
+          "Results of a genetic test.",
+          "Parts of a chromosome."
+        ],
+        "correct": 0,
+        "explain": "Restrictions are limits placed on what may be done, for example legal restrictions on genetic testing. They raise questions about privacy."
+      },
+      {
+        "id": "ENG12043",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "What is a laboratory?",
+        "options": [
+          "A room or building for scientific experiments.",
+          "A department that treats outpatients regularly.",
+          "A database of patient records.",
+          "A company that sells medicines."
+        ],
+        "correct": 0,
+        "explain": "A laboratory is a room or building where scientific experiments and tests are carried out. Genetic sequencing is done in a laboratory."
+      },
+      {
+        "id": "ENG12044",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which word is the adjective form of gene?",
+        "options": [
+          "Genetic",
+          "Genetically",
+          "Genetics",
+          "Generate"
+        ],
+        "correct": 0,
+        "explain": "Genetic is the adjective, as in genetic test or genetic disease. Genetically is an adverb, and genetics is the noun naming the science."
+      },
+      {
+        "id": "ENG12045",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which word is the adjective form of inherit?",
+        "options": [
+          "Inherited",
+          "Inheritance",
+          "Inheriting",
+          "Inheritor"
+        ],
+        "correct": 0,
+        "explain": "Inherited is the adjective, as in inherited diseases. Inheritance is the noun naming the process."
+      },
+      {
+        "id": "ENG12046",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which word is the noun form of diagnose?",
+        "options": [
+          "Diagnosis",
+          "Diagnostic",
+          "Diagnose",
+          "Diagnosed"
+        ],
+        "correct": 0,
+        "explain": "Diagnosis is the noun formed from diagnose. Diagnostic is an adjective, as in diagnostic test."
+      },
+      {
+        "id": "ENG12047",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which word is the noun form of treat?",
+        "options": [
+          "Treatment",
+          "Treating",
+          "Treated",
+          "Treatable"
+        ],
+        "correct": 0,
+        "explain": "Treatment is the noun formed from treat. Treatable is an adjective and treating is a verb form."
+      },
+      {
+        "id": "ENG12048",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which word is the noun form of analyze?",
+        "options": [
+          "Analysis",
+          "Analytical",
+          "Analyze",
+          "Analysing"
+        ],
+        "correct": 0,
+        "explain": "Analysis is the noun formed from analyze. Analytical is an adjective."
+      },
+      {
+        "id": "ENG12049",
+        "type": "matching",
+        "cat": "ENG_Unit12",
+        "q": "Match each word with its meaning.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Genome"
+          },
+          {
+            "id": "2",
+            "text": "Mutation"
+          },
+          {
+            "id": "3",
+            "text": "Pathogen"
+          },
+          {
+            "id": "4",
+            "text": "Stem cell"
+          },
+          {
+            "id": "5",
+            "text": "Nanotechnology"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "A change in the sequence of DNA"
+          },
+          {
+            "id": "B",
+            "text": "The complete set of genetic material"
+          },
+          {
+            "id": "C",
+            "text": "A microorganism that causes disease"
+          },
+          {
+            "id": "D",
+            "text": "Technology at the scale of atoms and molecules"
+          },
+          {
+            "id": "E",
+            "text": "An unspecialised precursor that can become other types"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "A",
+          "3": "C",
+          "4": "E",
+          "5": "D"
+        },
+        "explain": "The genome is the complete set of genetic material, and a mutation is a change in its DNA sequence. A pathogen is a disease-causing microorganism, a stem cell is unspecialised and nanotechnology works at the scale of atoms and molecules."
+      },
+      {
+        "id": "ENG12050",
+        "type": "multi",
+        "cat": "ENG_Unit12",
+        "q": "Which statements about the human genome are correct? Select all that apply.",
+        "options": [
+          "It is made of about three billion base pairs.",
+          "It contains around 20,000 to 25,000 genes.",
+          "It is the same in every cell of an individual.",
+          "It is passed from parents to children.",
+          "It contains no DNA."
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explain": "The human genome is about three billion base pairs long and contains around 20,000 to 25,000 genes. It is inherited from both parents and is the same in every cell of an individual."
+      },
+      {
+        "id": "ENG12051",
+        "type": "stepped",
+        "cat": "ENG_Unit12",
+        "q": "A human cell stores its inherited information inside the nucleus.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which structures in the nucleus carry the genetic information?",
+            "options": [
+              "Chromosomes",
+              "Pathogens",
+              "Hormones",
+              "Antibodies"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "What is the name of the molecule that makes up chromosomes?",
+            "options": [
+              "DNA",
+              "RNA",
+              "Protein",
+              "Glucose"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Which unit of heredity is a segment of DNA?",
+            "options": [
+              "Gene",
+              "Genome",
+              "Mutation",
+              "Pathogen"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "A human cell contains 46 chromosomes, arranged in 23 pairs. Chromosomes are made of DNA, and a gene is a segment of DNA that carries the instructions for a protein. One chromosome of each pair comes from each parent."
+      },
+      {
+        "id": "ENG12052",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Which term describes treatment designed for an individual patient's genetic profile?",
+        "options": [
+          "Personalized medicine",
+          "Evidence-based medicine",
+          "Palliative care",
+          "Preventive medicine"
+        ],
+        "correct": 0,
+        "explain": "Personalized medicine describes treatment designed for an individual patient, often using genetic information. Pharmacogenomics is the study of how genes affect the response to drugs."
+      },
+      {
+        "id": "ENG12053",
+        "type": "mcq",
+        "cat": "ENG_Unit12",
+        "q": "Why is genetic information said to raise ethical issues?",
+        "options": [
+          "It can lead to stigma, discrimination and questions about privacy.",
+          "It has little effect on a person's family, children, relatives or friends.",
+          "It is freely available to everyone in the population.",
+          "It can be stored in a database and shared easily."
+        ],
+        "correct": 0,
+        "explain": "Genetic information raises ethical issues about stigma, discrimination and privacy, as well as about consent and access. These societal issues are discussed in the unit."
+      }
+    ]
+  }
+}

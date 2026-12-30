@@ -1,0 +1,957 @@
+{
+ "title": "Picture Study — Chemistry-Organic",
+ "chapters": [
+  {
+   "lecture": "ch01",
+   "images": [
+    {
+     "id": "functional-group-map",
+     "title": "Functional-group map  (Ch 1)",
+     "alt": "Functional-group map  (Ch 1)",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Organic/study/functional-group-map-labeled.svg",
+     "blank": "banks/Chemistry-Organic/study/blank/functional-group-map-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "alcohol",
+       "accept": [
+        "alcohol (R–OH) — ethanol"
+       ],
+       "x": 34.69,
+       "y": 18.57,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 36.72,
+        "y": 21.67
+       }
+      },
+      {
+       "id": "B",
+       "answer": "aldehyde",
+       "accept": [
+        "aldehyde (R–CHO) — formaldehyde"
+       ],
+       "x": 34.69,
+       "y": 30.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 36.72,
+        "y": 33.57
+       }
+      },
+      {
+       "id": "C",
+       "answer": "ketone",
+       "accept": [
+        "ketone (R–CO–R′) — acetone"
+       ],
+       "x": 34.69,
+       "y": 42.38,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 36.72,
+        "y": 45.48
+       }
+      },
+      {
+       "id": "D",
+       "answer": "carboxylic acid",
+       "accept": [
+        "carboxylic acid (R–COOH) — acetic acid"
+       ],
+       "x": 34.69,
+       "y": 54.29,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 36.72,
+        "y": 57.38
+       }
+      },
+      {
+       "id": "E",
+       "answer": "ester",
+       "accept": [
+        "ester (R–COO–R′) — methyl acetate"
+       ],
+       "x": 34.69,
+       "y": 66.19,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 36.72,
+        "y": 69.29
+       }
+      },
+      {
+       "id": "F",
+       "answer": "amide",
+       "accept": [
+        "amide (R–CONH₂) — acetamide",
+        "amide (R–CONH2) — acetamide"
+       ],
+       "x": 34.69,
+       "y": 78.1,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 36.72,
+        "y": 81.19
+       }
+      },
+      {
+       "id": "G",
+       "answer": "ether",
+       "accept": [
+        "ether (R–O–R′) — diethyl ether"
+       ],
+       "x": 73.75,
+       "y": 18.57,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 75.78,
+        "y": 21.67
+       }
+      },
+      {
+       "id": "H",
+       "answer": "amine",
+       "accept": [
+        "amine (R–NH₂) — methylamine",
+        "amine (R–NH2) — methylamine"
+       ],
+       "x": 73.75,
+       "y": 30.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 75.78,
+        "y": 33.57
+       }
+      },
+      {
+       "id": "I",
+       "answer": "alkyl halide",
+       "accept": [
+        "alkyl halide (R–Cl) — ethyl chloride"
+       ],
+       "x": 73.75,
+       "y": 42.38,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 75.78,
+        "y": 45.48
+       }
+      },
+      {
+       "id": "J",
+       "answer": "alkene",
+       "accept": [
+        "alkene (C=C) — ethylene"
+       ],
+       "x": 73.75,
+       "y": 54.29,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 75.78,
+        "y": 57.38
+       }
+      },
+      {
+       "id": "K",
+       "answer": "alkyne",
+       "accept": [
+        "alkyne (C≡C) — acetylene"
+       ],
+       "x": 73.75,
+       "y": 66.19,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 75.78,
+        "y": 69.29
+       }
+      },
+      {
+       "id": "L",
+       "answer": "aromatic",
+       "accept": [
+        "aromatic (benzene ring, C₆H₆)",
+        "aromatic (benzene ring, C6H6)"
+       ],
+       "x": 73.75,
+       "y": 78.1,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 75.78,
+        "y": 81.19
+       }
+      }
+     ]
+    },
+    {
+     "id": "alkane-alkene-alkyne",
+     "title": "Alkane / alkene / alkyne shapes  (Ch 1–2)",
+     "alt": "Alkane / alkene / alkyne shapes  (Ch 1–2)",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Organic/study/alkane-alkene-alkyne-labeled.svg",
+     "blank": "banks/Chemistry-Organic/study/blank/alkane-alkene-alkyne-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "tetrahedral",
+       "accept": [],
+       "x": 22.97,
+       "y": 58.1,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 25.0,
+        "y": 61.19
+       }
+      },
+      {
+       "id": "B",
+       "answer": "109.5°",
+       "accept": [],
+       "x": 22.97,
+       "y": 68.57,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 25.0,
+        "y": 71.67
+       }
+      },
+      {
+       "id": "C",
+       "answer": "CₙH₂ₙ₊₂",
+       "accept": [
+        "CnH2n₊2"
+       ],
+       "x": 22.97,
+       "y": 79.05,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 25.0,
+        "y": 82.14
+       }
+      },
+      {
+       "id": "D",
+       "answer": "trigonal planar",
+       "accept": [],
+       "x": 55.0,
+       "y": 58.1,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 57.03,
+        "y": 61.19
+       }
+      },
+      {
+       "id": "E",
+       "answer": "120°",
+       "accept": [],
+       "x": 55.0,
+       "y": 68.57,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 57.03,
+        "y": 71.67
+       }
+      },
+      {
+       "id": "F",
+       "answer": "CₙH₂ₙ",
+       "accept": [
+        "CnH2n"
+       ],
+       "x": 55.0,
+       "y": 79.05,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 57.03,
+        "y": 82.14
+       }
+      },
+      {
+       "id": "G",
+       "answer": "linear",
+       "accept": [],
+       "x": 87.03,
+       "y": 58.1,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 89.06,
+        "y": 61.19
+       }
+      },
+      {
+       "id": "H",
+       "answer": "180°",
+       "accept": [],
+       "x": 87.03,
+       "y": 68.57,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 89.06,
+        "y": 71.67
+       }
+      },
+      {
+       "id": "I",
+       "answer": "CₙH₂ₙ₋₂",
+       "accept": [
+        "CnH2n₋2"
+       ],
+       "x": 87.03,
+       "y": 79.05,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 89.06,
+        "y": 82.14
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch02",
+   "images": [
+    {
+     "id": "markovnikov-addition",
+     "title": "Markovnikov addition (1-butene + HCl)  (Ch 2)",
+     "alt": "Markovnikov addition (1-butene + HCl)  (Ch 2)",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Organic/study/markovnikov-addition-labeled.svg",
+     "blank": "banks/Chemistry-Organic/study/blank/markovnikov-addition-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "2-chlorobutane (MAJOR",
+       "accept": [
+        "2-chlorobutane (MAJOR — Cl on the internal carbon, via the 2° carbocation)"
+       ],
+       "x": 84.69,
+       "y": 20.24,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 86.72,
+        "y": 23.33
+       }
+      },
+      {
+       "id": "B",
+       "answer": "1-chlorobutane",
+       "accept": [
+        "1-chlorobutane (minor, via the 1° carbocation)"
+       ],
+       "x": 84.69,
+       "y": 36.9,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 86.72,
+        "y": 40.0
+       }
+      },
+      {
+       "id": "C",
+       "answer": "Markovnikov's rule: H adds to the carbon with more H substituents; X adds to the carbon with fewer",
+       "accept": [
+        "Markovnikov's rule: H adds to the carbon with more H substituents; X adds to the carbon with fewer (secondary carbocation more stable than primary)"
+       ],
+       "x": 63.59,
+       "y": 80.24,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 65.62,
+        "y": 83.33
+       }
+      }
+     ]
+    },
+    {
+     "id": "benzene-reaction-map",
+     "title": "Benzene reaction map (EAS)  (Ch 2)",
+     "alt": "Benzene reaction map (EAS)  (Ch 2)",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Organic/study/benzene-reaction-map-labeled.svg",
+     "blank": "banks/Chemistry-Organic/study/blank/benzene-reaction-map-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "chlorobenzene",
+       "accept": [
+        "chlorobenzene (Cl₂/FeCl₃, electrophile Cl⁺)",
+        "chlorobenzene (Cl2/FeCl3, electrophile Cl+)"
+       ],
+       "x": 87.03,
+       "y": 16.67,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 89.06,
+        "y": 19.76
+       }
+      },
+      {
+       "id": "B",
+       "answer": "bromobenzene",
+       "accept": [
+        "bromobenzene (Br₂/FeBr₃, electrophile Br⁺)",
+        "bromobenzene (Br2/FeBr3, electrophile Br+)"
+       ],
+       "x": 87.03,
+       "y": 33.33,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 89.06,
+        "y": 36.43
+       }
+      },
+      {
+       "id": "C",
+       "answer": "nitrobenzene",
+       "accept": [
+        "nitrobenzene (HNO₃/H₂SO₄, electrophile NO₂⁺)",
+        "nitrobenzene (HNO3/H2SO4, electrophile NO2+)"
+       ],
+       "x": 87.03,
+       "y": 50.0,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 89.06,
+        "y": 53.1
+       }
+      },
+      {
+       "id": "D",
+       "answer": "benzenesulfonic acid",
+       "accept": [
+        "benzenesulfonic acid (SO₃/H₂SO₄, electrophile SO₃H)",
+        "benzenesulfonic acid (SO3/H2SO4, electrophile SO3H)"
+       ],
+       "x": 87.03,
+       "y": 66.67,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 89.06,
+        "y": 69.76
+       }
+      },
+      {
+       "id": "E",
+       "answer": "the ring keeps its resonance: a ring H is REPLACED by the electrophile",
+       "accept": [
+        "the ring keeps its resonance: a ring H is REPLACED by the electrophile — electrophilic aromatic substitution (addition would destroy the aromatic ring)"
+       ],
+       "x": 67.81,
+       "y": 86.9,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 69.84,
+        "y": 90.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch03",
+   "images": [
+    {
+     "id": "oxidation-chain",
+     "title": "The oxidation ladder of alcohols  (Ch 3–5)",
+     "alt": "The oxidation ladder of alcohols  (Ch 3–5)",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Organic/study/oxidation-chain-labeled.svg",
+     "blank": "banks/Chemistry-Organic/study/blank/oxidation-chain-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "1° alcohol",
+       "accept": [
+        "1° alcohol (ethanol, CH₃CH₂OH)",
+        "1° alcohol (ethanol, CH3CH2OH)"
+       ],
+       "x": 26.88,
+       "y": 21.67,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 28.91,
+        "y": 24.76
+       }
+      },
+      {
+       "id": "B",
+       "answer": "aldehyde",
+       "accept": [
+        "aldehyde (ethanal, CH₃CHO)",
+        "aldehyde (ethanal, CH3CHO)"
+       ],
+       "x": 56.88,
+       "y": 21.67,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 58.91,
+        "y": 24.76
+       }
+      },
+      {
+       "id": "C",
+       "answer": "carboxylic acid",
+       "accept": [
+        "carboxylic acid (ethanoic acid, CH₃COOH)",
+        "carboxylic acid (ethanoic acid, CH3COOH)"
+       ],
+       "x": 86.56,
+       "y": 21.67,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 88.59,
+        "y": 24.76
+       }
+      },
+      {
+       "id": "D",
+       "answer": "ketone",
+       "accept": [
+        "ketone (propanone from 2-propanol) — the 2° route stops here"
+       ],
+       "x": 60.0,
+       "y": 43.57,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 62.03,
+        "y": 46.67
+       }
+      },
+      {
+       "id": "E",
+       "answer": "NO REACTION (3° alcohol",
+       "accept": [
+        "NO REACTION (3° alcohol — no H on the carbinol carbon)"
+       ],
+       "x": 60.0,
+       "y": 55.71,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 62.03,
+        "y": 58.81
+       }
+      }
+     ]
+    },
+    {
+     "id": "bp-ladder",
+     "title": "Boiling-point ladder  (Ch 3–5)",
+     "alt": "Boiling-point ladder  (Ch 3–5)",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Organic/study/bp-ladder-labeled.svg",
+     "blank": "banks/Chemistry-Organic/study/blank/bp-ladder-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "alkane",
+       "accept": [
+        "alkane (butane, 0.5 °C)"
+       ],
+       "x": 11.41,
+       "y": 85.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 13.44,
+        "y": 88.57
+       }
+      },
+      {
+       "id": "B",
+       "answer": "ether",
+       "accept": [
+        "ether (methoxyethane, 7.0 °C)"
+       ],
+       "x": 24.84,
+       "y": 85.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 26.88,
+        "y": 88.57
+       }
+      },
+      {
+       "id": "C",
+       "answer": "aldehyde",
+       "accept": [
+        "aldehyde (propanal, 49 °C)"
+       ],
+       "x": 38.28,
+       "y": 85.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 40.31,
+        "y": 88.57
+       }
+      },
+      {
+       "id": "D",
+       "answer": "ketone",
+       "accept": [
+        "ketone (propanone, 56 °C)"
+       ],
+       "x": 51.72,
+       "y": 85.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 53.75,
+        "y": 88.57
+       }
+      },
+      {
+       "id": "E",
+       "answer": "amine (between the ether and the alcohol",
+       "accept": [
+        "amine (between the ether and the alcohol — e.g. ethylamine 16.6 °C; weaker N–H H-bond than O–H)"
+       ],
+       "x": 65.16,
+       "y": 85.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 67.19,
+        "y": 88.57
+       }
+      },
+      {
+       "id": "F",
+       "answer": "alcohol",
+       "accept": [
+        "alcohol (1-propanol, 97.2 °C)"
+       ],
+       "x": 78.59,
+       "y": 85.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 80.62,
+        "y": 88.57
+       }
+      },
+      {
+       "id": "G",
+       "answer": "carboxylic acid",
+       "accept": [
+        "carboxylic acid (ethanoic acid, 118 °C)"
+       ],
+       "x": 92.03,
+       "y": 85.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 94.06,
+        "y": 88.57
+       }
+      },
+      {
+       "id": "H",
+       "answer": "carboxylic acids dimerize via two H-bonds (dimeric H-bond) → highest b.p. of the family",
+       "accept": [],
+       "x": 49.53,
+       "y": 92.86,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 51.56,
+        "y": 95.95
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch06",
+   "images": [
+    {
+     "id": "amine-basicity",
+     "title": "Amine basicity, from lone pair to drug salt  (Ch 6)",
+     "alt": "Amine basicity, from lone pair to drug salt  (Ch 6)",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Organic/study/amine-basicity-labeled.svg",
+     "blank": "banks/Chemistry-Organic/study/blank/amine-basicity-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "the lone (non-bonding) pair of electrons on N",
+       "accept": [
+        "the lone (non-bonding) pair of electrons on N — what makes the amine a weak base"
+       ],
+       "x": 20.62,
+       "y": 48.1,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 22.66,
+        "y": 51.19
+       }
+      },
+      {
+       "id": "B",
+       "answer": "the ammonium (alkylammonium) ion formed on neutralization",
+       "accept": [
+        "the ammonium (alkylammonium) ion formed on neutralization (e.g. CH₃NH₂ + HCl → CH₃NH₃⁺Cl⁻)",
+        "the ammonium (alkylammonium) ion formed on neutralization (e.g. CH3NH2 + HCl → CH3NH3+Cl-)"
+       ],
+       "x": 71.72,
+       "y": 48.1,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 73.75,
+        "y": 51.19
+       }
+      },
+      {
+       "id": "C",
+       "answer": "the salt is ionic → much more soluble in aqueous solutions and body fluids → better absorption",
+       "accept": [
+        "the salt is ionic → much more soluble in aqueous solutions and body fluids → better absorption — why amine drugs are dosed as salts"
+       ],
+       "x": 47.97,
+       "y": 71.9,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 50.0,
+        "y": 75.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch07",
+   "images": [
+    {
+     "id": "isomerism-tree",
+     "title": "The isomerism family tree  (Ch 7)",
+     "alt": "The isomerism family tree  (Ch 7)",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Organic/study/isomerism-tree-labeled.svg",
+     "blank": "banks/Chemistry-Organic/study/blank/isomerism-tree-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "isomers = same molecular formula, different structural formula",
+       "accept": [
+        "isomers = same molecular formula, different structural formula (C₂H₆O: ethanol / dimethyl ether)",
+        "isomers = same molecular formula, different structural formula (C2H6O: ethanol / dimethyl ether)"
+       ],
+       "x": 47.97,
+       "y": 23.1,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 50.0,
+        "y": 26.19
+       }
+      },
+      {
+       "id": "B",
+       "answer": "chain isomerism",
+       "accept": [
+        "chain isomerism — carbon skeleton rearranged (butane ↔ 2-methylpropane)"
+       ],
+       "x": 12.81,
+       "y": 53.57,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 14.84,
+        "y": 56.67
+       }
+      },
+      {
+       "id": "B2",
+       "answer": "chain isomerism",
+       "accept": [],
+       "x": 12.81,
+       "y": 60.71,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 14.84,
+        "y": 63.81
+       }
+      },
+      {
+       "id": "C",
+       "answer": "positional isomerism",
+       "accept": [
+        "positional isomerism — group or C=C moves, skeleton unchanged (1-butene / 2-butene)"
+       ],
+       "x": 30.0,
+       "y": 53.57,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 32.03,
+        "y": 56.67
+       }
+      },
+      {
+       "id": "C2",
+       "answer": "positional isomerism",
+       "accept": [],
+       "x": 30.0,
+       "y": 60.71,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 32.03,
+        "y": 63.81
+       }
+      },
+      {
+       "id": "D",
+       "answer": "functional isomerism",
+       "accept": [
+        "functional isomerism — different functional groups (C₄H₈O: butanal / 2-butanone)",
+        "functional isomerism — different functional groups (C4H₈O: butanal / 2-butanone)"
+       ],
+       "x": 47.5,
+       "y": 53.57,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 49.53,
+        "y": 56.67
+       }
+      },
+      {
+       "id": "D2",
+       "answer": "functional isomerism",
+       "accept": [],
+       "x": 47.5,
+       "y": 60.71,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 49.53,
+        "y": 63.81
+       }
+      },
+      {
+       "id": "E",
+       "answer": "stereoisomers = same attachments, different orientation in space",
+       "accept": [],
+       "x": 83.44,
+       "y": 35.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 85.47,
+        "y": 38.57
+       }
+      },
+      {
+       "id": "F",
+       "answer": "enantiomers",
+       "accept": [
+        "enantiomers — non-superimposable mirror images; all properties identical except rotation of plane-polarized light, (d,+) vs (l,−)"
+       ],
+       "x": 86.56,
+       "y": 71.19,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 88.59,
+        "y": 74.29
+       }
+      },
+      {
+       "id": "G",
+       "answer": "racemic mixture",
+       "accept": [
+        "racemic mixture — 50:50 enantiomers → rotations cancel → optically inactive (e.g. lactic acid)"
+       ],
+       "x": 86.56,
+       "y": 79.05,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 88.59,
+        "y": 82.14
+       }
+      },
+      {
+       "id": "H",
+       "answer": "chiral carbon = a carbon with four different bonded groups",
+       "accept": [
+        "chiral carbon = a carbon with four different bonded groups (stereocentre / asymmetric centre)"
+       ],
+       "x": 24.53,
+       "y": 85.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 26.56,
+        "y": 88.57
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

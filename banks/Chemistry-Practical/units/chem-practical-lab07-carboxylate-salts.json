@@ -1,0 +1,335 @@
+{
+  "id": "chem-practical-lab07-carboxylate-salts",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 7 – Identification of Salts of Carboxylic Acids",
+  "formSize": 20,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP07001",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "Carboxylic acid salts are of which two types?",
+        "options": [
+          "Ammonium and metallic salts",
+          "Sodium and calcium salts",
+          "Acidic and neutral salts",
+          "Primary and secondary salts"
+        ],
+        "correct": 0,
+        "explain": "There are two types of carboxylic acid salts: ammonium salts (R-COO⁻ NH₄⁺) and metallic salts (R-COO⁻ Na⁺ or R-COO⁻ K⁺). They can be distinguished by the grinding test."
+      },
+      {
+        "id": "CHP07002",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "In the grinding test, a smell of ammonia indicates which type of salt?",
+        "options": [
+          "Ammonium salt",
+          "Metallic salt",
+          "Benzoate salt",
+          "Oxalate salt"
+        ],
+        "correct": 0,
+        "explain": "In the grinding test, the solid is ground with Na₂CO₃ and a drop of water. A smell of ammonia shows that an ammonium salt of an acid is present."
+      },
+      {
+        "id": "CHP07003",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "In the grinding test, no smell of ammonia indicates which type of salt?",
+        "options": [
+          "Metallic salt",
+          "Ammonium salt",
+          "Salicylate salt",
+          "Tartrate salt"
+        ],
+        "correct": 0,
+        "explain": "A metallic salt gives no smell of ammonia in the grinding test. The solid is ground with Na₂CO₃ and a drop of water before smelling carefully."
+      },
+      {
+        "id": "CHP07004",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "What happens when a carboxylic acid salt is treated with sodium bicarbonate solution?",
+        "options": [
+          "No effervescence of CO₂",
+          "Effervescence of CO₂",
+          "Yellow precipitate forms",
+          "A silver mirror forms"
+        ],
+        "correct": 0,
+        "explain": "Salts of acids do not liberate CO₂ gas when reacted with sodium carbonate or sodium bicarbonate. No effervescence therefore shows that free acid is absent and a salt of an acid is present."
+      },
+      {
+        "id": "CHP07005",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "A benzoate salt solution with FeCl₃ gives which colour precipitate?",
+        "options": [
+          "Buff",
+          "Violet",
+          "Pink",
+          "Blood red"
+        ],
+        "correct": 0,
+        "explain": "In the ferric chloride test, 2 ml of salt solution with 1 ml of FeCl₃ solution gives a buff coloured precipitate. This indicates a benzoate salt."
+      },
+      {
+        "id": "CHP07006",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "A salicylate salt solution with FeCl₃ gives which colour?",
+        "options": [
+          "Violet",
+          "Buff",
+          "Pink",
+          "Blood red"
+        ],
+        "correct": 0,
+        "explain": "2 ml of salicylate salt solution with 1 ml of FeCl₃ solution gives a violet colour. This indicates a salicylate salt."
+      },
+      {
+        "id": "CHP07007",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "What is observed when a tartrate salt solution is tested with FeCl₃?",
+        "options": [
+          "No precipitate",
+          "Buff precipitate",
+          "Violet colour",
+          "Blood red colour"
+        ],
+        "correct": 0,
+        "explain": "Tartrate and oxalate salts give no precipitate with FeCl₃, so the FeCl₃ group is absent. They belong to the calcium chloride group."
+      },
+      {
+        "id": "CHP07008",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "A tartrate salt solution with CaCl₂ forms a white precipitate after warming for how long?",
+        "options": [
+          "20 minutes",
+          "10 minutes",
+          "30 minutes",
+          "5 minutes"
+        ],
+        "correct": 0,
+        "explain": "A tartrate salt solution with CaCl₂ gives a white precipitate after warming for 20 minutes in a water bath. This indicates a tartrate salt."
+      },
+      {
+        "id": "CHP07009",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "Which salt gives a white precipitate with CaCl₂ that is soluble in acetic acid?",
+        "options": [
+          "Tartrate salt",
+          "Oxalate salt",
+          "Benzoate salt",
+          "Salicylate salt"
+        ],
+        "correct": 0,
+        "explain": "In the identification scheme, a white precipitate from CaCl₂ that is soluble in acetic acid indicates a tartrate salt. An oxalate salt gives a precipitate that is insoluble in acetic acid."
+      },
+      {
+        "id": "CHP07010",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "The white precipitate formed by an oxalate salt with CaCl₂ is which of the following?",
+        "options": [
+          "Insoluble in acetic acid",
+          "Soluble in acetic acid",
+          "Soluble in hot water",
+          "Buff coloured"
+        ],
+        "correct": 0,
+        "explain": "An oxalate salt with CaCl₂ gives a white precipitate of calcium oxalate that is insoluble in acetic acid. This identifies an oxalate salt."
+      },
+      {
+        "id": "CHP07011",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "An intense violet colour in Fenton's test confirms which salt?",
+        "options": [
+          "Tartrate salt",
+          "Oxalate salt",
+          "Benzoate salt",
+          "Salicylate salt"
+        ],
+        "correct": 0,
+        "explain": "For a tartrate salt, one drop of freshly prepared ferrous sulphate and two drops of hydrogen peroxide are added, then excess sodium hydroxide. An intense violet colour of a ferric salt confirms a tartrate salt."
+      },
+      {
+        "id": "CHP07012",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "What is observed when acidified potassium permanganate is added to an oxalate salt?",
+        "options": [
+          "The colour is discharged",
+          "A silver mirror forms",
+          "A violet precipitate forms",
+          "A buff colour develops"
+        ],
+        "correct": 0,
+        "explain": "In the oxidation test, the salt solution is mixed with dilute sulphuric acid, warmed gently and treated with dilute potassium permanganate. The colour is discharged, which confirms an oxalate salt."
+      },
+      {
+        "id": "CHP07013",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "A benzoate salt in the esterification test gives which odour?",
+        "options": [
+          "Peppermint",
+          "Vicks",
+          "Almond",
+          "Banana"
+        ],
+        "correct": 0,
+        "explain": "For a benzoate salt, 2 ml of salt solution is warmed with 1 ml of ethanol and a drop of concentrated H₂SO₄, then poured into sodium carbonate solution. A peppermint odour confirms a benzoate salt."
+      },
+      {
+        "id": "CHP07014",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "A salicylate salt in the esterification test gives which odour?",
+        "options": [
+          "Vicks smell",
+          "Peppermint odour",
+          "Almond odour",
+          "Orange odour"
+        ],
+        "correct": 0,
+        "explain": "For a salicylate salt, 2 ml of salt solution is warmed with 1 ml of methanol and a drop of concentrated H₂SO₄, then poured into sodium carbonate solution. The Vicks smell, oil of wintergreen, confirms a salicylate salt."
+      },
+      {
+        "id": "CHP07015",
+        "type": "matching",
+        "cat": "CHP_Lab07",
+        "q": "Link each salt to the test result that identifies it.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Benzoate salt"
+          },
+          {
+            "id": "2",
+            "text": "Salicylate salt"
+          },
+          {
+            "id": "3",
+            "text": "Tartrate salt"
+          },
+          {
+            "id": "4",
+            "text": "Oxalate salt"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Buff precipitate with FeCl₃"
+          },
+          {
+            "id": "B",
+            "text": "Violet colour with FeCl₃"
+          },
+          {
+            "id": "C",
+            "text": "Intense violet in Fenton's test"
+          },
+          {
+            "id": "D",
+            "text": "Colour discharged with acidified KMnO₄"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D"
+        },
+        "explain": "A benzoate salt gives a buff precipitate with FeCl₃ and a salicylate salt gives a violet colour. A tartrate salt gives an intense violet colour in Fenton's test, while an oxalate salt discharges the colour of acidified KMnO₄."
+      },
+      {
+        "id": "CHP07016",
+        "type": "stepped",
+        "cat": "CHP_Lab07",
+        "q": "An unknown salt gives a buff precipitate with FeCl₃ and no effervescence with NaHCO₃.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which salt is indicated by this buff precipitate?",
+            "options": [
+              "Benzoate salt",
+              "Salicylate salt",
+              "Tartrate salt",
+              "Oxalate salt"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After a benzoate salt is indicated, the esterification test is done with ethanol. Which odour is expected?",
+            "options": [
+              "Peppermint",
+              "Vicks smell",
+              "Almond",
+              "Banana"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "No effervescence with NaHCO₃ shows that free acid is absent, and a buff precipitate with FeCl₃ indicates a benzoate salt. Esterification of a benzoate salt with ethanol gives a peppermint odour."
+      },
+      {
+        "id": "CHP07017",
+        "type": "mcq",
+        "cat": "CHP_Lab07",
+        "q": "Which test distinguishes an ammonium salt from a metallic salt?",
+        "options": [
+          "Grinding test",
+          "Fenton's test",
+          "FeCl₃ test",
+          "Esterification test"
+        ],
+        "correct": 0,
+        "explain": "The grinding test uses the solid with Na₂CO₃ and a drop of water. A smell of ammonia indicates an ammonium salt, while no smell indicates a metallic salt."
+      },
+      {
+        "id": "CHP07018",
+        "type": "saq",
+        "cat": "CHP_Lab07",
+        "q": "Which gas is released when an ammonium salt is ground with sodium carbonate and water?",
+        "answer": "Ammonia",
+        "accept": [
+          "Ammonia",
+          "NH₃",
+          "NH3"
+        ],
+        "explain": "Grinding an ammonium salt with Na₂CO₃ solid and a drop of water releases ammonia gas. The smell of ammonia distinguishes an ammonium salt from a metallic salt."
+      },
+    {
+      "id": "CHP07019",
+      "type": "mcq",
+      "cat": "CHP_Lab07",
+      "q": "Which liquid can be used directly in reactions without neutralisation?",
+      "options": ["The salt solution (S.S.)", "The neutral solution (N.S.)", "The acidified salt solution", "The sodium carbonate extract"],
+      "correct": 0,
+      "explain": "For salts of acids, the salt solution (S.S.) can be used directly in reactions. A neutral solution, made by adding NH₄OH and boiling off excess ammonia, is needed for the free acids."
+    },
+    {
+      "id": "CHP07020",
+      "type": "mcq",
+      "cat": "CHP_Lab07",
+      "q": "Which alcohol is used in the esterification test for a salicylate salt?",
+      "options": ["Methanol", "Ethanol", "Propan-1-ol", "Butan-1-ol"],
+      "correct": 0,
+      "explain": "In the esterification test for a salicylate salt, 2 ml of salt solution is warmed with 1 ml of methanol and a drop of concentrated H₂SO₄. Pouring the mixture into sodium carbonate solution then gives the Vicks smell of methyl salicylate."
+    }
+    ]
+  }
+}

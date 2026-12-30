@@ -1,0 +1,352 @@
+{
+  "id": "chem-practical-lab14-unknown-inorganic-salt",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 14 – Identification of an Unknown Inorganic Salt",
+  "formSize": 19,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP14001",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In acid radical Step 1, a salt with dilute HCl gives a colourless odourless gas with effervescence. Which radical is present?",
+        "options": [
+          "Carbonate",
+          "Thiosulphate",
+          "Chloride",
+          "Phosphate"
+        ],
+        "correct": 0,
+        "explain": "In Step 1, the unknown salt is treated with dilute HCl in a test tube. A colourless odourless gas with effervescence shows that a carbonate, a Group 1 acid radical, is present, and S.S. + AgNO₃ gives a white precipitate."
+      },
+      {
+        "id": "CHP14002",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In acid radical Step 1, a salt with dilute HCl gives a suffocating smell and a yellow precipitate. Which radical is present?",
+        "options": [
+          "Thiosulphate",
+          "Carbonate",
+          "Chloride",
+          "Sulphate"
+        ],
+        "correct": 0,
+        "explain": "A suffocating smell with a yellow precipitate in Step 1 shows that a thiosulphate, a Group 1 acid radical, is present. The salt solution with AgNO₃ gives a white precipitate that changes to black."
+      },
+      {
+        "id": "CHP14003",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In acid radical Step 1, no reaction occurs when dilute HCl is added. What does this mean?",
+        "options": [
+          "Group 1 is absent",
+          "Group 2 is absent",
+          "Group 3 is present",
+          "Carbonate is present"
+        ],
+        "correct": 0,
+        "explain": "No reaction with dilute HCl in Step 1 shows that Group 1 acid radicals are absent, so the scheme moves to Step 2. Step 2 treats the unknown salt with concentrated H₂SO₄."
+      },
+      {
+        "id": "CHP14004",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In acid radical Step 2, a salt gives a colourless gas with dense white fumes on adding concentrated H₂SO₄. Which radical is present?",
+        "options": [
+          "Chloride",
+          "Carbonate",
+          "Thiosulphate",
+          "Phosphate"
+        ],
+        "correct": 0,
+        "explain": "In Step 2, the unknown salt is treated with concentrated H₂SO₄ in a test tube. A colourless gas with dense white fumes shows that chloride, a Group 2 acid radical, is present, and S.S. + AgNO₃ gives a curdy white precipitate."
+      },
+      {
+        "id": "CHP14005",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In acid radical Step 3, salt solution with AgNO₃ gives a canary yellow precipitate. Which radical is present?",
+        "options": [
+          "Phosphate",
+          "Sulphate",
+          "Chloride",
+          "Carbonate"
+        ],
+        "correct": 0,
+        "explain": "In Step 3, the salt solution is made from the salt and water and treated with AgNO₃ solution. A canary yellow precipitate shows that phosphate, a Group 3 acid radical, is present."
+      },
+      {
+        "id": "CHP14006",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In acid radical Step 3, salt solution with AgNO₃ gives no canary yellow precipitate. Which radical is present?",
+        "options": [
+          "Sulphate",
+          "Phosphate",
+          "Chloride",
+          "Carbonate"
+        ],
+        "correct": 0,
+        "explain": "In Step 3, no canary yellow precipitate with AgNO₃ shows that sulphate, a Group 3 acid radical, is present. A canary yellow precipitate would have indicated phosphate."
+      },
+      {
+        "id": "CHP14007",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In cation Step 1, salt solution with dilute HCl gives a white precipitate. Which cation is present?",
+        "options": [
+          "Lead",
+          "Ferric",
+          "Barium",
+          "Calcium"
+        ],
+        "correct": 0,
+        "explain": "In cation Step 1, the salt solution is treated with dilute HCl. A white precipitate shows that the Group 1 basic radical, lead, is present."
+      },
+      {
+        "id": "CHP14008",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In the cation flowchart, lead is confirmed when the salt solution with KI gives which observation?",
+        "options": [
+          "Yellow precipitate",
+          "White precipitate",
+          "Reddish brown precipitate",
+          "Deep blue precipitate"
+        ],
+        "correct": 0,
+        "explain": "After a white precipitate with dilute HCl indicates lead, S.S. + KI gives a yellow precipitate, which confirms lead. The yellow precipitate is soluble in hot water and reappears as golden spangles on cooling."
+      },
+      {
+        "id": "CHP14009",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In cation Step 2, salt solution with NH₄Cl and NH₄OH gives a precipitate. Which cation is present?",
+        "options": [
+          "Ferric",
+          "Lead",
+          "Barium",
+          "Sodium"
+        ],
+        "correct": 0,
+        "explain": "In cation Step 2, the salt solution is treated with solid NH₄Cl and NH₄OH. A precipitate shows that the Group 3 basic radical, ferric, is present."
+      },
+      {
+        "id": "CHP14010",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In cation Step 3, a white precipitate forms with NH₄Cl, NH₄OH and (NH₄)₂CO₃. An apple green flame indicates which cation?",
+        "options": [
+          "Ba²⁺",
+          "Ca²⁺",
+          "Na⁺",
+          "NH₄⁺"
+        ],
+        "correct": 0,
+        "explain": "A white precipitate in cation Step 3 shows that a Group 5 cation is present, and a flame test is performed. An apple green flame indicates barium, Ba²⁺."
+      },
+      {
+        "id": "CHP14011",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In cation Step 3, a white precipitate forms and the flame test is brick red. Which cation is present?",
+        "options": [
+          "Ca²⁺",
+          "Ba²⁺",
+          "Na⁺",
+          "NH₄⁺"
+        ],
+        "correct": 0,
+        "explain": "A white precipitate in cation Step 3 shows that a Group 5 cation is present. A brick red flame indicates calcium, Ca²⁺."
+      },
+      {
+        "id": "CHP14012",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In cation Step 4, grinding the compound with Na₂CO₃ gives a smell of ammonia. Which cation is present?",
+        "options": [
+          "NH₄⁺",
+          "Na⁺",
+          "Ca²⁺",
+          "Ba²⁺"
+        ],
+        "correct": 0,
+        "explain": "In cation Step 4, the compound is ground with solid Na₂CO₃ on a watch glass or palm and a drop of water is added. A smell of ammonia shows that the Group 6 cation, ammonium, is present."
+      },
+      {
+        "id": "CHP14013",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In cation Step 4, no smell of ammonia is detected in the grinding test. Which cation is present?",
+        "options": [
+          "Sodium",
+          "Ammonium",
+          "Calcium",
+          "Barium"
+        ],
+        "correct": 0,
+        "explain": "In cation Step 4, no smell of ammonia in the grinding test indicates the Group 6 metallic cation, sodium. Ammonium would have given a smell of ammonia."
+      },
+      {
+        "id": "CHP14014",
+        "type": "mcq",
+        "cat": "CHP_Lab14",
+        "q": "In the acid radical flowchart, carbonate is confirmed when the salt solution with AgNO₃ gives which precipitate?",
+        "options": [
+          "White precipitate",
+          "White precipitate changing to black",
+          "Canary yellow precipitate",
+          "Curdy white precipitate"
+        ],
+        "correct": 0,
+        "explain": "In the acid radical flowchart, a colourless odourless gas with effervescence indicates carbonate. The salt solution with AgNO₃ then gives a white precipitate, which confirms carbonate."
+      },
+      {
+        "id": "CHP14015",
+        "type": "matching",
+        "cat": "CHP_Lab14",
+        "q": "Link each observation in the acid radical scheme to the radical it indicates.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Colourless odourless gas with effervescence"
+          },
+          {
+            "id": "2",
+            "text": "Suffocating smell with yellow precipitate"
+          },
+          {
+            "id": "3",
+            "text": "Colourless gas with dense white fumes"
+          },
+          {
+            "id": "4",
+            "text": "Canary yellow precipitate with AgNO₃"
+          },
+          {
+            "id": "5",
+            "text": "No canary yellow precipitate with AgNO₃"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Carbonate"
+          },
+          {
+            "id": "B",
+            "text": "Thiosulphate"
+          },
+          {
+            "id": "C",
+            "text": "Chloride"
+          },
+          {
+            "id": "D",
+            "text": "Phosphate"
+          },
+          {
+            "id": "E",
+            "text": "Sulphate"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "A colourless odourless gas with effervescence indicates carbonate, while a suffocating smell with a yellow precipitate indicates thiosulphate. A colourless gas with dense white fumes indicates chloride; with AgNO₃, a canary yellow precipitate indicates phosphate and no canary yellow precipitate indicates sulphate."
+      },
+      {
+        "id": "CHP14016",
+        "type": "stepped",
+        "cat": "CHP_Lab14",
+        "q": "An unknown inorganic salt gives no reaction with dilute HCl, and a colourless gas forming dense fumes with concentrated H₂SO₄.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which acid radical is present?",
+            "options": [
+              "Chloride",
+              "Carbonate",
+              "Thiosulphate",
+              "Phosphate"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After chloride is identified, the salt solution is treated with AgNO₃. Which result confirms chloride?",
+            "options": [
+              "Curdy white precipitate",
+              "Canary yellow precipitate",
+              "White precipitate changing to black",
+              "No precipitate"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "No reaction with dilute HCl shows that Group 1 is absent, and a colourless gas with dense white fumes with concentrated H₂SO₄ indicates chloride. A curdy white precipitate with AgNO₃ then confirms chloride."
+      },
+      {
+        "id": "CHP14017",
+        "type": "stepped",
+        "cat": "CHP_Lab14",
+        "q": "A salt solution gives no precipitate with dilute HCl or with NH₄Cl + NH₄OH. With NH₄Cl + NH₄OH + (NH₄)₂CO₃ it gives a white precipitate, and the flame is apple green.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which cation is present?",
+            "options": [
+              "Ba²⁺",
+              "Ca²⁺",
+              "Pb²⁺",
+              "Fe³⁺"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After Ba²⁺ is identified, which reagent gives a yellow precipitate with Ba²⁺?",
+            "options": [
+              "K₂CrO₄",
+              "KI",
+              "NH₄CNS",
+              "K₄Fe(CN)₆"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "No precipitate with dilute HCl or with NH₄Cl + NH₄OH shows that Pb²⁺ and Fe³⁺ are absent. A white precipitate with (NH₄)₂CO₃ and an apple green flame indicate Ba²⁺, which gives a yellow precipitate with K₂CrO₄."
+      },
+      {
+        "id": "CHP14018",
+        "type": "saq",
+        "cat": "CHP_Lab14",
+        "q": "Which reagent is used in acid radical Step 3 to distinguish sulphate from phosphate?",
+        "answer": "AgNO₃",
+        "accept": [
+          "AgNO₃",
+          "AgNO3",
+          "Silver nitrate"
+        ],
+        "explain": "In acid radical Step 3, the salt solution is treated with AgNO₃ solution. A canary yellow precipitate indicates phosphate, while no canary yellow precipitate indicates sulphate."
+      },
+    {
+      "id": "CHP14019",
+      "type": "mcq",
+      "cat": "CHP_Lab14",
+      "q": "In acid radical Step 1, a thiosulphate is indicated by a suffocating smell and a yellow precipitate. What does its salt solution with AgNO₃ show?",
+      "options": ["A white precipitate turning black.", "A curdy white precipitate soluble in NH₄OH.", "A canary yellow precipitate.", "A pale yellow precipitate."],
+      "correct": 0,
+      "explain": "In Step 1, thiosulphate is indicated by a suffocating smell and a yellow precipitate. Its salt solution with AgNO₃ gives a white precipitate that changes to black, confirming thiosulphate."
+    }
+    ]
+  }
+}

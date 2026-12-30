@@ -1,0 +1,1126 @@
+{
+  "id": "eng-unit11-current-issues-in-medicine",
+  "subject": "English for Medicine",
+  "subjectId": "english_for_medicine",
+  "title": "Unit 11 – Current Issues in Medicine",
+  "formSize": 65,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "ENG11001",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which ethical principle means that the patient makes their own decisions?",
+        "options": [
+          "Autonomy",
+          "Justice",
+          "Beneficence",
+          "Non-malfeasance"
+        ],
+        "correct": 0,
+        "explain": "Autonomy means that the patient makes their own decisions, for example by giving informed consent. Justice is fairness, beneficence is doing good and non-malfeasance is not doing harm."
+      },
+      {
+        "id": "ENG11002",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which ethical principle means not to do harm?",
+        "options": [
+          "Non-malfeasance",
+          "Beneficence",
+          "Autonomy",
+          "Justice"
+        ],
+        "correct": 0,
+        "explain": "Non-malfeasance means not to do harm to the patient. Beneficence means to do good and to give benefits."
+      },
+      {
+        "id": "ENG11003",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which ethical principle means to do good and to give benefits?",
+        "options": [
+          "Beneficence",
+          "Non-malfeasance",
+          "Autonomy",
+          "Justice"
+        ],
+        "correct": 0,
+        "explain": "Beneficence means to do good and to give benefits to the patient. Non-malfeasance means not to do harm."
+      },
+      {
+        "id": "ENG11004",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which ethical principle means to be fair and just and to keep rights?",
+        "options": [
+          "Justice",
+          "Beneficence",
+          "Autonomy",
+          "Non-malfeasance"
+        ],
+        "correct": 0,
+        "explain": "Justice means to be fair and just, and to keep rights. In practice, doctors treat patients in order of how sick they are, not how much they can pay."
+      },
+      {
+        "id": "ENG11005",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Doctors treat patients in order of how sick they are, not how much they can pay. Which principle does this illustrate?",
+        "options": [
+          "Justice",
+          "Autonomy",
+          "Beneficence",
+          "Non-malfeasance"
+        ],
+        "correct": 0,
+        "explain": "Treating patients according to how sick they are rather than how much they can pay is an example of justice. It is fair and keeps the patient's rights."
+      },
+      {
+        "id": "ENG11006",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Doctors give full and accurate information on harmful effects and benefits as part of informed consent. Which principle does this illustrate?",
+        "options": [
+          "Autonomy",
+          "Justice",
+          "Beneficence",
+          "Non-malfeasance"
+        ],
+        "correct": 0,
+        "explain": "Providing full and accurate information as part of informed consent supports the patient's autonomy, the right to make their own decision. The patient can then decide whether to agree."
+      },
+      {
+        "id": "ENG11007",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Doctors advise on life-damaging behaviour such as smoking even though the patient came for an unrelated condition. Which principle does this illustrate?",
+        "options": [
+          "Beneficence",
+          "Autonomy",
+          "Justice",
+          "Non-malfeasance"
+        ],
+        "correct": 0,
+        "explain": "Giving helpful advice on smoking, even when the visit was for another problem, is an example of beneficence, doing good for the patient. It is not the same as respecting an autonomous decision."
+      },
+      {
+        "id": "ENG11008",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Doctors do not try new procedures or drugs unless as part of a clinical trial where the patient consents. Which principle does this illustrate?",
+        "options": [
+          "Non-malfeasance",
+          "Beneficence",
+          "Justice",
+          "Autonomy"
+        ],
+        "correct": 0,
+        "explain": "Not trying new procedures or drugs on patients outside a consented clinical trial illustrates non-malfeasance, not doing harm. The patient is protected from unproven risk."
+      },
+      {
+        "id": "ENG11009",
+        "type": "matching",
+        "cat": "ENG_Unit11",
+        "q": "Match each ethical principle with its meaning.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Autonomy"
+          },
+          {
+            "id": "2",
+            "text": "Justice"
+          },
+          {
+            "id": "3",
+            "text": "Non-malfeasance"
+          },
+          {
+            "id": "4",
+            "text": "Beneficence"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Acting for the patient's welfare"
+          },
+          {
+            "id": "B",
+            "text": "The patient makes their own decisions"
+          },
+          {
+            "id": "C",
+            "text": "To be fair and keep rights"
+          },
+          {
+            "id": "D",
+            "text": "Not to do harm"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "C",
+          "3": "D",
+          "4": "A"
+        },
+        "explain": "Autonomy is the patient making their own decisions, and justice is being fair and keeping rights. Beneficence is doing good and giving benefits, while non-malfeasance is not doing harm."
+      },
+      {
+        "id": "ENG11010",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means contradictory?",
+        "options": [
+          "Conflicting",
+          "Uniformly",
+          "Implicit",
+          "Underlying"
+        ],
+        "correct": 0,
+        "explain": "Conflicting means contradictory, as in conflicting duties or conflicting interests. Uniformly means evenly or regularly."
+      },
+      {
+        "id": "ENG11011",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means permission or to allow?",
+        "options": [
+          "Consent",
+          "Dignity",
+          "Dilemma",
+          "Negligence"
+        ],
+        "correct": 0,
+        "explain": "Consent is permission, or to allow something, and it is the basis of informed consent. A dilemma is a difficult choice and negligence is carelessness."
+      },
+      {
+        "id": "ENG11012",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means self-respect?",
+        "options": [
+          "Dignity",
+          "Dilemma",
+          "Justice",
+          "Consent"
+        ],
+        "correct": 0,
+        "explain": "Dignity means self-respect and is a central concern in the ethical treatment of patients. A dilemma is a quandary or difficult choice."
+      },
+      {
+        "id": "ENG11013",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means a quandary or difficult choice?",
+        "options": [
+          "Dilemma",
+          "Dignity",
+          "Principle",
+          "Negligence"
+        ],
+        "correct": 0,
+        "explain": "A dilemma is a quandary, a situation in which a difficult choice has to be made between two options. A principle is a rule."
+      },
+      {
+        "id": "ENG11014",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means moral?",
+        "options": [
+          "Ethical",
+          "Explicit",
+          "Implicit",
+          "Uniformly"
+        ],
+        "correct": 0,
+        "explain": "Ethical means moral, or relating to moral principles. Explicit means clear and implicit means understood but not stated directly."
+      },
+      {
+        "id": "ENG11015",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means clear and fully stated?",
+        "options": [
+          "Explicit",
+          "Implicit",
+          "Ethical",
+          "Uniformly"
+        ],
+        "correct": 0,
+        "explain": "Explicit means clear and fully stated, in contrast with implicit. A principle is a rule."
+      },
+      {
+        "id": "ENG11016",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means understood but not stated directly?",
+        "options": [
+          "Implicit",
+          "Explicit",
+          "Ethical",
+          "Sound"
+        ],
+        "correct": 0,
+        "explain": "Implicit means inherent or understood without being stated directly. Explicit means clear and fully stated."
+      },
+      {
+        "id": "ENG11017",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means fairness?",
+        "options": [
+          "Justice",
+          "Justify",
+          "Dignity",
+          "Respect"
+        ],
+        "correct": 0,
+        "explain": "Justice is fairness and is one of the four ethical principles in medicine. Justify is a verb meaning to defend a decision."
+      },
+      {
+        "id": "ENG11018",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means to defend or give reasons for something?",
+        "options": [
+          "Justify",
+          "Justice",
+          "Respect",
+          "Uniformly"
+        ],
+        "correct": 0,
+        "explain": "Justify is a verb meaning to defend or give reasons for something. Justice is the noun meaning fairness."
+      },
+      {
+        "id": "ENG11019",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means carelessness?",
+        "options": [
+          "Negligence",
+          "Responsibility",
+          "Dignity",
+          "Dilemma"
+        ],
+        "correct": 0,
+        "explain": "Negligence means carelessness, especially when it causes harm or fails to meet the standard of care. Responsibility means duty."
+      },
+      {
+        "id": "ENG11020",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means a rule or guiding belief?",
+        "options": [
+          "Principle",
+          "Dilemma",
+          "Negligence",
+          "Consent"
+        ],
+        "correct": 0,
+        "explain": "A principle is a rule or guiding belief, such as autonomy or justice. A dilemma is a difficult choice."
+      },
+      {
+        "id": "ENG11021",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means to admire or esteem?",
+        "options": [
+          "Respect",
+          "Justify",
+          "Consent",
+          "Preserve"
+        ],
+        "correct": 0,
+        "explain": "Respect means to admire or esteem, and as a noun it is a feeling of admiration. To justify means to defend."
+      },
+      {
+        "id": "ENG11022",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means duty?",
+        "options": [
+          "Responsibility",
+          "Respect",
+          "Dilemma",
+          "Negligence"
+        ],
+        "correct": 0,
+        "explain": "Responsibility means duty, the thing a person is expected to do. Negligence means carelessness."
+      },
+      {
+        "id": "ENG11023",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means fundamental or lying beneath the surface?",
+        "options": [
+          "Underlying",
+          "Uniformly",
+          "Explicit",
+          "Conflicting"
+        ],
+        "correct": 0,
+        "explain": "Underlying means fundamental or lying beneath the surface, as in an underlying condition. Uniformly means evenly or regularly."
+      },
+      {
+        "id": "ENG11024",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means evenly or regularly?",
+        "options": [
+          "Uniformly",
+          "Underlying",
+          "Explicit",
+          "Implicit"
+        ],
+        "correct": 0,
+        "explain": "Uniformly means evenly or regularly. Underlying means fundamental."
+      },
+      {
+        "id": "ENG11025",
+        "type": "matching",
+        "cat": "ENG_Unit11",
+        "q": "Match each word with its synonym.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Requires"
+          },
+          {
+            "id": "2",
+            "text": "Refuse"
+          },
+          {
+            "id": "3",
+            "text": "Grounds"
+          },
+          {
+            "id": "4",
+            "text": "Sound"
+          },
+          {
+            "id": "5",
+            "text": "Preserve"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Maintain"
+          },
+          {
+            "id": "B",
+            "text": "Reasons"
+          },
+          {
+            "id": "C",
+            "text": "Necessitates"
+          },
+          {
+            "id": "D",
+            "text": "Decline"
+          },
+          {
+            "id": "E",
+            "text": "Valid"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "D",
+          "3": "B",
+          "4": "E",
+          "5": "A"
+        },
+        "explain": "Requires means necessitates, refuse means decline, grounds means reasons, sound means valid, and preserve means maintain. These synonyms are given for the ethics vocabulary."
+      },
+      {
+        "id": "ENG11026",
+        "type": "matching",
+        "cat": "ENG_Unit11",
+        "q": "Match each word with its synonym.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Setting"
+          },
+          {
+            "id": "2",
+            "text": "Respecting"
+          },
+          {
+            "id": "3",
+            "text": "Cure"
+          },
+          {
+            "id": "4",
+            "text": "Choice"
+          },
+          {
+            "id": "5",
+            "text": "Applied"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Selection"
+          },
+          {
+            "id": "B",
+            "text": "Heal"
+          },
+          {
+            "id": "C",
+            "text": "Enforced"
+          },
+          {
+            "id": "D",
+            "text": "Environment"
+          },
+          {
+            "id": "E",
+            "text": "Honouring"
+          }
+        ],
+        "correct_pairs": {
+          "1": "D",
+          "2": "E",
+          "3": "B",
+          "4": "A",
+          "5": "C"
+        },
+        "explain": "Setting means environment, respecting means honouring, cure means heal, choice means selection, and applied means enforced. Each pair comes from the Unit 11 synonym exercise."
+      },
+      {
+        "id": "ENG11027",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means valid in the synonym list?",
+        "options": [
+          "Sound",
+          "Preserve",
+          "Refuse",
+          "Requires"
+        ],
+        "correct": 0,
+        "explain": "Sound means valid. Preserve means maintain, refuse means decline, and requires means necessitates."
+      },
+      {
+        "id": "ENG11028",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means enforced in the synonym list?",
+        "options": [
+          "Applied",
+          "Respecting",
+          "Choice",
+          "Cure"
+        ],
+        "correct": 0,
+        "explain": "Applied means enforced. Respecting means honouring, choice means selection, and cure means heal."
+      },
+      {
+        "id": "ENG11029",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase means reasons that justify a clinical decision?",
+        "options": [
+          "Clinical justification",
+          "Health status",
+          "Trial outcome",
+          "Data protection"
+        ],
+        "correct": 0,
+        "explain": "Clinical justification is the phrase for the reasons that justify a decision. Health status refers to the patient's state of health."
+      },
+      {
+        "id": "ENG11030",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase refers to the protection of patients' clinical information?",
+        "options": [
+          "Data protection",
+          "Degree of risk",
+          "Public interest",
+          "Animal testing"
+        ],
+        "correct": 0,
+        "explain": "Data protection refers to keeping patients' clinical information secure and confidential. Degree of risk is the level of possible harm."
+      },
+      {
+        "id": "ENG11031",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase means the patient's state of health?",
+        "options": [
+          "Health status",
+          "Clinical benefits",
+          "Trial outcome",
+          "Research governance"
+        ],
+        "correct": 0,
+        "explain": "Health status means the patient's state of health. Clinical benefits are the benefits that come from a treatment."
+      },
+      {
+        "id": "ENG11032",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase refers to a study carried out at more than one centre?",
+        "options": [
+          "Multi-centre study",
+          "Preclinical testing",
+          "Proposed trial",
+          "Research subject"
+        ],
+        "correct": 0,
+        "explain": "A multi-centre study or trial is carried out at more than one centre or medical centre. Preclinical testing happens before human trials begin."
+      },
+      {
+        "id": "ENG11033",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase refers to testing that takes place before human trials?",
+        "options": [
+          "Preclinical testing",
+          "Multi-centre study",
+          "Trial outcome",
+          "Public interest"
+        ],
+        "correct": 0,
+        "explain": "Preclinical testing, including animal testing, is required before clinical trials in humans can start. A multi-centre study takes place at more than one centre."
+      },
+      {
+        "id": "ENG11034",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase means the benefits to society from research?",
+        "options": [
+          "Societal benefits",
+          "Clinical benefits",
+          "Health status",
+          "Degree of risk"
+        ],
+        "correct": 0,
+        "explain": "Societal benefits are the benefits to society, while clinical benefits are the health benefits for patients. Both are considered when a trial is justified."
+      },
+      {
+        "id": "ENG11035",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase refers to the result of a trial?",
+        "options": [
+          "Trial outcome",
+          "Trial design",
+          "Proposed trial",
+          "Research subject"
+        ],
+        "correct": 0,
+        "explain": "Trial outcome is the result of a trial. Trial design is the way the trial is structured."
+      },
+      {
+        "id": "ENG11036",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase means a person who takes part in a research study?",
+        "options": [
+          "Research subject",
+          "Research governance",
+          "Investigator",
+          "Practitioner"
+        ],
+        "correct": 0,
+        "explain": "A research subject is a person who takes part in a research study, and the subject's welfare must be protected. Research governance is the framework that oversees the study."
+      },
+      {
+        "id": "ENG11037",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase means permission given after being told the risks and benefits?",
+        "options": [
+          "Informed consent",
+          "Clinical justification",
+          "Public interest",
+          "Health status"
+        ],
+        "correct": 0,
+        "explain": "Informed consent is permission given after the patient has been given full and accurate information. It is based on the principle of autonomy."
+      },
+      {
+        "id": "ENG11038",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase means the possibility of harm to a research subject?",
+        "options": [
+          "Degree of risk",
+          "Health status",
+          "Public interest",
+          "Data protection"
+        ],
+        "correct": 0,
+        "explain": "Degree of risk is the possibility and level of harm to a research subject. It must be weighed against the expected benefit."
+      },
+      {
+        "id": "ENG11039",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase means the interests of the general public?",
+        "options": [
+          "Public interest",
+          "Conflict of interest",
+          "Clinical benefits",
+          "Research governance"
+        ],
+        "correct": 0,
+        "explain": "Public interest is the interest or benefit of the general public. A conflict of interest is different: it is a clash between a person's interests and their professional duty."
+      },
+      {
+        "id": "ENG11040",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which phrase describes a clash between personal interests and professional duty?",
+        "options": [
+          "Conflict of interest",
+          "Public interest",
+          "Degree of risk",
+          "Informed consent"
+        ],
+        "correct": 0,
+        "explain": "A conflict of interest is a clash between a person's private interests and their professional duty, and it must be declared in research. Public interest means the benefit of the general public."
+      },
+      {
+        "id": "ENG11041",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which term means the framework that ensures research is carried out properly and ethically?",
+        "options": [
+          "Research governance",
+          "Research subject",
+          "Preclinical testing",
+          "Trial outcome"
+        ],
+        "correct": 0,
+        "explain": "Research governance is the framework of rules and oversight that ensures research is conducted properly and ethically. A research subject is a person who takes part in the study."
+      },
+      {
+        "id": "ENG11042",
+        "type": "matching",
+        "cat": "ENG_Unit11",
+        "q": "Match each term with its meaning.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Preclinical testing"
+          },
+          {
+            "id": "2",
+            "text": "Informed consent"
+          },
+          {
+            "id": "3",
+            "text": "Multi-centre study"
+          },
+          {
+            "id": "4",
+            "text": "Conflict of interest"
+          },
+          {
+            "id": "5",
+            "text": "Research governance"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Agreement to take part after the risks have been explained"
+          },
+          {
+            "id": "B",
+            "text": "Laboratory and animal work done before humans are given a drug"
+          },
+          {
+            "id": "C",
+            "text": "A clash between private and professional duties"
+          },
+          {
+            "id": "D",
+            "text": "Research carried out at more than one hospital site"
+          },
+          {
+            "id": "E",
+            "text": "The rules and framework that oversee a trial"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "A",
+          "3": "D",
+          "4": "C",
+          "5": "E"
+        },
+        "explain": "Preclinical testing happens before human trials, and informed consent is permission given after full information. A multi-centre study runs at more than one site, a conflict of interest is a clash of interests, and research governance is the framework that oversees research."
+      },
+      {
+        "id": "ENG11043",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "What is the first principle of the Nuremberg Code?",
+        "options": [
+          "Voluntary informed consent of the subject",
+          "Randomisation of research subjects",
+          "Payment of all participants",
+          "Publication of the results"
+        ],
+        "correct": 0,
+        "explain": "The Nuremberg Code begins with the voluntary informed consent of the human subject. It also requires that the research aims at fruitful results for the good of society."
+      },
+      {
+        "id": "ENG11044",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "According to the Nuremberg Code, experiments should yield results for what purpose?",
+        "options": [
+          "The good of society",
+          "The profit of the researcher",
+          "The reputation of the hospital",
+          "The benefit of a sponsor"
+        ],
+        "correct": 0,
+        "explain": "The Nuremberg Code states that experiments should yield fruitful results for the good of society. They should not be random or unnecessary in nature."
+      },
+      {
+        "id": "ENG11045",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "According to the Nuremberg Code, experiments should be based on what?",
+        "options": [
+          "Animal experiments and knowledge of the disease.",
+          "The personal opinion of the researcher.",
+          "The patient's ability to pay.",
+          "The marketing plan of a company."
+        ],
+        "correct": 0,
+        "explain": "The Nuremberg Code requires experiments to be based on animal experiments and on a knowledge of the natural history of the disease. The results should justify the experiment."
+      },
+      {
+        "id": "ENG11046",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "What should the experiment avoid according to the Nuremberg Code?",
+        "options": [
+          "Unnecessary physical and mental suffering.",
+          "All research on animals in the laboratory.",
+          "The use of informed consent from each participant.",
+          "The publication of data in a journal."
+        ],
+        "correct": 0,
+        "explain": "The Nuremberg Code says unnecessary physical and mental suffering and injury should be avoided. No experiment should be conducted where there is a prior reason to believe death or disabling injury will occur."
+      },
+      {
+        "id": "ENG11047",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "How should the degree of risk be judged in a Nuremberg Code experiment?",
+        "options": [
+          "It should never exceed the humanitarian importance of the problem.",
+          "It should always be as high as possible.",
+          "It should be decided by the sponsor alone.",
+          "It should be ignored if the subject consents."
+        ],
+        "correct": 0,
+        "explain": "The degree of risk should never exceed the humanitarian importance of the problem to be solved. Proper preparation should protect the subject."
+      },
+      {
+        "id": "ENG11048",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Who must conduct a research experiment under the Nuremberg Code?",
+        "options": [
+          "Scientifically qualified persons",
+          "Any employee of the sponsor",
+          "The subject's family",
+          "A single administrator"
+        ],
+        "correct": 0,
+        "explain": "The experiment should be conducted only by scientifically qualified persons. The highest degree of skill and care is required."
+      },
+      {
+        "id": "ENG11049",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "What may a research subject do during an experiment?",
+        "options": [
+          "Bring the experiment to an end if suffering.",
+          "Change the research question.",
+          "Publish the results without permission.",
+          "Select the other subjects."
+        ],
+        "correct": 0,
+        "explain": "The research subject should be free to bring the experiment to an end if they feel it is impossible to continue. The scientist must also be prepared to stop it if injury or death seems likely."
+      },
+      {
+        "id": "ENG11050",
+        "type": "matching",
+        "cat": "ENG_Unit11",
+        "q": "Match each Nuremberg Code idea with its requirement.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Informed consent"
+          },
+          {
+            "id": "2",
+            "text": "Qualification"
+          },
+          {
+            "id": "3",
+            "text": "Risk"
+          },
+          {
+            "id": "4",
+            "text": "Suffering"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Never exceed the humanitarian importance of the problem"
+          },
+          {
+            "id": "B",
+            "text": "Be given freely and voluntarily"
+          },
+          {
+            "id": "C",
+            "text": "Be avoided unless necessary"
+          },
+          {
+            "id": "D",
+            "text": "Hold the proper training and credentials"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "D",
+          "3": "A",
+          "4": "C"
+        },
+        "explain": "The Nuremberg Code requires voluntary informed consent, qualified researchers, risk limited by the importance of the problem, and avoidance of unnecessary suffering. These are ethical requirements for research on human subjects."
+      },
+      {
+        "id": "ENG11051",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word describes a person who fills in a questionnaire?",
+        "options": [
+          "Respondent",
+          "Interviewer",
+          "Interviewee",
+          "Researcher"
+        ],
+        "correct": 0,
+        "explain": "A respondent is a person who answers a questionnaire. An interviewee is a person who is interviewed, and an interviewer asks the questions."
+      },
+      {
+        "id": "ENG11052",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means a person who is interviewed?",
+        "options": [
+          "Interviewee",
+          "Interviewer",
+          "Respondent",
+          "Sample"
+        ],
+        "correct": 0,
+        "explain": "An interviewee is a person who is interviewed, while an interviewer is the person who asks the questions. A respondent answers a questionnaire."
+      },
+      {
+        "id": "ENG11053",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means a set of written questions used to collect data?",
+        "options": [
+          "Questionnaire",
+          "Survey",
+          "Interview",
+          "Sample"
+        ],
+        "correct": 0,
+        "explain": "A questionnaire is a set of questions completed by respondents. A survey is the broader study that may use a questionnaire."
+      },
+      {
+        "id": "ENG11054",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means the people selected from a population for a study?",
+        "options": [
+          "Sample",
+          "Results",
+          "Findings",
+          "Data"
+        ],
+        "correct": 0,
+        "explain": "A sample is the group of people selected from a population to take part in a study. The results and findings are what the study produces."
+      },
+      {
+        "id": "ENG11055",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word describes a weakness or restriction?",
+        "options": [
+          "Limitation",
+          "Implication",
+          "Recommendation",
+          "Discussion"
+        ],
+        "correct": 0,
+        "explain": "A limitation is a weakness or restriction of a study, such as a small sample. An implication is what the findings suggest."
+      },
+      {
+        "id": "ENG11056",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means a suggestion for future action?",
+        "options": [
+          "Recommendation",
+          "Limitation",
+          "Findings",
+          "Method"
+        ],
+        "correct": 0,
+        "explain": "A recommendation is a suggestion for future action or research. A limitation is a weakness of the study."
+      },
+      {
+        "id": "ENG11057",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means the section that discusses what the results show?",
+        "options": [
+          "Discussion",
+          "Results",
+          "Method",
+          "Questionnaire"
+        ],
+        "correct": 0,
+        "explain": "The discussion section interprets the results and considers their implications. The results section presents the findings."
+      },
+      {
+        "id": "ENG11058",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means to carry out research or a survey?",
+        "options": [
+          "Conduct",
+          "Undertake",
+          "Respond",
+          "Undergo"
+        ],
+        "correct": 0,
+        "explain": "Conduct means to carry out research or a survey; undertake is a similar verb. A researcher may conduct a survey or undertake a study."
+      },
+      {
+        "id": "ENG11059",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which word means a question the research aims to answer?",
+        "options": [
+          "Research question",
+          "Questionnaire",
+          "Recommendation",
+          "Discussion"
+        ],
+        "correct": 0,
+        "explain": "A research question is the question the study aims to answer. A questionnaire is the set of questions used to collect data."
+      },
+      {
+        "id": "ENG11060",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which linking word gives the first point in a discussion?",
+        "options": [
+          "Firstly",
+          "Moreover",
+          "Finally",
+          "For example"
+        ],
+        "correct": 0,
+        "explain": "Firstly gives the first point in a discussion. Moreover adds information, for example gives an example, and finally ends the discussion."
+      },
+      {
+        "id": "ENG11061",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which linking word adds more information?",
+        "options": [
+          "Moreover",
+          "Firstly",
+          "Finally",
+          "Because"
+        ],
+        "correct": 0,
+        "explain": "Moreover adds more information. Firstly introduces the first point, and because introduces a reason."
+      },
+      {
+        "id": "ENG11062",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which linking word introduces an example?",
+        "options": [
+          "For instance",
+          "As a result",
+          "Secondly",
+          "Moreover"
+        ],
+        "correct": 0,
+        "explain": "For instance introduces an example, like for example. As a result introduces a result or consequence."
+      },
+      {
+        "id": "ENG11063",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which linking word introduces an effect?",
+        "options": [
+          "As a result",
+          "Because",
+          "Firstly",
+          "For example"
+        ],
+        "correct": 0,
+        "explain": "As a result introduces a result or consequence. Because introduces a reason."
+      },
+      {
+        "id": "ENG11064",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which linking word introduces a reason?",
+        "options": [
+          "Because",
+          "So",
+          "Moreover",
+          "Finally"
+        ],
+        "correct": 0,
+        "explain": "Because introduces a reason. So and as a result introduce a consequence."
+      },
+      {
+        "id": "ENG11065",
+        "type": "mcq",
+        "cat": "ENG_Unit11",
+        "q": "Which linking word closes the discussion?",
+        "options": [
+          "Finally",
+          "Firstly",
+          "Moreover",
+          "For instance"
+        ],
+        "correct": 0,
+        "explain": "Finally ends the discussion or list of points. Firstly begins it and moreover adds information."
+      }
+    ]
+  }
+}

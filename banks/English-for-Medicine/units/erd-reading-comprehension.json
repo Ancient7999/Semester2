@@ -1,0 +1,780 @@
+{
+  "id": "erd-reading-comprehension",
+  "subject": "English for Medicine",
+  "subjectId": "english_for_medicine",
+  "title": "Reading Comprehension – Final Reading Passages",
+  "formSize": 50,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "ERD01001",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "In the Cloning passage, what is cloning?",
+        "options": [
+          "Reproducing an exact genetic copy of a living creature.",
+          "A method of producing food from animal cells.",
+          "A treatment for damaged human organs.",
+          "A law that forbids genetic research."
+        ],
+        "correct": 0,
+        "explain": "The passage defines cloning as reproducing an exact, genetically identical copy of another living creature. Dolly was an exact replicate of an adult sheep."
+      },
+      {
+        "id": "ERD01002",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "In the Cloning passage, what does mind-boggling mean?",
+        "options": [
+          "Having a deep or amazing effect on the mind.",
+          "Causing great physical pain throughout the body.",
+          "Being easy to understand without any effort.",
+          "Taking a very long time to complete."
+        ],
+        "correct": 0,
+        "explain": "Mind-boggling means having a deep or amazing effect on the mind. The writer uses it to describe the implications of Dolly's cloning."
+      },
+      {
+        "id": "ERD01003",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "According to the Cloning passage, what happens when an organism grows?",
+        "options": [
+          "Cells divide and become more specialised by switching genes on and off.",
+          "All the cells of the body lose their nuclei and stop dividing at once.",
+          "Every cell switches on the same set of genes as the animal grows.",
+          "Cells are reprogrammed by a surrogate mother sheep in the laboratory."
+        ],
+        "correct": 0,
+        "explain": "As an organism grows, its cells divide and become more specialised by switching on certain genes in their nuclei and shutting down others. Before Dolly, scientists believed that this process was irreversible."
+      },
+      {
+        "id": "ERD01004",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "In the Cloning passage, why is the process in Dolly's case called reversible?",
+        "options": [
+          "Genes that were shut down in the nuclei could be activated again.",
+          "Dolly could be cloned a second time by the same team.",
+          "Adult frog cells could be turned back into eggs.",
+          "The law against human cloning could be changed."
+        ],
+        "correct": 0,
+        "explain": "The process was reversible because the genes that had been shut down in the nuclei could be activated again. Dolly's cell was biochemically reprogrammed to begin life all over again."
+      },
+      {
+        "id": "ERD01005",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What happened to the eggs with transplanted nuclei in the pioneering experiments?",
+        "options": [
+          "Some grew into tadpoles, but none reached adulthood.",
+          "All grew into healthy adult frogs.",
+          "They were implanted into surrogate sheep.",
+          "They were used to create Dolly."
+        ],
+        "correct": 0,
+        "explain": "Some of the eggs with transplanted nuclei grew into tadpoles, but none reached adulthood. Wilmut believed the key to success lay in the way his team manipulated the cells."
+      },
+      {
+        "id": "ERD01006",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What must scientists work out before human cloning can begin, according to the passage?",
+        "options": [
+          "The biochemistry and limits of reprogramming cells.",
+          "The cost of a surrogate mother's treatment.",
+          "A legal definition of a clone.",
+          "A new vaccine for damaged tissues."
+        ],
+        "correct": 0,
+        "explain": "The passage says that working out the biochemistry and limits of the reprogramming of cells will keep researchers busy for years. Nobody knows for sure whether clones could be made from any human adult cell."
+      },
+      {
+        "id": "ERD01007",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "In the Cloning passage, what is the US government doing about human cloning?",
+        "options": [
+          "Studying the implications of human cloning.",
+          "Passing a complete ban on all cloning research.",
+          "Funding a human cloning programme.",
+          "Cloning a human to replace a dead child."
+        ],
+        "correct": 0,
+        "explain": "The passage says that in the United States the government is reviewing the implications of the breakthrough. In Britain, by contrast, there is already a law against human cloning."
+      },
+      {
+        "id": "ERD01008",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Which ethical question is raised in the Cloning passage?",
+        "options": [
+          "Who would be responsible for the clone's welfare?",
+          "Who would pay for the sheep to be cloned?",
+          "Why did Dolly look like her mother?",
+          "How much would a cloned organ cost?"
+        ],
+        "correct": 0,
+        "explain": "The passage asks who would assume responsibility for the clone's welfare, who would be the parents, and how the clone would cope psychologically and socially. These are ethical questions that need to be considered."
+      },
+      {
+        "id": "ERD01009",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "How could a brain-dead clone help us, according to the passage?",
+        "options": [
+          "By providing perfectly matched organs for transplants.",
+          "By acting as a surrogate mother.",
+          "By teaching researchers how cells divide.",
+          "By providing a new source of food."
+        ],
+        "correct": 0,
+        "explain": "A brain-dead clone could provide perfectly matched organs for transplants. The passage adds that some people object that using clones as organ banks would radically change the nature of being human."
+      },
+      {
+        "id": "ERD01010",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "In the Cloning passage, what does the phrase heated debate suggest about human cloning?",
+        "options": [
+          "People are strongly divided and deeply concerned about it.",
+          "Nobody has heard about the topic before.",
+          "Scientists have agreed that it should be banned.",
+          "The discussion took place in a very hot room."
+        ],
+        "correct": 0,
+        "explain": "Heated debate means a strong, angry or intense discussion, showing that people are deeply divided about human cloning. The writer says mankind is not ready to face a real living human clone yet."
+      },
+      {
+        "id": "ERD01011",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Which word in the Cloning passage is closest in meaning to co-workers?",
+        "options": [
+          "Colleagues",
+          "Tadpoles",
+          "Parents",
+          "Transplants"
+        ],
+        "correct": 0,
+        "explain": "Colleagues means co-workers, the people who work with Ian Wilmut. The passage refers to Ian Wilmut and his colleagues."
+      },
+      {
+        "id": "ERD01012",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Which of these is a possible use of cloning for humans mentioned in the passage?",
+        "options": [
+          "To provide organs for transplant.",
+          "To make food.",
+          "To produce a new species of sheep.",
+          "To treat a broken bone."
+        ],
+        "correct": 0,
+        "explain": "The passage mentions that scientists could create brain-dead copies of humans as sources of perfectly matched organs for transplants. Another scientist says cloning could produce cells to repair damaged tissues."
+      },
+      {
+        "id": "ERD01013",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Which process is necessary in order to clone humans according to the passage?",
+        "options": [
+          "Fuse a human cell with an unfertilised egg.",
+          "Fuse a human cell with a fertilised egg.",
+          "Fertilise an egg with replicated laboratory cells.",
+          "Eliminate the nuclei of all body cells."
+        ],
+        "correct": 0,
+        "explain": "To clone a human, scientists would select a cell from a donor, fuse it with an unfertilised egg and implant the result into a surrogate mother's womb. The passage notes that scientists are not there yet."
+      },
+      {
+        "id": "ERD01014",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Which animals were used in the pioneering cloning experiments?",
+        "options": [
+          "Frogs",
+          "Sheep",
+          "Humans",
+          "Tadpoles"
+        ],
+        "correct": 0,
+        "explain": "The pioneering experiments, begun as early as 1970, used frogs. A team led by John Gurdon transplanted nuclei from the skin cells of adult frogs into frog eggs lacking their own nuclei."
+      },
+      {
+        "id": "ERD01015",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "In the first paragraph, what does replicate mean?",
+        "options": [
+          "An exact copy",
+          "A law",
+          "A debate",
+          "A disease"
+        ],
+        "correct": 0,
+        "explain": "Replicate here means an exact copy, genetically identical to another living creature. Dolly was an exact replicate of an adult sheep."
+      },
+      {
+        "id": "ERD01016",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Why did the team use frog eggs lacking their own nuclei?",
+        "options": [
+          "To provide a host egg for the transplanted nucleus.",
+          "To create a sheep with frog DNA.",
+          "To make the frogs grow faster.",
+          "To improve the survival of immature tadpoles."
+        ],
+        "correct": 0,
+        "explain": "The eggs lacked their own nuclei so that the nucleus from the adult frog's skin cell could be transplanted into them. The transplanted nucleus would then direct the development of the egg."
+      },
+      {
+        "id": "ERD01017",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What did scientists believe before Dolly was born?",
+        "options": [
+          "That the biological development of cells was irreversible.",
+          "That cloning mammals was easy.",
+          "That genes could be switched on and off at will.",
+          "That human cloning should be forbidden."
+        ],
+        "correct": 0,
+        "explain": "Before Dolly's birth, scientists thought that the biological development of cells was irreversible. Dolly's arrival showed that the process was reversible."
+      },
+      {
+        "id": "ERD01018",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "In which year did the pioneering cloning experiments begin?",
+        "options": [
+          "1970",
+          "1960",
+          "1986",
+          "1996"
+        ],
+        "correct": 0,
+        "explain": "The passage says pioneering experiments began as early as 1970. A team led by John Gurdon at the University of Cambridge carried out the work with frogs."
+      },
+      {
+        "id": "ERD01019",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Where was John Gurdon's team working when the pioneering experiments began?",
+        "options": [
+          "University of Cambridge",
+          "University of Oxford",
+          "Harvard University",
+          "University of Edinburgh"
+        ],
+        "correct": 0,
+        "explain": "John Gurdon's team worked at the University of Cambridge. They transplanted nuclei from adult frog skin cells into eggs lacking their own nuclei."
+      },
+      {
+        "id": "ERD01020",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Why did none of the early cloned frog eggs reach adulthood?",
+        "options": [
+          "The technique used to manipulate the cells was not successful.",
+          "The frogs used in the experiments were too old to reproduce.",
+          "The eggs were fertilised by a sheep in the laboratory.",
+          "The nuclei were removed from every cell before cloning."
+        ],
+        "correct": 0,
+        "explain": "None of the eggs reached adulthood, and Wilmut saw the key to his success in the unique way his team manipulated the cells. This suggests that the earlier technique for manipulating cells was not successful."
+      },
+      {
+        "id": "ERD01021",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "In paragraph 6, what are brain-dead copies of humans?",
+        "options": [
+          "Clones with no brain activity used as sources of organs.",
+          "Clones whose brains are damaged by disease.",
+          "Researchers who work on cloning.",
+          "Sheep whose brains were removed by mistake."
+        ],
+        "correct": 0,
+        "explain": "Brain-dead copies of humans are clones with no brain activity that could be used as sources of perfectly matched organs. The passage says this is a possibility that some scientists think could exist."
+      },
+      {
+        "id": "ERD01022",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What objection does the passage raise to using brain-dead clones as organ banks?",
+        "options": [
+          "It would radically change the nature of what it is like to be human.",
+          "It would be too expensive for most ordinary patients to pay for.",
+          "It would make the cloning of humans illegal in Britain.",
+          "It would cause human clones to age far too quickly."
+        ],
+        "correct": 0,
+        "explain": "Even if brain-dead clones were used as organ banks, there are objections. The passage says this would radically change the nature of what it is like to be human."
+      },
+      {
+        "id": "ERD01023",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Why does Wilmut say brain and muscle cells may not be cloned?",
+        "options": [
+          "They are probably too specialised to reset their clocks.",
+          "They divide much too quickly to be of any use.",
+          "They do not contain nuclei of their own.",
+          "They are too small to be seen with any microscope."
+        ],
+        "correct": 0,
+        "explain": "Wilmut says brain and muscle cells are probably so specialised that you cannot reset their clocks. This means scientists are not sure whether any human adult cell could be used."
+      },
+      {
+        "id": "ERD01024",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "How does the passage describe the breakthrough achieved by Dolly?",
+        "options": [
+          "One giant leap into the unknown.",
+          "A small step forward.",
+          "A disaster for medicine.",
+          "A result that was already well known."
+        ],
+        "correct": 0,
+        "explain": "The breakthrough has been described as one giant leap into the unknown. Wilmut adds that most of the uses of the technique have not yet been imagined."
+      },
+      {
+        "id": "ERD01025",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What is the writer's overall attitude toward human cloning?",
+        "options": [
+          "Cautious: the ideas are amazing, but mankind is not ready yet.",
+          "Hostile: cloning should be banned everywhere immediately.",
+          "Entirely enthusiastic: it will solve all medical problems.",
+          "Indifferent: the topic has no effect on society."
+        ],
+        "correct": 0,
+        "explain": "The writer calls the idea truly amazing and not impossible, yet stresses the horror, ethical questions and heated debate. The passage ends by saying mankind is not ready to face a real living human clone yet."
+      },
+      {
+        "id": "ERD01026",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Which of the following is true according to the Cloning passage?",
+        "options": [
+          "Dolly was genetically identical to another adult sheep.",
+          "Dolly was the first animal ever to be cloned.",
+          "Dolly was created from a frog egg.",
+          "Dolly was a clone of a human donor."
+        ],
+        "correct": 0,
+        "explain": "Dolly was an exact replicate, genetically identical to another adult sheep. She was not the first animal ever cloned, because frogs had been cloned in the pioneering experiments from 1970."
+      },
+      {
+        "id": "ERD01027",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Which statement about human cloning is FALSE according to the passage?",
+        "options": [
+          "The technique is already ready for use on humans.",
+          "The US government is reviewing its implications.",
+          "There is a law against human cloning in Britain.",
+          "Some people feel horror about producing clones."
+        ],
+        "correct": 0,
+        "explain": "The passage says scientists are not there yet and must work out the biochemistry of reprogramming cells. In Britain there is already a law against human cloning, and the US government is reviewing the implications."
+      },
+      {
+        "id": "ERD01028",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What does profound gift refer to in President Clinton's quotation?",
+        "options": [
+          "Human life",
+          "Dolly the sheep",
+          "The cloning technique",
+          "The research team"
+        ],
+        "correct": 0,
+        "explain": "President Clinton calls human life a profound gift and says we must respect it. He adds that we should resist the temptation to replicate ourselves."
+      },
+      {
+        "id": "ERD01029",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What does resist the temptation to replicate ourselves mean?",
+        "options": [
+          "Avoid the desire to copy ourselves genetically.",
+          "Refuse to eat food from cloned animals.",
+          "Stop scientists from studying genes.",
+          "Protect children from disease."
+        ],
+        "correct": 0,
+        "explain": "Replicate ourselves means copy ourselves genetically, and resist the temptation means avoid that desire. President Clinton uses the phrase to argue for caution about human cloning."
+      },
+      {
+        "id": "ERD01030",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "In the sentence 'The cell was biochemically reprogrammed to begin life all over again', what does reprogrammed mean?",
+        "options": [
+          "Had its development instructions reset.",
+          "Was given a new nucleus from a frog.",
+          "Was split into two cells.",
+          "Was frozen for many years."
+        ],
+        "correct": 0,
+        "explain": "Reprogrammed means that the cell's development instructions were reset or changed. Dolly's adult cell was biochemically reprogrammed so that it could begin life all over again."
+      },
+      {
+        "id": "ERD01031",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What does Wilmut see as the key to his success?",
+        "options": [
+          "The unique way his team manipulates the cells.",
+          "The use of frog eggs without nuclei.",
+          "The decision to work with adult sheep.",
+          "The support of the British government."
+        ],
+        "correct": 0,
+        "explain": "Wilmut sees the key to his success in the unique way his team manipulates the cells. This is why he differs from the earlier frog researchers."
+      },
+      {
+        "id": "ERD01032",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What is one of the enormous benefits of cloning mentioned by a scientist?",
+        "options": [
+          "Cloning cells to repair an individual's damaged tissues.",
+          "Replacing all diseased organs with machines.",
+          "Creating a superior race of humans.",
+          "Producing larger quantities of food."
+        ],
+        "correct": 0,
+        "explain": "One scientist says cloning could offer enormous benefits. For example, cells could be cloned from a sick adult or child to repair that individual's damaged tissues."
+      },
+      {
+        "id": "ERD01033",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What does the sentence 'The idea itself is truly amazing and it is not impossible' suggest?",
+        "options": [
+          "The writer accepts the idea is possible although astonishing.",
+          "The writer believes cloning is impossible.",
+          "The writer is angry about the idea.",
+          "The writer is uninterested in cloning."
+        ],
+        "correct": 0,
+        "explain": "The sentence shows that the writer finds the idea astonishing but accepts that it is not impossible. The writer then goes on to describe the horror and the ethical questions that cloning raises."
+      },
+      {
+        "id": "ERD01034",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What is the main idea of the first paragraph of the Cloning passage?",
+        "options": [
+          "Dolly's cloning was a remarkable breakthrough with far-reaching implications.",
+          "Frogs were first cloned at Cambridge University by scientists in the early 1970s.",
+          "The US government is reviewing the law on human cloning.",
+          "Cloned organs could save many lives in the future."
+        ],
+        "correct": 0,
+        "explain": "The first paragraph introduces Dolly as an exact replicate of an adult sheep and says her cloning captured the imagination of the world. It adds that the implications are simply mind-boggling."
+      },
+      {
+        "id": "ERD01035",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Which paragraph of the Cloning passage discusses the ethical questions raised by human cloning?",
+        "options": [
+          "Paragraph 5",
+          "Paragraph 2",
+          "Paragraph 3",
+          "Paragraph 7"
+        ],
+        "correct": 0,
+        "explain": "Paragraph 5 reports the horror some people feel, the British law and President Clinton's words before asking the ethical questions. Paragraph 3 describes Gurdon's frog experiments and paragraph 7 gives the conclusion."
+      },
+      {
+        "id": "ERD01036",
+        "type": "matching",
+        "cat": "ERD_Reading",
+        "q": "Match each paragraph of the Cloning passage with its main content.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Paragraph 1"
+          },
+          {
+            "id": "2",
+            "text": "Paragraph 3"
+          },
+          {
+            "id": "3",
+            "text": "Paragraph 5"
+          },
+          {
+            "id": "4",
+            "text": "Paragraph 6"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Possible benefits of cloning"
+          },
+          {
+            "id": "B",
+            "text": "Dolly's significance and implications"
+          },
+          {
+            "id": "C",
+            "text": "Gurdon's frog experiments"
+          },
+          {
+            "id": "D",
+            "text": "Ethical questions and political reactions"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "C",
+          "3": "D",
+          "4": "A"
+        },
+        "explain": "Paragraph 1 introduces Dolly's significance and implications. Paragraph 3 describes Gurdon's frog experiments, paragraph 5 gives ethical questions and political reactions, and paragraph 6 describes possible benefits of cloning."
+      },
+      {
+        "id": "ERD01037",
+        "type": "stepped",
+        "cat": "ERD_Reading",
+        "q": "The Cloning passage describes how scientists came to clone a sheep.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which animal was used in the pioneering experiments of 1970?",
+            "options": [
+              "Frogs",
+              "Sheep",
+              "Mice",
+              "Humans"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "In frogs, the transplanted nuclei helped some eggs develop into which young form?",
+            "options": [
+              "Tadpoles",
+              "Adults",
+              "Sheep",
+              "Embryos"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "All tadpoles died before reaching which stage?",
+            "options": [
+              "Adulthood",
+              "Birth",
+              "School",
+              "Old age"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The pioneering experiments began in 1970 and used frogs. Some of the eggs with transplanted nuclei grew into tadpoles, but none reached adulthood. This was why Wilmut's success with Dolly was such a breakthrough."
+      },
+      {
+        "id": "ERD01038",
+        "type": "multi",
+        "cat": "ERD_Reading",
+        "q": "Which statements about Dolly are supported by the Cloning passage? Select all that apply.",
+        "options": [
+          "She was an exact replicate of an adult sheep.",
+          "Her cloning showed that cell development is reversible.",
+          "She was cloned by Ian Wilmut and his colleagues.",
+          "Her cloning caused worldwide debate about human cloning.",
+          "She was the first animal ever to be cloned."
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explain": "Dolly was an exact replicate of an adult sheep, cloned by Ian Wilmut and his colleagues, and she showed that cell development is reversible. Her cloning caused worldwide debate, but she was not the first animal ever cloned because frogs had been cloned earlier."
+      },
+      {
+        "id": "ERD01039",
+        "type": "saq",
+        "cat": "ERD_Reading",
+        "q": "In the Cloning passage, what is the name of the sheep that was cloned?",
+        "answer": "Dolly",
+        "accept": [
+          "Dolly",
+          "dolly"
+        ],
+        "explain": "The sheep that was cloned was called Dolly, and she was an exact replicate of an adult sheep. Her cloning captured the imagination of the world."
+      },
+      {
+        "id": "ERD01040",
+        "type": "saq",
+        "cat": "ERD_Reading",
+        "q": "In the Cloning passage, which word is closest in meaning to co-workers?",
+        "answer": "Colleagues",
+        "accept": [
+          "Colleagues",
+          "colleagues",
+          "colleague"
+        ],
+        "explain": "Colleagues means co-workers. The passage refers to Ian Wilmut and his colleagues, the people who worked with him."
+      },
+      {
+        "id": "ERD01041",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Which reading skill means looking quickly through a text to get its general idea?",
+        "options": [
+          "Skimming",
+          "Scanning",
+          "Intensive reading",
+          "Paraphrasing"
+        ],
+        "correct": 0,
+        "explain": "Skimming means reading quickly to get the general idea of a text. Scanning means looking for a specific piece of information such as a name or number."
+      },
+      {
+        "id": "ERD01042",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Which reading skill means looking for one specific piece of information, such as a date?",
+        "options": [
+          "Scanning",
+          "Skimming",
+          "Predicting",
+          "Summarising"
+        ],
+        "correct": 0,
+        "explain": "Scanning means moving the eyes quickly over a text to find a specific detail such as a date, name or number. Skimming gives the general idea instead."
+      },
+      {
+        "id": "ERD01043",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What is the topic sentence of a paragraph?",
+        "options": [
+          "The sentence that states the main idea.",
+          "The last sentence that gives an example.",
+          "The longest sentence in the paragraph.",
+          "The sentence that contains a number."
+        ],
+        "correct": 0,
+        "explain": "The topic sentence states the main idea of a paragraph, often at the beginning. The other sentences develop or support it with details and examples."
+      },
+      {
+        "id": "ERD01044",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What is an inference?",
+        "options": [
+          "A meaning suggested by the text but not stated directly.",
+          "A word that is defined in the passage.",
+          "A sentence copied exactly from the text.",
+          "A fact that appears in the title of the reading passage."
+        ],
+        "correct": 0,
+        "explain": "An inference is a meaning suggested by the text but not stated directly, so the reader has to work it out. It differs from a fact, which is stated explicitly."
+      },
+      {
+        "id": "ERD01045",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What is the best way to work out the meaning of an unfamiliar word in a reading passage?",
+        "options": [
+          "Use the surrounding context and word parts as clues.",
+          "Skip the whole paragraph and do not return to it.",
+          "Assume the word means the opposite of the first option.",
+          "Read the title and nothing else."
+        ],
+        "correct": 0,
+        "explain": "The context around an unfamiliar word, together with prefixes and roots, gives clues to its meaning. For example, the prefix dys- in dysfunctional means bad or abnormal."
+      },
+      {
+        "id": "ERD01046",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "According to the passage about the role of a GP, where do most GPs work?",
+        "options": [
+          "Local community surgeries",
+          "Insurance company offices",
+          "Hospital surgical units",
+          "University lecture rooms"
+        ],
+        "correct": 0,
+        "explain": "The passage says that GPs generally work in the local community in surgeries rather than in hospitals. A few also work in hospitals, education and for insurance companies, but the surgery is the usual setting."
+      },
+      {
+        "id": "ERD01047",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "What does the passage suggest about GPs and specialisation?",
+        "options": [
+          "They have no specialty",
+          "They all treat cancer patients",
+          "They work in hospital wards",
+          "They perform no minor surgery"
+        ],
+        "correct": 0,
+        "explain": "The passage says GPs are doctors who do not have a specialty such as brain surgery or cancer care, so they can diagnose and treat most conditions. They can also perform some minor surgeries in their practice."
+      },
+      {
+        "id": "ERD01048",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "A patient is too ill to wait for a GP appointment. What does the passage advise?",
+        "options": [
+          "Go to accident and emergency",
+          "Wait one or two days",
+          "Walk into the surgery",
+          "Visit a pharmacy first"
+        ],
+        "correct": 0,
+        "explain": "The passage says that if a patient is too ill to wait for an appointment, they have to go to the hospital and visit the accident and emergency department. Appointment waits can be several hours or one to two days."
+      },
+      {
+        "id": "ERD01049",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "To whom do GPs most often make house-calls, according to the passage?",
+        "options": [
+          "Elderly people unable to reach a clinic.",
+          "Children with common minor illnesses.",
+          "Adults injured at work.",
+          "Patients staying in hospital wards."
+        ],
+        "correct": 0,
+        "explain": "The passage says GPs most often make house-calls to see elderly people who cannot get to the surgery easily. They may give them medicine or simply check that they are well."
+      },
+      {
+        "id": "ERD01050",
+        "type": "mcq",
+        "cat": "ERD_Reading",
+        "q": "Which lifestyle advice does the passage say a GP will normally recommend?",
+        "options": [
+          "Stop smoking and take exercise",
+          "Stop taking prescribed medicine",
+          "Visit the surgery every day",
+          "Buy medicines from the hospital"
+        ],
+        "correct": 0,
+        "explain": "The GP will explain how a better lifestyle could prevent illness, recommending that patients stop smoking, not drink too much alcohol and get exercise. The prescription is then taken to a pharmacy."
+      }
+    ]
+  }
+}

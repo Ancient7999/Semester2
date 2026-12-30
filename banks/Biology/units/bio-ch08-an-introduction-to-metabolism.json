@@ -1,0 +1,836 @@
+{
+  "id": "bio-ch08-an-introduction-to-metabolism",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 8 – An Introduction to Metabolism",
+  "formSize": 46,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO08001",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Metabolism is the totality of an organism's what?",
+        "options": [
+          "Chemical reactions",
+          "Genetic mutations",
+          "Membrane proteins",
+          "Blood cells"
+        ],
+        "correct": 0,
+        "explain": "Metabolism is the totality of an organism's chemical reactions. It is an emergent property of life that arises from orderly interactions between molecules within the cell."
+      },
+      {
+        "id": "BIO08002",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "A metabolic pathway begins with a specific molecule and ends with what?",
+        "options": [
+          "A product",
+          "A catalyst",
+          "A ribosome",
+          "A membrane"
+        ],
+        "correct": 0,
+        "explain": "A metabolic pathway begins with a specific molecule, which is sequentially altered at every step and ends with a product. Each step is catalysed by a specific enzyme."
+      },
+      {
+        "id": "BIO08003",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Each step of a metabolic pathway is catalysed by what?",
+        "options": [
+          "A specific enzyme",
+          "A random protein",
+          "A carbohydrate",
+          "A lipid"
+        ],
+        "correct": 0,
+        "explain": "Each step of a metabolic pathway is catalysed by a specific enzyme. Metabolism manages the material and energy resources of the cell."
+      },
+      {
+        "id": "BIO08004",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Which pathways release energy by breaking down complex molecules into simpler compounds?",
+        "options": [
+          "Catabolic pathways",
+          "Anabolic pathways",
+          "Biosynthetic pathways",
+          "Synthetic pathways"
+        ],
+        "correct": 0,
+        "explain": "Catabolic pathways release energy by breaking down complex molecules to simpler compounds. These degradative processes are also called breakdown pathways."
+      },
+      {
+        "id": "BIO08005",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Which is the major pathway of catabolism?",
+        "options": [
+          "Cellular respiration",
+          "Photosynthesis",
+          "Protein synthesis",
+          "Glycogen synthesis"
+        ],
+        "correct": 0,
+        "explain": "The major pathway of catabolism is cellular respiration. Glucose and other organic fuels are broken down in the presence of oxygen to carbon dioxide and water."
+      },
+      {
+        "id": "BIO08006",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "During cellular respiration, glucose and other organic fuels are broken down to what?",
+        "options": [
+          "Carbon dioxide and water",
+          "Oxygen and glucose",
+          "Glycogen and starch",
+          "Amino acids and proteins"
+        ],
+        "correct": 0,
+        "explain": "In cellular respiration, glucose and other organic fuels are broken down in the presence of oxygen to carbon dioxide and water. Energy stored in the organic molecules becomes available to do the work of the cell."
+      },
+      {
+        "id": "BIO08007",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Which pathways consume energy to build complicated molecules from simpler ones?",
+        "options": [
+          "Anabolic pathways",
+          "Catabolic pathways",
+          "Breakdown pathways",
+          "Degradative pathways"
+        ],
+        "correct": 0,
+        "explain": "Anabolic pathways consume energy to build complicated molecules from simpler ones and are sometimes called biosynthetic pathways. The synthesis of a protein from amino acids is an example."
+      },
+      {
+        "id": "BIO08008",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "What is the study of how energy flows through living organisms called?",
+        "options": [
+          "Bioenergetics",
+          "Genetics",
+          "Cytology",
+          "Taxonomy"
+        ],
+        "correct": 0,
+        "explain": "Bioenergetics is the study of how energy flows through living organisms. Energy is fundamental to all metabolic processes."
+      },
+      {
+        "id": "BIO08009",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "An enzyme is best described as what?",
+        "options": [
+          "A catalytic protein with a 3D shape",
+          "A non-protein enzyme helper",
+          "A molecule that binds to a receptor",
+          "A structural polysaccharide"
+        ],
+        "correct": 0,
+        "explain": "An enzyme is a macromolecule and a catalytic protein with a three-dimensional configuration. Enzymes are very specific for the reactions they catalyse."
+      },
+      {
+        "id": "BIO08010",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "What is a catalyst?",
+        "options": [
+          "A chemical agent that speeds up a reaction without being consumed.",
+          "A protein that is consumed during the reaction.",
+          "A molecule that raises the activation energy barrier.",
+          "A cofactor made from a vitamin."
+        ],
+        "correct": 0,
+        "explain": "A catalyst is a chemical agent that speeds up a reaction without being consumed by the reaction. Enzymes are catalysts that act by lowering the activation energy barrier."
+      },
+      {
+        "id": "BIO08011",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Which enzyme catalyses the hydrolysis of sucrose?",
+        "options": [
+          "Sucrase",
+          "Sucrose",
+          "Amylase",
+          "Lipase"
+        ],
+        "correct": 0,
+        "explain": "The hydrolysis of sucrose by the enzyme sucrase is an example of an enzyme-catalysed reaction. Without enzymes, chemical traffic through metabolic pathways would be badly congested."
+      },
+      {
+        "id": "BIO08012",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "The initial energy investment needed to start a chemical reaction is called what?",
+        "options": [
+          "Activation energy",
+          "Free energy of reaction",
+          "Entropy",
+          "Catalytic energy"
+        ],
+        "correct": 0,
+        "explain": "The initial energy investment needed to start a chemical reaction is called the free energy of activation, or activation energy (EA). It is often supplied as thermal energy that reactant molecules absorb from their surroundings."
+      },
+      {
+        "id": "BIO08013",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Enzymes catalyse reactions by doing what?",
+        "options": [
+          "Lowering the activation energy barrier",
+          "Raising the activation energy barrier",
+          "Changing the overall free energy change",
+          "Consuming energy in the reaction"
+        ],
+        "correct": 0,
+        "explain": "Enzymes catalyse reactions by lowering the EA barrier. Enzymes do not affect the change in free energy (ΔG); instead, they hasten reactions that would occur eventually."
+      },
+      {
+        "id": "BIO08014",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Which statement about enzymes is correct?",
+        "options": [
+          "They lower activation energy without changing the overall free energy change.",
+          "They increase the overall free energy change so reactions run faster.",
+          "They supply the energy needed to make a reaction endergonic.",
+          "They are consumed during each reaction they catalyse."
+        ],
+        "correct": 0,
+        "explain": "Enzymes lower the activation energy barrier, but they do not affect the change in free energy (ΔG). They hasten reactions that would occur eventually without changing the overall energy change."
+      },
+      {
+        "id": "BIO08015",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "The reactant that an enzyme acts on is called what?",
+        "options": [
+          "The substrate",
+          "The product",
+          "The cofactor",
+          "The coenzyme"
+        ],
+        "correct": 0,
+        "explain": "The reactant that an enzyme acts on is called the enzyme's substrate. The enzyme binds to its substrate to form an enzyme-substrate complex."
+      },
+      {
+        "id": "BIO08016",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "The region of an enzyme where the substrate binds is called what?",
+        "options": [
+          "The active site",
+          "The allosteric site",
+          "The cofactor site",
+          "The promoter"
+        ],
+        "correct": 0,
+        "explain": "The active site is the region on the enzyme where the substrate binds. It is typically a pocket or groove on the surface of the enzyme."
+      },
+      {
+        "id": "BIO08017",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Which model describes the active site changing shape to accommodate the substrate?",
+        "options": [
+          "Induced fit",
+          "Lock and key",
+          "Feedback inhibition",
+          "Cooperativity"
+        ],
+        "correct": 0,
+        "explain": "The active site changes shape to accommodate the substrate, a process called induced fit. The substrate brings chemical groups of the active site into positions that enhance their ability to catalyse the reaction."
+      },
+      {
+        "id": "BIO08018",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "The substrate is held in the active site by what?",
+        "options": [
+          "Weak interactions such as hydrogen and ionic bonds",
+          "Strong covalent bonds",
+          "Hydrophobic bonds in the nucleus",
+          "Peptide bonds between sugars"
+        ],
+        "correct": 0,
+        "explain": "The substrate is held in the active site by weak interactions such as hydrogen bonds and ionic bonds. R groups of a few amino acids in the active site catalyse the conversion of substrate to product."
+      },
+      {
+        "id": "BIO08019",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "How many substrate molecules can a single enzyme molecule act on per second?",
+        "options": [
+          "About a thousand",
+          "About ten",
+          "About one",
+          "About a million"
+        ],
+        "correct": 0,
+        "explain": "A single enzyme molecule can act on about a thousand substrate molecules per second, or even faster. Most metabolic reactions are reversible, and an enzyme can catalyse either direction depending mainly on reactant and product concentrations."
+      },
+      {
+        "id": "BIO08020",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "At high substrate concentration, what happens to the rate of an enzyme reaction?",
+        "options": [
+          "It levels off at a saturation point",
+          "It increases without limit",
+          "It falls to zero immediately",
+          "It becomes irreversible"
+        ],
+        "correct": 0,
+        "explain": "At high substrate concentration the rate levels off at a saturation point, because the enzyme's active sites become occupied. The cell can increase production of enzyme molecules to support the influx of substrates."
+      },
+      {
+        "id": "BIO08021",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Most human enzymes have an optimal temperature range of what?",
+        "options": [
+          "35-40°C",
+          "20-25°C",
+          "50-60°C",
+          "0-10°C"
+        ],
+        "correct": 0,
+        "explain": "Most human enzymes have an optimal temperature range of about 35-40°C. Up to a point, the rate of an enzymatic reaction increases with temperature because substrates collide more often with the active site."
+      },
+      {
+        "id": "BIO08022",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "What happens to an enzyme at high temperatures?",
+        "options": [
+          "It denatures as weak interactions break",
+          "It becomes more active indefinitely",
+          "It turns into a coenzyme",
+          "It loses its phosphate group"
+        ],
+        "correct": 0,
+        "explain": "At high temperatures the hydrogen bonds, ionic bonds and weak interactions that hold the enzyme's shape destabilise, and the enzyme denatures. Extreme environments pose challenges for life, though thermophilic bacteria can survive 70°C and above."
+      },
+      {
+        "id": "BIO08023",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Most enzymes have an optimal pH range of what?",
+        "options": [
+          "pH 6 to 8",
+          "pH 1 to 3",
+          "pH 10 to 12",
+          "pH 2 to 5"
+        ],
+        "correct": 0,
+        "explain": "The optimal pH values for most enzymes fall in the range pH 6-8. Optimal conditions favour the most active shape of the enzyme molecule."
+      },
+      {
+        "id": "BIO08024",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Pepsin, a digestive enzyme of the stomach, works best at what pH?",
+        "options": [
+          "pH 2",
+          "pH 8",
+          "pH 6",
+          "pH 10"
+        ],
+        "correct": 0,
+        "explain": "Pepsin works best at pH 2 in the acidic environment of the stomach. Trypsin, a digestive enzyme of the intestine, works best at pH 8 and denatures in the stomach."
+      },
+      {
+        "id": "BIO08025",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Trypsin, a digestive enzyme of the intestine, works best at what pH?",
+        "options": [
+          "pH 8",
+          "pH 2",
+          "pH 4",
+          "pH 12"
+        ],
+        "correct": 0,
+        "explain": "Trypsin works best at pH 8 in the alkaline environment of the intestine. It denatures in the acidic stomach."
+      },
+      {
+        "id": "BIO08026",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "What is a cofactor?",
+        "options": [
+          "A non-protein enzyme helper",
+          "A molecule that blocks the active site",
+          "A protein that speeds up a reaction",
+          "A product of a metabolic pathway"
+        ],
+        "correct": 0,
+        "explain": "Cofactors are non-protein enzyme helpers that may be permanent residents or bind loosely and reversibly with the substrate. Some cofactors are inorganic ions such as zinc, iron and copper."
+      },
+      {
+        "id": "BIO08027",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Which are examples of inorganic cofactors?",
+        "options": [
+          "Metal ions such as Zn, Fe and Cu",
+          "Vitamins such as B and C",
+          "Amino acids such as glycine",
+          "Fatty acids such as oleate"
+        ],
+        "correct": 0,
+        "explain": "Some cofactors are inorganic, such as the metal atoms zinc, iron and copper in ionic form. An organic cofactor is called a coenzyme."
+      },
+      {
+        "id": "BIO08028",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "An organic cofactor is called what?",
+        "options": [
+          "A coenzyme",
+          "A substrate",
+          "An inhibitor",
+          "A catalyst"
+        ],
+        "correct": 0,
+        "explain": "An organic cofactor is called a coenzyme. Vitamins are important in nutrition because they act as coenzymes or as raw materials from which coenzymes are made."
+      },
+      {
+        "id": "BIO08029",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Competitive inhibitors do what?",
+        "options": [
+          "Mimic the substrate and block the active site",
+          "Bind elsewhere and change the enzyme shape",
+          "Destroy the enzyme permanently",
+          "Increase the reaction rate"
+        ],
+        "correct": 0,
+        "explain": "Competitive inhibitors are reversible inhibitors that mimic the normal substrate, blocking substrates from entering the active site. Non-competitive inhibitors bind to another part of the enzyme and change its shape."
+      },
+      {
+        "id": "BIO08030",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Non-competitive inhibitors do what?",
+        "options": [
+          "Bind elsewhere and change the enzyme's shape",
+          "Block the active site directly",
+          "Act as cofactors",
+          "Remain permanently bound"
+        ],
+        "correct": 0,
+        "explain": "Non-competitive inhibitors do not compete for the active site; they bind to another part of the enzyme, causing it to change shape and making the active site less effective. Toxins, poisons, pesticides and antibiotics are examples."
+      },
+      {
+        "id": "BIO08031",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Toxins, poisons, pesticides and antibiotics are examples of what?",
+        "options": [
+          "Non-competitive inhibitors",
+          "Coenzymes",
+          "Competitive inhibitors",
+          "Vitamins"
+        ],
+        "correct": 0,
+        "explain": "Toxins, poisons, pesticides and antibiotics are examples of non-competitive inhibitors. They bind to another part of an enzyme and change the shape of its active site."
+      },
+      {
+        "id": "BIO08032",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "What is allosteric regulation?",
+        "options": [
+          "A regulatory molecule binds at one site and affects function at another",
+          "A substrate binds to the active site and is converted to product",
+          "A competitive inhibitor mimics the substrate",
+          "An enzyme is permanently denatured by heat"
+        ],
+        "correct": 0,
+        "explain": "Allosteric regulation occurs when a regulatory molecule binds to a protein at one site and affects the protein's function at another site. It may either inhibit or stimulate an enzyme's activity."
+      },
+      {
+        "id": "BIO08033",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Which molecules act as allosteric activator and inhibitor of many catabolic enzymes?",
+        "options": [
+          "ADP activates and ATP inhibits",
+          "ATP activates and ADP inhibits",
+          "Oxygen activates and carbon dioxide inhibits",
+          "Sucrase activates and sucrose inhibits"
+        ],
+        "correct": 0,
+        "explain": "ATP binds to several catabolic enzymes allosterically, lowering their affinity for substrate and inhibiting their activity. ADP functions as an activator, so when ATP production lags, accumulating ADP triggers more catabolism."
+      },
+      {
+        "id": "BIO08034",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Cooperativity is a form of allosteric regulation that does what?",
+        "options": [
+          "Amplifies enzyme activity",
+          "Stops enzyme activity completely",
+          "Destroys the enzyme",
+          "Changes the substrate into a coenzyme"
+        ],
+        "correct": 0,
+        "explain": "Cooperativity is a form of allosteric regulation that can amplify enzyme activity. One substrate molecule primes an enzyme to act on additional substrate molecules more readily."
+      },
+      {
+        "id": "BIO08035",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Which protein is the classic example used to explain cooperativity?",
+        "options": [
+          "Hemoglobin",
+          "Insulin",
+          "Pepsin",
+          "Sucrase"
+        ],
+        "correct": 0,
+        "explain": "Hemoglobin is not an enzyme, but it is the classic example used to explain cooperativity. It is made of four subunits, each with an oxygen-binding site."
+      },
+      {
+        "id": "BIO08036",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "What is feedback inhibition?",
+        "options": [
+          "The end product of a pathway shuts down the pathway",
+          "The first enzyme activates the pathway",
+          "The substrate inhibits its own enzyme",
+          "The cofactor releases the product"
+        ],
+        "correct": 0,
+        "explain": "In feedback inhibition, the end product of a metabolic pathway shuts down the pathway. Accumulation of the end product allosterically inhibits the first enzyme of the pathway, which prevents the cell from wasting chemical resources."
+      },
+      {
+        "id": "BIO08037",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "In the threonine to isoleucine pathway, what is the end product?",
+        "options": [
+          "Isoleucine",
+          "Threonine",
+          "ATP",
+          "ADP"
+        ],
+        "correct": 0,
+        "explain": "In the anabolic pathway from threonine to isoleucine, isoleucine is the end product. Its accumulation allosterically inhibits the first enzyme of the pathway."
+      },
+      {
+        "id": "BIO08038",
+        "type": "mcq",
+        "cat": "BIO_Ch08",
+        "q": "Enzymes for cellular respiration reside in which organelle?",
+        "options": [
+          "Mitochondria",
+          "Lysosomes",
+          "Chloroplasts",
+          "Nucleoli"
+        ],
+        "correct": 0,
+        "explain": "Enzymes for cellular respiration reside in specific locations within mitochondria. Compartmentalisation helps bring order to metabolic pathways."
+      },
+      {
+        "id": "BIO08039",
+        "type": "matching",
+        "cat": "BIO_Ch08",
+        "q": "Match each enzyme term with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Substrate"
+          },
+          {
+            "id": "2",
+            "text": "Active site"
+          },
+          {
+            "id": "3",
+            "text": "Cofactor"
+          },
+          {
+            "id": "4",
+            "text": "Coenzyme"
+          },
+          {
+            "id": "5",
+            "text": "Competitive inhibitor"
+          },
+          {
+            "id": "6",
+            "text": "Non-competitive inhibitor"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "The reactant on which an enzyme acts"
+          },
+          {
+            "id": "B",
+            "text": "Pocket or groove where the substrate binds"
+          },
+          {
+            "id": "C",
+            "text": "A non-protein helper such as a metal ion"
+          },
+          {
+            "id": "D",
+            "text": "An organic cofactor often derived from a vitamin"
+          },
+          {
+            "id": "E",
+            "text": "Mimics the substrate and blocks the active site"
+          },
+          {
+            "id": "F",
+            "text": "Binds elsewhere and changes the shape of the active site"
+          },
+          {
+            "id": "G",
+            "text": "A protein that speeds reactions without being consumed"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "The substrate is the reactant on which an enzyme acts, and the active site is the pocket or groove where it binds. A cofactor is a non-protein helper such as a metal ion, while a coenzyme is an organic cofactor often derived from a vitamin. A competitive inhibitor mimics the substrate and blocks the active site; a non-competitive inhibitor binds elsewhere and changes the shape of the active site; the unused description, a protein that speeds reactions without being consumed, describes an enzyme."
+      },
+      {
+        "id": "BIO08040",
+        "type": "matching",
+        "cat": "BIO_Ch08",
+        "q": "Match each enzyme regulation term with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Allosteric regulation"
+          },
+          {
+            "id": "2",
+            "text": "Feedback inhibition"
+          },
+          {
+            "id": "3",
+            "text": "Cooperativity"
+          },
+          {
+            "id": "4",
+            "text": "Saturation point"
+          },
+          {
+            "id": "5",
+            "text": "Denaturation"
+          },
+          {
+            "id": "6",
+            "text": "Induced fit"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "A molecule binds at one site and affects function at another site"
+          },
+          {
+            "id": "B",
+            "text": "The end product shuts down the pathway that made it"
+          },
+          {
+            "id": "C",
+            "text": "One substrate primes the enzyme to act on more substrate"
+          },
+          {
+            "id": "D",
+            "text": "All active sites are occupied so the rate levels off"
+          },
+          {
+            "id": "E",
+            "text": "Loss of shape caused by heat or extreme pH"
+          },
+          {
+            "id": "F",
+            "text": "The active site adjusts its shape to fit the substrate"
+          },
+          {
+            "id": "G",
+            "text": "A molecule that competes for the active site"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Allosteric regulation is when a molecule binds at one site and affects function at another site; feedback inhibition is when the end product shuts down the pathway that made it. Cooperativity is when one substrate primes the enzyme to act on more substrate, and the saturation point is when all active sites are occupied so the rate levels off. Denaturation is loss of shape caused by heat or extreme pH, and induced fit is when the active site adjusts its shape to fit the substrate; the unused description, a molecule that competes for the active site, describes a competitive inhibitor."
+      },
+      {
+        "id": "BIO08041",
+        "type": "stepped",
+        "cat": "BIO_Ch08",
+        "q": "Trace how an enzyme speeds up a reaction.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What is the reactant that an enzyme acts on called?",
+            "options": [
+              "Substrate",
+              "Product",
+              "Cofactor",
+              "Catalyst"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The substrate binds to which region of the enzyme?",
+            "options": [
+              "Active site",
+              "Allosteric site",
+              "Coenzyme",
+              "Catalyst"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "After binding, the substrate is held in the active site by what kind of interactions?",
+            "options": [
+              "Weak interactions such as hydrogen bonds",
+              "Permanent covalent bonds",
+              "Peptide bonds between sugars",
+              "Ionic bonds between nucleotides"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "When the substrate is held in the active site by weak interactions such as hydrogen bonds, what happens to the activation energy?",
+            "options": [
+              "It is lowered",
+              "It is raised",
+              "It is unchanged",
+              "It becomes zero"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "An enzyme binds its substrate at the active site, where weak interactions hold the substrate in place. This lowers the activation energy barrier so the reaction proceeds more quickly."
+      },
+      {
+        "id": "BIO08042",
+        "type": "stepped",
+        "cat": "BIO_Ch08",
+        "q": "Trace how feedback inhibition controls a metabolic pathway.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "In feedback inhibition, which product shuts down the pathway?",
+            "options": [
+              "The end product",
+              "The first enzyme",
+              "The substrate",
+              "The cofactor"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "In the threonine to isoleucine pathway, the end product shuts down its own synthesis by inhibiting what?",
+            "options": [
+              "The first enzyme of the pathway",
+              "The last enzyme of the pathway",
+              "The substrate of the pathway",
+              "A coenzyme of the pathway"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "The first enzyme of the pathway is inhibited when which amino acid accumulates?",
+            "options": [
+              "Isoleucine",
+              "Threonine",
+              "ATP",
+              "ADP"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "What is the benefit of isoleucine shutting down its own pathway?",
+            "options": [
+              "It prevents waste of chemical resources",
+              "It destroys excess enzymes",
+              "It produces more ATP",
+              "It makes the pathway irreversible"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Feedback inhibition occurs when the end product of a pathway shuts down the pathway. In threonine to isoleucine synthesis, accumulated isoleucine allosterically inhibits the first enzyme, preventing waste of chemical resources."
+      },
+      {
+        "id": "BIO08043",
+        "type": "multi",
+        "cat": "BIO_Ch08",
+        "q": "Which statements about enzymes are correct?",
+        "options": [
+          "They are catalytic proteins.",
+          "They lower the activation energy barrier.",
+          "They are not consumed by the reaction they catalyse.",
+          "They change the overall free energy change of the reaction."
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Enzymes are catalytic proteins that lower the activation energy barrier and are not consumed by the reaction. They do not change the overall free energy change (ΔG)."
+      },
+      {
+        "id": "BIO08044",
+        "type": "saq",
+        "cat": "BIO_Ch08",
+        "q": "What is a non-protein enzyme helper called?",
+        "answer": "Cofactor",
+        "explain": "Cofactors are non-protein enzyme helpers, and some are inorganic metal ions such as Zn, Fe and Cu. An organic cofactor is called a coenzyme."
+      },
+      {
+        "id": "BIO08045",
+        "type": "saq",
+        "cat": "BIO_Ch08",
+        "q": "What is the term for the loss of an enzyme's shape caused by heat or extreme pH?",
+        "answer": "Denaturation",
+        "explain": "At high temperatures or extreme pH the weak interactions holding an enzyme's shape break, and the enzyme denatures. Optimal temperature and pH favour the most active shape of an enzyme."
+      },
+      {
+        "id": "BIO08046",
+        "type": "saq",
+        "cat": "BIO_Ch08",
+        "q": "What is the form of allosteric regulation that amplifies enzyme activity?",
+        "answer": "Cooperativity",
+        "explain": "Cooperativity is a form of allosteric regulation that amplifies enzyme activity. One substrate molecule primes an enzyme to act on additional substrate molecules more readily."
+      }
+    ]
+  }
+}

@@ -1,0 +1,724 @@
+{
+  "id": "chem-org-ch07-isomerism",
+  "subject": "Chemistry – Organic",
+  "subjectId": "chemistry_organic",
+  "title": "Chapter 7 – Isomerism",
+  "formSize": 43,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHO07001",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Two compounds with the same molecular formula but different structural formulas are called what?",
+        "options": [
+          "Isomers",
+          "Homologues",
+          "Isotopes",
+          "Allotropes"
+        ],
+        "correct": 0,
+        "explain": "Isomers have the same molecular formula but different structural formulas. Homologues differ by a CH₂ unit and isotopes differ in neutron number."
+      },
+      {
+        "id": "CHO07002",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which pair consists of isomers?",
+        "options": [
+          "CH₃CH₂OH and CH₃OCH₃",
+          "CH₃CH₃ and CH₃CH₂CH₃",
+          "CH₄ and CH₃OH",
+          "CH₃OH and CH₃OCH₃"
+        ],
+        "correct": 0,
+        "explain": "Ethanol, CH₃CH₂OH, and dimethyl ether, CH₃OCH₃, both have the formula C₂H₆O but different structures. They are functional isomers."
+      },
+      {
+        "id": "CHO07003",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "What is the molecular formula shared by ethanol and dimethyl ether?",
+        "options": [
+          "C₂H₆O",
+          "C₂H₄O",
+          "C₃H₈O",
+          "CH₄O"
+        ],
+        "correct": 0,
+        "explain": "Both ethanol and dimethyl ether have the molecular formula C₂H₆O. The same atoms are joined in different ways in the two compounds."
+      },
+      {
+        "id": "CHO07004",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "What does a structural formula describe?",
+        "options": [
+          "The bonding arrangement of atoms.",
+          "The numbers of atoms in a molecule.",
+          "The mass of each atom.",
+          "The rotation of light by the molecule."
+        ],
+        "correct": 0,
+        "explain": "A structural formula shows which atoms are bonded to one another and by what kinds of bonds. The molecular formula gives only the kinds and numbers of atoms."
+      },
+      {
+        "id": "CHO07005",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Structural isomers differ in what?",
+        "options": [
+          "The bonding arrangement of atoms",
+          "Their molecular formula",
+          "The number of neutrons in carbon",
+          "Their molar mass"
+        ],
+        "correct": 0,
+        "explain": "Structural isomerism means that the difference between isomers lies in the bonding arrangement of atoms. They share the same molecular formula and molar mass."
+      },
+      {
+        "id": "CHO07006",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which list names the three types of structural isomerism?",
+        "options": [
+          "Chain, positional and functional",
+          "Conformational, geometric and optical",
+          "Chain, geometric and optical",
+          "Positional, optical and conformational"
+        ],
+        "correct": 0,
+        "explain": "The three types of structural isomerism are chain, positional and functional. Conformational, geometric and optical isomerism belong to stereoisomerism."
+      },
+      {
+        "id": "CHO07007",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Ethanol and dimethyl ether are examples of which type of isomers?",
+        "options": [
+          "Functional isomers",
+          "Chain isomers",
+          "Positional isomers",
+          "Geometric isomers"
+        ],
+        "correct": 0,
+        "explain": "Ethanol is an alcohol and dimethyl ether is an ether, so they belong to different classes with different functional groups. They are functional isomers, both with formula C₂H₆O."
+      },
+      {
+        "id": "CHO07008",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which type of isomerism involves the same bonding attachments but different orientation in space?",
+        "options": [
+          "Stereoisomerism",
+          "Chain isomerism",
+          "Positional isomerism",
+          "Functional isomerism"
+        ],
+        "correct": 0,
+        "explain": "Stereoisomers have the same bonding attachments of atoms but a different orientation in space. Chain, positional and functional isomerism are types of structural isomerism."
+      },
+      {
+        "id": "CHO07009",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which three types belong to stereoisomerism?",
+        "options": [
+          "Conformational, geometric and optical",
+          "Chain, positional and functional",
+          "Chain, geometric and optical",
+          "Conformational, chain and positional"
+        ],
+        "correct": 0,
+        "explain": "Stereoisomerism is divided into conformational, geometric and optical isomerism. Chain, positional and functional are types of structural isomerism."
+      },
+      {
+        "id": "CHO07010",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Chain isomers differ in what?",
+        "options": [
+          "The arrangement of the carbon skeleton",
+          "The position of a substituent group",
+          "The functional group present",
+          "The orientation in space"
+        ],
+        "correct": 0,
+        "explain": "Chain isomers differ in the arrangement of the carbon skeletons. For example, butane has a straight chain while 2-methylpropane has a branched skeleton."
+      },
+      {
+        "id": "CHO07011",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which pair is a pair of chain isomers?",
+        "options": [
+          "Butane and 2-methylpropane",
+          "1-Bromobutane and 2-bromobutane",
+          "Ethanol and dimethyl ether",
+          "1-Butene and 2-butene"
+        ],
+        "correct": 0,
+        "explain": "Butane and 2-methylpropane both have the formula C₄H₁₀ but different carbon skeletons, so they are chain isomers. 1-Bromobutane and 2-bromobutane are positional isomers."
+      },
+      {
+        "id": "CHO07012",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "How many chain isomers are there for the formula C₅H₁₂?",
+        "options": [
+          "Three",
+          "Two",
+          "Four",
+          "Five"
+        ],
+        "correct": 0,
+        "explain": "C₅H₁₂ has three chain isomers: pentane, 2-methylbutane and 2,2-dimethylpropane. They differ in the arrangement of the five-carbon skeleton."
+      },
+      {
+        "id": "CHO07013",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which compound is a chain isomer of pentane?",
+        "options": [
+          "2,2-Dimethylpropane",
+          "2-Methylpentane",
+          "1-Pentene",
+          "Cyclopentane"
+        ],
+        "correct": 0,
+        "explain": "2,2-Dimethylpropane has the formula C₅H₁₂ and a branched carbon skeleton, so it is a chain isomer of pentane. 2-Methylpentane has six carbons."
+      },
+      {
+        "id": "CHO07014",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Positional isomers differ in what?",
+        "options": [
+          "The position of a non-carbon group or multiple bond.",
+          "The arrangement of the carbon skeleton of the molecule.",
+          "The functional group present in the molecule.",
+          "The orientation of the atoms in space."
+        ],
+        "correct": 0,
+        "explain": "Positional isomers differ in the position of a non-carbon group, or of a double or triple bond, without any change in the carbon skeleton. 1-Butene and 2-butene are positional isomers."
+      },
+      {
+        "id": "CHO07015",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which pair is a pair of positional isomers?",
+        "options": [
+          "1-Bromobutane and 2-bromobutane",
+          "Butane and 2-methylpropane",
+          "Ethanol and dimethyl ether",
+          "1-Butene and butane"
+        ],
+        "correct": 0,
+        "explain": "1-Bromobutane and 2-bromobutane have the same carbon skeleton and differ only in where bromine sits, so they are positional isomers. Butane and 2-methylpropane are chain isomers."
+      },
+      {
+        "id": "CHO07016",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "1-Bromo-2-methylpropane and 2-bromo-2-methylpropane differ in what?",
+        "options": [
+          "The position of bromine on one carbon skeleton.",
+          "The arrangement of the carbon skeleton.",
+          "The functional group present in the molecule.",
+          "The molecular formula of the compound."
+        ],
+        "correct": 0,
+        "explain": "Both compounds have the same branched four-carbon skeleton and the same formula; only the position of bromine differs. They are positional isomers."
+      },
+      {
+        "id": "CHO07017",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which pair has the same carbon skeleton but a double bond in a different position?",
+        "options": [
+          "1-Butene and 2-butene",
+          "Butane and 2-methylpropane",
+          "1-Bromobutane and 2-bromobutane",
+          "Ethanol and dimethyl ether"
+        ],
+        "correct": 0,
+        "explain": "1-Butene and 2-butene have the same four-carbon skeleton with the double bond between C1–C2 or C2–C3. They are positional isomers."
+      },
+      {
+        "id": "CHO07018",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which feature distinguishes isomers that belong to different classes of compound?",
+        "options": [
+          "The functional groups present",
+          "The arrangement of the carbon skeleton",
+          "The position of a substituent group",
+          "The orientation of atoms in space"
+        ],
+        "correct": 0,
+        "explain": "Functional isomers belong to different classes of organic compounds because they possess different functional groups. For example, an aldehyde and a ketone with the same formula are functional isomers."
+      },
+      {
+        "id": "CHO07019",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which pair are functional isomers?",
+        "options": [
+          "CH₃CH₂OH and CH₃OCH₃",
+          "CH₃CH₂OH and CH₃CH₂CH₂OH",
+          "Butane and 2-methylpropane",
+          "1-Butene and 2-butene"
+        ],
+        "correct": 0,
+        "explain": "CH₃CH₂OH is an alcohol and CH₃OCH₃ is an ether, so they have different functional groups with the same formula C₂H₆O. They are functional isomers."
+      },
+      {
+        "id": "CHO07020",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which compound is a functional isomer of butanal, C₄H₈O?",
+        "options": [
+          "2-Butanone",
+          "1-Butanol",
+          "Butanoic acid",
+          "2-Butene"
+        ],
+        "correct": 0,
+        "explain": "Butanal is an aldehyde and 2-butanone is a ketone; both have the formula C₄H₈O. Different functional groups make them functional isomers."
+      },
+      {
+        "id": "CHO07021",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "CH₂=CHCH₂CH₂OH and CH₃CH₂CH₂CHO both have the formula C₄H₈O. What type of isomers are they?",
+        "options": [
+          "Functional isomers",
+          "Chain isomers",
+          "Positional isomers",
+          "Geometric isomers"
+        ],
+        "correct": 0,
+        "explain": "The first compound is an alcohol with a double bond and the second is an aldehyde, so they have different functional groups. They are functional isomers."
+      },
+      {
+        "id": "CHO07022",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "What is a chiral carbon?",
+        "options": [
+          "A carbon with four different bonded groups.",
+          "A carbon with two identical groups attached to it.",
+          "A carbon that is double-bonded to an oxygen atom.",
+          "A carbon bearing three hydrogen atoms in total."
+        ],
+        "correct": 0,
+        "explain": "A chiral carbon atom has four different bonded groups and is also called a stereocenter or asymmetric center. It gives chirality and optical activity to the compound."
+      },
+      {
+        "id": "CHO07023",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "A carbon atom with four different bonded groups is also called what?",
+        "options": [
+          "Stereocenter",
+          "Achiral center",
+          "Carbonyl carbon",
+          "Carbinol carbon"
+        ],
+        "correct": 0,
+        "explain": "Such a carbon has chirality and is called a stereocenter or asymmetric center. Only a carbon with four different groups has this property."
+      },
+      {
+        "id": "CHO07024",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which property is shown by a chiral compound?",
+        "options": [
+          "It rotates plane-polarized light.",
+          "It is superimposable on its mirror image.",
+          "It has a plane of symmetry.",
+          "It contains two identical groups on one carbon."
+        ],
+        "correct": 0,
+        "explain": "A chiral compound is optically active and rotates plane-polarized light. It is also non-superimposable on its mirror image."
+      },
+      {
+        "id": "CHO07025",
+        "type": "multi",
+        "cat": "CHO_Ch07",
+        "q": "Which listed carbons are chiral?",
+        "options": [
+          "C(Cl)(CH₃)(Br)(H)",
+          "C(Cl)(C₂H₅)(F)(CH₃)",
+          "C(Cl)₂(CH₃)(H)",
+          "C(CH₃)₃(H)",
+          "C(Br)(H)₂(CH₃)",
+          "C(I)(H)(Cl)(F)"
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "explain": "C(Cl)(CH₃)(Br)(H), C(Cl)(C₂H₅)(F)(CH₃) and C(I)(H)(Cl)(F) each carry four different groups. C(Cl)₂(CH₃)(H) has two chlorines, C(CH₃)₃(H) has three methyls and C(Br)(H)₂(CH₃) has two hydrogens."
+      },
+      {
+        "id": "CHO07026",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "What instrument measures the rotation of plane-polarized light by an optically active compound?",
+        "options": [
+          "Polarimeter",
+          "Polarizer",
+          "Refractometer",
+          "Calorimeter"
+        ],
+        "correct": 0,
+        "explain": "A polarimeter measures the rotation of plane-polarized light by an optically active compound. The value obtained is the observed rotation."
+      },
+      {
+        "id": "CHO07027",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "What is plane-polarized light?",
+        "options": [
+          "Light whose electric field oscillates in one plane.",
+          "Light that oscillates in all possible planes at once.",
+          "Light with no oscillating electric field at all.",
+          "Light that has been reflected from a mirror."
+        ],
+        "correct": 0,
+        "explain": "Plane-polarized light is light whose electric field oscillates in just one plane. A polarimeter measures how an optically active compound rotates that plane."
+      },
+      {
+        "id": "CHO07028",
+        "type": "matching",
+        "cat": "CHO_Ch07",
+        "q": "Match each compound with its specific rotation.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Menthol"
+          },
+          {
+            "id": "2",
+            "text": "Sucrose"
+          },
+          {
+            "id": "3",
+            "text": "Cholesterol"
+          },
+          {
+            "id": "4",
+            "text": "Vitamin C"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "+66.5°"
+          },
+          {
+            "id": "B",
+            "text": "−50°"
+          },
+          {
+            "id": "C",
+            "text": "+21.5°"
+          },
+          {
+            "id": "D",
+            "text": "−31.5°"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "A",
+          "3": "D",
+          "4": "C"
+        },
+        "explain": "The specific rotation is −50° for menthol, +66.5° for sucrose, −31.5° for cholesterol and +21.5° for vitamin C. A negative value means levorotatory and a positive value means dextrorotatory."
+      },
+      {
+        "id": "CHO07029",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "What are enantiomers?",
+        "options": [
+          "Non-superimposable mirror images",
+          "Superimposable identical structures",
+          "Structural isomers with different bonds",
+          "Constitutional isomers"
+        ],
+        "correct": 0,
+        "explain": "Enantiomers are stereoisomers that are non-superimposable mirror images of one another. They have the same bonding and differ only in spatial orientation."
+      },
+      {
+        "id": "CHO07030",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "How do enantiomers differ from each other?",
+        "options": [
+          "In the rotation of polarized light",
+          "In all physical properties",
+          "In their molecular formula",
+          "In the bonds joining their atoms"
+        ],
+        "correct": 0,
+        "explain": "All physical properties are identical for enantiomers except the rotation of polarized light. One rotates the plane to the right and the other to the left."
+      },
+      {
+        "id": "CHO07031",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "What does dextrorotatory mean?",
+        "options": [
+          "Rotates light to the right (clockwise)",
+          "Rotates light to the left (anticlockwise)",
+          "Does not rotate light",
+          "Absorbs light completely"
+        ],
+        "correct": 0,
+        "explain": "A dextrorotatory compound rotates plane-polarized light to the right, or clockwise. It is designated d or +."
+      },
+      {
+        "id": "CHO07032",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "What does levorotatory mean?",
+        "options": [
+          "Rotates light to the left (anticlockwise)",
+          "Rotates light to the right (clockwise)",
+          "Does not rotate light",
+          "Absorbs light completely"
+        ],
+        "correct": 0,
+        "explain": "A levorotatory compound rotates plane-polarized light to the left, or anticlockwise. It is designated l or −."
+      },
+      {
+        "id": "CHO07033",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "A dextrorotatory compound is designated by which symbol?",
+        "options": [
+          "The symbol d or +",
+          "The symbol l or −",
+          "The symbol d or −",
+          "The symbol l or +"
+        ],
+        "correct": 0,
+        "explain": "The dextrorotatory direction is shown by d or +. The levorotatory direction is shown by l or −."
+      },
+      {
+        "id": "CHO07034",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "What is a racemic mixture?",
+        "options": [
+          "A 50/50 combination of two enantiomers.",
+          "A mixture of two structural isomers.",
+          "A pure single enantiomer.",
+          "A mixture of a polymer and monomer."
+        ],
+        "correct": 0,
+        "explain": "A racemic mixture is a 50/50 mixture of enantiomers. The rotation of one enantiomer cancels the rotation of the other."
+      },
+      {
+        "id": "CHO07035",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Why is a racemic mixture optically inactive?",
+        "options": [
+          "The rotations of the two enantiomers cancel.",
+          "Both enantiomers rotate light in the same direction.",
+          "It contains no chiral molecules.",
+          "It is a single pure compound."
+        ],
+        "correct": 0,
+        "explain": "In a racemic mixture the two enantiomers are present in equal amounts, so their rotations cancel. The mixture therefore does not rotate plane-polarized light."
+      },
+      {
+        "id": "CHO07036",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "Which compound is a common example of a racemic mixture?",
+        "options": [
+          "Lactic acid",
+          "Sucrose",
+          "Menthol",
+          "Cholesterol"
+        ],
+        "correct": 0,
+        "explain": "Lactic acid is a common example of a racemic mixture. Sucrose, menthol and cholesterol are examples of compounds with specific rotation values."
+      },
+      {
+        "id": "CHO07037",
+        "type": "mcq",
+        "cat": "CHO_Ch07",
+        "q": "A racemic mixture contains the two enantiomers in which ratio?",
+        "options": [
+          "50:50",
+          "100:0",
+          "75:25",
+          "25:75"
+        ],
+        "correct": 0,
+        "explain": "A racemic mixture is a 50/50 mixture of enantiomers, so the rotations cancel exactly. It is optically inactive."
+      },
+      {
+        "id": "CHO07038",
+        "type": "matching",
+        "cat": "CHO_Ch07",
+        "q": "Match each isomerism type with its example.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Chain isomers"
+          },
+          {
+            "id": "2",
+            "text": "Positional isomers"
+          },
+          {
+            "id": "3",
+            "text": "Functional isomers"
+          },
+          {
+            "id": "4",
+            "text": "Geometric isomers"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "1-Butene and 2-butene"
+          },
+          {
+            "id": "B",
+            "text": "Butane and 2-methylpropane"
+          },
+          {
+            "id": "C",
+            "text": "Ethanol and dimethyl ether"
+          },
+          {
+            "id": "D",
+            "text": "cis-2-Butene and trans-2-butene"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "A",
+          "3": "C",
+          "4": "D"
+        },
+        "explain": "Butane and 2-methylpropane are chain isomers, while 1-butene and 2-butene are positional isomers. Ethanol and dimethyl ether are functional isomers and cis/trans-2-butene are geometric isomers."
+      },
+      {
+        "id": "CHO07039",
+        "type": "stepped",
+        "cat": "CHO_Ch07",
+        "q": "Consider the pair CH₃CH₂CH₂CHO and CH₃COCH₂CH₃.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which functional group does CH₃CH₂CH₂CHO contain?",
+            "options": [
+              "Aldehyde",
+              "Ketone",
+              "Alcohol",
+              "Ether"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The aldehyde CH₃CH₂CH₂CHO has formula C₄H₈O. What functional group does CH₃COCH₂CH₃ contain?",
+            "options": [
+              "Ketone",
+              "Aldehyde",
+              "Alcohol",
+              "Ether"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "The aldehyde and ketone with formula C₄H₈O are what type of isomers?",
+            "options": [
+              "Functional isomers",
+              "Chain isomers",
+              "Positional isomers",
+              "Geometric isomers"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "CH₃CH₂CH₂CHO is an aldehyde (butanal) and CH₃COCH₂CH₃ is a ketone (2-butanone). Because they have different functional groups with the same formula C₄H₈O, they are functional isomers."
+      },
+      {
+        "id": "CHO07040",
+        "type": "multi",
+        "cat": "CHO_Ch07",
+        "q": "Which listed types belong to stereoisomerism?",
+        "options": [
+          "Conformational",
+          "Geometric",
+          "Optical",
+          "Chain",
+          "Positional",
+          "Functional"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Conformational, geometric and optical isomerism are the three types of stereoisomerism. Chain, positional and functional isomerism are types of structural isomerism."
+      },
+      {
+        "id": "CHO07041",
+        "type": "saq",
+        "cat": "CHO_Ch07",
+        "q": "What name is given to a carbon bonded to four different groups?",
+        "answer": "Stereocenter",
+        "accept": [
+          "Stereocenter",
+          "Stereocentre",
+          "Chiral carbon",
+          "Chiral center",
+          "Asymmetric carbon",
+          "Asymmetric center"
+        ],
+        "explain": "A carbon with four different bonded groups is a stereocenter, also called a chiral or asymmetric center. It makes the compound optically active."
+      },
+      {
+        "id": "CHO07042",
+        "type": "saq",
+        "cat": "CHO_Ch07",
+        "q": "What term describes isomers that are non-superimposable mirror images?",
+        "answer": "Enantiomers",
+        "accept": [
+          "Enantiomers",
+          "Enantiomer"
+        ],
+        "explain": "Enantiomers are stereoisomers that are non-superimposable mirror images. They differ only in the rotation of plane-polarized light."
+      },
+      {
+        "id": "CHO07043",
+        "type": "saq",
+        "cat": "CHO_Ch07",
+        "q": "Name the instrument used to measure the rotation of plane-polarized light.",
+        "answer": "Polarimeter",
+        "accept": [
+          "Polarimeter",
+          "Polarimeter instrument"
+        ],
+        "explain": "A polarimeter measures the rotation of plane-polarized light by an optically active compound. The degree of rotation is used to find the specific rotation."
+      }
+    ]
+  }
+}

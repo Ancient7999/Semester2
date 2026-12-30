@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="Outfit,sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" font-family="Space Mono,monospace" font-size="17" font-weight="bold" fill="var(--text-1,#222)">Mitosis — name the 5 phases (A–E)</text>
+  <line x1="40" y1="330" x2="620" y2="330" stroke="#999" stroke-width="1"/>
+  <g font-size="11.5" fill="var(--text-1,#222)">
+    <text x="60" y="348">A: ____ (chromosomes first visible)</text>
+    <text x="60" y="366">B: ____ (spindle attaches to kinetochores)</text>
+    <text x="60" y="384">C: ____ (everything lines up in the middle)</text>
+    <text x="340" y="348">D: ____ (sister chromatids pulled apart)</text>
+    <text x="340" y="366">E: ____ (two nuclei begin to form)</text>
+  </g>
+  <text x="320" y="412" text-anchor="middle" font-size="11" fill="#666">Hint: order is constant; the long arms = anaphase pull; two circles = telophase; S phase (interphase) duplicates DNA before A.</text>
+  <g>
+    <circle cx="80" cy="100" r="34" fill="none" stroke="var(--accent-1,#1a73e8)" stroke-width="2"/>
+    <circle cx="80" cy="100" r="10" fill="var(--accent-4,#6a1b9a)"/>
+    <path d="M62 82 q18 -18 36 0 M62 118 q18 18 36 0" fill="none" stroke="var(--accent-4,#6a1b9a)" stroke-width="2"/>
+    <circle cx="80" cy="60" r="11" fill="var(--accent-0,#b03030)"/><text x="80" y="65" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">A</text>
+
+    <circle cx="190" cy="100" r="34" fill="none" stroke="var(--accent-1,#1a73e8)" stroke-width="2"/>
+    <line x1="190" y1="60" x2="190" y2="140" stroke="var(--text-1,#222)" stroke-width="1"/>
+    <line x1="160" y1="100" x2="220" y2="100" stroke="var(--text-1,#222)" stroke-width="1" stroke-dasharray="3 3"/>
+    <rect x="178" y="92" width="24" height="16" rx="3" fill="var(--accent-3,#f9a825)"/>
+    <circle cx="190" cy="60" r="11" fill="var(--accent-0,#b03030)"/><text x="190" y="65" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">B</text>
+
+    <circle cx="300" cy="100" r="34" fill="none" stroke="var(--accent-1,#1a73e8)" stroke-width="2"/>
+    <line x1="300" y1="66" x2="300" y2="134" stroke="var(--accent-3,#f9a825)" stroke-width="3"/>
+    <line x1="300" y1="76" x2="300" y2="124" stroke="var(--accent-3,#f9a825)" stroke-width="3"/>
+    <line x1="266" y1="100" x2="334" y2="100" stroke="var(--text-1,#222)" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="300" cy="60" r="11" fill="var(--accent-0,#b03030)"/><text x="300" y="65" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">C</text>
+
+    <circle cx="410" cy="100" r="34" fill="none" stroke="var(--accent-1,#1a73e8)" stroke-width="2"/>
+    <path d="M400 76 L380 60 M400 124 L380 140" stroke="var(--accent-4,#6a1b9a)" stroke-width="3"/>
+    <path d="M420 76 L440 60 M420 124 L440 140" stroke="var(--accent-4,#6a1b9a)" stroke-width="3"/>
+    <circle cx="410" cy="60" r="11" fill="var(--accent-0,#b03030)"/><text x="410" y="65" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">D</text>
+
+    <circle cx="520" cy="100" r="34" fill="none" stroke="var(--accent-1,#1a73e8)" stroke-width="2"/>
+    <circle cx="505" cy="100" r="12" fill="none" stroke="var(--accent-4,#6a1b9a)" stroke-width="2"/>
+    <circle cx="535" cy="100" r="12" fill="none" stroke="var(--accent-4,#6a1b9a)" stroke-width="2"/>
+    <circle cx="520" cy="60" r="11" fill="var(--accent-0,#b03030)"/><text x="520" y="65" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">E</text>
+    <line x1="114" y1="100" x2="156" y2="100" stroke="var(--text-1,#222)" stroke-width="1.5" marker-end="url(#a)"/>
+    <line x1="224" y1="100" x2="266" y2="100" stroke="var(--text-1,#222)" stroke-width="1.5" marker-end="url(#a)"/>
+    <line x1="334" y1="100" x2="376" y2="100" stroke="var(--text-1,#222)" stroke-width="1.5" marker-end="url(#a)"/>
+    <line x1="444" y1="100" x2="486" y2="100" stroke="var(--text-1,#222)" stroke-width="1.5" marker-end="url(#a)"/>
+  </g>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="var(--text-1,#222)"/></marker></defs>
+</svg>

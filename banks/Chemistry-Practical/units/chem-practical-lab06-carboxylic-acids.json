@@ -1,0 +1,235 @@
+{
+  "id": "chem-practical-lab06-carboxylic-acids",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 6 – Identification of Carboxylic Acids",
+  "formSize": 20,
+  "forms": ["A"],
+  "bank": { "A": [
+    {
+      "id": "CHP06001",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Carboxylic acids contain which functional group?",
+      "options": ["Carboxyl (–COOH)", "Hydroxyl (–OH)", "Carbonyl (–CHO)", "Amino (–NH₂)"],
+      "correct": 0,
+      "explain": "Carboxylic acids are organic compounds containing the carboxyl group –COOH, and their suffix is 'oic acid'. Their general formula is R-COOH, where R is an alkyl or aryl group."
+    },
+    {
+      "id": "CHP06002",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Carboxylic acids are classified into two groups based on their reactivity with which reagents?",
+      "options": ["FeCl₃ and CaCl₂", "AgNO₃ and BaCl₂", "NaOH and HCl", "KMnO₄ and H₂SO₄"],
+      "correct": 0,
+      "explain": "Carboxylic acids are classified into the ferric chloride (FeCl₃) group and the calcium chloride (CaCl₂) group based on their reactivity with these reagents. Benzoic and salicylic acids belong to the FeCl₃ group."
+    },
+    {
+      "id": "CHP06003",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "How is a neutral solution of a carboxylic acid prepared?",
+      "options": [
+        "Add NH₄OH dropwise until just alkaline to litmus.",
+        "Add HCl dropwise until just neutral to litmus.",
+        "Add NaOH until strongly alkaline, then use at once.",
+        "Dissolve the acid in ethanol and warm gently."
+      ],
+      "correct": 0,
+      "explain": "A neutral solution is prepared by adding ammonium hydroxide in drops to the acid until the solution is just alkaline to litmus. It is then boiled to remove excess ammonia, and the ammonium salt formed is used for testing."
+    },
+    {
+      "id": "CHP06004",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "A carboxylic acid is added to saturated sodium bicarbonate in the cold. What is observed?",
+      "options": ["Effervescence of carbon dioxide", "Yellow precipitate of iodoform", "Silver mirror on the tube", "Violet colour solution"],
+      "correct": 0,
+      "explain": "In the acidity test, the acid is added to saturated sodium bicarbonate solution in the cold. Effervescence of carbon dioxide shows that an acid is present."
+    },
+    {
+      "id": "CHP06005",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Benzoic acid neutral solution gives which colour with FeCl₃?",
+      "options": ["Buff", "Violet", "Pink", "Blood red"],
+      "correct": 0,
+      "explain": "In the ferric chloride test, 2 ml of neutral solution with 1 ml of FeCl₃ solution gives a buff coloured precipitate with benzoic acid. This confirms benzoic acid."
+    },
+    {
+      "id": "CHP06006",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Benzoic acid with ethanol and concentrated H₂SO₄ gives which odour?",
+      "options": ["Peppermint", "Vicks", "Wintergreen", "Almond"],
+      "correct": 0,
+      "explain": "In the esterification test, benzoic acid with ethanol and a drop of concentrated H₂SO₄ gives an ester with a peppermint odour. This confirms benzoic acid."
+    },
+    {
+      "id": "CHP06007",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Salicylic acid gives which colour with FeCl₃ solution?",
+      "options": ["Violet", "Buff", "Pink", "Blood red"],
+      "correct": 0,
+      "explain": "In the ferric chloride test, 2 ml of neutral solution with 1 ml of FeCl₃ solution gives a violet colour with salicylic acid. This confirms salicylic acid."
+    },
+    {
+      "id": "CHP06008",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Salicylic acid with methanol and concentrated H₂SO₄ gives which odour?",
+      "options": ["Vicks smell", "Peppermint odour", "Almond odour", "Orange odour"],
+      "correct": 0,
+      "explain": "Salicylic acid with methanol and a drop of concentrated H₂SO₄ gives methyl salicylate. Its Vicks smell, also called oil of wintergreen, confirms salicylic acid."
+    },
+    {
+      "id": "CHP06009",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "An intense violet colour in Fenton's test confirms which acid?",
+      "options": ["Tartaric acid", "Citric acid", "Oxalic acid", "Benzoic acid"],
+      "correct": 0,
+      "explain": "Fenton's test adds a drop of freshly prepared ferrous sulphate and two drops of hydrogen peroxide, then excess sodium hydroxide. An intense violet colour confirms tartaric acid."
+    },
+    {
+      "id": "CHP06010",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Citric acid gives a white precipitate with CaCl₂ only after boiling for how long?",
+      "options": ["30 minutes", "10 minutes", "3 minutes", "1 hour"],
+      "correct": 0,
+      "explain": "Neutral citric acid with CaCl₂ gives a white precipitate of calcium citrate only after boiling for 30 minutes in a water bath. This confirms citric acid."
+    },
+    {
+      "id": "CHP06011",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Which observation confirms oxalic acid with neutral CaCl₂ solution?",
+      "options": ["White precipitate immediately", "White precipitate after boiling 30 minutes", "White precipitate after warming 10 minutes", "Buff coloured precipitate"],
+      "correct": 0,
+      "explain": "Neutral oxalic acid with CaCl₂ solution gives a white precipitate of calcium oxalate immediately. This confirms oxalic acid."
+    },
+    {
+      "id": "CHP06012",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "What happens when acidified potassium permanganate is added to oxalic acid?",
+      "options": ["Violet colour is discharged", "Yellow precipitate forms", "A silver mirror forms", "Pink colour develops immediately"],
+      "correct": 0,
+      "explain": "Oxalic acid solution is warmed with dilute sulphuric acid, and dilute potassium permanganate is added carefully. The violet colour is discharged, which confirms oxalic acid."
+    },
+    {
+      "id": "CHP06013",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Which acid belongs to the calcium chloride group?",
+      "options": ["Tartaric acid", "Benzoic acid", "Salicylic acid", "Phthalic acid"],
+      "correct": 0,
+      "explain": "Tartaric acid, oxalic acid and citric acid belong to the calcium chloride group. Benzoic acid and salicylic acid belong to the ferric chloride group."
+    },
+    {
+      "id": "CHP06014",
+      "type": "matching",
+      "cat": "CHP_Lab06",
+      "q": "Link each carboxylic acid or salt to its medical or industrial use.",
+      "leftItems": [
+        {"id": "1", "text": "Benzoic acid"},
+        {"id": "2", "text": "Sodium benzoate"},
+        {"id": "3", "text": "Salicylic acid"},
+        {"id": "4", "text": "Tartaric acid"},
+        {"id": "5", "text": "Oxalic acid"},
+        {"id": "6", "text": "Citric acid"}
+      ],
+      "rightItems": [
+        {"id": "A", "text": "Ointments for fungal skin disease"},
+        {"id": "B", "text": "Food preservative and gout treatment"},
+        {"id": "C", "text": "Aspirin synthesis"},
+        {"id": "D", "text": "Effervescent salts for oral medicines"},
+        {"id": "E", "text": "Kidney stones formed with calcium"},
+        {"id": "F", "text": "Urinary alkalinizer medicine"}
+      ],
+      "correct_pairs": {"1": "A", "2": "B", "3": "C", "4": "D", "5": "E", "6": "F"},
+      "explain": "Benzoic acid is used in ointments for fungal skin disease and sodium benzoate as a food preservative and for gout. Salicylic acid is used to prepare aspirin, tartaric acid for effervescent salts, oxalic acid is linked to calcium oxalate kidney stones, and citric acid is used as a urinary alkalinizer."
+    },
+    {
+      "id": "CHP06015",
+      "type": "matching",
+      "cat": "CHP_Lab06",
+      "q": "Link each acid test to the observation that confirms the acid.",
+      "leftItems": [
+        {"id": "1", "text": "Benzoic acid with FeCl₃"},
+        {"id": "2", "text": "Salicylic acid with FeCl₃"},
+        {"id": "3", "text": "Tartaric acid with Fenton's test"},
+        {"id": "4", "text": "Oxalic acid with CaCl₂"},
+        {"id": "5", "text": "Citric acid with CaCl₂"}
+      ],
+      "rightItems": [
+        {"id": "A", "text": "Buff coloured precipitate"},
+        {"id": "B", "text": "Violet solution"},
+        {"id": "C", "text": "Intense violet colour"},
+        {"id": "D", "text": "Immediate white precipitate"},
+        {"id": "E", "text": "White precipitate after 30 minutes boiling"}
+      ],
+      "correct_pairs": {"1": "A", "2": "B", "3": "C", "4": "D", "5": "E"},
+      "explain": "Benzoic acid gives a buff precipitate with FeCl₃ and salicylic acid gives a violet solution. Fenton's test gives an intense violet colour with tartaric acid, oxalic acid gives an immediate precipitate with CaCl₂, and citric acid gives a precipitate only after 30 minutes of boiling."
+    },
+    {
+      "id": "CHP06016",
+      "type": "stepped",
+      "cat": "CHP_Lab06",
+      "q": "An unknown carboxylic acid gives a buff precipitate in the ferric chloride test.",
+      "steps": [
+        {
+          "id": "1",
+          "prompt": "Which acid is indicated by this buff precipitate?",
+          "options": ["Benzoic acid", "Salicylic acid", "Tartaric acid", "Oxalic acid"],
+          "correct": 0
+        },
+        {
+          "id": "2",
+          "prompt": "After benzoic acid is indicated, the esterification test is done with ethanol. Which odour is expected?",
+          "options": ["Peppermint", "Vicks", "Almond", "Banana"],
+          "correct": 0
+        }
+      ],
+      "explain": "A buff precipitate with FeCl₃ indicates benzoic acid. Esterification of benzoic acid with ethanol gives an ester with a peppermint odour."
+    },
+    {
+      "id": "CHP06017",
+      "type": "saq",
+      "cat": "CHP_Lab06",
+      "q": "Which compound belongs to the ferric chloride group and gives a buff precipitate?",
+      "answer": "Benzoic acid",
+      "accept": ["Benzoic acid"],
+      "explain": "Benzoic acid belongs to the ferric chloride group and gives a buff coloured precipitate with FeCl₃ solution. The esterification test with ethanol then gives a peppermint odour."
+    },
+    {
+      "id": "CHP06018",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Which acid gives a violet colour with FeCl₃ and a Vicks smell on esterification?",
+      "options": ["Salicylic acid", "Benzoic acid", "Tartaric acid", "Citric acid"],
+      "correct": 0,
+      "explain": "Salicylic acid gives a violet colour in the FeCl₃ test and a Vicks smell after esterification with methanol. The ester formed is methyl salicylate."
+    },
+    {
+      "id": "CHP06019",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Neutral tartaric acid solution is warmed with CaCl₂ solution. What is observed after about 10 minutes?",
+      "options": ["A white precipitate of calcium tartrate.", "A yellow precipitate of calcium tartrate.", "A white precipitate that appears after 30 minutes.", "A colourless gas with effervescence."],
+      "correct": 0,
+      "explain": "Neutral tartaric acid with CaCl₂ gives a white precipitate of calcium tartrate on warming for about 10 minutes, which indicates tartaric acid. Citric acid gives a white precipitate with CaCl₂ after boiling for 30 minutes."
+    },
+    {
+      "id": "CHP06020",
+      "type": "mcq",
+      "cat": "CHP_Lab06",
+      "q": "Salicylic acid is used as which type of medicine?",
+      "options": ["An antiseptic and antipyretic", "An antibiotic and antiviral", "A diuretic and laxative", "A decongestant and antihistamine"],
+      "correct": 0,
+      "explain": "Salicylic acid is used as an antiseptic, an antipyretic and a food preservative. It is also used in the preparation of aspirin, an analgesic and antipyretic."
+    }
+  ] }
+}

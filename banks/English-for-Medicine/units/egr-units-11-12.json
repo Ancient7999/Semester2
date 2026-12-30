@@ -1,0 +1,532 @@
+{
+  "id": "egr-units-11-12",
+  "subject": "English for Medicine",
+  "subjectId": "english_for_medicine",
+  "title": "Grammar in Context – Units 11–12",
+  "formSize": 37,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "EGR11001",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking word introduces the first point in a discussion?",
+        "options": [
+          "Firstly",
+          "Moreover",
+          "Finally",
+          "For example"
+        ],
+        "correct": 0,
+        "explain": "Firstly introduces the first point in a discussion. Moreover adds information and finally ends the discussion."
+      },
+      {
+        "id": "EGR11002",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking phrase is a more informal way of saying firstly?",
+        "options": [
+          "To begin with",
+          "For instance",
+          "Furthermore",
+          "As a result"
+        ],
+        "correct": 0,
+        "explain": "To begin with, like to start with or for one thing, gives the first point in a discussion. Furthermore adds information."
+      },
+      {
+        "id": "EGR11003",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking word adds another point to the discussion?",
+        "options": [
+          "Furthermore",
+          "For instance",
+          "Consequently",
+          "Lastly"
+        ],
+        "correct": 0,
+        "explain": "Furthermore, like moreover, adds another point. For instance introduces an example and consequently introduces a result."
+      },
+      {
+        "id": "EGR11004",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking phrase introduces an example?",
+        "options": [
+          "For instance",
+          "As a result",
+          "Secondly",
+          "Furthermore"
+        ],
+        "correct": 0,
+        "explain": "For instance, like for example, introduces an example. As a result introduces a consequence."
+      },
+      {
+        "id": "EGR11005",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking word ends the discussion?",
+        "options": [
+          "Lastly",
+          "Firstly",
+          "Moreover",
+          "For example"
+        ],
+        "correct": 0,
+        "explain": "Lastly, like finally, ends a list or discussion. Firstly begins it."
+      },
+      {
+        "id": "EGR11006",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking word introduces a result?",
+        "options": [
+          "Therefore",
+          "Although",
+          "For instance",
+          "To begin with"
+        ],
+        "correct": 0,
+        "explain": "Therefore, like thus and hence, introduces a result. Although introduces a contrast or concession."
+      },
+      {
+        "id": "EGR11007",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking word is similar to as a result?",
+        "options": [
+          "Consequently",
+          "Furthermore",
+          "For instance",
+          "Next"
+        ],
+        "correct": 0,
+        "explain": "Consequently is similar to as a result and introduces a consequence. Furthermore adds information."
+      },
+      {
+        "id": "EGR11008",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which phrase introduces one result of the previous point?",
+        "options": [
+          "One consequence of this is that.",
+          "To begin with, as we have said.",
+          "For instance, as we have seen.",
+          "Next, we can see the result."
+        ],
+        "correct": 0,
+        "explain": "One consequence of this is that, like one result is that or because of this, introduces a consequence. To begin with gives the first point."
+      },
+      {
+        "id": "EGR11009",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking word is similar to because?",
+        "options": [
+          "As",
+          "For instance",
+          "Furthermore",
+          "Lastly"
+        ],
+        "correct": 0,
+        "explain": "As can introduce a reason, just like because. For instance introduces an example and furthermore adds information."
+      },
+      {
+        "id": "EGR11010",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which phrase is used to begin a presentation?",
+        "options": [
+          "I'd like to start by explaining...",
+          "To carry on from this first point...",
+          "So to sum up...",
+          "Does anybody have any opinions..."
+        ],
+        "correct": 0,
+        "explain": "The opening phrase is (I'd like to start by explaining), used at the start of a presentation. The closing phrase is (So to sum up), which signals the end, while (To carry on from this first point) continues a point already made."
+      },
+      {
+        "id": "EGR11011",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which phrase is used to continue the same point in a presentation?",
+        "options": [
+          "To carry on from this first point...",
+          "I'd like to start by explaining...",
+          "So to sum up...",
+          "That seems like a very good point..."
+        ],
+        "correct": 0,
+        "explain": "The phrase (To carry on from this first point) keeps the same point going. By contrast, (So to sum up) concludes the talk, and (That seems like a very good point) confirms a point."
+      },
+      {
+        "id": "EGR11012",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which phrase is used to disagree with a point?",
+        "options": [
+          "I don't think that is the main reason...",
+          "That seems like a very good point...",
+          "As well as this issue...",
+          "So to sum up..."
+        ],
+        "correct": 0,
+        "explain": "The phrase (I don't think that is the main reason) is used to disagree with a point. By contrast, (That seems like a very good point) confirms it, and (As well as this issue) adds another issue."
+      },
+      {
+        "id": "EGR11013",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which phrase is used to confirm that a point is good?",
+        "options": [
+          "That seems like a very good point...",
+          "I don't think that is the main reason...",
+          "As well as this issue...",
+          "So to sum up..."
+        ],
+        "correct": 0,
+        "explain": "The phrase (That seems like a very good point) confirms that a point is good. Meanwhile, (As well as this issue) adds another issue, and (I don't think that is the main reason) disagrees."
+      },
+      {
+        "id": "EGR11014",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which phrase is used to add another issue to the discussion?",
+        "options": [
+          "As well as this issue...",
+          "I don't think that is the main reason...",
+          "So to sum up...",
+          "Does anybody have any opinions..."
+        ],
+        "correct": 0,
+        "explain": "The phrase (As well as this issue) adds another issue to the discussion. Meanwhile, (I don't think that is the main reason) expresses disagreement and (So to sum up) concludes."
+      },
+      {
+        "id": "EGR11015",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which phrase is used to conclude a presentation?",
+        "options": [
+          "So to sum up...",
+          "I'd like to start by explaining...",
+          "To carry on from this first point...",
+          "That seems like a very good point..."
+        ],
+        "correct": 0,
+        "explain": "The phrase (So to sum up) is used to conclude a presentation. By contrast, (I'd like to start by explaining) opens it and (To carry on from this first point) continues a point."
+      },
+      {
+        "id": "EGR11016",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which word means a person who answers a questionnaire?",
+        "options": [
+          "Respondent",
+          "Interviewer",
+          "Interviewee",
+          "Sample"
+        ],
+        "correct": 0,
+        "explain": "A respondent is a person who answers a questionnaire. An interviewee is a person who is interviewed."
+      },
+      {
+        "id": "EGR11017",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which word means a weakness or restriction of a study?",
+        "options": [
+          "Limitation",
+          "Implication",
+          "Recommendation",
+          "Discussion"
+        ],
+        "correct": 0,
+        "explain": "A limitation is a weakness or restriction of a study. An implication is what the findings suggest."
+      },
+      {
+        "id": "EGR11018",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which word means the section that interprets the results?",
+        "options": [
+          "Discussion",
+          "Results",
+          "Method",
+          "Questionnaire"
+        ],
+        "correct": 0,
+        "explain": "The discussion interprets the results and considers their implications. The results section presents the findings."
+      },
+      {
+        "id": "EGR11019",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which word means a suggestion for future action or research?",
+        "options": [
+          "Recommendation",
+          "Limitation",
+          "Findings",
+          "Method"
+        ],
+        "correct": 0,
+        "explain": "A recommendation suggests future action or research. A limitation is a weakness of the study."
+      },
+      {
+        "id": "EGR11020",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which word means the systematic plan of the study?",
+        "options": [
+          "Method",
+          "Discussion",
+          "Findings",
+          "Recommendation"
+        ],
+        "correct": 0,
+        "explain": "The method is the systematic plan of the study, describing how the research was carried out. The discussion interprets the results."
+      },
+      {
+        "id": "EGR11021",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which word means the person who asks the questions in an interview?",
+        "options": [
+          "Interviewer",
+          "Interviewee",
+          "Respondent",
+          "Sample"
+        ],
+        "correct": 0,
+        "explain": "An interviewer is the person who asks the questions. An interviewee is the person who answers them."
+      },
+      {
+        "id": "EGR11022",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which verb means to carry out research or a survey?",
+        "options": [
+          "Conduct",
+          "Respond",
+          "Interview",
+          "Survey"
+        ],
+        "correct": 0,
+        "explain": "Conduct means to carry out research or a survey. Undertake is a similar verb."
+      },
+      {
+        "id": "EGR11023",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Complete the sentence: '___ overwhelming majority of studies supported the treatment'.",
+        "options": [
+          "An",
+          "A",
+          "Much",
+          "Many"
+        ],
+        "correct": 0,
+        "explain": "An is used before a vowel sound: an overwhelming majority. The phrase follows the pattern a or an plus adjective plus majority or minority."
+      },
+      {
+        "id": "EGR11024",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Complete the sentence: '___ slight majority of respondents agreed'.",
+        "options": [
+          "A",
+          "An",
+          "Many",
+          "Much"
+        ],
+        "correct": 0,
+        "explain": "A is used before a consonant sound: a slight majority. The phrase follows the pattern a or an plus adjective plus majority or minority."
+      },
+      {
+        "id": "EGR11025",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Complete the sentence: '___ a quarter of the patients dropped out'.",
+        "options": [
+          "Less than",
+          "A lot",
+          "Many",
+          "Few"
+        ],
+        "correct": 0,
+        "explain": "Less than is used before a quarter, half, a third or a percentage. Less than a quarter means fewer than 25 per cent."
+      },
+      {
+        "id": "EGR11026",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which prefix is used in pathogen, meaning disease?",
+        "options": [
+          "Path-",
+          "Pan-",
+          "Chrom-",
+          "Co-"
+        ],
+        "correct": 0,
+        "explain": "Path- is the prefix meaning disease and appears in pathogen. Pan- means all, as in pandemic."
+      },
+      {
+        "id": "EGR11027",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which prefix is used in pandemic, meaning all?",
+        "options": [
+          "Pan-",
+          "Path-",
+          "Nano-",
+          "Dys-"
+        ],
+        "correct": 0,
+        "explain": "Pan- is the prefix meaning all and appears in pandemic. Path- means disease, as in pathogen."
+      },
+      {
+        "id": "EGR11028",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which word is the noun form of inherit?",
+        "options": [
+          "Inheritance",
+          "Inherit",
+          "Inherited",
+          "Inheriting"
+        ],
+        "correct": 0,
+        "explain": "Inheritance is the noun formed from inherit. Inherited is the adjective or past form."
+      },
+      {
+        "id": "EGR11029",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which word is the noun form of mutate?",
+        "options": [
+          "Mutation",
+          "Mutate",
+          "Mutated",
+          "Mutating"
+        ],
+        "correct": 0,
+        "explain": "Mutation is the noun formed from mutate. Mutated is the adjective or past form."
+      },
+      {
+        "id": "EGR11030",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which word is the noun form of vary?",
+        "options": [
+          "Variation",
+          "Vary",
+          "Various",
+          "Varied"
+        ],
+        "correct": 0,
+        "explain": "Variation is the noun formed from vary. Various and varied are adjectives."
+      },
+      {
+        "id": "EGR11031",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which sentence uses tentative language?",
+        "options": [
+          "The treatment may reduce pain.",
+          "The treatment reduces pain.",
+          "The treatment clearly cures the disease.",
+          "The treatment is certain to cure the disease."
+        ],
+        "correct": 0,
+        "explain": "May makes the claim tentative, leaving open the possibility that the treatment reduces pain. Reduces states the claim as a fact."
+      },
+      {
+        "id": "EGR11032",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which sentence makes the most confident claim?",
+        "options": [
+          "The results clearly show that the drug is effective.",
+          "The results may suggest that the drug is effective.",
+          "The results seem to indicate a possible effect.",
+          "The results could be interpreted as positive."
+        ],
+        "correct": 0,
+        "explain": "Clearly show that presents the conclusion as certain. May suggest, seem to indicate and could be interpreted are tentative."
+      },
+      {
+        "id": "EGR11033",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which phrase is a hedge in academic writing?",
+        "options": [
+          "It could be argued that",
+          "The results prove that",
+          "It is certain that",
+          "Everyone knows that"
+        ],
+        "correct": 0,
+        "explain": "It could be argued that is a hedge: it presents a claim cautiously. The results prove that and it is certain that state a claim with full confidence."
+      },
+      {
+        "id": "EGR11034",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking word introduces a contrast?",
+        "options": [
+          "However",
+          "Moreover",
+          "Therefore",
+          "For example"
+        ],
+        "correct": 0,
+        "explain": "However introduces a contrast or concession. Moreover adds information and therefore introduces a result."
+      },
+      {
+        "id": "EGR11035",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking word introduces a concession?",
+        "options": [
+          "Although",
+          "Moreover",
+          "So",
+          "For instance"
+        ],
+        "correct": 0,
+        "explain": "Although introduces a concession, as in although the sample was small, the results were clear. Moreover adds information."
+      },
+      {
+        "id": "EGR11036",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking phrase introduces a cause?",
+        "options": [
+          "Because of",
+          "However",
+          "For instance",
+          "Finally"
+        ],
+        "correct": 0,
+        "explain": "Because of introduces a cause or reason. However introduces a contrast."
+      },
+      {
+        "id": "EGR11037",
+        "type": "mcq",
+        "cat": "EGR_Unit11-12",
+        "q": "Which linking word shows the consequence of the previous point?",
+        "options": [
+          "Consequently",
+          "Although",
+          "Moreover",
+          "For instance"
+        ],
+        "correct": 0,
+        "explain": "Consequently introduces a result or consequence. Although introduces a concession and moreover adds information."
+      }
+    ]
+  }
+}

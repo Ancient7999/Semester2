@@ -1,0 +1,831 @@
+{
+  "id": "ch05-ionic-covalent-compounds",
+  "subject": "Chemistry – General",
+  "subjectId": "chemistry_general",
+  "title": "Chapter 5 – The Structure and Properties of Ionic and Covalent Compounds",
+  "formSize": 53,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHG05001",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is atomic radius?",
+        "options": [
+          "Distance from the nucleus to the outermost stable orbital.",
+          "Energy needed to remove an outer electron.",
+          "Attraction of an atom for bonding electrons.",
+          "Number of electron shells in an atom."
+        ],
+        "correct": 0,
+        "explain": "Atomic radius is the distance from the atomic nucleus to the outermost stable electron orbital. It decreases from left to right across a period and increases from top to bottom down a group."
+      },
+      {
+        "id": "CHG05002",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "How does atomic radius change across a period?",
+        "options": [
+          "It decreases",
+          "It increases",
+          "It stays the same",
+          "It first increases then decreases"
+        ],
+        "correct": 0,
+        "explain": "Atomic radius decreases from left to right across a period. Going down a group, atomic radius increases because more electron shells are added."
+      },
+      {
+        "id": "CHG05003",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "How does electronegativity change across a period?",
+        "options": [
+          "It increases",
+          "It decreases",
+          "It stays unchanged",
+          "It increases then decreases"
+        ],
+        "correct": 0,
+        "explain": "Electronegativity increases from left to right across a period and decreases going down a group. It is high for nonmetals and low for metals."
+      },
+      {
+        "id": "CHG05004",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Which element has the highest electronegativity?",
+        "options": [
+          "Fluorine",
+          "Oxygen",
+          "Chlorine",
+          "Sodium"
+        ],
+        "correct": 0,
+        "explain": "Fluorine has the highest electronegativity of all elements. Electronegativity is a measure of an atom's attraction for its outer bonding electrons."
+      },
+      {
+        "id": "CHG05005",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Which statement defines electronegativity?",
+        "options": [
+          "Attraction of an atom for outer bonding electrons.",
+          "Distance from nucleus to the outer stable orbital.",
+          "Energy released when an electron is added.",
+          "Number of protons in the nucleus."
+        ],
+        "correct": 0,
+        "explain": "Electronegativity is a measure of an atom's attraction for its outer bonding electrons. It increases across a period and decreases down a group, with fluorine highest."
+      },
+      {
+        "id": "CHG05006",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Which statement describes an ionic bond?",
+        "options": [
+          "Metal and nonmetal with electron transfer and large ΔEN.",
+          "Nonmetals sharing electrons equally.",
+          "Nonmetals sharing electrons unequally.",
+          "Two metals sharing a sea of electrons."
+        ],
+        "correct": 0,
+        "explain": "An ionic bond occurs between metal and nonmetal ions, results from electron transfer and has a large electronegativity difference of 1.8 or more. K–Cl (ΔEN 2.2) and Na–N (ΔEN 2.1) are examples."
+      },
+      {
+        "id": "CHG05007",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Which electronegativity difference corresponds to a nonpolar covalent bond?",
+        "options": [
+          "0.0 to 0.4",
+          "0.5 to 1.7",
+          "1.8 or more",
+          "2.0 to 3.0"
+        ],
+        "correct": 0,
+        "explain": "Nonpolar covalent bonds occur between nonmetals sharing electrons equally or almost equally, with ΔEN 0.0–0.4. Examples are N–N (0.0), Cl–Br (0.2) and H–Si (0.3)."
+      },
+      {
+        "id": "CHG05008",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Which electronegativity difference corresponds to a polar covalent bond?",
+        "options": [
+          "0.5 to 1.7",
+          "0.0 to 0.4",
+          "1.8 or more",
+          "2.5 to 3.0"
+        ],
+        "correct": 0,
+        "explain": "Polar covalent bonds occur between nonmetals that share electrons unequally, with ΔEN 0.5–1.7. Examples are O–Cl (0.5), C–Cl (0.5) and O–S (1.0)."
+      },
+      {
+        "id": "CHG05009",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "K has EN 0.8 and Cl has EN 3.0. What type of bond forms between them?",
+        "options": [
+          "Ionic",
+          "Nonpolar covalent",
+          "Polar covalent",
+          "Metallic"
+        ],
+        "correct": 0,
+        "explain": "ΔEN = 3.0 − 0.8 = 2.2, which is 1.8 or more, so the K–Cl bond is ionic. Ionic bonds involve electron transfer between a metal and a nonmetal."
+      },
+      {
+        "id": "CHG05010",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "N and N both have EN 3.0. What type of bond forms between them?",
+        "options": [
+          "Nonpolar covalent",
+          "Polar covalent",
+          "Ionic",
+          "Metallic"
+        ],
+        "correct": 0,
+        "explain": "ΔEN = 3.0 − 3.0 = 0.0, so the N–N bond is nonpolar covalent. Nonpolar covalent bonds have ΔEN from 0.0 to 0.4."
+      },
+      {
+        "id": "CHG05011",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "O has EN 3.5 and S has EN 2.5. What type of bond forms between them?",
+        "options": [
+          "Polar covalent",
+          "Nonpolar covalent",
+          "Ionic",
+          "Metallic"
+        ],
+        "correct": 0,
+        "explain": "ΔEN = 3.5 − 2.5 = 1.0, so the O–S bond is polar covalent. Polar covalent bonds have ΔEN in the range 0.5–1.7."
+      },
+      {
+        "id": "CHG05012",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "SiO₂ is classified as which type of compound?",
+        "options": [
+          "Polar covalent",
+          "Ionic",
+          "Nonpolar covalent",
+          "Metallic"
+        ],
+        "correct": 0,
+        "explain": "Si has EN 1.8 and O has EN 3.5, giving ΔEN = 1.7, which is in the polar covalent range. The Si–O bond is therefore polar covalent."
+      },
+      {
+        "id": "CHG05013",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Which rule correctly classifies an element combination as a covalent compound?",
+        "options": [
+          "Nonmetal + nonmetal",
+          "Metal + nonmetal",
+          "Metal + polyatomic ion",
+          "Metal + nonmetal with ΔEN 2.2"
+        ],
+        "correct": 0,
+        "explain": "Nonmetal + nonmetal forms a covalent compound, while metal + nonmetal and metal + polyatomic ion form ionic compounds. Metals include Group A and Group B metals."
+      },
+      {
+        "id": "CHG05014",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Why is calcium phosphide written as Ca₃P₂?",
+        "options": [
+          "Three Ca²⁺ balance two P³⁻ for a neutral formula.",
+          "Two Ca²⁺ balance three P³⁻ for a neutral formula.",
+          "Ca and P combine in a 1:1 ratio.",
+          "The formula is based on atomic masses."
+        ],
+        "correct": 0,
+        "explain": "Ca²⁺ and P³⁻ must balance charge: 3 × (+2) = +6 and 2 × (−3) = −6. The least common multiple 6 gives Ca₃P₂ as a neutral formula unit."
+      },
+      {
+        "id": "CHG05015",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the correct formula from Na⁺ and S²⁻?",
+        "options": [
+          "Na₂S",
+          "NaS",
+          "NaS₂",
+          "Na₂S₂"
+        ],
+        "correct": 0,
+        "explain": "Two Na⁺ ions (+2 total) balance one S²⁻ (−2), giving Na₂S. The metal ion is written first in an ionic formula."
+      },
+      {
+        "id": "CHG05016",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the correct formula from Mg²⁺ and N³⁻?",
+        "options": [
+          "Mg₃N₂",
+          "MgN",
+          "Mg₂N₃",
+          "MgN₂"
+        ],
+        "correct": 0,
+        "explain": "Charges must total zero: 3 Mg²⁺ give +6 and 2 N³⁻ give −6, so the formula is Mg₃N₂. The metal ion is written first."
+      },
+      {
+        "id": "CHG05017",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the correct formula for magnesium phosphate?",
+        "options": [
+          "Mg₃(PO₄)₂",
+          "Mg₂(PO₄)₃",
+          "MgPO₄",
+          "Mg₃PO₄"
+        ],
+        "correct": 0,
+        "explain": "Mg²⁺ and PO₄³⁻ need 3 × (+2) = +6 and 2 × (−3) = −6, so the formula is Mg₃(PO₄)₂. The polyatomic ion is placed in parentheses when more than one is needed."
+      },
+      {
+        "id": "CHG05018",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of NaCl?",
+        "options": [
+          "Sodium chloride",
+          "Sodium chlorite",
+          "Sodium chlorate",
+          "Chloride sodium"
+        ],
+        "correct": 0,
+        "explain": "For a Group A metal with a nonmetal, the metal keeps its name and the nonmetal ends in -ide. NaCl is therefore sodium chloride."
+      },
+      {
+        "id": "CHG05019",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of Na₂O?",
+        "options": [
+          "Sodium oxide",
+          "Sodium dioxide",
+          "Disodium monoxide",
+          "Sodium oxygen"
+        ],
+        "correct": 0,
+        "explain": "Na₂O contains the oxide ion, O²⁻, so it is named sodium oxide. For ionic compounds no Greek prefixes are used for the metal and nonmetal names."
+      },
+      {
+        "id": "CHG05020",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the systematic (Stock) name of FeCl₃?",
+        "options": [
+          "Iron(III) chloride",
+          "Iron(II) chloride",
+          "Ferric chloride",
+          "Ferrous chloride"
+        ],
+        "correct": 0,
+        "explain": "FeCl₃ has three Cl⁻, so iron is Fe³⁺ and the Stock name is iron(III) chloride. The older common name is ferric chloride."
+      },
+      {
+        "id": "CHG05021",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the systematic (Stock) name of Cu₂O?",
+        "options": [
+          "Copper(I) oxide",
+          "Copper(II) oxide",
+          "Cupric oxide",
+          "Cuprous oxide"
+        ],
+        "correct": 0,
+        "explain": "Cu₂O contains two Cu⁺ ions to balance one O²⁻, so the Stock name is copper(I) oxide. Its common name is cuprous oxide."
+      },
+      {
+        "id": "CHG05022",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the common name of FeCl₂?",
+        "options": [
+          "Ferrous chloride",
+          "Ferric chloride",
+          "Iron(II) chloride",
+          "Iron(III) chloride"
+        ],
+        "correct": 0,
+        "explain": "FeCl₂ has Fe²⁺ and its common name is ferrous chloride; the Stock name is iron(II) chloride. FeCl₃ (Fe³⁺) is ferric chloride."
+      },
+      {
+        "id": "CHG05023",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of NH₄Cl?",
+        "options": [
+          "Ammonium chloride",
+          "Ammonia chloride",
+          "Ammonium chlorite",
+          "Ammonium chlorate"
+        ],
+        "correct": 0,
+        "explain": "NH₄⁺ is the polyatomic ammonium ion, and Cl⁻ is chloride, so NH₄Cl is ammonium chloride. In naming, the cation comes first and the anion second."
+      },
+      {
+        "id": "CHG05024",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of Ca(OH)₂?",
+        "options": [
+          "Calcium hydroxide",
+          "Calcium oxide",
+          "Calcium dihydroxide",
+          "Calcium hydrogen oxide"
+        ],
+        "correct": 0,
+        "explain": "Ca²⁺ combines with two OH⁻ ions, the hydroxide ion, so the compound is calcium hydroxide. Greek prefixes are not used in ionic names."
+      },
+      {
+        "id": "CHG05025",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of Cu(NO₃)₂?",
+        "options": [
+          "Copper(II) nitrate",
+          "Copper(I) nitrate",
+          "Copper(II) nitrite",
+          "Copper nitrate"
+        ],
+        "correct": 0,
+        "explain": "Two NO₃⁻ ions balance Cu²⁺, so the compound is copper(II) nitrate. NO₃⁻ is nitrate, whereas NO₂⁻ is nitrite."
+      },
+      {
+        "id": "CHG05026",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the correct formula for sodium sulfate?",
+        "options": [
+          "Na₂SO₄",
+          "NaSO₄",
+          "Na₂SO₃",
+          "Na(SO₄)₂"
+        ],
+        "correct": 0,
+        "explain": "Two Na⁺ ions balance SO₄²⁻, giving Na₂SO₄. Sodium sulfite would be Na₂SO₃, with the SO₃²⁻ ion."
+      },
+      {
+        "id": "CHG05027",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the correct formula for calcium carbonate?",
+        "options": [
+          "CaCO₃",
+          "Ca₂CO₃",
+          "Ca(CO₃)₂",
+          "CaCO₂"
+        ],
+        "correct": 0,
+        "explain": "Ca²⁺ and CO₃²⁻ have equal and opposite charges, so one of each gives CaCO₃. Carbonate is the polyatomic ion CO₃²⁻."
+      },
+      {
+        "id": "CHG05028",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the correct formula for iron(III) sulfide?",
+        "options": [
+          "Fe₂S₃",
+          "Fe₃S₂",
+          "FeS",
+          "Fe₂S"
+        ],
+        "correct": 0,
+        "explain": "Iron(III) is Fe³⁺ and sulfide is S²⁻; 2 × (+3) = +6 and 3 × (−2) = −6, so the formula is Fe₂S₃. The Roman numeral specifies the charge on the metal ion."
+      },
+      {
+        "id": "CHG05029",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the correct formula for aluminum oxide?",
+        "options": [
+          "Al₂O₃",
+          "Al₃O₂",
+          "AlO",
+          "Al₂O"
+        ],
+        "correct": 0,
+        "explain": "Al³⁺ and O²⁻ require 2 Al and 3 O to give +6 and −6, so aluminum oxide is Al₂O₃. The metal ion is written first."
+      },
+      {
+        "id": "CHG05030",
+        "type": "matching",
+        "cat": "CHG_Ch05",
+        "q": "Match each polyatomic ion to its name.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "NH₄⁺"
+          },
+          {
+            "id": "2",
+            "text": "NO₃⁻"
+          },
+          {
+            "id": "3",
+            "text": "SO₄²⁻"
+          },
+          {
+            "id": "4",
+            "text": "PO₄³⁻"
+          },
+          {
+            "id": "5",
+            "text": "HCO₃⁻"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Phosphate"
+          },
+          {
+            "id": "B",
+            "text": "Nitrate"
+          },
+          {
+            "id": "C",
+            "text": "Bicarbonate"
+          },
+          {
+            "id": "D",
+            "text": "Sulfate"
+          },
+          {
+            "id": "E",
+            "text": "Ammonium"
+          }
+        ],
+        "correct_pairs": {
+          "1": "E",
+          "2": "B",
+          "3": "D",
+          "4": "A",
+          "5": "C"
+        },
+        "explain": "NH₄⁺ is ammonium, NO₃⁻ nitrate, SO₄²⁻ sulfate, PO₄³⁻ phosphate and HCO₃⁻ bicarbonate. NaHCO₃, for example, is sodium bicarbonate."
+      },
+      {
+        "id": "CHG05031",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Which Greek prefix indicates four atoms?",
+        "options": [
+          "Tetra-",
+          "Tri-",
+          "Penta-",
+          "Hexa-"
+        ],
+        "correct": 0,
+        "explain": "The Greek prefixes indicate atom counts: di- 2, tri- 3, tetra- 4, penta- 5, hexa- 6, hepta- 7, octa- 8, nona- 9, deca- 10. P₄O₁₀ is tetraphosphorus decaoxide."
+      },
+      {
+        "id": "CHG05032",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of N₂O₄?",
+        "options": [
+          "Dinitrogen tetraoxide",
+          "Nitrogen tetraoxide",
+          "Dinitrogen dioxide",
+          "Nitrogen oxide"
+        ],
+        "correct": 0,
+        "explain": "Two N atoms give the prefix di- and four O atoms give tetra-, so N₂O₄ is dinitrogen tetraoxide. Greek prefixes are used in molecular compound names."
+      },
+      {
+        "id": "CHG05033",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of P₄O₁₀?",
+        "options": [
+          "Tetraphosphorus decaoxide",
+          "Phosphorus decaoxide",
+          "Tetraphosphorus oxide",
+          "Decaphosphorus tetraoxide"
+        ],
+        "correct": 0,
+        "explain": "Four P atoms give tetra- and ten O atoms give deca-, so P₄O₁₀ is tetraphosphorus decaoxide. The second element ends in -ide."
+      },
+      {
+        "id": "CHG05034",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of S₂Cl₂?",
+        "options": [
+          "Disulfur dichloride",
+          "Sulfur dichloride",
+          "Disulfur chloride",
+          "Sulfur tetrachloride"
+        ],
+        "correct": 0,
+        "explain": "Two S atoms and two Cl atoms give disulfur dichloride. Both atom counts are indicated by Greek prefixes in molecular names."
+      },
+      {
+        "id": "CHG05035",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of CO?",
+        "options": [
+          "Carbon monoxide",
+          "Carbon dioxide",
+          "Monocarbon monoxide",
+          "Carbon oxide"
+        ],
+        "correct": 0,
+        "explain": "CO has one C and one O, so it is carbon monoxide. The prefix mono- is usually omitted for the first element, while CO₂ is carbon dioxide."
+      },
+      {
+        "id": "CHG05036",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the correct formula for dinitrogen pentaoxide?",
+        "options": [
+          "N₂O₅",
+          "N₂O₄",
+          "N₅O₂",
+          "NO₂"
+        ],
+        "correct": 0,
+        "explain": "Di- means two N atoms and penta- means five O atoms, so the formula is N₂O₅. N₂O₄ is dinitrogen tetraoxide and NO₂ is nitrogen dioxide."
+      },
+      {
+        "id": "CHG05037",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of HF as an acid?",
+        "options": [
+          "Hydrofluoric acid",
+          "Fluoric acid",
+          "Hydrogen fluoride acid",
+          "Fluorous acid"
+        ],
+        "correct": 0,
+        "explain": "Binary acids such as HF are named with the prefix hydro- and the suffix -ic acid, giving hydrofluoric acid. HCl, HBr and HI are hydrochloric, hydrobromic and hydroiodic acids."
+      },
+      {
+        "id": "CHG05038",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of H₂SO₄?",
+        "options": [
+          "Sulfuric acid",
+          "Sulfurous acid",
+          "Hydrosulfuric acid",
+          "Sulfate acid"
+        ],
+        "correct": 0,
+        "explain": "H₂SO₄ is sulfuric acid, while H₂SO₃ is sulfurous acid. HNO₃ is nitric acid and HNO₂ is nitrous acid."
+      },
+      {
+        "id": "CHG05039",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of HNO₂?",
+        "options": [
+          "Nitrous acid",
+          "Nitric acid",
+          "Nitrate acid",
+          "Hydronitric acid"
+        ],
+        "correct": 0,
+        "explain": "HNO₂ is nitrous acid, while HNO₃ is nitric acid. Oxoacids with one fewer oxygen use the -ous ending."
+      },
+      {
+        "id": "CHG05040",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of HClO₃?",
+        "options": [
+          "Chloric acid",
+          "Chlorous acid",
+          "Hydrochloric acid",
+          "Perchloric acid"
+        ],
+        "correct": 0,
+        "explain": "HClO₃ is chloric acid, and HClO₂ would be chlorous acid. Hydrochloric acid is the binary acid HCl."
+      },
+      {
+        "id": "CHG05041",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Kidney stones most often result from calcium cations combining with which anions?",
+        "options": [
+          "Oxalate and phosphate",
+          "Chloride and sulfate",
+          "Nitrate and carbonate",
+          "Hydroxide and bicarbonate"
+        ],
+        "correct": 0,
+        "explain": "Kidney stones most often form when Ca²⁺ combines with oxalate (C₂O₄²⁻) or phosphate (PO₄³⁻). Calcium oxalate and calcium phosphate are ionic compounds that are only sparingly soluble in water."
+      },
+      {
+        "id": "CHG05042",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Which behaviour is associated with children who tend to form kidney stones?",
+        "options": [
+          "Drinking too little water and eating too much salt.",
+          "Drinking too much water and eating too little salt.",
+          "Eating too much dietary calcium.",
+          "Eating too little protein and fat."
+        ],
+        "correct": 0,
+        "explain": "Children who form stones often do not drink enough water and consume too much salt. Salt appears to favour transport of calcium ions to the kidney, and obesity is also associated with stone formation."
+      },
+      {
+        "id": "CHG05043",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Why is limiting dietary calcium NOT the answer for preventing kidney stones?",
+        "options": [
+          "Dietary calcium binds oxalate before it reaches the kidneys.",
+          "Dietary calcium directly dissolves existing stones.",
+          "Dietary calcium increases urine flow.",
+          "Dietary calcium removes phosphate from the blood."
+        ],
+        "correct": 0,
+        "explain": "Dietary calcium is beneficial because it binds oxalate ions before they reach the kidneys. Restricting calcium is not advised, since calcium also helps prevent osteoporosis and dental caries."
+      },
+      {
+        "id": "CHG05044",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Hypertension is linked to which dietary ion ratio?",
+        "options": [
+          "Na⁺/K⁺ ratio of about 0.6",
+          "Na⁺/K⁺ ratio of about 6.0",
+          "Ca²⁺/Mg²⁺ ratio of about 0.6",
+          "Cl⁻/Na⁺ ratio of about 0.6"
+        ],
+        "correct": 0,
+        "explain": "The sodium ion/potassium ion ratio should be about 0.6, meaning the diet should contain about 67% more potassium than sodium. This ratio is more important than excess sodium alone in blood pressure control."
+      },
+      {
+        "id": "CHG05045",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Which foods are recommended to lower sodium and increase potassium?",
+        "options": [
+          "Fresh fruits, vegetables and unsalted nuts",
+          "Potato chips and French fries",
+          "Canned soups and sandwich meats",
+          "Sport drinks and frozen dinners"
+        ],
+        "correct": 0,
+        "explain": "Fresh fruits and vegetables, fruit juices, cereals, unsalted nuts and cooked dried beans are low in sodium and high in potassium. Snack foods, processed foods and sport drinks are very high in salt."
+      },
+      {
+        "id": "CHG05046",
+        "type": "multi",
+        "cat": "CHG_Ch05",
+        "q": "Which of the following compounds are ionic?",
+        "options": [
+          "NaCl",
+          "CaO",
+          "CO₂",
+          "CH₄"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explain": "NaCl and CaO are ionic compounds formed from a metal and a nonmetal. CO₂ and CH₄ are molecular (covalent) compounds formed from nonmetals only."
+      },
+      {
+        "id": "CHG05047",
+        "type": "saq",
+        "cat": "CHG_Ch05",
+        "q": "What is the systematic (Stock) name of Cu₂O?",
+        "answer": "Copper(I) oxide",
+        "accept": [
+          "Copper(I) oxide",
+          "Copper (I) oxide",
+          "Copper(I)oxide",
+          "copper(I) oxide"
+        ],
+        "explain": "Cu₂O has two Cu⁺ ions balancing one O²⁻, so its Stock name is copper(I) oxide. The older common name for this compound is cuprous oxide."
+      },
+      {
+        "id": "CHG05048",
+        "type": "stepped",
+        "cat": "CHG_Ch05",
+        "q": "Use electronegativity values to classify bonds: K 0.8, Cl 3.0, N 3.0, O 3.5, S 2.5.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What is the electronegativity difference in K–Cl?",
+            "options": [
+              "2.2",
+              "2.1",
+              "3.8",
+              "0.8"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The K–Cl difference is 2.2. Which bond type does a difference of 2.2 indicate?",
+            "options": [
+              "Ionic",
+              "Nonpolar covalent",
+              "Polar covalent",
+              "Metallic"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Unlike the K–Cl difference of 2.2, a difference of 0.2 is classified as which type?",
+            "options": [
+              "Nonpolar covalent",
+              "Polar covalent",
+              "Ionic",
+              "Metallic"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "For K–Cl, ΔEN = 3.0 − 0.8 = 2.2, which is 1.8 or more, so the bond is ionic. A difference of 0.2 falls in the 0.0–0.4 range, making the bond nonpolar covalent."
+      },
+      {
+        "id": "CHG05049",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the correct name of Li₂CO₃?",
+        "options": [
+          "Lithium carbonate",
+          "Lithium bicarbonate",
+          "Lithium carbide",
+          "Lithium carbonite"
+        ],
+        "correct": 0,
+        "explain": "Lithium forms the Li⁺ ion and carbonate is the CO₃²⁻ ion. Two lithium ions balance one carbonate ion, so the compound is lithium carbonate."
+      },
+      {
+        "id": "CHG05050",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the correct name of Fe₂O₃?",
+        "options": [
+          "Iron(III) oxide",
+          "Iron(II) oxide",
+          "Iron oxide(III)",
+          "Diiron trioxide"
+        ],
+        "correct": 0,
+        "explain": "Oxygen is O²⁻ and three oxide ions carry a total charge of 6−. Each of the two iron ions must therefore be Fe³⁺, so the name is iron(III) oxide."
+      },
+      {
+        "id": "CHG05051",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the formula of copper(I) sulfate?",
+        "options": [
+          "Cu₂SO₄",
+          "CuSO₄",
+          "Cu₂(SO₄)₂",
+          "CuSO₃"
+        ],
+        "correct": 0,
+        "explain": "Copper(I) is Cu⁺ and sulfate is SO₄²⁻. Two Cu⁺ ions are needed to balance one SO₄²⁻ ion, giving Cu₂SO₄."
+      },
+      {
+        "id": "CHG05052",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "What is the name of NO₂?",
+        "options": [
+          "Nitrogen dioxide",
+          "Nitrogen oxide",
+          "Dinitrogen oxide",
+          "Nitrogen monoxide"
+        ],
+        "correct": 0,
+        "explain": "NO₂ contains one nitrogen atom and two oxygen atoms, so it is named nitrogen dioxide. The name nitrogen monoxide belongs to NO, which has only one oxygen atom."
+      },
+      {
+        "id": "CHG05053",
+        "type": "mcq",
+        "cat": "CHG_Ch05",
+        "q": "Which polyatomic ion is NO₂⁻?",
+        "options": [
+          "Nitrite",
+          "Nitrate",
+          "Sulfite",
+          "Hydroxide"
+        ],
+        "correct": 0,
+        "explain": "NO₂⁻ is the nitrite ion, with a single negative charge. Replacing the suffix -ite by -ate gives nitrate, NO₃⁻."
+      }
+    ]
+  }
+}

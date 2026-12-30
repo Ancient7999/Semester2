@@ -1,0 +1,1441 @@
+{
+  "id": "chem-org-ch02-unsaturated-hydrocarbons",
+  "subject": "Chemistry – Organic",
+  "subjectId": "chemistry_organic",
+  "title": "Chapter 2 – The Unsaturated Hydrocarbons: Alkenes, Alkynes and Benzene",
+  "formSize": 86,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHO02001",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which suffix is used in IUPAC names for a carbon-carbon double bond?",
+        "options": [
+          "-ene",
+          "-yne",
+          "-ane",
+          "-ol"
+        ],
+        "correct": 0,
+        "explain": "A double bond is shown by the suffix -ene, as in ethene. A triple bond uses -yne and an alcohol uses -ol."
+      },
+      {
+        "id": "CHO02002",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which suffix is used in IUPAC names for a carbon-carbon triple bond?",
+        "options": [
+          "-yne",
+          "-ene",
+          "-ane",
+          "-yl"
+        ],
+        "correct": 0,
+        "explain": "A triple bond is shown by the suffix -yne, as in ethyne. A double bond uses -ene."
+      },
+      {
+        "id": "CHO02003",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "When numbering an alkene chain, from which end do you start?",
+        "options": [
+          "End nearest the double bond",
+          "End nearest the longest branch",
+          "End with the most hydrogens",
+          "Either end gives the same number"
+        ],
+        "correct": 0,
+        "explain": "The chain is numbered from the end that gives the double bond the lowest possible locant. The same principle gives the lowest locant to a triple bond."
+      },
+      {
+        "id": "CHO02004",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which chain is chosen as the parent when naming an alkene?",
+        "options": [
+          "Longest chain with the double bond",
+          "Longest chain regardless of bonds",
+          "Shortest chain with the double bond",
+          "Chain with most substituents"
+        ],
+        "correct": 0,
+        "explain": "The parent chain must be the longest continuous chain that contains the double bond. Other groups are then named as prefixes."
+      },
+      {
+        "id": "CHO02005",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the correct IUPAC name for CH₃CH=CHCH₃?",
+        "options": [
+          "2-Butene",
+          "1-Butene",
+          "2-Butyne",
+          "Butane"
+        ],
+        "correct": 0,
+        "explain": "The longest chain has four carbons with a double bond, giving butene. The double bond starts at carbon 2, so the name is 2-butene."
+      },
+      {
+        "id": "CHO02006",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the molecular formula of pentyne?",
+        "options": [
+          "C₅H₈",
+          "C₅H₁₀",
+          "C₅H₁₂",
+          "C₅H₆"
+        ],
+        "correct": 0,
+        "explain": "Pentyne is a five-carbon alkyne, so it follows the formula CₙH₂ₙ₋₂: C₅H₈. Pentene would have C₅H₁₀."
+      },
+      {
+        "id": "CHO02007",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the molecular formula of ethene?",
+        "options": [
+          "C₂H₄",
+          "C₂H₆",
+          "C₂H₂",
+          "C₃H₆"
+        ],
+        "correct": 0,
+        "explain": "Ethene is the two-carbon alkene, with the formula C₂H₄. Ethane is C₂H₆ and ethyne is C₂H₂."
+      },
+      {
+        "id": "CHO02008",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the molecular formula of propyne?",
+        "options": [
+          "C₃H₄",
+          "C₃H₆",
+          "C₃H₈",
+          "C₄H₆"
+        ],
+        "correct": 0,
+        "explain": "Propyne is the three-carbon alkyne, so its formula is C₃H₄. Propene has C₃H₆ and propane has C₃H₈."
+      },
+      {
+        "id": "CHO02009",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which name corresponds to the formula C₆H₁₀?",
+        "options": [
+          "Hexyne",
+          "Hexene",
+          "Hexane",
+          "Heptyne"
+        ],
+        "correct": 0,
+        "explain": "C₆H₁₀ fits the alkyne formula CₙH₂ₙ₋₂ with n = 6, so the compound is hexyne. Hexene would be C₆H₁₂."
+      },
+      {
+        "id": "CHO02010",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which formula belongs to a nine-carbon alkene?",
+        "options": [
+          "C₉H₁₈",
+          "C₉H₁₆",
+          "C₉H₂₀",
+          "C₁₀H₂₀"
+        ],
+        "correct": 0,
+        "explain": "A nine-carbon alkene has the formula C₉H₁₈, following CₙH₂ₙ. Nonane would be C₉H₂₀."
+      },
+      {
+        "id": "CHO02011",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the IUPAC name of CH≡CCH₂CH₂CH₂CH₃?",
+        "options": [
+          "1-Hexyne",
+          "2-Hexyne",
+          "1-Hexene",
+          "Hexane"
+        ],
+        "correct": 0,
+        "explain": "The chain has six carbons with a triple bond, giving hexyne. The triple bond starts at carbon 1, so it is 1-hexyne."
+      },
+      {
+        "id": "CHO02012",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the IUPAC name of CH₃C≡CCH₂CH₃?",
+        "options": [
+          "2-Pentyne",
+          "1-Pentyne",
+          "3-Pentyne",
+          "2-Pentene"
+        ],
+        "correct": 0,
+        "explain": "The five-carbon chain contains a triple bond, so the root is pentyne. The triple bond starts at carbon 2, giving 2-pentyne."
+      },
+      {
+        "id": "CHO02013",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the IUPAC name of CH₂=CHCH₂CH₃?",
+        "options": [
+          "1-Butene",
+          "2-Butene",
+          "1-Butyne",
+          "Butane"
+        ],
+        "correct": 0,
+        "explain": "The four-carbon chain has a double bond, so the root is butene. The double bond starts at carbon 1, giving 1-butene."
+      },
+      {
+        "id": "CHO02014",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the IUPAC name of CH₃CH(CH₃)CH=CH₂?",
+        "options": [
+          "3-Methyl-1-butene",
+          "2-Methyl-3-butene",
+          "3-Methylbutane",
+          "1-Methyl-3-butene"
+        ],
+        "correct": 0,
+        "explain": "The longest chain containing the double bond has four carbons, numbered from the CH₂ end. A methyl group on carbon 3 makes it 3-methyl-1-butene."
+      },
+      {
+        "id": "CHO02015",
+        "type": "stepped",
+        "cat": "CHO_Ch02",
+        "q": "Consider the alkyne CH₃CH₂C≡CCH₂CH₂CH₃.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many carbons are in the longest chain of CH₃CH₂C≡CCH₂CH₂CH₃?",
+            "options": [
+              "Seven carbons",
+              "Six carbons",
+              "Eight carbons",
+              "Five carbons"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The alkyne CH₃CH₂C≡CCH₂CH₂CH₃ has seven carbons. What is the locant of the triple bond when numbering from the nearer end?",
+            "options": [
+              "3",
+              "4",
+              "2",
+              "5"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "With the triple bond at carbon 3, what is the IUPAC name of the alkyne with seven carbons?",
+            "options": [
+              "3-Heptyne",
+              "4-Heptyne",
+              "3-Hexyne",
+              "Heptane"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The longest chain contains seven carbons, so the root is heptyne. Numbering from the nearer end places the triple bond at carbon 3, giving 3-heptyne."
+      },
+      {
+        "id": "CHO02016",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "How many carbons are in the parent chain of 2-chloro-5-methyl-3-heptyne?",
+        "options": [
+          "Seven",
+          "Six",
+          "Five",
+          "Eight"
+        ],
+        "correct": 0,
+        "explain": "The parent root hept- means seven carbons, and the chain must include the triple bond. The substituents are a chlorine at carbon 2 and a methyl group at carbon 5."
+      },
+      {
+        "id": "CHO02017",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which name is correct for CH₃CH(CH₃)C≡CCH(Cl)CH₃?",
+        "options": [
+          "2-Chloro-5-methyl-3-hexyne",
+          "5-Chloro-2-methyl-3-hexyne",
+          "2-Chloro-4-methyl-3-hexyne",
+          "2-Chloro-5-methyl-3-heptyne"
+        ],
+        "correct": 0,
+        "explain": "The longest chain has six carbons including the triple bond, giving hexyne. Numbering from the right gives chlorine at carbon 2 and a methyl group at carbon 5, with the triple bond at carbon 3."
+      },
+      {
+        "id": "CHO02018",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which name describes a six-membered ring with one double bond and a methyl group at carbon 3?",
+        "options": [
+          "3-Methylcyclohexene",
+          "3-Methylcyclohexane",
+          "1-Methylcyclohexene",
+          "3-Methylcyclopentene"
+        ],
+        "correct": 0,
+        "explain": "The parent is a six-membered ring with one double bond, cyclohexene. A methyl group on carbon 3 gives 3-methylcyclohexene."
+      },
+      {
+        "id": "CHO02019",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the correct IUPAC name for a cyclohexene ring with chlorine at carbon 4?",
+        "options": [
+          "4-Chlorocyclohexene",
+          "3-Chlorocyclohexene",
+          "4-Chlorocyclohexane",
+          "1-Chlorocyclohexene"
+        ],
+        "correct": 0,
+        "explain": "The six-membered ring with a double bond is cyclohexene. Chlorine attached at carbon 4 gives 4-chlorocyclohexene."
+      },
+      {
+        "id": "CHO02020",
+        "type": "matching",
+        "cat": "CHO_Ch02",
+        "q": "Match each unsaturated hydrocarbon name with its molecular formula.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Ethene"
+          },
+          {
+            "id": "2",
+            "text": "Propene"
+          },
+          {
+            "id": "3",
+            "text": "Ethyne"
+          },
+          {
+            "id": "4",
+            "text": "Propyne"
+          },
+          {
+            "id": "5",
+            "text": "Hexyne"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "C₃H₄"
+          },
+          {
+            "id": "B",
+            "text": "C₆H₁₀"
+          },
+          {
+            "id": "C",
+            "text": "C₂H₄"
+          },
+          {
+            "id": "D",
+            "text": "C₃H₆"
+          },
+          {
+            "id": "E",
+            "text": "C₂H₂"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "D",
+          "3": "E",
+          "4": "A",
+          "5": "B"
+        },
+        "explain": "Ethene is C₂H₄ and propene is C₃H₆, following CₙH₂ₙ. Ethyne is C₂H₂, propyne is C₃H₄ and hexyne is C₆H₁₀, following CₙH₂ₙ₋₂."
+      },
+      {
+        "id": "CHO02021",
+        "type": "saq",
+        "cat": "CHO_Ch02",
+        "q": "Give the IUPAC name of CH₃CH=CHCH₃.",
+        "answer": "2-Butene",
+        "accept": [
+          "2-Butene",
+          "But-2-ene"
+        ],
+        "explain": "The four-carbon chain has a double bond, so the root is butene. The double bond starts at carbon 2, giving 2-butene."
+      },
+      {
+        "id": "CHO02022",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Two compounds with the same molecular formula but different structural formulas are called what?",
+        "options": [
+          "Isomers",
+          "Homologues",
+          "Isotopes",
+          "Allotropes"
+        ],
+        "correct": 0,
+        "explain": "Isomers have the same molecular formula but different structural formulas. Geometric and structural isomers are two broad kinds."
+      },
+      {
+        "id": "CHO02023",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which condition allows an alkene to show cis-trans isomerism?",
+        "options": [
+          "Two different groups on each double-bond carbon.",
+          "Two identical groups on each double-bond carbon.",
+          "One carbon carries two hydrogen atoms.",
+          "The double bond lies in a ring."
+        ],
+        "correct": 0,
+        "explain": "Each carbon of the double bond must carry two different groups. If one carbon has two identical groups, the two arrangements are the same molecule."
+      },
+      {
+        "id": "CHO02024",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "In the cis isomer of an alkene, identical groups are on which side of the double bond?",
+        "options": [
+          "The same side",
+          "Opposite sides",
+          "A perpendicular plane",
+          "The carbon chain ends"
+        ],
+        "correct": 0,
+        "explain": "In the cis isomer, two identical or comparable groups lie on the same side of the double bond. In the trans isomer they lie on opposite sides."
+      },
+      {
+        "id": "CHO02025",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "In a trans alkene, comparable groups lie on which side of the double bond?",
+        "options": [
+          "Opposite sides",
+          "The same side",
+          "The same carbon",
+          "A perpendicular plane"
+        ],
+        "correct": 0,
+        "explain": "The trans isomer has identical or comparable groups on opposite sides of the double bond. Cis isomers have those groups on the same side."
+      },
+      {
+        "id": "CHO02026",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which alkene cannot exhibit geometric isomerism?",
+        "options": [
+          "2-Methyl-2-butene",
+          "2-Butene",
+          "2-Pentene",
+          "1-Bromo-1-propene"
+        ],
+        "correct": 0,
+        "explain": "2-Methyl-2-butene has two identical methyl groups on one double-bond carbon, so cis and trans forms are not possible. The other alkenes have two different groups on each double-bond carbon."
+      },
+      {
+        "id": "CHO02027",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Disubstituted cycloalkanes can show which type of isomerism?",
+        "options": [
+          "Geometric (cis-trans)",
+          "Optical",
+          "Functional-group",
+          "Chain"
+        ],
+        "correct": 0,
+        "explain": "Disubstituted cycloalkanes can show geometric isomerism. Groups on the same side of the ring give the cis isomer and groups on opposite sides give the trans isomer."
+      },
+      {
+        "id": "CHO02028",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "In cis-1,2-dibromocyclopropane, where are the bromine atoms located?",
+        "options": [
+          "Same side of the ring",
+          "Opposite sides of the ring",
+          "Same carbon atom",
+          "Outside the ring plane"
+        ],
+        "correct": 0,
+        "explain": "In the cis isomer of 1,2-dibromocyclopropane, both bromine atoms are on the same side of the ring. The trans isomer has them on opposite sides."
+      },
+      {
+        "id": "CHO02029",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which reaction type is characteristic of alkenes and alkynes?",
+        "options": [
+          "Addition",
+          "Substitution",
+          "Elimination",
+          "Condensation"
+        ],
+        "correct": 0,
+        "explain": "Alkenes and alkynes characteristically undergo addition reactions. Alkanes instead undergo substitution, such as halogenation."
+      },
+      {
+        "id": "CHO02030",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Why are alkene and alkyne pi bonds attractive to electrophiles?",
+        "options": [
+          "The pi electrons are loosely held and accessible.",
+          "Sigma bonds are weaker than pi bonds.",
+          "The molecules are saturated hydrocarbons.",
+          "The pi bonds are tightly held inside the nucleus."
+        ],
+        "correct": 0,
+        "explain": "Pi bonds are directed away from the carbon atoms, so their electrons are loosely held, accessible and attractive to electron-deficient species. These electron-poor species are called electrophiles."
+      },
+      {
+        "id": "CHO02031",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which description best defines an electrophile?",
+        "options": [
+          "An electron-poor species seeking electrons",
+          "An electron-rich species donating electrons",
+          "A species with a full octet",
+          "A species carrying a negative charge"
+        ],
+        "correct": 0,
+        "explain": "An electrophile is an electron-poor or electron-deficient species that seeks an electron source. It is often positively charged."
+      },
+      {
+        "id": "CHO02032",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the major product when CH₃CH=CH₂ reacts with HBr?",
+        "options": [
+          "2-Bromopropane",
+          "1-Bromopropane",
+          "1,2-Dibromopropane",
+          "Propan-2-ol"
+        ],
+        "correct": 0,
+        "explain": "Hydrogen adds to the CH₂ carbon, which has more hydrogen substituents, and bromine adds to the middle carbon. The major product is therefore 2-bromopropane."
+      },
+      {
+        "id": "CHO02033",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the major product when CH₃CH₂CH=CH₂ reacts with HCl?",
+        "options": [
+          "2-Chlorobutane",
+          "1-Chlorobutane",
+          "1,2-Dichlorobutane",
+          "2-Butanol"
+        ],
+        "correct": 0,
+        "explain": "The hydrogen adds to the terminal CH₂ carbon and the chlorine to the adjacent carbon. Markovnikov addition therefore gives 2-chlorobutane as the major product."
+      },
+      {
+        "id": "CHO02034",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which intermediate is more stable during Markovnikov addition to 1-butene?",
+        "options": [
+          "Secondary carbocation",
+          "Primary carbocation",
+          "Tertiary carbocation",
+          "Carbanion"
+        ],
+        "correct": 0,
+        "explain": "Protonation at the terminal carbon gives a secondary carbocation at C2, which is more stable than the primary carbocation formed at C1. The more stable secondary carbocation leads to 2-chlorobutane."
+      },
+      {
+        "id": "CHO02035",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "According to Markovnikov's rule, which carbon of an unsymmetrical alkene receives the proton from HX?",
+        "options": [
+          "The one with the greater number of hydrogen atoms.",
+          "The one with the fewer number of hydrogen atoms.",
+          "The one bearing the halogen atom.",
+          "The more highly substituted carbon atom."
+        ],
+        "correct": 0,
+        "explain": "Markovnikov's rule places the hydrogen on the alkene carbon that already has more hydrogen substituents. The halogen therefore adds to the carbon with fewer hydrogens."
+      },
+      {
+        "id": "CHO02036",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What product forms when Cl₂ adds to CH₂=CH₂?",
+        "options": [
+          "1,2-Dichloroethane",
+          "Chloroethane",
+          "1,1-Dichloroethane",
+          "Ethene"
+        ],
+        "correct": 0,
+        "explain": "The two chlorine atoms add across the double bond, one to each carbon, giving 1,2-dichloroethane. This is an addition reaction."
+      },
+      {
+        "id": "CHO02037",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the product of hydration of ethene?",
+        "options": [
+          "Ethanol",
+          "Ethanal",
+          "Ethane",
+          "Ethene"
+        ],
+        "correct": 0,
+        "explain": "Hydration adds water across the double bond of ethene, giving ethanol. Hydrogen adds to one carbon and OH to the other."
+      },
+      {
+        "id": "CHO02038",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the product when ethene reacts with H₂ over a metal catalyst?",
+        "options": [
+          "Ethane",
+          "Ethanol",
+          "Ethyne",
+          "Ethene"
+        ],
+        "correct": 0,
+        "explain": "Hydrogenation adds hydrogen across the double bond, converting ethene into ethane. The reaction needs a catalyst such as Pt, Pd or Ni."
+      },
+      {
+        "id": "CHO02039",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which reagent is used to hydrogenate an alkene?",
+        "options": [
+          "H₂ with Ni",
+          "H₂O with H₂SO₄",
+          "Cl₂ in light",
+          "HBr in water"
+        ],
+        "correct": 0,
+        "explain": "Hydrogenation adds H₂ across the double bond using a metal catalyst such as Ni, Pt or Pd. Hydration instead uses water."
+      },
+      {
+        "id": "CHO02040",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What type of reaction converts propene into propane?",
+        "options": [
+          "Hydrogenation",
+          "Hydration",
+          "Hydrohalogenation",
+          "Halogenation"
+        ],
+        "correct": 0,
+        "explain": "Propene is converted into propane by adding hydrogen across its double bond. This reaction is hydrogenation and uses a catalyst such as Ni."
+      },
+      {
+        "id": "CHO02041",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "How many moles of a reagent add to one mole of an alkyne to give an alkane?",
+        "options": [
+          "Two",
+          "One",
+          "Three",
+          "Four"
+        ],
+        "correct": 0,
+        "explain": "Addition of one mole to an alkyne gives an alkene, and addition of a second mole gives an alkane. Two moles of reagent are therefore needed for the alkane."
+      },
+      {
+        "id": "CHO02042",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the product when one mole of H₂ adds to ethyne?",
+        "options": [
+          "Ethene",
+          "Ethane",
+          "Ethanol",
+          "Ethyne"
+        ],
+        "correct": 0,
+        "explain": "One mole of H₂ reduces the triple bond only as far as a double bond, giving ethene. A second mole of H₂ would give ethane."
+      },
+      {
+        "id": "CHO02043",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the product when two moles of H₂ add to ethyne?",
+        "options": [
+          "Ethane",
+          "Ethene",
+          "Ethanol",
+          "Ethyne"
+        ],
+        "correct": 0,
+        "explain": "Two moles of H₂ reduce the triple bond completely, giving ethane. One mole would stop at ethene."
+      },
+      {
+        "id": "CHO02044",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the product when ethyne reacts with one mole of Cl₂?",
+        "options": [
+          "1,2-Dichloroethene",
+          "1,1-Dichloroethene",
+          "Tetrachloroethane",
+          "Chloroethane"
+        ],
+        "correct": 0,
+        "explain": "One mole of Cl₂ adds one chlorine to each carbon of the triple bond, leaving a double bond; the product is 1,2-dichloroethene. A second mole would give tetrachloroethane."
+      },
+      {
+        "id": "CHO02045",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the product when ethyne reacts with two moles of Br₂?",
+        "options": [
+          "Tetrabromoethane",
+          "1,2-Dibromoethene",
+          "1,2-Dibromoethane",
+          "Bromoethane"
+        ],
+        "correct": 0,
+        "explain": "Both pi bonds of the triple bond are saturated by two moles of Br₂, adding four bromine atoms. The product is tetrabromoethane."
+      },
+      {
+        "id": "CHO02046",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the product when ethyne reacts with one mole of HCl?",
+        "options": [
+          "Chloroethene",
+          "Chloroethane",
+          "1,1-Dichloroethane",
+          "1,2-Dichloroethane"
+        ],
+        "correct": 0,
+        "explain": "One mole of HCl adds across one pi bond of ethyne, giving chloroethene while a double bond remains. A second mole of HCl gives 1,1-dichloroethane."
+      },
+      {
+        "id": "CHO02047",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the product when ethyne reacts with two moles of HCl?",
+        "options": [
+          "1,1-Dichloroethane",
+          "1,2-Dichloroethane",
+          "Chloroethene",
+          "Chloroethane"
+        ],
+        "correct": 0,
+        "explain": "The first HCl gives chloroethene and the second adds again according to Markovnikov's rule. Both chlorines end up on the same carbon, giving 1,1-dichloroethane."
+      },
+      {
+        "id": "CHO02048",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the major product when propyne reacts with two moles of HBr?",
+        "options": [
+          "2,2-Dibromopropane",
+          "1,2-Dibromopropane",
+          "2-Bromopropene",
+          "1,1-Dibromopropane"
+        ],
+        "correct": 0,
+        "explain": "The first HBr gives 2-bromopropene and the second adds to the terminal carbon. The major product is 2,2-dibromopropane."
+      },
+      {
+        "id": "CHO02049",
+        "type": "multi",
+        "cat": "CHO_Ch02",
+        "q": "Which listed compounds are aromatic?",
+        "options": [
+          "Benzene",
+          "Toluene",
+          "Phenol",
+          "Cyclohexane",
+          "Hexene",
+          "Ethane"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Benzene, toluene and phenol all contain a benzene ring, so they are aromatic. Cyclohexane, hexene and ethane contain no benzene ring."
+      },
+      {
+        "id": "CHO02050",
+        "type": "saq",
+        "cat": "CHO_Ch02",
+        "q": "Name the electrophile involved in the nitration of benzene.",
+        "answer": "NO₂⁺",
+        "accept": [
+          "NO₂⁺",
+          "NO2+",
+          "Nitronium ion"
+        ],
+        "explain": "The nitrating mixture HNO₃ + H₂SO₄ generates the nitronium ion NO₂⁺. Electrophilic substitution replaces a ring hydrogen with NO₂, giving nitrobenzene."
+      },
+      {
+        "id": "CHO02051",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the molecular formula of benzene?",
+        "options": [
+          "C₆H₆",
+          "C₆H₁₂",
+          "C₆H₁₀",
+          "C₅H₁₀"
+        ],
+        "correct": 0,
+        "explain": "Benzene has the formula C₆H₆. Its six carbons form a ring drawn with alternating double and single bonds."
+      },
+      {
+        "id": "CHO02052",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "How is a resonance structure of benzene drawn?",
+        "options": [
+          "Alternate double and single bonds",
+          "Six single bonds",
+          "One triple and one double bond",
+          "A continuous carbon chain"
+        ],
+        "correct": 0,
+        "explain": "Benzene is drawn with alternating double and single bonds around the six-membered ring. The real molecule is a resonance hybrid of two such structures."
+      },
+      {
+        "id": "CHO02053",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What accounts for the unexpected stability of benzene?",
+        "options": [
+          "Resonance between two structures",
+          "The absence of double bonds",
+          "Its high molecular mass",
+          "Its saturated ring"
+        ],
+        "correct": 0,
+        "explain": "Benzene owes its unexpected stability to resonance between structures I and II. Structure III is the resonance hybrid that represents the real molecule."
+      },
+      {
+        "id": "CHO02054",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which property of benzene results from resonance?",
+        "options": [
+          "All carbons are equivalent",
+          "The molecule is saturated",
+          "It has a five-membered ring",
+          "It contains single bonds"
+        ],
+        "correct": 0,
+        "explain": "Because of resonance, all six carbon atoms of benzene are equivalent. The resonance hybrid also explains the molecule's special stability."
+      },
+      {
+        "id": "CHO02055",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What name is given to structure III, the average of structures I and II of benzene?",
+        "options": [
+          "Resonance hybrid",
+          "Resonance contributor",
+          "Constitutional isomer",
+          "Saturated ring"
+        ],
+        "correct": 0,
+        "explain": "Structures I and II are contributing resonance structures of benzene. Structure III, their average, is called the resonance hybrid."
+      },
+      {
+        "id": "CHO02056",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the common name of methylbenzene?",
+        "options": [
+          "Toluene",
+          "Phenol",
+          "Aniline",
+          "Benzoic acid"
+        ],
+        "correct": 0,
+        "explain": "Toluene is the common name of methylbenzene, C₆H₅CH₃. Phenol is hydroxybenzene and aniline is aminobenzene."
+      },
+      {
+        "id": "CHO02057",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which compound is also known as phenol?",
+        "options": [
+          "C₆H₅OH",
+          "C₆H₅NH₂",
+          "C₆H₅COOH",
+          "C₆H₅CHO"
+        ],
+        "correct": 0,
+        "explain": "Phenol is C₆H₅OH, a benzene ring bearing a hydroxyl group. C₆H₅NH₂ is aniline and C₆H₅COOH is benzoic acid."
+      },
+      {
+        "id": "CHO02058",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the common name of C₆H₅NH₂?",
+        "options": [
+          "Aniline",
+          "Phenol",
+          "Toluene",
+          "Benzaldehyde"
+        ],
+        "correct": 0,
+        "explain": "Aniline is aminobenzene, C₆H₅NH₂. It has an NH₂ group directly attached to the benzene ring."
+      },
+      {
+        "id": "CHO02059",
+        "type": "matching",
+        "cat": "CHO_Ch02",
+        "q": "Match each aromatic common name with its formula.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Toluene"
+          },
+          {
+            "id": "2",
+            "text": "Phenol"
+          },
+          {
+            "id": "3",
+            "text": "Aniline"
+          },
+          {
+            "id": "4",
+            "text": "Benzoic acid"
+          },
+          {
+            "id": "5",
+            "text": "Benzaldehyde"
+          },
+          {
+            "id": "6",
+            "text": "Nitrobenzene"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "C₆H₅NO₂"
+          },
+          {
+            "id": "B",
+            "text": "C₆H₅CH₃"
+          },
+          {
+            "id": "C",
+            "text": "C₆H₅NH₂"
+          },
+          {
+            "id": "D",
+            "text": "C₆H₅COOH"
+          },
+          {
+            "id": "E",
+            "text": "C₆H₅OH"
+          },
+          {
+            "id": "F",
+            "text": "C₆H₅CHO"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "E",
+          "3": "C",
+          "4": "D",
+          "5": "F",
+          "6": "A"
+        },
+        "explain": "Toluene is C₆H₅CH₃, phenol is C₆H₅OH and aniline is C₆H₅NH₂. Benzoic acid is C₆H₅COOH, benzaldehyde is C₆H₅CHO and nitrobenzene is C₆H₅NO₂."
+      },
+      {
+        "id": "CHO02060",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "In disubstituted benzenes, what does the prefix ortho indicate?",
+        "options": [
+          "Substituents on adjacent carbons (1,2)",
+          "Substituents on carbons 1 and 3",
+          "Substituents on carbons 1 and 4",
+          "Substituents on the same carbon"
+        ],
+        "correct": 0,
+        "explain": "Ortho means the two substituents are on adjacent carbons, at positions 1 and 2. Meta is 1,3 and para is 1,4."
+      },
+      {
+        "id": "CHO02061",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What prefix describes a 1,3-disubstituted benzene?",
+        "options": [
+          "Meta",
+          "Ortho",
+          "Para",
+          "Iso"
+        ],
+        "correct": 0,
+        "explain": "Meta describes substituents at positions 1 and 3. Ortho is 1,2 and para is 1,4."
+      },
+      {
+        "id": "CHO02062",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "p-Chlorotoluene has chlorine at which position relative to the methyl group?",
+        "options": [
+          "Para (1,4)",
+          "Ortho (1,2)",
+          "Meta (1,3)",
+          "The same carbon"
+        ],
+        "correct": 0,
+        "explain": "The prefix para means the substituents are on opposite carbons, 1 and 4. In p-chlorotoluene the chlorine is opposite the methyl group."
+      },
+      {
+        "id": "CHO02063",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is another name for 1,2-dimethylbenzene?",
+        "options": [
+          "Ortho-xylene",
+          "Meta-xylene",
+          "Para-xylene",
+          "Toluene"
+        ],
+        "correct": 0,
+        "explain": "1,2-Dimethylbenzene has adjacent methyl groups, so it is ortho-xylene. Meta-xylene is 1,3 and para-xylene is 1,4."
+      },
+      {
+        "id": "CHO02064",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the name for a benzene ring with Br and Cl on adjacent carbons?",
+        "options": [
+          "Ortho-bromochlorobenzene",
+          "Meta-bromochlorobenzene",
+          "Para-bromochlorobenzene",
+          "Bromochlorobenzene"
+        ],
+        "correct": 0,
+        "explain": "Substituents on adjacent carbons, positions 1 and 2, are described as ortho. The compound is ortho-bromochlorobenzene."
+      },
+      {
+        "id": "CHO02065",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which reaction type is characteristic of benzene?",
+        "options": [
+          "Electrophilic substitution",
+          "Nucleophilic substitution",
+          "Electrophilic addition",
+          "Free-radical addition"
+        ],
+        "correct": 0,
+        "explain": "Benzene characteristically undergoes electrophilic aromatic substitution. Addition would destroy the stable aromatic ring."
+      },
+      {
+        "id": "CHO02066",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "In electrophilic aromatic substitution, what happens to the benzene ring?",
+        "options": [
+          "A hydrogen is replaced by an electrophile.",
+          "A double bond is broken by addition.",
+          "The ring opens into a chain.",
+          "A carbon atom is lost from the ring."
+        ],
+        "correct": 0,
+        "explain": "In electrophilic aromatic substitution a hydrogen on the ring is replaced by an electrophile. The aromatic ring is preserved."
+      },
+      {
+        "id": "CHO02067",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which reagent is used for the chlorination of benzene?",
+        "options": [
+          "Cl₂ with FeCl₃",
+          "Cl₂ in light",
+          "HCl with FeCl₃",
+          "Cl₂ with NaOH"
+        ],
+        "correct": 0,
+        "explain": "Chlorination of benzene uses Cl₂ and FeCl₃. The electrophile in this reaction is Cl⁺."
+      },
+      {
+        "id": "CHO02068",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the electrophile in the chlorination of benzene?",
+        "options": [
+          "Cl⁺",
+          "Cl⁻",
+          "Cl₂",
+          "FeCl₃"
+        ],
+        "correct": 0,
+        "explain": "The FeCl₃ catalyst helps generate the electrophile Cl⁺ from Cl₂. It replaces a ring hydrogen to give chlorobenzene."
+      },
+      {
+        "id": "CHO02069",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which reagent pair is used for the nitration of benzene?",
+        "options": [
+          "HNO₃ and H₂SO₄",
+          "HNO₃ and NaOH",
+          "H₂SO₄ and SO₃",
+          "HNO₂ and HCl"
+        ],
+        "correct": 0,
+        "explain": "Nitration uses a mixture of HNO₃ and H₂SO₄, which is the nitrating agent. It generates the electrophile NO₂⁺."
+      },
+      {
+        "id": "CHO02070",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the electrophile in the nitration of benzene?",
+        "options": [
+          "NO₂⁺",
+          "NO₂⁻",
+          "HNO₃",
+          "NO⁺"
+        ],
+        "correct": 0,
+        "explain": "The nitrating mixture produces NO₂⁺ from nitric acid and sulfuric acid. The NO₂⁺ ion substitutes for a ring hydrogen to give nitrobenzene."
+      },
+      {
+        "id": "CHO02071",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the product of the nitration of benzene?",
+        "options": [
+          "Nitrobenzene",
+          "Aniline",
+          "Benzenesulfonic acid",
+          "Benzoic acid"
+        ],
+        "correct": 0,
+        "explain": "Nitration attaches an NO₂ group to the ring, giving nitrobenzene. Aniline instead has an NH₂ group."
+      },
+      {
+        "id": "CHO02072",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which reagent is used for the sulfonation of benzene?",
+        "options": [
+          "SO₃ with H₂SO₄",
+          "HNO₃ with H₂SO₄",
+          "Cl₂ with FeCl₃",
+          "Br₂ with FeBr₃"
+        ],
+        "correct": 0,
+        "explain": "Benzene is sulfonated by heating with H₂SO₄, with SO₃ + H₂SO₄ named as the sulfonating agent. The electrophile is SO₃H⁺."
+      },
+      {
+        "id": "CHO02073",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the electrophile in the sulfonation of benzene?",
+        "options": [
+          "SO₃H⁺",
+          "SO₃²⁻",
+          "H₂SO₄",
+          "SO₂"
+        ],
+        "correct": 0,
+        "explain": "The electrophile in sulfonation is SO₃H⁺. It replaces a ring hydrogen to give benzenesulfonic acid."
+      },
+      {
+        "id": "CHO02074",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "What is the product of the sulfonation of benzene?",
+        "options": [
+          "Benzenesulfonic acid",
+          "Benzoic acid (C₆H₅COOH)",
+          "Nitrobenzene (C₆H₅NO₂)",
+          "Bromobenzene (C₆H₅Br)"
+        ],
+        "correct": 0,
+        "explain": "Adding SO₃H to the ring gives benzenesulfonic acid. Benzoic acid would require a COOH group on the ring."
+      },
+      {
+        "id": "CHO02075",
+        "type": "stepped",
+        "cat": "CHO_Ch02",
+        "q": "Benzene reacts with HNO₃ and H₂SO₄ to give an organic product.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What is the name of the reaction of benzene with HNO₃ and H₂SO₄?",
+            "options": [
+              "Nitration",
+              "Sulfonation",
+              "Halogenation",
+              "Hydrogenation"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "In the nitration of benzene, which electrophile is generated?",
+            "options": [
+              "NO₂⁺",
+              "NO₂⁻",
+              "NO⁺",
+              "SO₃H⁺"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "The nitro group from NO₂⁺ replaces which atom on the benzene ring?",
+            "options": [
+              "A hydrogen atom",
+              "A carbon atom",
+              "The oxygen atom",
+              "A second nitro group"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The mixture of HNO₃ and H₂SO₄ nitrates benzene and generates the electrophile NO₂⁺. This electrophile replaces a hydrogen atom on the ring, giving nitrobenzene."
+      },
+      {
+        "id": "CHO02076",
+        "type": "matching",
+        "cat": "CHO_Ch02",
+        "q": "Match each electrophilic substitution reaction of benzene with its reagent.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Chlorination"
+          },
+          {
+            "id": "2",
+            "text": "Bromination"
+          },
+          {
+            "id": "3",
+            "text": "Nitration"
+          },
+          {
+            "id": "4",
+            "text": "Sulfonation"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "HNO₃ with H₂SO₄"
+          },
+          {
+            "id": "B",
+            "text": "Cl₂ with FeCl₃"
+          },
+          {
+            "id": "C",
+            "text": "SO₃ with H₂SO₄"
+          },
+          {
+            "id": "D",
+            "text": "Br₂ with FeBr₃"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "D",
+          "3": "A",
+          "4": "C"
+        },
+        "explain": "Chlorination uses Cl₂ with FeCl₃ and bromination uses Br₂ with FeBr₃. Nitration uses HNO₃ with H₂SO₄ and sulfonation uses SO₃ with H₂SO₄."
+      },
+      {
+        "id": "CHO02077",
+        "type": "saq",
+        "cat": "CHO_Ch02",
+        "q": "Name the organic product of bromination of benzene.",
+        "answer": "Bromobenzene",
+        "accept": [
+          "Bromobenzene"
+        ],
+        "explain": "Bromine replaces one hydrogen of the benzene ring with FeBr₃ as catalyst. The organic product is bromobenzene, with HBr as the inorganic by-product."
+      },
+      {
+        "id": "CHO02078",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which feature makes a ring compound heterocyclic?",
+        "options": [
+          "It contains an atom other than carbon.",
+          "It is made entirely of carbon atoms.",
+          "It contains single bonds.",
+          "It is an open chain of carbons."
+        ],
+        "correct": 0,
+        "explain": "A heterocyclic ring contains at least one atom other than carbon, such as nitrogen, oxygen or sulfur. A ring made entirely of carbon is called homocyclic."
+      },
+      {
+        "id": "CHO02079",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which element is commonly found as the heteroatom in heterocyclic aromatic rings?",
+        "options": [
+          "Nitrogen",
+          "Chlorine",
+          "Bromine",
+          "Silicon"
+        ],
+        "correct": 0,
+        "explain": "Heterocyclic aromatic rings commonly contain nitrogen, oxygen or sulfur. Pyridine, pyrrole and imidazole are examples that contain nitrogen."
+      },
+      {
+        "id": "CHO02080",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which heterocycle is a six-membered ring containing one nitrogen atom?",
+        "options": [
+          "Pyridine",
+          "Pyrrole",
+          "Furan",
+          "Imidazole"
+        ],
+        "correct": 0,
+        "explain": "Pyridine is a six-membered aromatic ring with one nitrogen atom. Pyrrole and furan are five-membered rings."
+      },
+      {
+        "id": "CHO02081",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which heterocycle contains an oxygen atom in its ring?",
+        "options": [
+          "Furan",
+          "Pyridine",
+          "Pyrrole",
+          "Imidazole"
+        ],
+        "correct": 0,
+        "explain": "Furan is a five-membered heterocyclic ring with an oxygen atom. Pyridine, pyrrole and imidazole contain nitrogen."
+      },
+      {
+        "id": "CHO02082",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which heterocyclic ring is found in nicotine?",
+        "options": [
+          "Pyridine",
+          "Pyrrole",
+          "Imidazole",
+          "Furan"
+        ],
+        "correct": 0,
+        "explain": "The pyridine ring is found in nicotine, the addictive compound in tobacco. Pyrrole occurs in hemoglobin and chlorophyll."
+      },
+      {
+        "id": "CHO02083",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Which heterocyclic ring occurs in both hemoglobin and chlorophyll?",
+        "options": [
+          "Pyrrole",
+          "Pyridine",
+          "Imidazole",
+          "Pyrimidine"
+        ],
+        "correct": 0,
+        "explain": "The pyrrole ring is found in hemoglobin and in chlorophyll. Pyridine occurs in nicotine."
+      },
+      {
+        "id": "CHO02084",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Imidazole is a component of which drug?",
+        "options": [
+          "Cimetidine",
+          "Nicotine",
+          "Aspirin",
+          "Penicillin"
+        ],
+        "correct": 0,
+        "explain": "Imidazole is a component of cimetidine, a drug used to treat stomach ulcers. Pyridine is the ring found in nicotine."
+      },
+      {
+        "id": "CHO02085",
+        "type": "mcq",
+        "cat": "CHO_Ch02",
+        "q": "Purines and pyrimidines are components of which biological molecules?",
+        "options": [
+          "DNA and RNA",
+          "Hemoglobin and chlorophyll",
+          "Nicotine and cimetidine",
+          "Cell membranes"
+        ],
+        "correct": 0,
+        "explain": "Purines and pyrimidines are components of DNA and RNA, which store and express genetic information. Hemoglobin and chlorophyll contain pyrrole rings."
+      },
+      {
+        "id": "CHO02086",
+        "type": "matching",
+        "cat": "CHO_Ch02",
+        "q": "Match each heterocycle with its biological or medical role.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Purine and pyrimidine"
+          },
+          {
+            "id": "2",
+            "text": "Pyridine"
+          },
+          {
+            "id": "3",
+            "text": "Pyrrole"
+          },
+          {
+            "id": "4",
+            "text": "Imidazole"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Components of DNA and RNA"
+          },
+          {
+            "id": "B",
+            "text": "Ring found in nicotine"
+          },
+          {
+            "id": "C",
+            "text": "Ring found in hemoglobin and chlorophyll"
+          },
+          {
+            "id": "D",
+            "text": "Component of cimetidine"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D"
+        },
+        "explain": "Purines and pyrimidines are building blocks of DNA and RNA. Pyridine occurs in nicotine, pyrrole in hemoglobin and chlorophyll, and imidazole in cimetidine."
+      }
+    ]
+  }
+}

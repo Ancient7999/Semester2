@@ -1,0 +1,1139 @@
+{
+  "id": "eng-unit08-primary-care",
+  "subject": "English for Medicine",
+  "subjectId": "english_for_medicine",
+  "title": "Unit 8 – Clinical Setting: Primary Care",
+  "formSize": 68,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "ENG08001",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "What is primary care?",
+        "options": [
+          "Non-urgent basic day-to-day healthcare",
+          "Urgent hospital treatment after referral",
+          "Long-term care of dying patients",
+          "Specialist surgery in a hospital"
+        ],
+        "correct": 0,
+        "explain": "Primary care is non-urgent basic day-to-day healthcare given by a healthcare provider. Patients who need more specialised help may then be referred to a specialist."
+      },
+      {
+        "id": "ENG08002",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "What is described as the first health care a patient gets?",
+        "options": [
+          "Primary care",
+          "Acute care",
+          "Palliative care",
+          "Emergency care"
+        ],
+        "correct": 0,
+        "explain": "Primary care is the first health care a patient gets. It deals with non-urgent problems before any referral to a specialist."
+      },
+      {
+        "id": "ENG08003",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which of these is a primary care provider?",
+        "options": [
+          "Podiatrist",
+          "Triage nurse",
+          "Emergency doctor",
+          "Plastic surgeon"
+        ],
+        "correct": 0,
+        "explain": "A podiatrist is a primary care provider, along with dieticians, general practitioners, practice nurses, physiotherapists and receptionists. A triage nurse, an emergency doctor and a plastic surgeon work in hospital acute care."
+      },
+      {
+        "id": "ENG08004",
+        "type": "matching",
+        "cat": "ENG_Unit08",
+        "q": "Match each primary care professional with the item linked to them in the unit.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "General practitioner"
+          },
+          {
+            "id": "2",
+            "text": "Dietician"
+          },
+          {
+            "id": "3",
+            "text": "Physiotherapist"
+          },
+          {
+            "id": "4",
+            "text": "Podiatrist"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Various foods"
+          },
+          {
+            "id": "B",
+            "text": "Feet"
+          },
+          {
+            "id": "C",
+            "text": "Stethoscope"
+          },
+          {
+            "id": "D",
+            "text": "Back massage"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "A",
+          "3": "D",
+          "4": "B"
+        },
+        "explain": "The general practitioner is linked with a stethoscope, the dietician with various foods, the physiotherapist with a back massage, and the podiatrist with feet. These pictures show the day-to-day work of primary care."
+      },
+      {
+        "id": "ENG08005",
+        "type": "matching",
+        "cat": "ENG_Unit08",
+        "q": "Match each clinic with the help it gives.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Antenatal/Postnatal clinic"
+          },
+          {
+            "id": "2",
+            "text": "Weight clinic"
+          },
+          {
+            "id": "3",
+            "text": "Smoking clinic"
+          },
+          {
+            "id": "4",
+            "text": "Foot clinic"
+          },
+          {
+            "id": "5",
+            "text": "Pain clinic"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Care of mothers before and after birth"
+          },
+          {
+            "id": "B",
+            "text": "Slimming advice and support"
+          },
+          {
+            "id": "C",
+            "text": "Support to give up the habit"
+          },
+          {
+            "id": "D",
+            "text": "Treatment of corns and bunions"
+          },
+          {
+            "id": "E",
+            "text": "Help with long-term discomfort"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "An antenatal and postnatal clinic cares for mothers before and after birth, and a weight clinic helps people lose weight. A smoking clinic helps people stop smoking, a foot clinic treats corns and bunions, and a pain clinic helps people manage and relieve pain."
+      },
+      {
+        "id": "ENG08006",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which clinic helps patients to manage and reduce long-term discomfort?",
+        "options": [
+          "Pain clinic",
+          "Weight clinic",
+          "Foot clinic",
+          "Smoking clinic"
+        ],
+        "correct": 0,
+        "explain": "A pain clinic helps people to manage and reduce, or relieve, pain, especially chronic long-term pain. A weight clinic helps people lose weight and a foot clinic treats corns and bunions."
+      },
+      {
+        "id": "ENG08007",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which clinic helps people to give up an unhealthy habit?",
+        "options": [
+          "Smoking clinic",
+          "Weight clinic",
+          "Pain clinic",
+          "Foot clinic"
+        ],
+        "correct": 0,
+        "explain": "A smoking clinic helps people to give up, or stop, smoking. A weight clinic helps with losing weight and a pain clinic helps manage long-term pain."
+      },
+      {
+        "id": "ENG08008",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which clinic helps people who have corns and bunions?",
+        "options": [
+          "Foot clinic",
+          "Pain clinic",
+          "Weight clinic",
+          "Smoking clinic"
+        ],
+        "correct": 0,
+        "explain": "A foot clinic helps people to deal with foot problems such as corns and bunions. A pain clinic helps manage long-term pain and a weight clinic helps lose weight."
+      },
+      {
+        "id": "ENG08009",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which clinic looks after a mother before the birth and the mother and baby afterwards?",
+        "options": [
+          "Antenatal/Postnatal clinic",
+          "Weight management clinic",
+          "Chronic pain clinic",
+          "Foot health clinic"
+        ],
+        "correct": 0,
+        "explain": "The antenatal and postnatal clinic looks after mothers before birth, during pregnancy, and the mother and baby after birth. The other clinics deal with weight, chronic pain and foot problems."
+      },
+      {
+        "id": "ENG08010",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which word means 'a persistent medical disorder or complaint'?",
+        "options": [
+          "Condition",
+          "Concern",
+          "Fatigue",
+          "Injection"
+        ],
+        "correct": 0,
+        "explain": "A condition is a persistent medical disorder or complaint, such as diabetes or asthma. Concern means issues that cause someone anxiety."
+      },
+      {
+        "id": "ENG08011",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "What is an allergy?",
+        "options": [
+          "An adverse reaction to a substance.",
+          "A loss of energy and of strength.",
+          "A feeling of sickness in the stomach.",
+          "A drug that reduces pain quickly."
+        ],
+        "correct": 0,
+        "explain": "An allergy is an adverse physical reaction to a substance. A loss of energy and strength is fatigue, and a drug that reduces pain is an analgesic."
+      },
+      {
+        "id": "ENG08012",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term means a drug that helps to reduce pain?",
+        "options": [
+          "Analgesic",
+          "Vaccination",
+          "Injection",
+          "Pill"
+        ],
+        "correct": 0,
+        "explain": "An analgesic is a drug that helps to reduce pain. A vaccination is a treatment designed to prevent infection by a specific disease."
+      },
+      {
+        "id": "ENG08013",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "What is an analgesic also called?",
+        "options": [
+          "A painkiller",
+          "A vaccination",
+          "A tablet",
+          "A clinic"
+        ],
+        "correct": 0,
+        "explain": "Analgesic is another word for painkiller, a drug that helps to reduce pain. A tablet is a medicine in small solid form, and a clinic is a facility for primary or outpatient care."
+      },
+      {
+        "id": "ENG08014",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term is defined as a facility for primary care or outpatient care?",
+        "options": [
+          "Clinic",
+          "Ward",
+          "Recovery room",
+          "Laboratory"
+        ],
+        "correct": 0,
+        "explain": "A clinic is a facility for primary care or outpatient care. A ward is an area where inpatients stay, and a recovery room is where patients are taken after an operation."
+      },
+      {
+        "id": "ENG08015",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term is defined as a disruption of normal physiological functions affecting all or part of the body?",
+        "options": [
+          "Disease",
+          "Allergy",
+          "Fatigue",
+          "Pain"
+        ],
+        "correct": 0,
+        "explain": "Disease is a disruption of normal physiological functions that affects all or part of the body. An allergy is an adverse physical reaction to a substance."
+      },
+      {
+        "id": "ENG08016",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term describes physical or mental discomfort ranging from mild to extreme?",
+        "options": [
+          "Pain",
+          "Fatigue",
+          "Concern",
+          "Nausea"
+        ],
+        "correct": 0,
+        "explain": "Pain is a feeling of physical or mental discomfort which can range from mild to extreme. Fatigue is a loss of energy and strength."
+      },
+      {
+        "id": "ENG08017",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term means a loss of energy and strength?",
+        "options": [
+          "Fatigue",
+          "Pain",
+          "Concern",
+          "Nausea"
+        ],
+        "correct": 0,
+        "explain": "Fatigue is a loss of energy and strength. It is one of the symptoms that may bring a patient to primary care."
+      },
+      {
+        "id": "ENG08018",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term means issues that cause someone anxiety?",
+        "options": [
+          "Concern",
+          "Fatigue",
+          "Pain",
+          "Injection"
+        ],
+        "correct": 0,
+        "explain": "Concern means issues which cause someone anxiety. Fatigue is a loss of energy and strength."
+      },
+      {
+        "id": "ENG08019",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term means putting liquid into the body with a syringe?",
+        "options": [
+          "Injection",
+          "Vaccination",
+          "Pill",
+          "Analgesic"
+        ],
+        "correct": 0,
+        "explain": "An injection is a process which puts liquid into the body using a syringe. A pill is a medicine in small solid form, usually round."
+      },
+      {
+        "id": "ENG08020",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term means a sickness in the stomach, sometimes with feelings of disgust?",
+        "options": [
+          "Nausea",
+          "Pain",
+          "Fatigue",
+          "Allergy"
+        ],
+        "correct": 0,
+        "explain": "Nausea is a sickness in the stomach, sometimes accompanied by feelings of disgust. Its synonym in the unit list is queasiness."
+      },
+      {
+        "id": "ENG08021",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which is a medicine in a small solid form, usually round?",
+        "options": [
+          "Pill",
+          "Injection",
+          "Vaccination",
+          "Analgesic"
+        ],
+        "correct": 0,
+        "explain": "A pill, also called a tablet, is medicine in a small solid form that is usually round. An injection puts liquid into the body using a syringe."
+      },
+      {
+        "id": "ENG08022",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which treatment is designed to prevent infection by a specific disease?",
+        "options": [
+          "Vaccination",
+          "Analgesic",
+          "Injection",
+          "Pill"
+        ],
+        "correct": 0,
+        "explain": "A vaccination is a treatment designed to prevent infection by a specific disease or diseases. An analgesic reduces pain rather than preventing infection."
+      },
+      {
+        "id": "ENG08023",
+        "type": "matching",
+        "cat": "ENG_Unit08",
+        "q": "Match each term with its meaning.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Condition"
+          },
+          {
+            "id": "2",
+            "text": "Allergy"
+          },
+          {
+            "id": "3",
+            "text": "Fatigue"
+          },
+          {
+            "id": "4",
+            "text": "Nausea"
+          },
+          {
+            "id": "5",
+            "text": "Concern"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Issues that cause someone anxiety"
+          },
+          {
+            "id": "B",
+            "text": "A persistent medical disorder or complaint"
+          },
+          {
+            "id": "C",
+            "text": "A loss of energy and strength"
+          },
+          {
+            "id": "D",
+            "text": "An adverse physical reaction to a substance"
+          },
+          {
+            "id": "E",
+            "text": "A sickness in the stomach with disgust"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "D",
+          "3": "C",
+          "4": "E",
+          "5": "A"
+        },
+        "explain": "A condition is a persistent medical disorder, and an allergy is an adverse reaction to a substance. Fatigue is a loss of energy, nausea is stomach sickness, and concern is anxiety about an issue."
+      },
+      {
+        "id": "ENG08024",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which activity belongs to primary prevention?",
+        "options": [
+          "Vaccination",
+          "Screening programme",
+          "Pain relief",
+          "Self-management"
+        ],
+        "correct": 0,
+        "explain": "Primary prevention includes health promotion, vaccination, safety, lifestyle modification and awareness campaigns. Screening programmes belong to secondary prevention, and pain relief and self-management to tertiary prevention."
+      },
+      {
+        "id": "ENG08025",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which activity belongs to secondary prevention?",
+        "options": [
+          "Screening programmes",
+          "Vaccination",
+          "Lifestyle modification",
+          "Pain relief"
+        ],
+        "correct": 0,
+        "explain": "Secondary prevention is early diagnosis through screening programmes. Vaccination and lifestyle modification are primary prevention, and pain relief belongs to tertiary prevention."
+      },
+      {
+        "id": "ENG08026",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which activity belongs to tertiary prevention?",
+        "options": [
+          "Pain relief and self-management",
+          "Vaccination and safety",
+          "Awareness campaigns",
+          "Early diagnosis and screening"
+        ],
+        "correct": 0,
+        "explain": "Tertiary prevention includes pain relief and self-management of a condition. Vaccination, safety and awareness campaigns are primary prevention, while screening is secondary prevention."
+      },
+      {
+        "id": "ENG08027",
+        "type": "multi",
+        "cat": "ENG_Unit08",
+        "q": "Which are aspects of primary prevention? Select all that apply.",
+        "options": [
+          "Health promotion",
+          "Vaccination",
+          "Safety measures",
+          "Lifestyle modification",
+          "Screening programmes"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explain": "Primary prevention covers health promotion, vaccination, safety, lifestyle modification and awareness campaigns. Screening programmes are part of secondary prevention, which aims at early diagnosis."
+      },
+      {
+        "id": "ENG08028",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which behaviour is linked to lung cancer, vascular diseases and COPD?",
+        "options": [
+          "Smoking",
+          "Alcohol use",
+          "Lack of exercise",
+          "A sugary diet"
+        ],
+        "correct": 0,
+        "explain": "Smoking is linked to lung cancer, vascular diseases and COPD. Fatty and sugary foods with no exercise are linked to diabetes, and alcohol to liver failure."
+      },
+      {
+        "id": "ENG08029",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which condition is linked to fatty and sugary foods combined with no exercise?",
+        "options": [
+          "Diabetes",
+          "Lung cancer",
+          "Liver failure",
+          "Stroke"
+        ],
+        "correct": 0,
+        "explain": "Fatty and sugary foods combined with no exercise are linked to diabetes. Smoking is linked to lung cancer, and alcohol to liver failure."
+      },
+      {
+        "id": "ENG08030",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Alcohol is responsible for what percentage of hospital admissions?",
+        "options": [
+          "5%",
+          "10%",
+          "25%",
+          "50%"
+        ],
+        "correct": 0,
+        "explain": "Alcohol is responsible for 5% of hospital admissions. This is one of the key health behaviours discussed in primary care."
+      },
+      {
+        "id": "ENG08031",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which set of conditions is linked to alcohol?",
+        "options": [
+          "Heart disease, diabetes and liver failure",
+          "Lung cancer, asthma and chronic COPD",
+          "Migraine, stroke and epilepsy in adults",
+          "Corns, bunions and painful foot ulcers"
+        ],
+        "correct": 0,
+        "explain": "Alcohol is linked to heart diseases, diabetes and liver failure. Smoking is the behaviour linked to lung cancer, vascular diseases and COPD."
+      },
+      {
+        "id": "ENG08032",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which word means long-term?",
+        "options": [
+          "Chronic",
+          "Acute",
+          "Pulmonary",
+          "Obstructive"
+        ],
+        "correct": 0,
+        "explain": "Chronic means long-term, as in chronic obstructive pulmonary disease. Acute, in contrast, describes urgent care for a sudden problem."
+      },
+      {
+        "id": "ENG08033",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "What does COPD stand for?",
+        "options": [
+          "Chronic obstructive pulmonary disease",
+          "Chronic obstructive pain disorder",
+          "Critical oxygen pulmonary disease",
+          "Chronic open pulmonary disorder"
+        ],
+        "correct": 0,
+        "explain": "COPD stands for chronic obstructive pulmonary disease, a long-term lung disease. Chronic means long-term, pulmonary relates to the lungs and obstructive means blocking airflow."
+      },
+      {
+        "id": "ENG08034",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which disease involves high blood glucose due to insufficient insulin?",
+        "options": [
+          "Diabetes mellitus",
+          "Migraine",
+          "Stomach ulcer",
+          "Stroke"
+        ],
+        "correct": 0,
+        "explain": "Diabetes mellitus is a condition with high blood glucose due to insufficient insulin. A migraine is severe throbbing pain, usually on one side of the head."
+      },
+      {
+        "id": "ENG08035",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which condition presents with severe throbbing pain, usually on one side, with nausea and light or sound sensitivity?",
+        "options": [
+          "Migraine",
+          "Stroke",
+          "Heart attack",
+          "Stomach ulcer"
+        ],
+        "correct": 0,
+        "explain": "A migraine causes severe throbbing pain, usually on one side of the head, with nausea and sensitivity to light and sound. A stomach ulcer is an open sore on the stomach lining."
+      },
+      {
+        "id": "ENG08036",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which condition is described as an open sore on the stomach lining?",
+        "options": [
+          "Gastric ulcer",
+          "Heart attack",
+          "Migraine",
+          "Breast cancer"
+        ],
+        "correct": 0,
+        "explain": "A gastric ulcer, also called a stomach ulcer, is an open sore on the lining of the stomach. A heart attack is the death of a segment of heart muscle from loss of blood supply."
+      },
+      {
+        "id": "ENG08037",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "What is often the first sign of breast cancer?",
+        "options": [
+          "A lump or thickened tissue",
+          "A severe headache",
+          "A sudden weakness on one side",
+          "A burning stomach pain"
+        ],
+        "correct": 0,
+        "explain": "A lump or thickened breast tissue is often the first symptom of breast cancer. A sudden weakness may suggest a stroke, and burning stomach pain a stomach ulcer."
+      },
+      {
+        "id": "ENG08038",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which condition results from poor blood flow to the brain causing cell death?",
+        "options": [
+          "Stroke",
+          "Heart attack",
+          "Migraine",
+          "Stomach ulcer"
+        ],
+        "correct": 0,
+        "explain": "A stroke is caused by poor blood flow to the brain, which leads to cell death. A heart attack is the death of a segment of heart muscle from loss of blood supply."
+      },
+      {
+        "id": "ENG08039",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which condition is the death of a segment of cardiac muscle due to loss of its blood supply?",
+        "options": [
+          "Heart attack",
+          "Stroke",
+          "Migraine",
+          "Stomach ulcer"
+        ],
+        "correct": 0,
+        "explain": "A heart attack is the death of a segment of heart muscle from loss of its blood supply. A stroke affects the brain through poor blood flow."
+      },
+      {
+        "id": "ENG08040",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "What is bone marrow?",
+        "options": [
+          "Spongy tissue inside bones",
+          "The hard outer layer of bone",
+          "Fluid that carries red blood cells",
+          "Tissue joining muscle to bone"
+        ],
+        "correct": 0,
+        "explain": "Bone marrow is the spongy tissue inside some bones, such as the hip and thigh bones, and it contains stem cells. It is not the hard outer layer of bone or the fluid that carries blood cells."
+      },
+      {
+        "id": "ENG08041",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which phrase refers to an organism's innate timing device that keeps body processes on a schedule?",
+        "options": [
+          "Biological clock",
+          "Clinical trial",
+          "Malignant tumour",
+          "Bedside manner"
+        ],
+        "correct": 0,
+        "explain": "The biological clock is an organism's innate timing device that keeps body processes running according to a schedule. A clinical trial evaluates medications or medical devices in large groups of people."
+      },
+      {
+        "id": "ENG08042",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which two-word expression means a doctor's approach or attitude to a patient?",
+        "options": [
+          "Bedside manner",
+          "Bone marrow",
+          "Brain death",
+          "General practitioner"
+        ],
+        "correct": 0,
+        "explain": "Bedside manner is a doctor's approach or attitude to a patient. Brain death is a separate two-word expression in the unit."
+      },
+      {
+        "id": "ENG08043",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which two-word expression is a study that evaluates the effectiveness and safety of medications or devices in large groups?",
+        "options": [
+          "Clinical trial",
+          "Biological clock",
+          "Surgical intervention",
+          "Malignant tumour"
+        ],
+        "correct": 0,
+        "explain": "A clinical trial evaluates the effectiveness and safety of medications or medical devices by monitoring their effects on large groups of people. A biological clock is an organism's timing device."
+      },
+      {
+        "id": "ENG08044",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "A biopsy may be done to verify whether a growth is cancerous. Which two-word expression names such a growth?",
+        "options": [
+          "Malignant tumour",
+          "Biological clock",
+          "Bone marrow",
+          "General anesthetic"
+        ],
+        "correct": 0,
+        "explain": "A biopsy may be done to verify whether a growth is a malignant tumour. A biological clock is an internal timing device, not a growth."
+      },
+      {
+        "id": "ENG08045",
+        "type": "matching",
+        "cat": "ENG_Unit08",
+        "q": "Match each word with the second word to form a two-word expression from the unit.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "General"
+          },
+          {
+            "id": "2",
+            "text": "Plastic"
+          },
+          {
+            "id": "3",
+            "text": "Heart"
+          },
+          {
+            "id": "4",
+            "text": "Allergic"
+          },
+          {
+            "id": "5",
+            "text": "Bone"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Attack"
+          },
+          {
+            "id": "B",
+            "text": "Marrow"
+          },
+          {
+            "id": "C",
+            "text": "Reaction"
+          },
+          {
+            "id": "D",
+            "text": "Anesthetic"
+          },
+          {
+            "id": "E",
+            "text": "Surgery"
+          }
+        ],
+        "correct_pairs": {
+          "1": "D",
+          "2": "E",
+          "3": "A",
+          "4": "C",
+          "5": "B"
+        },
+        "explain": "The two-word expressions are general anesthetic, plastic surgery, heart attack, allergic reaction and bone marrow. These are all expressions listed for Units 7 and 8."
+      },
+      {
+        "id": "ENG08046",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "What is one function of primary care in relation to acute care?",
+        "options": [
+          "It detects disease early and refers patients for further tests.",
+          "It performs all emergency surgery in a hospital theatre.",
+          "It provides long-term palliative care for dying patients.",
+          "It runs the hospital's imaging and laboratory department."
+        ],
+        "correct": 0,
+        "explain": "Primary care detects disease at an early stage and transfers patients to acute care for further tests or treatment. This early detection can minimise the harm caused by a disease."
+      },
+      {
+        "id": "ENG08047",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which task helps to identify complications after an operation?",
+        "options": [
+          "Monitoring post-operative healing",
+          "Carrying out emergency surgery at night",
+          "Running a screening campaign",
+          "Offering vaccination to at-risk groups"
+        ],
+        "correct": 0,
+        "explain": "Primary care monitors, or observes, the progress of post-operative healing so that complications can be identified quickly. Vaccination and screening are preventive activities rather than post-operative monitoring."
+      },
+      {
+        "id": "ENG08048",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term means tests for specific conditions carried out on a regular basis?",
+        "options": [
+          "Screening",
+          "Profiling",
+          "Lifestyle modification",
+          "Self-management"
+        ],
+        "correct": 0,
+        "explain": "Screening is testing for specific conditions on a regular basis. Profiling identifies patients likely to develop conditions from their records."
+      },
+      {
+        "id": "ENG08049",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term means identifying patients likely to develop specific conditions from their records?",
+        "options": [
+          "Profiling",
+          "Screening",
+          "Self-management",
+          "False positives"
+        ],
+        "correct": 0,
+        "explain": "Profiling identifies patients likely to develop specific conditions by using data from their patient records. Screening is the regular testing for specific conditions."
+      },
+      {
+        "id": "ENG08050",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term means giving advice and encouragement to help patients change behaviour?",
+        "options": [
+          "Lifestyle modification",
+          "Self-management",
+          "Profiling",
+          "Screening"
+        ],
+        "correct": 0,
+        "explain": "Lifestyle modification provides advice and encouragement to patients on how to change their behaviour to improve their health. Self-management is when patients manage a condition themselves."
+      },
+      {
+        "id": "ENG08051",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which term means management of a condition by the patients themselves?",
+        "options": [
+          "Self-management",
+          "Lifestyle modification",
+          "Screening",
+          "Profiling"
+        ],
+        "correct": 0,
+        "explain": "Self-management is the management of a condition by the patients themselves, and it is especially common in diabetes. Lifestyle modification is advice from the clinician to change behaviour."
+      },
+      {
+        "id": "ENG08052",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "What are false positives?",
+        "options": [
+          "Test results incorrectly indicating disease is present.",
+          "Test results that correctly detect a condition.",
+          "Patients who do not attend their appointments.",
+          "Records used to identify at-risk patients."
+        ],
+        "correct": 0,
+        "explain": "False positives are test results that incorrectly indicate the presence of disease. Profiling uses patient records to identify those likely to develop specific conditions."
+      },
+      {
+        "id": "ENG08053",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which word is given as a synonym of condition?",
+        "options": [
+          "Illness",
+          "Clinic",
+          "Vaccination",
+          "Fatigue"
+        ],
+        "correct": 0,
+        "explain": "Condition is matched with illness and disease in the vocabulary synonyms. A clinic is a facility, not a state of ill health."
+      },
+      {
+        "id": "ENG08054",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which word means 'speedy or early'?",
+        "options": [
+          "Prompt",
+          "Substantial",
+          "Suitable",
+          "Upsetting"
+        ],
+        "correct": 0,
+        "explain": "Prompt means speedy or early in the synonym table. Substantial means significant, suitable means appropriate and upsetting means distressing."
+      },
+      {
+        "id": "ENG08055",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which word means 'significant'?",
+        "options": [
+          "Substantial",
+          "Suitable",
+          "Prompt",
+          "Upsetting"
+        ],
+        "correct": 0,
+        "explain": "Substantial means significant. Suitable means appropriate, prompt means speedy or early, and upsetting means distressing."
+      },
+      {
+        "id": "ENG08056",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which word means 'distressing'?",
+        "options": [
+          "Upsetting",
+          "Substantial",
+          "Suitable",
+          "Prompt"
+        ],
+        "correct": 0,
+        "explain": "Upsetting means distressing. Substantial means significant, suitable means appropriate, and prompt means speedy or early."
+      },
+      {
+        "id": "ENG08057",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which word means 'appropriate'?",
+        "options": [
+          "Suitable",
+          "Prompt",
+          "Upsetting",
+          "Substantial"
+        ],
+        "correct": 0,
+        "explain": "Suitable means appropriate. Prompt means speedy or early, upsetting means distressing, and substantial means significant."
+      },
+      {
+        "id": "ENG08058",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which word means 'lessen'?",
+        "options": [
+          "Minimize",
+          "Maximize",
+          "Modify",
+          "Monitor"
+        ],
+        "correct": 0,
+        "explain": "Minimize means to lessen or reduce something. Its opposite is maximize, and modify means to change something."
+      },
+      {
+        "id": "ENG08059",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which word is a synonym of concept?",
+        "options": [
+          "Notion",
+          "Modification",
+          "Interval",
+          "Data"
+        ],
+        "correct": 0,
+        "explain": "Concept is matched with notion in the synonym table. Modification means change, interval means a period between events, and data means information."
+      },
+      {
+        "id": "ENG08060",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which of these nouns is uncountable?",
+        "options": [
+          "Fatigue",
+          "Allergy",
+          "Pill",
+          "Clinic"
+        ],
+        "correct": 0,
+        "explain": "Fatigue is marked uncountable, along with nausea. Allergy, pill and clinic are countable nouns."
+      },
+      {
+        "id": "ENG08061",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which noun can be countable or uncountable?",
+        "options": [
+          "Pain",
+          "Pill",
+          "Clinic",
+          "Fatigue"
+        ],
+        "correct": 0,
+        "explain": "Pain is marked countable or uncountable, as are concern, injection and vaccination. Fatigue is uncountable, while pill and clinic are countable."
+      },
+      {
+        "id": "ENG08062",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which noun is given in the verb-noun table for the verb examine?",
+        "options": [
+          "Examination",
+          "Examiner",
+          "Examining",
+          "Examined"
+        ],
+        "correct": 0,
+        "explain": "Examine is paired with the noun examination. Examiner names a person, while examining and examined are verb forms."
+      },
+      {
+        "id": "ENG08063",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which noun is given in the verb-noun table for the verb recommend?",
+        "options": [
+          "Recommendation",
+          "Recommending",
+          "Recommended",
+          "Recommender"
+        ],
+        "correct": 0,
+        "explain": "Recommend is paired with the noun recommendation. Recommending and recommended are forms of the verb."
+      },
+      {
+        "id": "ENG08064",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which noun is given in the verb-noun table for the verb manage?",
+        "options": [
+          "Management",
+          "Managing",
+          "Managed",
+          "Manager"
+        ],
+        "correct": 0,
+        "explain": "Manage is paired with the noun management. Managing and managed are verb forms, and manager names a person."
+      },
+      {
+        "id": "ENG08065",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which word is given as a synonym of crucial in the preventive-medicine text?",
+        "options": [
+          "Vital",
+          "Minor",
+          "Optional",
+          "Usual"
+        ],
+        "correct": 0,
+        "explain": "Crucial is matched with vital in the synonym exercise on preventive medicine. Both mean very important."
+      },
+      {
+        "id": "ENG08066",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which word is given as a synonym of vaccination in the preventive-medicine text?",
+        "options": [
+          "Immunization",
+          "Analgesic",
+          "Injection",
+          "Antibiotic"
+        ],
+        "correct": 0,
+        "explain": "Vaccination is matched with immunization in the synonym exercise. An analgesic is a painkiller and an injection is a way of giving a liquid."
+      },
+      {
+        "id": "ENG08067",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which noun is given in the verb-noun table for the verb assess?",
+        "options": [
+          "Assessment",
+          "Assessing",
+          "Assessed",
+          "Assessor"
+        ],
+        "correct": 0,
+        "explain": "Assess is paired with the noun assessment in the verb-noun table. Assessing and assessed are verb forms."
+      },
+      {
+        "id": "ENG08068",
+        "type": "mcq",
+        "cat": "ENG_Unit08",
+        "q": "Which phrase means 'to have a particular illness'?",
+        "options": [
+          "Suffer from",
+          "Deal with",
+          "Refer to",
+          "Provide for"
+        ],
+        "correct": 0,
+        "explain": "Suffer from is used to mean having a particular illness, as in patients who suffer from diabetes. Deal with means handle and refer to means send to a specialist."
+      }
+    ]
+  }
+}

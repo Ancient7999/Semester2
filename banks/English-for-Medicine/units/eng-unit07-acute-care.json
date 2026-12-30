@@ -1,0 +1,1391 @@
+{
+  "id": "eng-unit07-acute-care",
+  "subject": "English for Medicine",
+  "subjectId": "english_for_medicine",
+  "title": "Unit 7 – Clinical Setting: Acute Care",
+  "formSize": 80,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "ENG07001",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which term means the treatment of a disease or symptoms requiring immediate attention?",
+        "options": [
+          "Acute care",
+          "Primary care",
+          "Palliative care",
+          "Preventative care"
+        ],
+        "correct": 0,
+        "explain": "Acute care is the treatment of a disease or symptoms that requires immediate attention, also called emergency care. Primary care is non-urgent first-contact care, palliative care supports dying patients and preventative care aims to stop disease."
+      },
+      {
+        "id": "ENG07002",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which setting gives urgent treatment and may refer a patient to a specialist?",
+        "options": [
+          "Acute care",
+          "Primary care",
+          "Palliative care",
+          "Community care"
+        ],
+        "correct": 0,
+        "explain": "Acute care is where a patient receives urgent care or is referred to a specialist. Primary care is the non-urgent first contact that comes before any referral."
+      },
+      {
+        "id": "ENG07003",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which setting gives non-urgent initial care before referring a patient elsewhere?",
+        "options": [
+          "Primary care",
+          "Acute care",
+          "Emergency medicine",
+          "Palliative care"
+        ],
+        "correct": 0,
+        "explain": "Primary care is the non-urgent basic day-to-day care a patient receives first, before being referred elsewhere. Acute care handles urgent problems and referral to a specialist."
+      },
+      {
+        "id": "ENG07004",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which type of care is intended for dying people, usually elderly or with untreatable conditions?",
+        "options": [
+          "Palliative care",
+          "Primary care",
+          "Acute care",
+          "Preventative care"
+        ],
+        "correct": 0,
+        "explain": "Palliative care looks after dying people, who are usually elderly or have untreatable conditions. It is not the urgent treatment of acute care or the first contact of primary care."
+      },
+      {
+        "id": "ENG07005",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "What does the term patient journey describe?",
+        "options": [
+          "Events from admission until discharge",
+          "The route taken by an ambulance",
+          "A patient's list of appointments",
+          "The transfer between two wards"
+        ],
+        "correct": 0,
+        "explain": "The patient journey covers the events that take care of a patient from admission until discharge. It is not limited to transport or to a single appointment."
+      },
+      {
+        "id": "ENG07006",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which term covers models for specific diseases from health promotion to treatment?",
+        "options": [
+          "Care cycle",
+          "Triage",
+          "Patient flow",
+          "Case notes"
+        ],
+        "correct": 0,
+        "explain": "The care cycle covers models of care for specific diseases, including health promotion, disease prevention, diagnosis, prognosis and treatment. It is not the sorting of patients or the notes written during a consultation."
+      },
+      {
+        "id": "ENG07007",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "What does the abbreviation ICP stand for?",
+        "options": [
+          "Integrated Care Pathway",
+          "Individual Clinical Procedure",
+          "Immediate Care Plan",
+          "Internal Case Pathway"
+        ],
+        "correct": 0,
+        "explain": "ICP stands for Integrated Care Pathway. It is a plan that sets out the stages of care, diagnosis and treatment for a specific illness."
+      },
+      {
+        "id": "ENG07008",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which plan sets out in detail the stages of diagnosis and treatment for a specific illness?",
+        "options": [
+          "Integrated Care Pathway",
+          "Patient information leaflet",
+          "Medical history summary",
+          "Case notes from the ward"
+        ],
+        "correct": 0,
+        "explain": "An Integrated Care Pathway sets out in detail the stages of care, diagnosis and treatment of specific illnesses. A patient leaflet gives information about a disease, while case notes record the patient's illness."
+      },
+      {
+        "id": "ENG07009",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Who develops an Integrated Care Pathway in the hospital?",
+        "options": [
+          "Clinical and management representatives",
+          "The hospital finance office staff",
+          "A single senior consultant on duty",
+          "The outpatient pharmacy team"
+        ],
+        "correct": 0,
+        "explain": "The ICP is developed by a Working Group made up of several clinical and management representatives. The group discusses priorities and criteria, then identifies options based on staff feedback."
+      },
+      {
+        "id": "ENG07010",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which is the first stage of the five-stage care cycle?",
+        "options": [
+          "Promotion and prevention",
+          "Diagnosis and investigation",
+          "Treatment with medication",
+          "Rehabilitation and therapy"
+        ],
+        "correct": 0,
+        "explain": "The five stages are promotion and prevention, diagnosis, treatment, management and rehabilitation. Stage 1 aims to raise awareness and encourage screening."
+      },
+      {
+        "id": "ENG07011",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which stage of the care cycle comes directly after treatment?",
+        "options": [
+          "Management",
+          "Diagnosis",
+          "Rehabilitation",
+          "Prevention"
+        ],
+        "correct": 0,
+        "explain": "After treatment comes management, which stabilises the patient and continues the prescribed treatment until discharge. Rehabilitation follows management."
+      },
+      {
+        "id": "ENG07012",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "What is the final stage of the care cycle?",
+        "options": [
+          "Rehabilitation",
+          "Management",
+          "Treatment",
+          "Diagnosis"
+        ],
+        "correct": 0,
+        "explain": "Rehabilitation is the final stage of the care cycle. By its end the patient can function in a normal environment again, through physical and occupational therapy."
+      },
+      {
+        "id": "ENG07013",
+        "type": "matching",
+        "cat": "ENG_Unit07",
+        "q": "Match each care-cycle stage with what is done at that stage.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Promotion and prevention"
+          },
+          {
+            "id": "2",
+            "text": "Diagnosis"
+          },
+          {
+            "id": "3",
+            "text": "Treatment"
+          },
+          {
+            "id": "4",
+            "text": "Management"
+          },
+          {
+            "id": "5",
+            "text": "Rehabilitation"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Physical and occupational therapy"
+          },
+          {
+            "id": "B",
+            "text": "Surgery, medication or a plaster cast"
+          },
+          {
+            "id": "C",
+            "text": "Targeting at-risk groups and screening"
+          },
+          {
+            "id": "D",
+            "text": "History, examination and laboratory work"
+          },
+          {
+            "id": "E",
+            "text": "Stabilising the patient until discharge"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "D",
+          "3": "B",
+          "4": "E",
+          "5": "A"
+        },
+        "explain": "The care cycle runs from promotion and prevention, through diagnosis and treatment, to management and rehabilitation. Each stage is matched with its characteristic activity."
+      },
+      {
+        "id": "ENG07014",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Stage 1 of the care cycle targets at-risk groups and encourages which activity?",
+        "options": [
+          "Screening",
+          "Surgery",
+          "Physiotherapy",
+          "Discharge"
+        ],
+        "correct": 0,
+        "explain": "Stage 1 works at two levels simultaneously: groups at risk are targeted and awareness is raised through leaflets, while individuals are encouraged to attend screening for breast or prostate cancers. Surgery belongs to treatment and physiotherapy to rehabilitation."
+      },
+      {
+        "id": "ENG07015",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "In stage 2 of the care cycle, what is carried out before a diagnosis is made?",
+        "options": [
+          "History, physical examination and laboratory work",
+          "Surgery, medication and a plaster cast",
+          "Physical and occupational therapy sessions",
+          "Health leaflets and screening campaigns"
+        ],
+        "correct": 0,
+        "explain": "Diagnosis is stage 2: following investigation by history, physical examination and laboratory work, the patient is diagnosed with a particular complaint. Surgery, plaster casts and therapy belong to later stages."
+      },
+      {
+        "id": "ENG07016",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which treatment is mentioned as an option in the treatment stage?",
+        "options": [
+          "A plaster cast",
+          "Occupational therapy",
+          "Health leaflets",
+          "A screening test"
+        ],
+        "correct": 0,
+        "explain": "Stage 3, treatment, may consist of surgery, a course of medication or a plaster cast, depending on the patient's condition. Occupational therapy is part of rehabilitation and leaflets are part of promotion and prevention."
+      },
+      {
+        "id": "ENG07017",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "What happens during the management stage of the care cycle?",
+        "options": [
+          "Stabilising the patient until discharge",
+          "Providing physical and occupational therapy",
+          "Carrying out screening for cancer",
+          "Explaining the risks of an operation"
+        ],
+        "correct": 0,
+        "explain": "The management stage, stage 4, stabilises the patient and continues the prescribed treatment until discharge. Therapy belongs to rehabilitation and screening to promotion and prevention."
+      },
+      {
+        "id": "ENG07018",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "What is the aim of the rehabilitation stage?",
+        "options": [
+          "Returning the patient to normal function",
+          "Stabilising the patient before discharge",
+          "Diagnosing the patient's complaint",
+          "Raising awareness through leaflets"
+        ],
+        "correct": 0,
+        "explain": "In rehabilitation, the patient becomes able to function in a normal environment again through physical and occupational therapy. Stabilising the patient until discharge belongs to management, and diagnosis is a separate stage."
+      },
+      {
+        "id": "ENG07019",
+        "type": "stepped",
+        "cat": "ENG_Unit07",
+        "q": "A patient reaches the emergency department with a suspected fracture.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which nurse first assesses the severity of the patient's condition?",
+            "options": [
+              "Triage nurse",
+              "Ward nurse",
+              "Practice nurse",
+              "Theatre nurse"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The triage nurse records the patient's acuity. What does acuity mean?",
+            "options": [
+              "Severity",
+              "Duration",
+              "Cost",
+              "Location"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "After the triage nurse rates acuity as severe, which department will set the fracture?",
+            "options": [
+              "Orthopedics",
+              "Gynecology",
+              "Plastic surgery",
+              "ENT"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The triage nurse first assesses the patient's condition and records acuity, which means severity. A fracture is then set in the orthopedics department, which deals with the musculoskeletal system. The other listed departments treat the female reproductive system, ENT and damaged appearance."
+      },
+      {
+        "id": "ENG07020",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word is given as a synonym of acuity?",
+        "options": [
+          "Severity",
+          "Priority",
+          "Urgency",
+          "Diagnosis"
+        ],
+        "correct": 0,
+        "explain": "Acuity is matched with severity in the unit vocabulary. Priority and urgency are separate words in the unit, and diagnosis is the identification of a disease."
+      },
+      {
+        "id": "ENG07021",
+        "type": "saq",
+        "cat": "ENG_Unit07",
+        "q": "What name was given to the 24-hour care system set up at a Virginia hospital in 1960?",
+        "answer": "The Alexandria plan",
+        "accept": [
+          "Alexandria plan",
+          "The Alexandria plan",
+          "Alexandria Plan",
+          "The Alexandria Plan"
+        ],
+        "explain": "Dr Dewi Mills established 24-hour care at the Alexandria Hospital in Virginia in 1960. The system became known as the Alexandria plan."
+      },
+      {
+        "id": "ENG07022",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which problem with emergency care is mentioned?",
+        "options": [
+          "Specialists rotating at night",
+          "A surplus of consultants",
+          "Fully staffed emergency rooms",
+          "Early discharge of minor cases"
+        ],
+        "correct": 0,
+        "explain": "Emergency care had been provided by specialists working on a rotation basis through the night. It also relied on physicians and nurses still in training, and emergency rooms were poorly organised with untrained staff."
+      },
+      {
+        "id": "ENG07023",
+        "type": "multi",
+        "cat": "ENG_Unit07",
+        "q": "Which changes are suggested as new ways of dealing with acute care? Select all that apply.",
+        "options": [
+          "Treating minor walking wounds outside A&E.",
+          "Training nurses to handle minor conditions.",
+          "Improving patient flow to cut waiting times.",
+          "Giving children their own triage system.",
+          "Keeping all minor injuries in the emergency room."
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explain": "New ways included treating the walking wounded elsewhere than A&E, training nurses to manage minor conditions, letting a triage nurse start minor treatment, and a separate paediatric triage system. Better patient flow would reduce waiting times, while an overcrowded hospital is said not to be the best place for the patient."
+      },
+      {
+        "id": "ENG07024",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which department treats conditions of the musculoskeletal system?",
+        "options": [
+          "Orthopedics",
+          "ENT",
+          "Gynecology",
+          "Plastic surgery"
+        ],
+        "correct": 0,
+        "explain": "Orthopedics is concerned with conditions involving the musculoskeletal system. Gynecology deals with the female reproductive system, ENT with the ear, nose and throat, and plastic surgery with damaged appearance."
+      },
+      {
+        "id": "ENG07025",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which specialty restores the appearance of a damaged body structure?",
+        "options": [
+          "Plastic surgery",
+          "Orthopedics",
+          "Gynecology",
+          "ENT"
+        ],
+        "correct": 0,
+        "explain": "Plastic surgery is the medical practice that restores, re-corrects or improves the appearance of a damaged body structure. Orthopedics deals with the musculoskeletal system and gynecology with the female reproductive system."
+      },
+      {
+        "id": "ENG07026",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which specialty deals with the female reproductive system?",
+        "options": [
+          "Gynecology",
+          "Orthopedics",
+          "ENT",
+          "Plastic surgery"
+        ],
+        "correct": 0,
+        "explain": "Gynecology is the medical practice dealing with the health of the female reproductive system. Orthopedics treats the musculoskeletal system and ENT the ear, nose and throat."
+      },
+      {
+        "id": "ENG07027",
+        "type": "matching",
+        "cat": "ENG_Unit07",
+        "q": "Match each acute-care department with its field.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Orthopedics"
+          },
+          {
+            "id": "2",
+            "text": "Gynecology"
+          },
+          {
+            "id": "3",
+            "text": "Plastic surgery"
+          },
+          {
+            "id": "4",
+            "text": "ENT"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Ear, nose and throat"
+          },
+          {
+            "id": "B",
+            "text": "Damaged body appearance"
+          },
+          {
+            "id": "C",
+            "text": "Musculoskeletal conditions"
+          },
+          {
+            "id": "D",
+            "text": "Female reproductive system"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "D",
+          "3": "B",
+          "4": "A"
+        },
+        "explain": "Orthopedics covers the musculoskeletal system, gynecology the female reproductive system, plastic surgery the appearance of a damaged body structure, and ENT the ear, nose and throat. Each department is named for the body system or area it treats."
+      },
+      {
+        "id": "ENG07028",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "In the acute-care context, what does stitch lacerations mean?",
+        "options": [
+          "Sew accidental cut wounds",
+          "Fix broken bones",
+          "Apply a plaster cast",
+          "Give an anaesthetic"
+        ],
+        "correct": 0,
+        "explain": "Stitch lacerations means to sew accidental cut wounds. Setting fractures is fixing broken bones, and an anesthetist gives anaesthetics."
+      },
+      {
+        "id": "ENG07029",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "What does a doctor do when setting fractures?",
+        "options": [
+          "Fix broken bones",
+          "Sew accidental cut wounds",
+          "Administer anaesthetics",
+          "Restore damaged appearance"
+        ],
+        "correct": 0,
+        "explain": "Setting fractures means fixing broken bones. Stitching lacerations means sewing accidental cut wounds, and plastic surgery restores damaged appearance."
+      },
+      {
+        "id": "ENG07030",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word is defined as a physical injury or a deeply painful experience?",
+        "options": [
+          "Trauma",
+          "Fracture",
+          "Laceration",
+          "Complaint"
+        ],
+        "correct": 0,
+        "explain": "Trauma is defined as a physical injury or a deeply painful experience. A fracture is a broken bone and a laceration is a cut wound."
+      },
+      {
+        "id": "ENG07031",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "What percentage of patients enter hospital for emergency treatment?",
+        "options": [
+          "Over 50%",
+          "About 10%",
+          "About 25%",
+          "Under 20%"
+        ],
+        "correct": 0,
+        "explain": "Over 50% of patients enter hospital for emergency treatment. This figure shows how large the acute-care caseload is."
+      },
+      {
+        "id": "ENG07032",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "What is the term for a paper that gives information about a disease?",
+        "options": [
+          "Patient leaflet",
+          "Case notes",
+          "Medical history",
+          "Planned care"
+        ],
+        "correct": 0,
+        "explain": "A patient leaflet is a paper with information about a disease. Case notes are the notes a doctor writes about a patient's illness."
+      },
+      {
+        "id": "ENG07033",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "When a doctor checks a patient and writes about the illness, what are these called?",
+        "options": [
+          "Case notes",
+          "Patient leaflet",
+          "Vital signs",
+          "Medical history"
+        ],
+        "correct": 0,
+        "explain": "The doctor writes case notes about the patient's illness. A patient leaflet is printed information about a disease, and vital signs are clinical measurements."
+      },
+      {
+        "id": "ENG07034",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which hospital staff member gives drugs that keep a patient asleep during an operation?",
+        "options": [
+          "Anesthetist",
+          "Consultant",
+          "Specialist",
+          "Physiotherapist"
+        ],
+        "correct": 0,
+        "explain": "An anesthetist administers anesthetics for patients to have surgery. A consultant is a senior doctor and a physiotherapist provides physical therapy."
+      },
+      {
+        "id": "ENG07035",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "What is a large hospital area where patients needing similar treatment stay?",
+        "options": [
+          "Ward",
+          "Waiting room",
+          "Recovery room",
+          "Triage room"
+        ],
+        "correct": 0,
+        "explain": "A ward is a large area in a hospital where a number of patients, often requiring similar treatment, stay. A waiting room is where patients wait for their turn to see the doctor."
+      },
+      {
+        "id": "ENG07036",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which term describes the number and movement of patients between departments?",
+        "options": [
+          "Patient flow",
+          "Care cycle",
+          "Patient journey",
+          "Triage"
+        ],
+        "correct": 0,
+        "explain": "Patient flow is the number and movement of patients from one department to another. The patient journey runs from admission to discharge, and the care cycle is a model for specific diseases."
+      },
+      {
+        "id": "ENG07037",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "A patient is admitted to hospital. What has happened?",
+        "options": [
+          "The patient is let in to stay as an inpatient.",
+          "The patient is released from care.",
+          "The patient waits for a first appointment.",
+          "The patient is transferred to a clinic."
+        ],
+        "correct": 0,
+        "explain": "Admission means letting someone enter or stay in hospital as an inpatient. Discharge is the opposite process, releasing the inpatient from care."
+      },
+      {
+        "id": "ENG07038",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "What is meant by discharge from hospital?",
+        "options": [
+          "Releasing the inpatient from care",
+          "Admitting a patient as an inpatient",
+          "Moving a patient to a ward",
+          "Assessing the severity of symptoms"
+        ],
+        "correct": 0,
+        "explain": "Discharge is releasing a patient from care so that the inpatient can leave the hospital. Admission is the opposite process."
+      },
+      {
+        "id": "ENG07039",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Where do patients wait for their turn to see the doctor?",
+        "options": [
+          "Waiting room",
+          "Recovery room",
+          "Triage room",
+          "Ward"
+        ],
+        "correct": 0,
+        "explain": "The waiting room is where patients wait for their turn to see the doctor. The recovery room is where a patient is taken after an operation, and the triage room is where patients are sorted by acuity."
+      },
+      {
+        "id": "ENG07040",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "After an operation, where is the patient moved before going to the ward?",
+        "options": [
+          "Recovery room",
+          "Waiting room",
+          "Triage room",
+          "X-ray room"
+        ],
+        "correct": 0,
+        "explain": "At the end of an operation the equipment is checked before the patient is moved to the recovery room. Post-operation patients on the orthopaedic ward then have their vital signs recorded."
+      },
+      {
+        "id": "ENG07041",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word means 'can walk; mobile; not confined to bed'?",
+        "options": [
+          "Ambulant",
+          "Coordinated",
+          "Inefficient",
+          "Obligatory"
+        ],
+        "correct": 0,
+        "explain": "Ambulant means able to walk, mobile and not confined to bed. Coordinated means organised, inefficient means not working well, and obligatory means required."
+      },
+      {
+        "id": "ENG07042",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word means 'started'?",
+        "options": [
+          "Initiated",
+          "Accredited",
+          "Suspected",
+          "Coordinated"
+        ],
+        "correct": 0,
+        "explain": "Initiated means started. Accredited means certified, suspected means doubted and coordinated means organised."
+      },
+      {
+        "id": "ENG07043",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word means 'certified'?",
+        "options": [
+          "Accredited",
+          "Initiated",
+          "Ambulant",
+          "Inefficient"
+        ],
+        "correct": 0,
+        "explain": "Accredited means certified. Initiated means started, ambulant means able to walk and inefficient means not working well."
+      },
+      {
+        "id": "ENG07044",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word means 'not working well'?",
+        "options": [
+          "Inefficient",
+          "Coordinated",
+          "Ambulant",
+          "Accredited"
+        ],
+        "correct": 0,
+        "explain": "Inefficient means not working well, while coordinated means organised. Ambulant describes a patient who can walk, and accredited means certified."
+      },
+      {
+        "id": "ENG07045",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word describes care provided throughout appointments?",
+        "options": [
+          "Planned care",
+          "Acute care",
+          "Palliative care",
+          "Emergency care"
+        ],
+        "correct": 0,
+        "explain": "Planned care is care provided throughout appointments. Acute care handles urgent problems, and palliative care supports dying patients."
+      },
+      {
+        "id": "ENG07046",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word means 'organized'?",
+        "options": [
+          "Coordinated",
+          "Inefficient",
+          "Suspected",
+          "Ambulant"
+        ],
+        "correct": 0,
+        "explain": "Coordinated means organised, while inefficient means not working well. Suspected means doubted and ambulant means able to walk."
+      },
+      {
+        "id": "ENG07047",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word describes a patient who is not sure or is doubted?",
+        "options": [
+          "Suspected",
+          "Accredited",
+          "Initiated",
+          "Coordinated"
+        ],
+        "correct": 0,
+        "explain": "Suspected means not sure or doubted, as in a suspected fracture. Accredited means certified, initiated means started and coordinated means organised."
+      },
+      {
+        "id": "ENG07048",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word is associated with manners or attitude?",
+        "options": [
+          "Behavioral",
+          "Physical",
+          "Financial",
+          "Critical"
+        ],
+        "correct": 0,
+        "explain": "Behavioral relates to manners and attitude. Physical relates to the body, while financial relates to money."
+      },
+      {
+        "id": "ENG07049",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word means 'about money'?",
+        "options": [
+          "Financial",
+          "Behavioral",
+          "Physical",
+          "Critical"
+        ],
+        "correct": 0,
+        "explain": "Financial means about money, as in financial terms. Behavioral relates to manners or attitude, and physical relates to the body."
+      },
+      {
+        "id": "ENG07050",
+        "type": "saq",
+        "cat": "ENG_Unit07",
+        "q": "Which word from Unit 7 means 'the opposite of minimize'?",
+        "answer": "Maximize",
+        "accept": [
+          "Maximize",
+          "maximize",
+          "Maximise",
+          "maximise"
+        ],
+        "explain": "Maximize means the opposite of minimize and appears in that pairing in the unit vocabulary. Both spellings, maximize and maximise, name the same verb."
+      },
+      {
+        "id": "ENG07051",
+        "type": "saq",
+        "cat": "ENG_Unit07",
+        "q": "Which word means 'a treatment designed to help with recovery'?",
+        "answer": "Rehabilitation",
+        "accept": [
+          "Rehabilitation",
+          "rehabilitation"
+        ],
+        "explain": "Rehabilitation is a treatment designed to help with recovery. It is the final stage of the care cycle, provided through physical and occupational therapy."
+      },
+      {
+        "id": "ENG07052",
+        "type": "matching",
+        "cat": "ENG_Unit07",
+        "q": "Match each word with its synonym.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Accredited"
+          },
+          {
+            "id": "2",
+            "text": "Ambulant"
+          },
+          {
+            "id": "3",
+            "text": "Suspected"
+          },
+          {
+            "id": "4",
+            "text": "Initiated"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Doubted"
+          },
+          {
+            "id": "B",
+            "text": "Certified"
+          },
+          {
+            "id": "C",
+            "text": "Started"
+          },
+          {
+            "id": "D",
+            "text": "Able to walk"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "D",
+          "3": "A",
+          "4": "C"
+        },
+        "explain": "Accredited means certified, ambulant means able to walk, suspected means doubted, and initiated means started. These are synonyms given for the Unit 7 word set."
+      },
+      {
+        "id": "ENG07053",
+        "type": "matching",
+        "cat": "ENG_Unit07",
+        "q": "Match each term with its meaning.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Admission"
+          },
+          {
+            "id": "2",
+            "text": "Discharge"
+          },
+          {
+            "id": "3",
+            "text": "Anesthetist"
+          },
+          {
+            "id": "4",
+            "text": "Patient leaflet"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Release from care"
+          },
+          {
+            "id": "B",
+            "text": "Giving drugs during surgery"
+          },
+          {
+            "id": "C",
+            "text": "Written information about a disease"
+          },
+          {
+            "id": "D",
+            "text": "Entering hospital as an inpatient"
+          }
+        ],
+        "correct_pairs": {
+          "1": "D",
+          "2": "A",
+          "3": "B",
+          "4": "C"
+        },
+        "explain": "Admission is entering hospital as an inpatient, and discharge is release from care. An anesthetist gives drugs during surgery, and a patient leaflet is written information about a disease."
+      },
+      {
+        "id": "ENG07054",
+        "type": "matching",
+        "cat": "ENG_Unit07",
+        "q": "Match each word with the second word to form a compound noun.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Case"
+          },
+          {
+            "id": "2",
+            "text": "Recovery"
+          },
+          {
+            "id": "3",
+            "text": "Triage"
+          },
+          {
+            "id": "4",
+            "text": "Disease"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Nurse"
+          },
+          {
+            "id": "B",
+            "text": "Symptoms"
+          },
+          {
+            "id": "C",
+            "text": "Notes"
+          },
+          {
+            "id": "D",
+            "text": "Room"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "D",
+          "3": "A",
+          "4": "B"
+        },
+        "explain": "The compound nouns are case notes, recovery room, triage nurse and disease symptoms. Each compound combines the meanings of both nouns."
+      },
+      {
+        "id": "ENG07055",
+        "type": "matching",
+        "cat": "ENG_Unit07",
+        "q": "Match each fixed phrase with its use.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "As you can see"
+          },
+          {
+            "id": "2",
+            "text": "The fact of the matter is"
+          },
+          {
+            "id": "3",
+            "text": "Not to mention the fact that"
+          },
+          {
+            "id": "4",
+            "text": "Let me put it another way"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Emphasise a major point"
+          },
+          {
+            "id": "B",
+            "text": "Add a supporting point"
+          },
+          {
+            "id": "C",
+            "text": "Comment on a diagram or table"
+          },
+          {
+            "id": "D",
+            "text": "Restate an idea in different words"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "A",
+          "3": "B",
+          "4": "D"
+        },
+        "explain": "As you can see comments on a diagram or table, and the fact of the matter is emphasises a major point. Not to mention the fact that adds a point, and let me put it another way restates an idea."
+      },
+      {
+        "id": "ENG07056",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which fixed phrase is used to introduce a new topic?",
+        "options": [
+          "You've probably heard of...",
+          "The fact of the matter is...",
+          "Not to mention the fact that...",
+          "Let me put it another way..."
+        ],
+        "correct": 0,
+        "explain": "You've probably heard of is used to introduce a new topic. The fact of the matter is emphasises a point, and let me put it another way restates an idea."
+      },
+      {
+        "id": "ENG07057",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which phrase is used to emphasise a major point?",
+        "options": [
+          "The fact of the matter is...",
+          "As you can see, ...",
+          "In addition to...",
+          "Let me put it another way..."
+        ],
+        "correct": 0,
+        "explain": "The fact of the matter is used to emphasise a major point. For example gives an example, let's say introduces an imaginary example, and in other words restates an idea."
+      },
+      {
+        "id": "ENG07058",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which phrase is used to restate an idea in different words?",
+        "options": [
+          "Let me put it another way...",
+          "You've probably heard of...",
+          "And so on...",
+          "Plus there's the fact that..."
+        ],
+        "correct": 0,
+        "explain": "Let me put it another way restates an idea in different words. And so on finishes a list, while plus there's the fact that adds a point."
+      },
+      {
+        "id": "ENG07059",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which phrase is used to finish a list?",
+        "options": [
+          "Et cetera",
+          "The point is that",
+          "As you can see",
+          "In addition to"
+        ],
+        "correct": 0,
+        "explain": "Et cetera, or etc, is used to finish a list. The point is that emphasises an idea, as you can see comments on a diagram, and in addition to adds a point."
+      },
+      {
+        "id": "ENG07060",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which phrase is used to give an example?",
+        "options": [
+          "For instance",
+          "In other words",
+          "The fact of the matter is",
+          "To begin with"
+        ],
+        "correct": 0,
+        "explain": "For instance is used to give an example. In other words restates an idea, and the fact of the matter is emphasises a point."
+      },
+      {
+        "id": "ENG07061",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Complete the sentence: '___ shown by the monitor, vital signs were recorded hourly'.",
+        "options": [
+          "As",
+          "In order to",
+          "As well as",
+          "In the case of"
+        ],
+        "correct": 0,
+        "explain": "As shown by is followed by a noun and is used to indicate a diagram or table. In order to is followed by an infinitive, and as well as by a noun or gerund."
+      },
+      {
+        "id": "ENG07062",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Complete the sentence: 'Patients with a suspected fracture were transferred to X-ray ___ determine whether a break had occurred'.",
+        "options": [
+          "In order to",
+          "As well as",
+          "In the case of",
+          "Known as"
+        ],
+        "correct": 0,
+        "explain": "In order to gives the purpose of doing something and is followed by an infinitive. As well as is followed by a noun or gerund, and known as gives a special name."
+      },
+      {
+        "id": "ENG07063",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Complete the sentence: 'The transfer should be handled ___ that pain to the patient is minimized'.",
+        "options": [
+          "In such a way",
+          "In order to",
+          "As shown by",
+          "In addition to"
+        ],
+        "correct": 0,
+        "explain": "In such a way that gives the result of doing something and is followed by a subject and verb. In order to is followed by an infinitive and adds a purpose."
+      },
+      {
+        "id": "ENG07064",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which phrase is followed by a noun or gerund in order to add information?",
+        "options": [
+          "In addition to",
+          "In order to",
+          "In such a way that",
+          "As shown by"
+        ],
+        "correct": 0,
+        "explain": "In addition to is followed by a noun or gerund and adds information, like as well as. As shown by also takes a noun, but it indicates a diagram or table."
+      },
+      {
+        "id": "ENG07065",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which phrase is used to give the special name of something?",
+        "options": [
+          "Known as",
+          "The use of",
+          "Based on",
+          "The end of"
+        ],
+        "correct": 0,
+        "explain": "Known as is followed by a noun and gives the special name for something, as in a specialist nurse known as a triage nurse. The use of refers to using something, and based on refers to a piece of research, theory or idea."
+      },
+      {
+        "id": "ENG07066",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which is the correct clinical collocation?",
+        "options": [
+          "Vital signs",
+          "Vital marks",
+          "Vital notes",
+          "Vital tests"
+        ],
+        "correct": 0,
+        "explain": "Vital signs is the correct clinical collocation and is used with check, monitor or record. Case notes and screening tests are separate collocations."
+      },
+      {
+        "id": "ENG07067",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which collocation means permission given after full information?",
+        "options": [
+          "Informed consent",
+          "Immediate attention",
+          "Screening programme",
+          "Case notes"
+        ],
+        "correct": 0,
+        "explain": "Informed consent is the permission a patient gives after being told the risks and benefits. Immediate attention is urgent care and screening programmes look for disease early."
+      },
+      {
+        "id": "ENG07068",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which collocation describes an adverse response to a substance?",
+        "options": [
+          "Allergic reaction",
+          "Suspected fracture",
+          "Stitch laceration",
+          "Vital sign"
+        ],
+        "correct": 0,
+        "explain": "An allergic reaction is an adverse physical response to a substance. A suspected fracture is a possible broken bone and a stitch laceration is a wound that has been sewn."
+      },
+      {
+        "id": "ENG07069",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word pair is a correct clinical collocation from Units 7–8?",
+        "options": [
+          "Screening tests",
+          "Screening notes",
+          "Screening fractures",
+          "Screening consent"
+        ],
+        "correct": 0,
+        "explain": "Screening tests, or screening programmes, are tests for specific conditions carried out regularly. Case notes, suspected fractures and informed consent are different collocations."
+      },
+      {
+        "id": "ENG07070",
+        "type": "multi",
+        "cat": "ENG_Unit07",
+        "q": "Which of these are clinical collocations given for Units 7–8? Select all that apply.",
+        "options": [
+          "Immediate attention",
+          "Regular intervals",
+          "Gain informed consent",
+          "Setting fractures",
+          "Suspected vital signs"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explain": "Immediate attention, regular intervals, gain informed consent and setting fractures are listed collocations. Vital signs is checked, monitored or recorded, while the word suspected goes with fractures, not with vital signs."
+      },
+      {
+        "id": "ENG07071",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which keyword means 'a thing regarded as more important than others'?",
+        "options": [
+          "Priority",
+          "Procedure",
+          "Provision",
+          "Outcome"
+        ],
+        "correct": 0,
+        "explain": "Priority is a thing regarded as more important than others. The related verb is prioritize, meaning to decide which thing is most important."
+      },
+      {
+        "id": "ENG07072",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which pair shows a noun and its related verb?",
+        "options": [
+          "Priority – prioritize",
+          "Efficient – inefficient",
+          "Provide – provision",
+          "Admit – admitted"
+        ],
+        "correct": 0,
+        "explain": "Priority is a noun and prioritize is its related verb. The other pairs are not noun-to-verb pairs: efficient and inefficient are opposite adjectives, provision is a noun from provide, and admitted is a verb form."
+      },
+      {
+        "id": "ENG07073",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which adjective corresponds to the noun post-operation?",
+        "options": [
+          "Postoperative",
+          "Operation",
+          "Operative",
+          "Post-operation"
+        ],
+        "correct": 0,
+        "explain": "Post-operation is a noun, while postoperative is the related adjective. Operation is the base noun and operative is an adjective related to surgery."
+      },
+      {
+        "id": "ENG07074",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which verb is the opposite of minimize?",
+        "options": [
+          "Maximize",
+          "Reduce",
+          "Lessen",
+          "Decrease"
+        ],
+        "correct": 0,
+        "explain": "Maximize is the opposite of minimize. Reduce, lessen and decrease all mean to make something smaller, so they are closer to minimize itself."
+      },
+      {
+        "id": "ENG07075",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which adjective is the opposite of urgent?",
+        "options": [
+          "Non-urgent",
+          "Inefficient",
+          "Obligatory",
+          "Coordinated"
+        ],
+        "correct": 0,
+        "explain": "Non-urgent is the opposite of urgent. Inefficient means not working well, obligatory means required, and coordinated means organised."
+      },
+      {
+        "id": "ENG07076",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which word correctly completes: 'The doctor decided to ___ the patient to a specialist'.",
+        "options": [
+          "Refer",
+          "Referral",
+          "Reference",
+          "Referring"
+        ],
+        "correct": 0,
+        "explain": "The verb needed after to is refer. Referral is the noun naming the act, reference is a noun, and referring is the ing-form of the verb."
+      },
+      {
+        "id": "ENG07077",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which noun corresponds to the verb provide?",
+        "options": [
+          "Provision",
+          "Procedure",
+          "Promotion",
+          "Priority"
+        ],
+        "correct": 0,
+        "explain": "Provision is the noun formed from the verb provide. Procedure, promotion and priority are other nouns from the unit."
+      },
+      {
+        "id": "ENG07078",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which noun corresponds to the verb admit?",
+        "options": [
+          "Admission",
+          "Admitted",
+          "Admits",
+          "Admitting"
+        ],
+        "correct": 0,
+        "explain": "Admission is the noun for admitting a patient to hospital. Admitted is the past tense form of the verb."
+      },
+      {
+        "id": "ENG07079",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "Which of these is an example of a vital sign?",
+        "options": [
+          "Body temperature",
+          "Leg injury",
+          "Moving the body",
+          "Food allergy"
+        ],
+        "correct": 0,
+        "explain": "Body temperature is an example of a vital sign, a clinical measurement recorded for a patient. A leg injury, movement and a food allergy are not measurements."
+      },
+      {
+        "id": "ENG07080",
+        "type": "mcq",
+        "cat": "ENG_Unit07",
+        "q": "What happens first when someone is taken to the emergency department?",
+        "options": [
+          "The triage nurse assesses the condition.",
+          "The doctor performs surgery.",
+          "The patient goes to the recovery room.",
+          "The patient receives a prescription."
+        ],
+        "correct": 0,
+        "explain": "The triage nurse first assesses the condition of the patient and rates acuity. Surgery, the recovery room and a prescription come later in the patient journey."
+      }
+    ]
+  }
+}

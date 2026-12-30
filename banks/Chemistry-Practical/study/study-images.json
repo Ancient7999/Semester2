@@ -1,0 +1,330 @@
+{
+ "title": "Picture Study — Chemistry-Practical",
+ "chapters": [
+  {
+   "lecture": "lab03",
+   "images": [
+    {
+     "id": "p1-01-ph-setup",
+     "title": "pH determination set-up",
+     "alt": "pH determination set-up",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Practical/study/p1-01-ph-setup-labeled.svg",
+     "blank": "banks/Chemistry-Practical/study/blank/p1-01-ph-setup-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "universal pH indicator paper",
+       "accept": [],
+       "x": 21.72,
+       "y": 54.76,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 23.44,
+        "y": 57.38
+       }
+      },
+      {
+       "id": "B",
+       "answer": "clean dropper",
+       "accept": [],
+       "x": 25.16,
+       "y": 37.86,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 26.88,
+        "y": 40.48
+       }
+      },
+      {
+       "id": "C",
+       "answer": "white tile",
+       "accept": [],
+       "x": 21.72,
+       "y": 58.57,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 23.44,
+        "y": 61.19
+       }
+      },
+      {
+       "id": "D",
+       "answer": "sample",
+       "accept": [
+        "sample (drop of the compound)"
+       ],
+       "x": 61.56,
+       "y": 60.48,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 63.28,
+        "y": 63.1
+       }
+      },
+      {
+       "id": "E",
+       "answer": "the pH scale (0–14; blue = base, red = acid)",
+       "accept": [
+        "the pH scale (0–14; blue = base, red = acid)."
+       ],
+       "x": 45.16,
+       "y": 80.0,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 46.88,
+        "y": 82.62
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "lab13",
+   "images": [
+    {
+     "id": "p1-02-organic-tests",
+     "title": "test-tube organic reactions",
+     "alt": "test-tube organic reactions",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Practical/study/p1-02-organic-tests-labeled.svg",
+     "blank": "banks/Chemistry-Practical/study/blank/p1-02-organic-tests-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "Tollens",
+       "accept": [],
+       "x": 11.09,
+       "y": 40.0,
+       "w": 3.75,
+       "h": 5.71,
+       "anchor": {
+        "x": 12.97,
+        "y": 42.86
+       }
+      },
+      {
+       "id": "B",
+       "answer": "Fehling",
+       "accept": [],
+       "x": 29.84,
+       "y": 40.0,
+       "w": 3.75,
+       "h": 5.71,
+       "anchor": {
+        "x": 31.72,
+        "y": 42.86
+       }
+      },
+      {
+       "id": "C",
+       "answer": "Iodoform",
+       "accept": [],
+       "x": 48.59,
+       "y": 40.0,
+       "w": 3.75,
+       "h": 5.71,
+       "anchor": {
+        "x": 50.47,
+        "y": 42.86
+       }
+      },
+      {
+       "id": "D",
+       "answer": "FeCl3",
+       "accept": [],
+       "x": 67.34,
+       "y": 40.0,
+       "w": 3.75,
+       "h": 5.71,
+       "anchor": {
+        "x": 69.22,
+        "y": 42.86
+       }
+      },
+      {
+       "id": "E",
+       "answer": "Schiff",
+       "accept": [],
+       "x": 86.09,
+       "y": 40.0,
+       "w": 3.75,
+       "h": 5.71,
+       "anchor": {
+        "x": 87.97,
+        "y": 42.86
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "lab01",
+   "images": [
+    {
+     "id": "p1-03-separation-distillation",
+     "title": "separation & distillation apparatus",
+     "alt": "separation & distillation apparatus",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Practical/study/p1-03-separation-distillation-labeled.svg",
+     "blank": "banks/Chemistry-Practical/study/blank/p1-03-separation-distillation-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "Bunsen burner",
+       "accept": [],
+       "x": 48.12,
+       "y": 81.67,
+       "w": 3.75,
+       "h": 5.71,
+       "anchor": {
+        "x": 50.0,
+        "y": 84.52
+       }
+      },
+      {
+       "id": "B",
+       "answer": "round-bottom flask",
+       "accept": [
+        "round-bottom flask (mixture)"
+       ],
+       "x": 45.0,
+       "y": 65.0,
+       "w": 3.75,
+       "h": 5.71,
+       "anchor": {
+        "x": 46.88,
+        "y": 67.86
+       }
+      },
+      {
+       "id": "C",
+       "answer": "thermometer",
+       "accept": [],
+       "x": 54.38,
+       "y": 57.86,
+       "w": 3.75,
+       "h": 5.71,
+       "anchor": {
+        "x": 56.25,
+        "y": 60.71
+       }
+      },
+      {
+       "id": "D",
+       "answer": "condenser",
+       "accept": [
+        "condenser (water jacket)"
+       ],
+       "x": 73.12,
+       "y": 34.76,
+       "w": 3.75,
+       "h": 5.71,
+       "anchor": {
+        "x": 75.0,
+        "y": 37.62
+       }
+      },
+      {
+       "id": "E",
+       "answer": "receiving flask",
+       "accept": [],
+       "x": 90.31,
+       "y": 44.76,
+       "w": 3.75,
+       "h": 5.71,
+       "anchor": {
+        "x": 92.19,
+        "y": 47.62
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "lab14",
+   "images": [
+    {
+     "id": "p1-04-inorganic-flow",
+     "title": "inorganic unknown: identification scheme",
+     "alt": "inorganic unknown: identification scheme",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Chemistry-Practical/study/p1-04-inorganic-flow-labeled.svg",
+     "blank": "banks/Chemistry-Practical/study/blank/p1-04-inorganic-flow-blank.svg",
+     "labels": [
+      {
+       "id": "1",
+       "answer": "Step 1: + dilute HCl",
+       "accept": [
+        "Step 1: + dilute HCl (no reaction branch)"
+       ],
+       "x": 47.97,
+       "y": 27.38,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 50.0,
+        "y": 30.48
+       }
+      },
+      {
+       "id": "2",
+       "answer": "colourless gas + effervescence",
+       "accept": [],
+       "x": 29.22,
+       "y": 45.95,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 31.25,
+        "y": 49.05
+       }
+      },
+      {
+       "id": "3",
+       "answer": "suffocating (burnt-sulphur) smell + yellow ppt",
+       "accept": [],
+       "x": 66.72,
+       "y": 45.95,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 68.75,
+        "y": 49.05
+       }
+      },
+      {
+       "id": "4",
+       "answer": "Step 2: + hot conc. H2SO4; dense white fumes branch",
+       "accept": [],
+       "x": 47.97,
+       "y": 60.48,
+       "w": 4.06,
+       "h": 6.19,
+       "anchor": {
+        "x": 50.0,
+        "y": 63.57
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

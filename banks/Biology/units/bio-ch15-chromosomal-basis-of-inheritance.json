@@ -1,0 +1,836 @@
+{
+  "id": "bio-ch15-chromosomal-basis-of-inheritance",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 15 – The Chromosomal Basis of Inheritance",
+  "formSize": 46,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO15001",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "In humans and other mammals, which sex chromosome is larger?",
+        "options": [
+          "The X chromosome",
+          "The Y chromosome",
+          "Both are equal in size",
+          "Neither is a sex chromosome"
+        ],
+        "correct": 0,
+        "explain": "In humans and other mammals there are two varieties of sex chromosomes: a larger X chromosome and a smaller Y chromosome. Sex determination is a matter of chance, a 50-50 chance."
+      },
+      {
+        "id": "BIO15002",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What determines whether an embryo develops testes or ovaries?",
+        "options": [
+          "Whether or not a Y chromosome is present",
+          "The number of X chromosomes",
+          "The number of autosomes",
+          "The size of the placenta"
+        ],
+        "correct": 0,
+        "explain": "Sex begins to emerge when the embryo is about 2 months old, developing into either testes or ovaries depending on whether or not a Y chromosome is present. Sex determination is a matter of chance."
+      },
+      {
+        "id": "BIO15003",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Fathers pass X-linked alleles to which of their children?",
+        "options": [
+          "All of their daughters but none of their sons",
+          "All of their sons but none of their daughters",
+          "Both sons and daughters equally",
+          "Their oldest son"
+        ],
+        "correct": 0,
+        "explain": "Fathers pass X-linked alleles to all of their daughters but none of their sons. In contrast, mothers can pass X-linked alleles to both sons and daughters."
+      },
+      {
+        "id": "BIO15004",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Mothers can pass X-linked alleles to which of their children?",
+        "options": [
+          "Both sons and daughters",
+          "Daughters",
+          "Sons",
+          "Neither sons nor daughters"
+        ],
+        "correct": 0,
+        "explain": "Mothers can pass X-linked alleles to both sons and daughters. Fathers pass X-linked alleles to all of their daughters but none of their sons."
+      },
+      {
+        "id": "BIO15005",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "For a recessive X-linked trait to be expressed, how many copies of the allele does a female need?",
+        "options": [
+          "Two copies (homozygous recessive)",
+          "One copy",
+          "Three copies",
+          "No copies"
+        ],
+        "correct": 0,
+        "explain": "A female needs two copies of the allele (homozygous recessive) to express a recessive X-linked trait. A male needs only one copy of the allele because he has only one X chromosome."
+      },
+      {
+        "id": "BIO15006",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What term describes a male who has only one copy of an X-linked gene?",
+        "options": [
+          "Hemizygous",
+          "Heterozygous",
+          "Homozygous",
+          "Polyploid"
+        ],
+        "correct": 0,
+        "explain": "A male phenotype needs only one copy of the allele, a condition called hemizygous instead of heterozygous or homozygous. X-linked recessive disorders are therefore much more common in males than in females."
+      },
+      {
+        "id": "BIO15007",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Why are X-linked recessive disorders much more common in males than in females?",
+        "options": [
+          "Females need a double dose of the mutant allele, which is much less likely",
+          "Males inherit two X chromosomes",
+          "Females cannot be carriers",
+          "Males have no X chromosome"
+        ],
+        "correct": 0,
+        "explain": "X-linked recessive disorders are much more common in males because the chance of a female inheriting a double dose of the mutant allele is much less than the probability of a male inheriting a single dose. A male needs only one copy of the allele."
+      },
+      {
+        "id": "BIO15008",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "The Y chromosome is passed along virtually intact from a father to whom?",
+        "options": [
+          "All his sons",
+          "All his daughters",
+          "Both sons and daughters",
+          "None of his children"
+        ],
+        "correct": 0,
+        "explain": "The Y chromosome is passed along virtually intact from a father to all his sons because there are so few Y-linked genes. Individual males with an absence of Y-linked genes fail to produce normal sperm."
+      },
+      {
+        "id": "BIO15009",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Which gene on the Y chromosome is responsible for development of the testes in an embryo?",
+        "options": [
+          "SRY (sex-determining region on the Y)",
+          "AZF (azoospermic factor)",
+          "HBB",
+          "CFTR"
+        ],
+        "correct": 0,
+        "explain": "The SRY gene (sex-determining region on the Y) is responsible for development of the testes in an embryo. In the absence of SRY, the embryo develops into ovaries."
+      },
+      {
+        "id": "BIO15010",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What happens if the SRY gene is absent from the Y chromosome?",
+        "options": [
+          "The embryo develops into ovaries",
+          "The embryo develops into testes",
+          "The embryo has no gonads",
+          "The embryo has three X chromosomes"
+        ],
+        "correct": 0,
+        "explain": "In the absence of SRY the embryo develops into ovaries. The SRY gene is responsible for development of the testes in an embryo."
+      },
+      {
+        "id": "BIO15011",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "The AZF region of the Y chromosome is associated with what?",
+        "options": [
+          "The ability to produce sperm",
+          "The development of ovaries",
+          "The size of the X chromosome",
+          "Blood clotting"
+        ],
+        "correct": 0,
+        "explain": "AZF (azoospermic factor) is the region associated with the ability to produce sperm. Its defects relate to azoospermia, oligozoospermia, asthenozoospermia, teratozoospermia and aspermia."
+      },
+      {
+        "id": "BIO15012",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "An affected father with hemophilia passes the allele to which of his children?",
+        "options": [
+          "All of his daughters and none of his sons",
+          "All of his sons and none of his daughters",
+          "Half of his sons",
+          "No children at all"
+        ],
+        "correct": 0,
+        "explain": "From an affected father, no sons inherit the allele (0%) and all daughters inherit the allele (100%). Fathers pass X-linked alleles to all of their daughters but none of their sons."
+      },
+      {
+        "id": "BIO15013",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Hemophilia is an X-linked recessive disorder defined by what?",
+        "options": [
+          "The absence of one or more proteins required for blood clotting",
+          "An extra copy of chromosome 21",
+          "The loss of chromosome 5",
+          "An abnormal haemoglobin protein"
+        ],
+        "correct": 0,
+        "explain": "Hemophilia is an X-linked recessive disorder defined by the absence of one or more of the proteins required for blood clotting. In affected individuals, bleeding and clotting is slow."
+      },
+      {
+        "id": "BIO15014",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What symptoms can bleeding cause in muscles and joints of haemophiliacs?",
+        "options": [
+          "Painful bleeding that can lead to serious damage",
+          "Improved blood clotting",
+          "High blood oxygen",
+          "No symptoms at all"
+        ],
+        "correct": 0,
+        "explain": "Bleeding in the muscles and joints can be painful and can lead to serious damage. Small cuts are usually not a problem, but clotting is slow."
+      },
+      {
+        "id": "BIO15015",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "A carrier mother for haemophilia has what chance that her sons will have the condition?",
+        "options": [
+          "50% for each son",
+          "0%",
+          "100%",
+          "75%"
+        ],
+        "correct": 0,
+        "explain": "From a carrier mother there is a 50% chance that her sons will have haemophilia. There is also a 50% chance that her daughters will be carriers."
+      },
+      {
+        "id": "BIO15016",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "A carrier mother for haemophilia has what chance that her daughters will be carriers?",
+        "options": [
+          "50%",
+          "0%",
+          "100%",
+          "75%"
+        ],
+        "correct": 0,
+        "explain": "From a carrier mother there is a 50% chance that daughters will be a carrier of haemophilia. There is also a 50% chance that her sons will have the condition."
+      },
+      {
+        "id": "BIO15017",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "If an affected father marries a carrier mother, what is the chance that a daughter is affected?",
+        "options": [
+          "50%",
+          "0%",
+          "100%",
+          "25%"
+        ],
+        "correct": 0,
+        "explain": "From an affected father and a carrier mother there is a 50% chance that daughters will be a carrier or affected with haemophilia. Sons have a 50% chance of having haemophilia."
+      },
+      {
+        "id": "BIO15018",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What happens in nondisjunction?",
+        "options": [
+          "Pairs of homologous chromosomes do not separate normally during meiosis",
+          "Sister chromatids duplicate twice",
+          "Chromosomes are lost during translation",
+          "The spindle fibres build the nuclear envelope"
+        ],
+        "correct": 0,
+        "explain": "In nondisjunction, pairs of homologous chromosomes do not separate normally during meiosis. As a result, one gamete receives two of the same type of chromosome, and another gamete receives no copy."
+      },
+      {
+        "id": "BIO15019",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Nondisjunction results in what distribution of chromosomes among gametes?",
+        "options": [
+          "One gamete gets two copies, another gets no copy",
+          "Both gametes get one copy each",
+          "Both gametes get two copies each",
+          "One gamete gets three copies"
+        ],
+        "correct": 0,
+        "explain": "As a result of nondisjunction, one gamete receives two of the same type of chromosome, and another gamete receives no copy. After fertilisation this produces aneuploidy."
+      },
+      {
+        "id": "BIO15020",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Aneuploidy results from what?",
+        "options": [
+          "The fertilisation of gametes in which nondisjunction occurred",
+          "The normal separation of homologs",
+          "Mitosis in somatic cells",
+          "Crossing over in prophase I"
+        ],
+        "correct": 0,
+        "explain": "Aneuploidy results from the fertilisation of gametes in which nondisjunction occurred. Offspring with this condition have an abnormal number of a particular chromosome."
+      },
+      {
+        "id": "BIO15021",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What is a monosomic zygote?",
+        "options": [
+          "A zygote with only one copy of a particular chromosome (2n − 1)",
+          "A zygote with three copies of a chromosome",
+          "A zygote with four sets of chromosomes",
+          "A zygote with no chromosomes"
+        ],
+        "correct": 0,
+        "explain": "A monosomic zygote has only one copy of a particular chromosome (2n − 1). A trisomic zygote has three copies of a particular chromosome (2n + 1)."
+      },
+      {
+        "id": "BIO15022",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What is a trisomic zygote?",
+        "options": [
+          "A zygote with three copies of a particular chromosome (2n + 1)",
+          "A zygote with one copy of a chromosome",
+          "A zygote with three complete sets",
+          "A zygote with two copies of a chromosome"
+        ],
+        "correct": 0,
+        "explain": "A trisomic zygote has three copies of a particular chromosome (2n + 1). A monosomic zygote has only one copy (2n − 1)."
+      },
+      {
+        "id": "BIO15023",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Monosomy and trisomy are estimated to occur in what proportion of all human conceptions?",
+        "options": [
+          "10-25%",
+          "50-60%",
+          "1-2%",
+          "75-80%"
+        ],
+        "correct": 0,
+        "explain": "Monosomy and trisomy are estimated to occur in 10-25% of all human conceptions, and are a reason for pregnancy loss. Surviving organisms usually have a set of traits caused by abnormal doses of genes."
+      },
+      {
+        "id": "BIO15024",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What happens if nondisjunction occurs during mitosis in early embryonic development?",
+        "options": [
+          "The aneuploid condition is passed to a large number of cells",
+          "One cell is affected",
+          "The embryo loses all chromosomes",
+          "Nothing happens at all"
+        ],
+        "correct": 0,
+        "explain": "If nondisjunction occurs during mitosis in early embryonic development, the aneuploid condition is passed along to a large number of cells. This has a substantial effect on the organism."
+      },
+      {
+        "id": "BIO15025",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What is polyploidy?",
+        "options": [
+          "A condition with more than two complete sets of chromosomes",
+          "A condition with one missing chromosome",
+          "A condition with two sets of chromosomes",
+          "A condition with three copies of one chromosome"
+        ],
+        "correct": 0,
+        "explain": "Polyploidy is a condition in which an organism has more than two complete sets of chromosomes. Triploidy (3n) has three sets and tetraploidy (4n) has four sets."
+      },
+      {
+        "id": "BIO15026",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Which of these are examples of polyploid plants?",
+        "options": [
+          "Triploid banana, hexaploid wheat and octoploid strawberry",
+          "Monosomic corn",
+          "Trisomic pea",
+          "Haploid bean"
+        ],
+        "correct": 0,
+        "explain": "Polyploidy is common in plants: bananas are triploid (3n), wheat is hexaploid (6n) and strawberries are octoploid (8n). Some fishes and amphibians also have polyploidy."
+      },
+      {
+        "id": "BIO15027",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "How do polyploids compare with aneuploids in appearance?",
+        "options": [
+          "Polyploids are more normal in appearance than aneuploids",
+          "Polyploids are deformed",
+          "Aneuploids are more normal",
+          "Both are identical in appearance"
+        ],
+        "correct": 0,
+        "explain": "Polyploids are more normal in appearance than aneuploids. Polyploidy is common in plants and some fishes and amphibians."
+      },
+      {
+        "id": "BIO15028",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Which chromosomal alteration moves a segment from one chromosome to another?",
+        "options": [
+          "Translocation",
+          "Deletion",
+          "Duplication",
+          "Inversion"
+        ],
+        "correct": 0,
+        "explain": "Translocation moves a segment from one chromosome to another. A translocation is balanced if no genetic material is gained or lost, and unbalanced if there is a gain or loss."
+      },
+      {
+        "id": "BIO15029",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "A translocation is described as balanced when what happens?",
+        "options": [
+          "No genetic material is gained or lost in the cell",
+          "A segment is deleted",
+          "The chromosome has two centromeres",
+          "The chromosome forms a ring"
+        ],
+        "correct": 0,
+        "explain": "A translocation is described as balanced if no genetic material is gained or lost in the cell. If there is a gain or loss of genetic material, the translocation is described as unbalanced."
+      },
+      {
+        "id": "BIO15030",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Which chromosomal alteration removes a chromosomal segment?",
+        "options": [
+          "Deletion",
+          "Duplication",
+          "Inversion",
+          "Translocation"
+        ],
+        "correct": 0,
+        "explain": "Deletion removes a chromosomal segment; the chromosome breaks and some genetic material is lost. Deletions can be large or small and can occur anywhere along a chromosome."
+      },
+      {
+        "id": "BIO15031",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Which chromosomal alteration repeats a segment so that extra copies are present?",
+        "options": [
+          "Duplication",
+          "Deletion",
+          "Inversion",
+          "Translocation"
+        ],
+        "correct": 0,
+        "explain": "Duplication repeats a segment; part of a chromosome is copied too many times, giving extra copies of genetic material. Deletion removes a segment."
+      },
+      {
+        "id": "BIO15032",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Which chromosomal alteration reverses the orientation of a segment within a chromosome?",
+        "options": [
+          "Inversion",
+          "Duplication",
+          "Translocation",
+          "Deletion"
+        ],
+        "correct": 0,
+        "explain": "Inversion reverses the orientation of a segment within a chromosome; after breakage in two places the piece of DNA is reversed and re-inserted. Genetic material may or may not be lost."
+      },
+      {
+        "id": "BIO15033",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What is a pericentric inversion?",
+        "options": [
+          "An inversion that involves the centromere",
+          "An inversion that does not involve the centromere",
+          "A chromosome with two identical arms",
+          "A chromosome with two centromeres"
+        ],
+        "correct": 0,
+        "explain": "An inversion that involves the chromosome's constriction point (centromere) is called pericentric. An inversion that occurs in the long or short arm and does not involve the centromere is paracentric."
+      },
+      {
+        "id": "BIO15034",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What is a paracentric inversion?",
+        "options": [
+          "An inversion that does not involve the centromere",
+          "An inversion that involves the centromere",
+          "A chromosome with two centromeres",
+          "A circular chromosome"
+        ],
+        "correct": 0,
+        "explain": "A paracentric inversion occurs in the long (q) arm or short (p) arm and does not involve the centromere. A pericentric inversion involves the centromere."
+      },
+      {
+        "id": "BIO15035",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What is an isochromosome?",
+        "options": [
+          "A chromosome with two identical arms",
+          "A chromosome with two centromeres",
+          "A circular chromosome",
+          "A chromosome missing a centromere"
+        ],
+        "correct": 0,
+        "explain": "An isochromosome is a chromosome with two identical arms instead of one long and one short arm. It therefore has extra copies of some genes and missing copies of other genes."
+      },
+      {
+        "id": "BIO15036",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "What is a dicentric chromosome?",
+        "options": [
+          "A chromosome that contains two centromeres",
+          "A chromosome with two identical arms",
+          "A chromosome that forms a ring",
+          "A chromosome lacking a centromere"
+        ],
+        "correct": 0,
+        "explain": "A dicentric chromosome contains two centromeres, resulting from the abnormal fusion of two chromosome pieces that each include a centromere. These structures are unstable and often involve loss of genetic material."
+      },
+      {
+        "id": "BIO15037",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Ring chromosomes form when what happens?",
+        "options": [
+          "A chromosome breaks in two places and its arm ends fuse into a circle",
+          "Two chromosomes exchange segments",
+          "A segment is duplicated",
+          "A chromosome loses its centromere"
+        ],
+        "correct": 0,
+        "explain": "Ring chromosomes usually occur when a chromosome breaks in two places and the ends of the chromosome arms fuse together to form a circular structure. Genetic material near the ends may be lost."
+      },
+      {
+        "id": "BIO15038",
+        "type": "mcq",
+        "cat": "BIO_Ch15",
+        "q": "Why are structural chromosome changes in cancer cells usually not inherited?",
+        "options": [
+          "They occur in somatic cells during tumour formation",
+          "They occur in eggs and sperm",
+          "They are balanced",
+          "They involve the Y chromosome"
+        ],
+        "correct": 0,
+        "explain": "Cancer cells may have changes in chromosome structure, but these are not usually inherited because they occur in somatic cells, other than eggs or sperm. They arise during formation or progression of a cancerous tumour."
+      },
+      {
+        "id": "BIO15039",
+        "type": "matching",
+        "cat": "BIO_Ch15",
+        "q": "Match each chromosomal alteration with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Translocation"
+          },
+          {
+            "id": "2",
+            "text": "Deletion"
+          },
+          {
+            "id": "3",
+            "text": "Duplication"
+          },
+          {
+            "id": "4",
+            "text": "Inversion"
+          },
+          {
+            "id": "5",
+            "text": "Isochromosome"
+          },
+          {
+            "id": "6",
+            "text": "Dicentric chromosome"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "A segment moves to a different DNA molecule"
+          },
+          {
+            "id": "B",
+            "text": "A segment is removed and lost"
+          },
+          {
+            "id": "C",
+            "text": "A segment is repeated extra times"
+          },
+          {
+            "id": "D",
+            "text": "A segment is reversed in orientation in place"
+          },
+          {
+            "id": "E",
+            "text": "Has two identical arms"
+          },
+          {
+            "id": "F",
+            "text": "Contains two centromeres"
+          },
+          {
+            "id": "G",
+            "text": "Its arms fuse to form a circle"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Translocation is when a segment moves from one chromosome to another, and deletion is when a chromosomal segment is removed. Duplication is when a segment is repeated, while inversion is when a segment is reversed in orientation within a chromosome. An isochromosome has two identical arms, and a dicentric chromosome contains two centromeres; the unused description, a chromosome whose arms fuse to form a circle, describes a ring chromosome."
+      },
+      {
+        "id": "BIO15040",
+        "type": "matching",
+        "cat": "BIO_Ch15",
+        "q": "Match each term with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Aneuploidy"
+          },
+          {
+            "id": "2",
+            "text": "Polyploidy"
+          },
+          {
+            "id": "3",
+            "text": "Nondisjunction"
+          },
+          {
+            "id": "4",
+            "text": "Monosomy"
+          },
+          {
+            "id": "5",
+            "text": "Trisomy"
+          },
+          {
+            "id": "6",
+            "text": "Hemizygous"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Abnormal number of a particular chromosome"
+          },
+          {
+            "id": "B",
+            "text": "More than two complete sets of chromosomes"
+          },
+          {
+            "id": "C",
+            "text": "Failure of homologous chromosomes to separate normally in meiosis"
+          },
+          {
+            "id": "D",
+            "text": "Zygote with only one copy of a particular chromosome"
+          },
+          {
+            "id": "E",
+            "text": "Zygote with three copies of a particular chromosome"
+          },
+          {
+            "id": "F",
+            "text": "Having only one copy of a gene, as males do for X-linked genes"
+          },
+          {
+            "id": "G",
+            "text": "The region on the Y chromosome that determines testes"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Aneuploidy is an abnormal number of a particular chromosome, and polyploidy is more than two complete sets of chromosomes. Nondisjunction is the failure of homologous chromosomes to separate normally in meiosis; monosomy is a zygote with only one copy of a particular chromosome. Trisomy is a zygote with three copies of a particular chromosome, and hemizygous means having only one copy of a gene, as males do for X-linked genes; the unused description, the region on the Y chromosome that determines testes, describes SRY."
+      },
+      {
+        "id": "BIO15041",
+        "type": "stepped",
+        "cat": "BIO_Ch15",
+        "q": "Trace the inheritance of an X-linked recessive allele from a carrier mother.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "A carrier mother is heterozygous for an X-linked recessive allele. What fraction of her sons is expected to have the condition?",
+            "options": [
+              "One half",
+              "One quarter",
+              "Three quarters",
+              "None"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "One half of the sons are affected. What fraction of daughters of the same carrier mother are expected to be carriers?",
+            "options": [
+              "One half",
+              "One quarter",
+              "Three quarters",
+              "None"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "One half of daughters may be carriers. If a carrier daughter has a son, what is the chance that the son is affected?",
+            "options": [
+              "One half",
+              "One quarter",
+              "Three quarters",
+              "Zero"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "One half of daughters of a carrier mother are carriers. What fraction of daughters will actually show the recessive condition?",
+            "options": [
+              "Zero",
+              "One half",
+              "One quarter",
+              "Three quarters"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "A carrier mother has a 50% chance of passing the recessive allele to each son, who then has only one X chromosome and is affected. About one half of her daughters become carriers, but daughters need two copies to show the condition."
+      },
+      {
+        "id": "BIO15042",
+        "type": "stepped",
+        "cat": "BIO_Ch15",
+        "q": "Trace how a failure of chromosome separation in meiosis causes an abnormal chromosome number.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Nondisjunction means that which chromosomes fail to separate normally in meiosis?",
+            "options": [
+              "Homologous chromosomes",
+              "Ribosomes",
+              "Centrioles",
+              "Nuclear pores"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After nondisjunction of homologous chromosomes, one gamete receives two copies of a chromosome while another receives what?",
+            "options": [
+              "No copy",
+              "Four copies",
+              "Three copies",
+              "Two copies"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Fertilisation of gametes in which homologous chromosomes failed to separate leads to which condition?",
+            "options": [
+              "Aneuploidy",
+              "Polyploidy",
+              "Trisomy",
+              "Monosomy"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "Which type of aneuploidy has three copies of a particular chromosome?",
+            "options": [
+              "Trisomy",
+              "Monosomy",
+              "Polyploidy",
+              "Triploidy"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Nondisjunction means homologous chromosomes fail to separate in meiosis, so one gamete gets two copies and another gets none. Fertilisation then produces an aneuploid zygote, such as a trisomic zygote with three copies of one chromosome."
+      },
+      {
+        "id": "BIO15043",
+        "type": "multi",
+        "cat": "BIO_Ch15",
+        "q": "Which of these are examples of polyploid plants?",
+        "options": [
+          "Triploid banana",
+          "Hexaploid wheat",
+          "Octoploid strawberry",
+          "Trisomic corn"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Polyploidy is common in plants: bananas are triploid, wheat is hexaploid and strawberries are octoploid. Trisomic corn is aneuploid rather than polyploid."
+      },
+      {
+        "id": "BIO15044",
+        "type": "saq",
+        "cat": "BIO_Ch15",
+        "q": "What is the term for a male who has only one copy of an X-linked gene?",
+        "answer": "Hemizygous",
+        "explain": "A male with one copy of an X-linked gene is called hemizygous instead of heterozygous or homozygous. This is why X-linked recessive disorders are more common in males."
+      },
+      {
+        "id": "BIO15045",
+        "type": "saq",
+        "cat": "BIO_Ch15",
+        "q": "What is the phenomenon called when homologous chromosomes fail to separate normally during meiosis?",
+        "answer": "Nondisjunction",
+        "explain": "In nondisjunction, pairs of homologous chromosomes do not separate normally during meiosis. One gamete receives two copies and another receives no copy, leading to aneuploidy after fertilisation."
+      },
+      {
+        "id": "BIO15046",
+        "type": "saq",
+        "cat": "BIO_Ch15",
+        "q": "What is the term for an organism with more than two complete sets of chromosomes?",
+        "answer": "Polyploidy",
+        "explain": "Polyploidy is a condition in which an organism has more than two complete sets of chromosomes. Triploidy (3n) and tetraploidy (4n) are examples."
+      }
+    ]
+  }
+}

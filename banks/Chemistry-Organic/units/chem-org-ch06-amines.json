@@ -1,0 +1,772 @@
+{
+  "id": "chem-org-ch06-amines",
+  "subject": "Chemistry – Organic",
+  "subjectId": "chemistry_organic",
+  "title": "Chapter 6 – Amines",
+  "formSize": 48,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHO06001",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Which element is present in amines in addition to carbon and hydrogen?",
+        "options": [
+          "Nitrogen",
+          "Oxygen",
+          "Sulfur",
+          "Chlorine"
+        ],
+        "correct": 0,
+        "explain": "Amines contain nitrogen, as shown by the general formulas R–NH₂, R₂NH and R₃N. This nitrogen is also important in nucleic acids, proteins, enzymes and antibodies."
+      },
+      {
+        "id": "CHO06002",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Which general formula represents a primary amine?",
+        "options": [
+          "RNH₂",
+          "R₂NH",
+          "R₃N",
+          "R₄N⁺"
+        ],
+        "correct": 0,
+        "explain": "A primary amine has one alkyl or aryl group attached to nitrogen, RNH₂. Two groups give a secondary amine and three give a tertiary amine."
+      },
+      {
+        "id": "CHO06003",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Amines are essential in the structure of which listed biological molecules?",
+        "options": [
+          "Proteins and enzymes",
+          "Glucose and fructose",
+          "Olive oil",
+          "Sodium chloride"
+        ],
+        "correct": 0,
+        "explain": "Nitrogen in amines is essential in the structure and function of proteins, enzymes and antibodies. It is also part of DNA and RNA, which carry genetic information."
+      },
+      {
+        "id": "CHO06004",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Histamine is involved in which response?",
+        "options": [
+          "Inflammatory and allergic responses.",
+          "Blood clotting and wound healing.",
+          "Bone mineralisation and calcium storage.",
+          "Digestion of fats and other lipids."
+        ],
+        "correct": 0,
+        "explain": "Histamine responds in the inflammatory response that causes cold and allergy symptoms, congestion, swollen mucous membranes and nasal secretions. Ephedrine acts as an antihistamine."
+      },
+      {
+        "id": "CHO06005",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Which amine is used as an antihistamine to reduce nasal secretions?",
+        "options": [
+          "Ephedrine",
+          "Histamine",
+          "Novocain",
+          "Demerol"
+        ],
+        "correct": 0,
+        "explain": "Ephedrine is used as an antihistamine to reduce nasal secretions and shrink swollen mucous membranes. It is also used as a decongestant in cough syrup."
+      },
+      {
+        "id": "CHO06006",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What bond joins amino acids in a protein chain?",
+        "options": [
+          "Peptide bond",
+          "Ester bond",
+          "Glycosidic bond",
+          "Hydrogen bond"
+        ],
+        "correct": 0,
+        "explain": "The amino group of one amino acid reacts with the carboxyl group of another to form a peptide bond. Repeated peptide bonds build the protein chain."
+      },
+      {
+        "id": "CHO06007",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "The subunits from which proteins are built contain which two functional groups?",
+        "options": [
+          "Amino and carboxyl groups",
+          "Hydroxyl and carbonyl groups",
+          "Ester and ether groups",
+          "Amine and aldehyde groups"
+        ],
+        "correct": 0,
+        "explain": "Amino acids are characterized by the presence of both an amino group and a carboxyl group. They are the subunits from which proteins are built."
+      },
+      {
+        "id": "CHO06008",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Amines are derivatives of which compound?",
+        "options": [
+          "Ammonia",
+          "Water",
+          "Methane",
+          "Carbonic acid"
+        ],
+        "correct": 0,
+        "explain": "Amines are derivatives of ammonia, NH₃, in which one or more hydrogens are replaced by alkyl or aryl groups. They are basic because of the lone pair on nitrogen."
+      },
+      {
+        "id": "CHO06009",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Why are amines basic?",
+        "options": [
+          "The nitrogen has a lone pair of electrons.",
+          "The nitrogen carries a positive charge.",
+          "They contain a carboxyl group.",
+          "They are nonpolar molecules."
+        ],
+        "correct": 0,
+        "explain": "Amines are basic in nature due to the presence of a lone pair of electrons on nitrogen. The lone pair can accept a proton to form an ammonium ion."
+      },
+      {
+        "id": "CHO06010",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "How are amines classified as primary, secondary or tertiary?",
+        "options": [
+          "By the number of carbon groups attached to nitrogen.",
+          "By the number of hydrogen atoms in the carbon chain.",
+          "By the number of hydroxyl groups attached to the chain.",
+          "By the length of the longest carbon chain in the molecule."
+        ],
+        "correct": 0,
+        "explain": "Amines are classified according to the number of alkyl or aryl groups attached to nitrogen. RNH₂ is primary, R₂NH is secondary and R₃N is tertiary."
+      },
+      {
+        "id": "CHO06011",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Which formula represents a secondary amine?",
+        "options": [
+          "R₂NH",
+          "RNH₂",
+          "R₃N",
+          "NH₃"
+        ],
+        "correct": 0,
+        "explain": "A secondary amine has two carbon groups attached to nitrogen, R₂NH. R₃N has three groups and is tertiary."
+      },
+      {
+        "id": "CHO06012",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Which formula represents a tertiary amine?",
+        "options": [
+          "R₃N",
+          "R₂NH",
+          "RNH₂",
+          "R₃NH⁺"
+        ],
+        "correct": 0,
+        "explain": "A tertiary amine has three alkyl or aryl groups attached to nitrogen, R₃N. It has no hydrogen on nitrogen."
+      },
+      {
+        "id": "CHO06013",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What type of interaction can amines form with water because of the polar N–H bond?",
+        "options": [
+          "Hydrogen bonding",
+          "Ionic bonding",
+          "Metallic bonding",
+          "Covalent bonding"
+        ],
+        "correct": 0,
+        "explain": "The polar N–H bond allows amines to form hydrogen bonds with other amine molecules or with water. The N–H bond is less polar than O–H because nitrogen is less electronegative than oxygen."
+      },
+      {
+        "id": "CHO06014",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Why do alcohols have higher boiling points than amines of the same molar mass?",
+        "options": [
+          "N–H bonds are less polar than O–H bonds.",
+          "Amines cannot form hydrogen bonds.",
+          "Alcohols are nonpolar.",
+          "Amines are ionic compounds."
+        ],
+        "correct": 0,
+        "explain": "Nitrogen is less electronegative than oxygen, so the N–H bond is less polar than O–H. Hydrogen bonding is therefore weaker in amines, so they boil lower than alcohols."
+      },
+      {
+        "id": "CHO06015",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Which is the correct order of boiling points for propane, ethylamine and ethanol?",
+        "options": [
+          "Propane < ethylamine < ethanol",
+          "Ethanol < ethylamine < propane",
+          "Ethylamine < propane < ethanol",
+          "Propane < ethanol < ethylamine"
+        ],
+        "correct": 0,
+        "explain": "Propane boils at −42.2°C, ethylamine at 16.6°C and ethanol at 78.5°C. Hydrogen bonding is strongest in the alcohol and weakest in the hydrocarbon."
+      },
+      {
+        "id": "CHO06016",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Why do tertiary amines have lower boiling points than primary amines?",
+        "options": [
+          "They have no hydrogen on nitrogen for hydrogen bonding.",
+          "They have a much smaller molar mass than primary amines.",
+          "They are ionic compounds at room temperature.",
+          "They contain a carboxyl group instead of an amine group."
+        ],
+        "correct": 0,
+        "explain": "Tertiary amines cannot form hydrogen bonds because there is no hydrogen attached to nitrogen. Primary and secondary amines have N–H hydrogens and boil higher."
+      },
+      {
+        "id": "CHO06017",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Which boiling-point comparison is correct for the two amines?",
+        "options": [
+          "Ethylamine (16.6°C) > dimethylamine (7.4°C)",
+          "Dimethylamine (7.4°C) > ethylamine (16.6°C)",
+          "Both have the same boiling point",
+          "Neither boils above 0°C"
+        ],
+        "correct": 0,
+        "explain": "Both amines have the same molar mass, but ethylamine is primary and dimethylamine is secondary. The N–H bond in the secondary amine is less polar and lies in the middle of the chain, so dimethylamine boils lower."
+      },
+      {
+        "id": "CHO06018",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What explains the trend in boiling points of primary amines as the carbon chain lengthens?",
+        "options": [
+          "London forces increase as molecular size increases.",
+          "Hydrogen bonding between the molecules disappears.",
+          "The N–H bond becomes more polar as the chain grows.",
+          "The molecules become ionic as the chain grows longer."
+        ],
+        "correct": 0,
+        "explain": "Boiling points of primary amines increase with chain length because London dispersion forces increase as the size of the molecule increases. Hydrogen bonding from N–H is also present."
+      },
+      {
+        "id": "CHO06019",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the IUPAC name of CH₃NH₂?",
+        "options": [
+          "Methanamine",
+          "Methylamine",
+          "Methanamide",
+          "Methanol"
+        ],
+        "correct": 0,
+        "explain": "CH₃NH₂ is methanamine, using the suffix amine on the one-carbon parent methane. Methylamine is a common name for the same compound."
+      },
+      {
+        "id": "CHO06020",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the IUPAC name of CH₃CH₂CH₂NH₂?",
+        "options": [
+          "1-Propanamine",
+          "2-Propanamine",
+          "Propylamine",
+          "Propanamide"
+        ],
+        "correct": 0,
+        "explain": "The three-carbon chain carries NH₂ at carbon 1, giving 1-propanamine. Propylamine is the common name for this amine."
+      },
+      {
+        "id": "CHO06021",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the IUPAC name of CH₃CH₂CH₂CH(NH₂)CH₃?",
+        "options": [
+          "2-Pentanamine",
+          "2-Pentaneamine",
+          "3-Pentanamine",
+          "N-Methyl-1-butanamine"
+        ],
+        "correct": 0,
+        "explain": "The five-carbon chain is numbered to give NH₂ the lowest locant, which is carbon 2. The name is 2-pentanamine."
+      },
+      {
+        "id": "CHO06022",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the IUPAC name of CH₃NHCH₃?",
+        "options": [
+          "N-Methylmethanamine",
+          "Dimethylamine",
+          "Methanamine",
+          "N,N-Dimethylmethanamine"
+        ],
+        "correct": 0,
+        "explain": "The parent chain is methane, giving methanamine, and one N-methyl group is present: N-methylmethanamine. Dimethylamine is the common name."
+      },
+      {
+        "id": "CHO06023",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the IUPAC name of (CH₃)₃N?",
+        "options": [
+          "N,N-Dimethylmethanamine",
+          "Trimethylamine",
+          "N-Methylmethanamine",
+          "N-Ethyl-N-methylmethanamine"
+        ],
+        "correct": 0,
+        "explain": "(CH₃)₃N has a methanamine parent with two N-methyl substituents, so it is N,N-dimethylmethanamine. Trimethylamine is the common name."
+      },
+      {
+        "id": "CHO06024",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the IUPAC name of CH₃NHCH₂CH₂CH₃?",
+        "options": [
+          "N-Methyl-1-propanamine",
+          "1-Propanamine",
+          "N-Methylpropanamide",
+          "N-Ethyl-1-propanamine"
+        ],
+        "correct": 0,
+        "explain": "The longer group has three carbons, so the parent is 1-propanamine. A methyl group on nitrogen gives N-methyl-1-propanamine."
+      },
+      {
+        "id": "CHO06025",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the IUPAC name of CH₃CH₂NHCH₂CH₂CH₂CH₂CH₂CH₃?",
+        "options": [
+          "N-Ethyl-1-hexanamine",
+          "N-Methyl-1-hexanamine",
+          "N-Ethyl-1-pentanamine",
+          "1-Hexanamine"
+        ],
+        "correct": 0,
+        "explain": "The longer chain has six carbons, so the parent is 1-hexanamine. The ethyl group on nitrogen is named as N-ethyl, giving N-ethyl-1-hexanamine."
+      },
+      {
+        "id": "CHO06026",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the IUPAC name of CH₃CH₂N(CH₃)CH₂CH₂CH₃?",
+        "options": [
+          "N-Ethyl-N-methyl-1-propanamine",
+          "N,N-Diethyl-1-propanamine",
+          "N-Ethyl-N-methyl-1-butanamine",
+          "N-Methyl-1-propanamine"
+        ],
+        "correct": 0,
+        "explain": "The longest chain attached to nitrogen is the three-carbon propyl group, giving 1-propanamine. N-Ethyl and N-methyl groups are named alphabetically: N-ethyl-N-methyl-1-propanamine."
+      },
+      {
+        "id": "CHO06027",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "In IUPAC naming of a secondary amine, how is the shorter alkyl group named?",
+        "options": [
+          "As an N-alkyl prefix",
+          "As the parent suffix",
+          "As an alkoxy group",
+          "As a carboxyl prefix"
+        ],
+        "correct": 0,
+        "explain": "The longer of the two groups is taken as the parent compound, and the second alkyl group is named as an N-alkyl prefix. For example, CH₃NHCH₂CH₂CH₃ is N-methyl-1-propanamine."
+      },
+      {
+        "id": "CHO06028",
+        "type": "stepped",
+        "cat": "CHO_Ch06",
+        "q": "Consider the amine CH₃CH₂N(CH₃)CH₂CH₂CH₃.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What is the number of carbons in the longest carbon chain attached to nitrogen in CH₃CH₂N(CH₃)CH₂CH₂CH₃?",
+            "options": [
+              "Three carbons",
+              "Two carbons",
+              "Four carbons",
+              "One carbon"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The amine CH₃CH₂N(CH₃)CH₂CH₂CH₃ has three carbons in its parent chain. What is the parent name?",
+            "options": [
+              "1-Propanamine",
+              "1-Butanamine",
+              "Propanamide",
+              "1-Propanol"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "For the 1-propanamine parent, which N-substituents are present when an ethyl group and a methyl group are attached?",
+            "options": [
+              "Ethyl and methyl",
+              "Two ethyl groups",
+              "Two methyl groups",
+              "Methyl and propyl"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "What is the full IUPAC name of the 1-propanamine that carries ethyl and methyl groups on nitrogen?",
+            "options": [
+              "N-Ethyl-N-methyl-1-propanamine",
+              "N-Methyl-N-ethyl-1-propanamine",
+              "N,N-Diethyl-1-propanamine",
+              "N-Ethyl-1-butanamine"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The longest chain attached to nitrogen has three carbons, giving the parent 1-propanamine. With N-ethyl and N-methyl substituents named in alphabetical order, the full name is N-ethyl-N-methyl-1-propanamine."
+      },
+      {
+        "id": "CHO06029",
+        "type": "matching",
+        "cat": "CHO_Ch06",
+        "q": "Match each amine name with its condensed formula.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Methanamine"
+          },
+          {
+            "id": "2",
+            "text": "1-Propanamine"
+          },
+          {
+            "id": "3",
+            "text": "2-Pentanamine"
+          },
+          {
+            "id": "4",
+            "text": "N-Methylmethanamine"
+          },
+          {
+            "id": "5",
+            "text": "N,N-Dimethylmethanamine"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "CH₃CH₂CH₂NH₂"
+          },
+          {
+            "id": "B",
+            "text": "(CH₃)₃N"
+          },
+          {
+            "id": "C",
+            "text": "CH₃NH₂"
+          },
+          {
+            "id": "D",
+            "text": "CH₃CH₂CH₂CH(NH₂)CH₃"
+          },
+          {
+            "id": "E",
+            "text": "CH₃NHCH₃"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "A",
+          "3": "D",
+          "4": "E",
+          "5": "B"
+        },
+        "explain": "Methanamine is CH₃NH₂ and 1-propanamine is CH₃CH₂CH₂NH₂. 2-Pentanamine is CH₃CH₂CH₂CH(NH₂)CH₃, N-methylmethanamine is CH₃NHCH₃ and N,N-dimethylmethanamine is (CH₃)₃N."
+      },
+      {
+        "id": "CHO06030",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Benzedrine and Methedrine are used to treat which conditions?",
+        "options": [
+          "Depression and epilepsy",
+          "Bacterial infections",
+          "Fever and pain",
+          "High blood pressure"
+        ],
+        "correct": 0,
+        "explain": "The amphetamines Benzedrine and Methedrine are used to treat depression and epilepsy. They are also used as diet pills to reduce appetite."
+      },
+      {
+        "id": "CHO06031",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the IUPAC name of Benzedrine?",
+        "options": [
+          "1-Phenyl-2-propanamine",
+          "N-Methyl-1-phenyl-2-propanamine",
+          "2-Phenyl-1-propanamine",
+          "N-Ethyl-1-phenyl-2-propanamine"
+        ],
+        "correct": 0,
+        "explain": "Benzedrine is 1-phenyl-2-propanamine. Methedrine has an additional N-methyl group and is N-methyl-1-phenyl-2-propanamine."
+      },
+      {
+        "id": "CHO06032",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Methedrine is which compound?",
+        "options": [
+          "N-Methyl-1-phenyl-2-propanamine",
+          "1-Phenyl-2-propanamine",
+          "N,N-Dimethyl-1-phenyl-2-propanamine",
+          "1-Phenyl-2-propanone"
+        ],
+        "correct": 0,
+        "explain": "Methedrine is N-methyl-1-phenyl-2-propanamine, the N-methylated relative of Benzedrine. Both are amphetamines used for depression and epilepsy."
+      },
+      {
+        "id": "CHO06033",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Which amine is used as an analgesic (pain reliever)?",
+        "options": [
+          "Demerol",
+          "Novocain",
+          "Ephedrine",
+          "Benzedrine"
+        ],
+        "correct": 0,
+        "explain": "Demerol is an amine used as an analgesic, or pain reliever. Novocain is an anesthetic, which blocks pain."
+      },
+      {
+        "id": "CHO06034",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Novocain is used as what?",
+        "options": [
+          "An anesthetic (pain blocker).",
+          "An analgesic used for mild headaches.",
+          "An antihistamine used for allergies.",
+          "An antipyretic that reduces fever."
+        ],
+        "correct": 0,
+        "explain": "Novocain is used as an anesthetic, a pain blocker. Demerol is the analgesic in the same group of medically important amines."
+      },
+      {
+        "id": "CHO06035",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Which amines are used as decongestants in cough syrup?",
+        "options": [
+          "Ephedrine, pseudoephedrine and phenylephrine",
+          "Demerol and Novocain (analgesic and anesthetic)",
+          "Benzedrine and Methedrine (used for depression)",
+          "Histamine and aniline (allergy and dye)"
+        ],
+        "correct": 0,
+        "explain": "Ephedrine, pseudoephedrine and phenylephrine are used as decongestants in cough syrup. They are antihistamines that reduce nasal secretions and shrink swollen mucous membranes."
+      },
+      {
+        "id": "CHO06036",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the significance of sulfa drugs?",
+        "options": [
+          "The first chemicals used to fight bacterial infections.",
+          "The first general anesthetics used in surgery.",
+          "The main sweetening agents in diet drinks.",
+          "The main building blocks of DNA."
+        ],
+        "correct": 0,
+        "explain": "The sulfa drugs are the first chemicals used to fight bacterial infections, and they are synthesized from amines. They are not anesthetics or sweeteners."
+      },
+      {
+        "id": "CHO06037",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Excessive use of amphetamines can cause what?",
+        "options": [
+          "Paranoia and mental illness",
+          "Improved memory",
+          "Reduced appetite with no side effects",
+          "Lower blood pressure"
+        ],
+        "correct": 0,
+        "explain": "Excessive use of amphetamines can cause paranoia and mental illness. They are also used as diet pills to reduce the appetite."
+      },
+      {
+        "id": "CHO06038",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Which illegal drugs are mentioned as highly addictive amines?",
+        "options": [
+          "Cocaine and heroin",
+          "Penicillin and aspirin",
+          "Glucose and fructose",
+          "Sodium and potassium"
+        ],
+        "correct": 0,
+        "explain": "Cocaine and heroin are mentioned as highly addictive. Amines also play an important role in preparing medicines that improve the quality of life."
+      },
+      {
+        "id": "CHO06039",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Which reagents reduce amides and nitro compounds to amines?",
+        "options": [
+          "H₂ with Ni, Pt or Pd",
+          "KMnO₄ with OH⁻",
+          "H₂SO₄ with heat",
+          "Cl₂ in light"
+        ],
+        "correct": 0,
+        "explain": "Amides and nitro compounds are reduced to amines using H₂ with a metal catalyst such as Ni, Pt or Pd. This is the standard preparation of amines."
+      },
+      {
+        "id": "CHO06040",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the product of reduction of CH₃CONH₂ with H₂/Ni?",
+        "options": [
+          "CH₃CH₂NH₂",
+          "CH₃NH₂",
+          "CH₃CONH₂",
+          "CH₃CH₂OH"
+        ],
+        "correct": 0,
+        "explain": "Reduction of the amide CH₃CONH₂ gives the primary amine CH₃CH₂NH₂, called ethanamine. The carbonyl oxygen is lost and the carbonyl carbon becomes CH₂."
+      },
+      {
+        "id": "CHO06041",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the product of reduction of CH₃NO₂ with H₂/Ni?",
+        "options": [
+          "CH₃NH₂",
+          "CH₃CH₂NH₂",
+          "CH₃NO",
+          "CH₃OH"
+        ],
+        "correct": 0,
+        "explain": "Reduction of the nitro compound CH₃NO₂ gives CH₃NH₂, called methanamine. Nitro compounds are reduced to primary amines."
+      },
+      {
+        "id": "CHO06042",
+        "type": "multi",
+        "cat": "CHO_Ch06",
+        "q": "Which statements about the boiling points of amines are correct?",
+        "options": [
+          "Primary amines form hydrogen bonds",
+          "Secondary amines boil lower than primary amines of the same molar mass",
+          "Tertiary amines cannot hydrogen bond",
+          "Alcohols boil lower than amines of the same molar mass",
+          "Amine boiling points fall as chain length increases",
+          "Tertiary amines boil higher than primary amines",
+          "Primary amines cannot form hydrogen bonds"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Primary and secondary amines form hydrogen bonds through N–H, so they boil higher than tertiary amines, which have no N–H. A secondary amine such as dimethylamine boils lower than the primary ethylamine of the same molar mass."
+      },
+      {
+        "id": "CHO06043",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "How do amines react with acids?",
+        "options": [
+          "They accept a proton to form an ammonium salt.",
+          "They donate a proton to form an amide salt.",
+          "They release hydroxide ions into the solution.",
+          "They form carboxylic acids together with water."
+        ],
+        "correct": 0,
+        "explain": "The lone pair on nitrogen accepts a proton from an acid, so amines behave as weak bases. The product is an ammonium ion paired with the acid's anion."
+      },
+      {
+        "id": "CHO06044",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "What is the product of RNH₂ + HCl?",
+        "options": [
+          "RNH₃⁺Cl⁻",
+          "RNH⁻Cl⁺",
+          "RCONH₂",
+          "RNH₂OH"
+        ],
+        "correct": 0,
+        "explain": "The amine accepts a proton from HCl to give the alkylammonium chloride salt, RNH₃⁺Cl⁻. This is the neutralization reaction of an amine."
+      },
+      {
+        "id": "CHO06045",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Why are many amine drugs administered as alkylammonium salts?",
+        "options": [
+          "The salts are ionic and more soluble in body fluids.",
+          "The salts are volatile and inhaled as a vapour.",
+          "The salts are nonpolar and dissolve poorly in water.",
+          "The salts are stronger acids than the free amine."
+        ],
+        "correct": 0,
+        "explain": "Alkylammonium salts are ionic and therefore much more soluble in aqueous solutions and body fluids. Many important drugs are amines and are given in this salt form."
+      },
+      {
+        "id": "CHO06046",
+        "type": "mcq",
+        "cat": "CHO_Ch06",
+        "q": "Amines behave as which type of base?",
+        "options": [
+          "Weak base",
+          "Strong base",
+          "Neutral compound",
+          "Weak acid"
+        ],
+        "correct": 0,
+        "explain": "Amines behave as weak bases because the lone pair on nitrogen is shared to form an ammonium ion. They are neutralized by acids to give salts."
+      },
+      {
+        "id": "CHO06047",
+        "type": "saq",
+        "cat": "CHO_Ch06",
+        "q": "What is the IUPAC name of CH₃CH₂NH₂?",
+        "answer": "Ethanamine",
+        "accept": [
+          "Ethanamine",
+          "Ethylamine"
+        ],
+        "explain": "The two-carbon parent chain is ethane with the suffix amine, giving ethanamine. Ethylamine is the common name."
+      },
+      {
+        "id": "CHO06048",
+        "type": "saq",
+        "cat": "CHO_Ch06",
+        "q": "Name the product formed when CH₃NO₂ is reduced with H₂/Ni.",
+        "answer": "Methanamine",
+        "accept": [
+          "Methanamine",
+          "Methylamine"
+        ],
+        "explain": "CH₃NO₂ is a nitro compound, and reduction with H₂/Ni gives the primary amine CH₃NH₂. Its IUPAC name is methanamine."
+      }
+    ]
+  }
+}

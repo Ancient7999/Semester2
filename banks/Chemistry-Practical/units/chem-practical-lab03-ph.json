@@ -1,0 +1,394 @@
+{
+  "id": "chem-practical-lab03-ph",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 3 – pH Determination",
+  "formSize": 25,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP03001",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "pH is a measure of the concentration of which particles?",
+        "options": [
+          "Protons [H⁺]",
+          "Hydroxide ions [OH⁻]",
+          "Chloride ions [Cl⁻]",
+          "Carbonate ions [CO₃²⁻]"
+        ],
+        "correct": 0,
+        "explain": "pH measures the concentration of protons [H⁺] in a solution. Alkaline substances have a concentration of hydroxide ions [OH⁻] instead."
+      },
+      {
+        "id": "CHP03002",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Which expression equals pH?",
+        "options": [
+          "−log₁₀[H⁺]",
+          "Log₁₀[H⁺]",
+          "−log₁₀[OH⁻]",
+          "10 × [H⁺]"
+        ],
+        "correct": 0,
+        "explain": "The most common formula for calculating pH is pH = −log₁₀[H⁺]. It uses the proton concentration in the solution."
+      },
+      {
+        "id": "CHP03003",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "What is the range of the pH scale?",
+        "options": [
+          "0 to 14",
+          "0 to 7",
+          "1 to 14",
+          "1 to 10"
+        ],
+        "correct": 0,
+        "explain": "pH is the scale of acidity from 0 to 14. Acids fall below 7, alkalis above 7, and neutral solutions usually at 7."
+      },
+      {
+        "id": "CHP03004",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "A solution has a pH of 4. How is it classified?",
+        "options": [
+          "Acidic",
+          "Neutral",
+          "Alkaline",
+          "Saline"
+        ],
+        "correct": 0,
+        "explain": "Acids have a pH that is less than 7, so a pH of 4 is acidic. Neutral solutions usually have a pH of 7, and alkalis are above 7."
+      },
+      {
+        "id": "CHP03005",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "A solution has a pH of 9. How is it classified?",
+        "options": [
+          "Alkaline",
+          "Acidic",
+          "Neutral",
+          "Saline"
+        ],
+        "correct": 0,
+        "explain": "Alkalis have a pH greater than 7, so a pH of 9 is alkaline. Acids are below 7 and neutral solutions are usually at 7."
+      },
+      {
+        "id": "CHP03006",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Which pH value corresponds to a neutral solution?",
+        "options": [
+          "7",
+          "0",
+          "4",
+          "14"
+        ],
+        "correct": 0,
+        "explain": "Neutral solutions usually have a pH of 7. A pH of 0 is strongly acidic and a pH of 14 is strongly alkaline."
+      },
+      {
+        "id": "CHP03007",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Which statement about the pH scale is correct?",
+        "options": [
+          "More acidic solutions have lower pH",
+          "More acidic solutions have higher pH",
+          "More alkaline solutions have lower pH",
+          "Acidic solutions have pH above 7"
+        ],
+        "correct": 0,
+        "explain": "More acidic solutions have a lower pH, while more alkaline solutions have a higher pH. Acids are below 7 and alkalis above 7."
+      },
+      {
+        "id": "CHP03008",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Which pH value indicates the most acidic solution?",
+        "options": [
+          "1",
+          "4",
+          "7",
+          "10"
+        ],
+        "correct": 0,
+        "explain": "The more acidic a solution is, the lower its pH. A pH of 1 is therefore the most acidic of the choices."
+      },
+      {
+        "id": "CHP03009",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Which test measures acid reflux in gastroesophageal reflux disease?",
+        "options": [
+          "Esophageal pH monitoring",
+          "Barium swallow study",
+          "Abdominal ultrasound",
+          "Liver function testing"
+        ],
+        "correct": 0,
+        "explain": "Esophageal pH monitoring measures the reflux of acid from the stomach into the esophagus that occurs in gastroesophageal reflux disease (GERD). The other tests do not measure esophageal acidity."
+      },
+      {
+        "id": "CHP03010",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "How does stomach acid support the immune system?",
+        "options": [
+          "By killing bacteria and parasites.",
+          "By producing white blood cells.",
+          "By absorbing vitamins in the colon.",
+          "By stimulating bile production."
+        ],
+        "correct": 0,
+        "explain": "Stomach acid plays an essential role in the immune system by killing harmful bacteria and parasites that are ingested with food. It also activates the enzyme pepsin needed for protein digestion."
+      },
+      {
+        "id": "CHP03011",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Which enzyme is activated by stomach acid for protein digestion?",
+        "options": [
+          "Pepsin",
+          "Trypsin",
+          "Amylase",
+          "Lipase"
+        ],
+        "correct": 0,
+        "explain": "Stomach acid activates the enzyme pepsin, which is needed for protein digestion. It also kills harmful bacteria and parasites ingested with food."
+      },
+      {
+        "id": "CHP03012",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Alkaline substances have a concentration of which ions?",
+        "options": [
+          "Hydroxide ions [OH⁻]",
+          "Hydrogen ions [H⁺]",
+          "Chloride ions [Cl⁻]",
+          "Carbonate ions [CO₃²⁻]"
+        ],
+        "correct": 0,
+        "explain": "Alkaline substances have a concentration of hydroxide ions [OH⁻] instead of hydrogen ions. Their pH is greater than 7."
+      },
+      {
+        "id": "CHP03013",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Universal pH paper turns blue in which type of solution?",
+        "options": [
+          "A base",
+          "An acid",
+          "A neutral solution",
+          "A buffer"
+        ],
+        "correct": 0,
+        "explain": "On universal pH paper, a blue colour shows that the compound is a base. A red colour on the same paper shows an acid."
+      },
+      {
+        "id": "CHP03014",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Universal pH paper turns red in which type of solution?",
+        "options": [
+          "An acid",
+          "A base",
+          "A neutral solution",
+          "A buffer"
+        ],
+        "correct": 0,
+        "explain": "A red colour on universal pH paper indicates an acid. A blue colour indicates a base."
+      },
+      {
+        "id": "CHP03015",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Which colour change indicates a base on litmus paper?",
+        "options": [
+          "Red changes to blue",
+          "Blue changes to red",
+          "Red stays red",
+          "Blue stays blue"
+        ],
+        "correct": 0,
+        "explain": "If red litmus paper changes to blue, the compound is a base. If blue litmus changes to red, the compound is an acid."
+      },
+      {
+        "id": "CHP03016",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Both red and blue litmus paper show no colour change. What is the sample?",
+        "options": [
+          "Neutral",
+          "Acidic",
+          "Basic",
+          "Saline"
+        ],
+        "correct": 0,
+        "explain": "If there is no colour change on both red and blue litmus paper, the compound is neutral. Acids turn blue litmus red and bases turn red litmus blue."
+      },
+      {
+        "id": "CHP03017",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "Which instrument measures the hydrogen-ion activity of water-based solutions?",
+        "options": [
+          "A pH meter",
+          "A colorimeter",
+          "A conductivity meter",
+          "A polarimeter"
+        ],
+        "correct": 0,
+        "explain": "A pH meter is a scientific instrument that measures the hydrogen-ion activity in water-based solutions. It indicates acidity or alkalinity expressed as pH."
+      },
+      {
+        "id": "CHP03018",
+        "type": "stepped",
+        "cat": "CHP_Lab03",
+        "q": "A student is testing samples with universal pH paper.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What should the pH paper be placed on?",
+            "options": [
+              "A white tile",
+              "A watch glass",
+              "A filter paper",
+              "A test tube rack"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After placing the paper on a white tile, the paper turns blue when a drop is added. What is the sample?",
+            "options": [
+              "A base",
+              "An acid",
+              "A neutral solution",
+              "A salt"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The universal pH paper is placed on a white tile, and a drop of sample is added with a clean dropper. A blue colour on universal pH paper indicates that the sample is a base."
+      },
+      {
+        "id": "CHP03019",
+        "type": "matching",
+        "cat": "CHP_Lab03",
+        "q": "Link each litmus paper result to the nature of the sample.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Red litmus turning blue"
+          },
+          {
+            "id": "2",
+            "text": "Blue litmus turning red"
+          },
+          {
+            "id": "3",
+            "text": "No change on both papers"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Base"
+          },
+          {
+            "id": "B",
+            "text": "Acid"
+          },
+          {
+            "id": "C",
+            "text": "Neutral"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C"
+        },
+        "explain": "Red litmus turns blue in a base, while blue litmus turns red in an acid. When neither paper changes colour, the sample is neutral."
+      },
+      {
+        "id": "CHP03020",
+        "type": "multi",
+        "cat": "CHP_Lab03",
+        "q": "Which statements about the pH scale are correct?",
+        "options": [
+          "Acids have a pH less than 7.",
+          "Alkalis have a pH greater than 7.",
+          "Neutral solutions usually have a pH of 7.",
+          "More acidic solutions have a higher pH.",
+          "Alkaline solutions have a lower pH than neutral."
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Acids have a pH less than 7, alkalis have a pH greater than 7, and neutral solutions usually have a pH of 7. More acidic solutions have a lower pH, not a higher one."
+      },
+      {
+        "id": "CHP03021",
+        "type": "saq",
+        "cat": "CHP_Lab03",
+        "q": "Name the instrument that measures hydrogen-ion activity in water-based solutions.",
+        "answer": "pH meter",
+        "accept": [
+          "pH meter"
+        ],
+        "explain": "A pH meter is a scientific instrument that measures the hydrogen-ion activity in water-based solutions. It expresses acidity or alkalinity as pH."
+      },
+      {
+        "id": "CHP03022",
+        "type": "mcq",
+        "cat": "CHP_Lab03",
+        "q": "A fruit juice has a pH of 1.5. How is it classified?",
+        "options": [
+          "Acidic",
+          "Neutral",
+          "Alkaline",
+          "Saline"
+        ],
+        "correct": 0,
+        "explain": "Any solution with a pH below 7 is acidic. A pH of 1.5 is therefore strongly acidic."
+      },
+    {
+      "id": "CHP03023",
+      "type": "mcq",
+      "cat": "CHP_Lab03",
+      "q": "What does the pH procedure require for each remaining sample?",
+      "options": ["Fresh pH paper and a new dropper.", "The same pH paper and dropper.", "Fresh pH paper and the same dropper.", "The same pH paper and a new dropper."],
+      "correct": 0,
+      "explain": "The procedure states that the pH of the remaining samples is found using a fresh strip of pH paper and a separate dropper for each sample. Reusing either one would carry the previous sample into the next test."
+    },
+    {
+      "id": "CHP03024",
+      "type": "mcq",
+      "cat": "CHP_Lab03",
+      "q": "Hand wash turns red litmus paper blue. How is hand wash classified?",
+      "options": ["A base", "An acid", "A neutral solution", "A salt solution"],
+      "correct": 0,
+      "explain": "If red litmus paper changes to blue, the compound is a base. In the litmus test, hand wash turned red litmus blue, so it is a base."
+    },
+    {
+      "id": "CHP03025",
+      "type": "mcq",
+      "cat": "CHP_Lab03",
+      "q": "Which sample gives no colour change on both red and blue litmus paper?",
+      "options": ["Water", "Hand wash", "Hydrochloric acid", "Ammonia solution"],
+      "correct": 0,
+      "explain": "If there is no colour change on both red and blue litmus paper, the compound is neutral. Water gave no change on both papers, so it is neutral."
+    }
+    ]
+  }
+}

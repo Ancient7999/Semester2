@@ -1,0 +1,445 @@
+{
+  "id": "chem-practical-lab04-alcohols-phenols",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 4 – Identification of Alcohols and Phenols",
+  "formSize": 24,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP04001",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Alcohols have which general formula?",
+        "options": [
+          "R–OH",
+          "R–O–R",
+          "R–CHO",
+          "R–COOH"
+        ],
+        "correct": 0,
+        "explain": "Alcohols are organic compounds with the general formula R–OH. When R is an alkyl group they are aliphatic alcohols, and when R is an aryl group they are phenols."
+      },
+      {
+        "id": "CHP04002",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Phenols contain a hydroxyl group attached to which ring?",
+        "options": [
+          "Aromatic ring",
+          "Aliphatic chain",
+          "Cyclopentane ring",
+          "Peptide ring"
+        ],
+        "correct": 0,
+        "explain": "Phenols are compounds containing a hydroxyl group attached to an aromatic ring. The simplest phenol is C₆H₅OH."
+      },
+      {
+        "id": "CHP04003",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Which compound has an aromatic ring?",
+        "options": [
+          "Benzyl alcohol",
+          "Ethyl alcohol",
+          "Methyl alcohol",
+          "Glycol"
+        ],
+        "correct": 0,
+        "explain": "Benzyl alcohol (PhCH₂OH) is given as an aromatic alcohol. Ethyl alcohol, methyl alcohol and glycol are aliphatic alcohols."
+      },
+      {
+        "id": "CHP04004",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "The simplest phenol is C₆H₅OH. What is its physical state in summer?",
+        "options": [
+          "Liquid",
+          "Solid",
+          "Gas",
+          "Plasma"
+        ],
+        "correct": 0,
+        "explain": "The simplest phenol, C₆H₅OH, is solid in winter and liquid in summer. Phenols are generally colourless but become coloured in air due to oxidation."
+      },
+      {
+        "id": "CHP04005",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Phenols become coloured in air because of which process?",
+        "options": [
+          "Oxidation",
+          "Reduction",
+          "Hydrolysis",
+          "Neutralisation"
+        ],
+        "correct": 0,
+        "explain": "Phenols are generally colourless but are coloured when they come in contact with air due to oxidation. Other examples include o-cresol, m-cresol and p-cresol."
+      },
+      {
+        "id": "CHP04006",
+        "type": "matching",
+        "cat": "CHP_Lab04",
+        "q": "Link each alcohol to its classification.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Ethyl alcohol"
+          },
+          {
+            "id": "2",
+            "text": "Glycol"
+          },
+          {
+            "id": "3",
+            "text": "Glycerol"
+          },
+          {
+            "id": "4",
+            "text": "iso-Propyl alcohol"
+          },
+          {
+            "id": "5",
+            "text": "tert-Butyl alcohol"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Monohydric"
+          },
+          {
+            "id": "B",
+            "text": "Dihydric"
+          },
+          {
+            "id": "C",
+            "text": "Trihydric"
+          },
+          {
+            "id": "D",
+            "text": "2°"
+          },
+          {
+            "id": "E",
+            "text": "3°"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "Ethyl alcohol is monohydric, glycol is dihydric and glycerol is trihydric according to the number of –OH groups. iso-Propyl alcohol is a secondary alcohol and tert-butyl alcohol is a tertiary alcohol."
+      },
+      {
+        "id": "CHP04007",
+        "type": "matching",
+        "cat": "CHP_Lab04",
+        "q": "Link each compound to its medical or industrial use.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Isopropyl alcohol"
+          },
+          {
+            "id": "2",
+            "text": "Benzyl benzoate"
+          },
+          {
+            "id": "3",
+            "text": "Chlorophenol"
+          },
+          {
+            "id": "4",
+            "text": "Nitrophenol"
+          },
+          {
+            "id": "5",
+            "text": "Alkylphenols"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Swabs and hand sanitizer"
+          },
+          {
+            "id": "B",
+            "text": "Asthma and whooping cough"
+          },
+          {
+            "id": "C",
+            "text": "Dettol antiseptic"
+          },
+          {
+            "id": "D",
+            "text": "Agrochemicals and fungicides"
+          },
+          {
+            "id": "E",
+            "text": "Surfactants and detergents"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "Isopropyl alcohol is used in swabs and hand sanitizer, and benzyl benzoate is used in asthma and whooping cough. Chlorophenol is used to prepare Dettol, nitrophenol for agrochemicals and fungicides, and alkylphenols for surfactants and detergents."
+      },
+      {
+        "id": "CHP04008",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Excessive methanol consumption can cause which outcome?",
+        "options": [
+          "Blindness",
+          "Liver cirrhosis",
+          "Fetal alcohol syndrome",
+          "Whooping cough"
+        ],
+        "correct": 0,
+        "explain": "Excessive methanol consumption causes optic nerve cupping and blindness. Liver cirrhosis and fetal alcohol syndrome are associated with excessive consumption of alcohol beverages."
+      },
+      {
+        "id": "CHP04009",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Excessive alcoholic beverage consumption during pregnancy causes which condition?",
+        "options": [
+          "Fetal alcohol syndrome",
+          "Liver cirrhosis",
+          "Optic nerve cupping",
+          "Down syndrome"
+        ],
+        "correct": 0,
+        "explain": "Excessive consumption of alcohol beverages by pregnant women causes fetal alcohol syndrome. Infants show mental retardation, poor growth and facial malformations."
+      },
+      {
+        "id": "CHP04010",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Chronic excessive alcohol consumption causes which liver disease?",
+        "options": [
+          "Cirrhosis",
+          "Asthma",
+          "Rickets",
+          "Whooping cough"
+        ],
+        "correct": 0,
+        "explain": "Excessive consumption of alcohol beverages causes liver cirrhosis, a serious degenerative disease. Healthy liver cells are damaged and replaced by scar tissue."
+      },
+      {
+        "id": "CHP04011",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "What is observed when sodium metal is added to an alcohol?",
+        "options": [
+          "Effervescence of hydrogen gas",
+          "Yellow precipitate of iodoform",
+          "A silver mirror on the tube",
+          "A violet colour solution"
+        ],
+        "correct": 0,
+        "explain": "Sodium metal reacts with an alcohol to liberate hydrogen gas, so effervescence is observed. The reaction is 2R-OH + 2Na → 2R-ONa + H₂."
+      },
+      {
+        "id": "CHP04012",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "A yellow precipitate forms in the iodoform test. Which alcohol is present?",
+        "options": [
+          "Ethanol",
+          "Methanol",
+          "Phenol",
+          "Glycerol"
+        ],
+        "correct": 0,
+        "explain": "A yellow precipitate of iodoform (CHI₃) in the iodoform test indicates ethanol. Methanol gives no yellow precipitate."
+      },
+      {
+        "id": "CHP04013",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Which reagent reacts with methanol in the ester test?",
+        "options": [
+          "Salicylic acid",
+          "Benzoic acid",
+          "Phthalic anhydride",
+          "Acetic acid"
+        ],
+        "correct": 0,
+        "explain": "In the ester test, methanol reacts with salicylic acid in the presence of concentrated H₂SO₄ to form methyl salicylate. The mixture is then poured into Na₂CO₃ solution."
+      },
+      {
+        "id": "CHP04014",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "The ester test gives a Vicks smell. Which compound produces this odour?",
+        "options": [
+          "Methyl salicylate",
+          "Ethyl acetate",
+          "Methyl benzoate",
+          "Phenyl salicylate"
+        ],
+        "correct": 0,
+        "explain": "Methyl salicylate has the Vicks smell, also called oil of wintergreen. It is formed when methanol reacts with salicylic acid."
+      },
+      {
+        "id": "CHP04015",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Which alcohol is confirmed by the ester test using salicylic acid?",
+        "options": [
+          "Methanol",
+          "Ethanol",
+          "Phenol",
+          "Glycerol"
+        ],
+        "correct": 0,
+        "explain": "Methanol reacts with salicylic acid to give methyl salicylate with its Vicks smell. This positive ester test confirms methanol."
+      },
+      {
+        "id": "CHP04016",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Which colour is observed when phenol reacts with FeCl₃ solution?",
+        "options": [
+          "Violet",
+          "Pink",
+          "Buff",
+          "Blood red"
+        ],
+        "correct": 0,
+        "explain": "In the ferric chloride test, phenol in water with a drop of FeCl₃ solution gives a violet colour. This indicates that phenol is present."
+      },
+      {
+        "id": "CHP04017",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Which test gives a pink colour with phenol after pouring into NaOH?",
+        "options": [
+          "Phthalein test",
+          "FeCl₃ test",
+          "Litmus test",
+          "Iodoform test"
+        ],
+        "correct": 0,
+        "explain": "In the phthalein test, phenol is heated with phthalic anhydride and concentrated H₂SO₄, then poured into 10% NaOH. A pink solution confirms phenol."
+      },
+      {
+        "id": "CHP04018",
+        "type": "mcq",
+        "cat": "CHP_Lab04",
+        "q": "Which statement explains why phenol turns blue litmus paper red?",
+        "options": [
+          "Phenol is a weak acid",
+          "Phenol is a strong acid",
+          "Phenol is a weak base",
+          "Phenol is a neutral compound"
+        ],
+        "correct": 0,
+        "explain": "Phenol turns blue litmus paper red, showing that it is a weak acid. It ionises in water to give C₆H₅O⁻ and H₃O⁺."
+      },
+      {
+        "id": "CHP04019",
+        "type": "stepped",
+        "cat": "CHP_Lab04",
+        "q": "A student tests an unknown alcohol with the iodoform test.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "For about how long is the mixture warmed in the water bath?",
+            "options": [
+              "3 minutes",
+              "30 minutes",
+              "10 seconds",
+              "1 hour"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "A yellow precipitate appears after 3 minutes of warming. Which alcohol is present?",
+            "options": [
+              "Ethanol",
+              "Methanol",
+              "Phenol",
+              "Glycerol"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The iodoform test warms the mixture in a water bath for about 3 minutes and then cools it. A yellow precipitate of iodoform identifies ethanol, whereas methanol gives no yellow precipitate."
+      },
+      {
+        "id": "CHP04020",
+        "type": "multi",
+        "cat": "CHP_Lab04",
+        "q": "Which statements about phenols are correct?",
+        "options": [
+          "Phenol is used as an antiseptic and disinfectant.",
+          "Phenol is a weak acid.",
+          "Phenol gives a violet colour with FeCl₃.",
+          "Phenol turns red litmus paper blue.",
+          "Phenol is a strong mineral acid."
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Phenol is used as an antiseptic and disinfectant, is a weak acid, and gives a violet colour with FeCl₃. It turns blue litmus paper red and is a weak acid, not a strong mineral acid."
+      },
+      {
+        "id": "CHP04021",
+        "type": "saq",
+        "cat": "CHP_Lab04",
+        "q": "Which reagent gives a violet colour with phenol?",
+        "answer": "FeCl₃",
+        "accept": [
+          "FeCl₃",
+          "FeCl3",
+          "Ferric chloride",
+          "Iron(III) chloride"
+        ],
+        "explain": "A drop of FeCl₃ solution added to phenol in water gives a violet colour. This ferric chloride test indicates that phenol is present."
+      },
+    {
+      "id": "CHP04022",
+      "type": "mcq",
+      "cat": "CHP_Lab04",
+      "q": "Which compound is used in the preparation of a drug for asthma and whooping cough?",
+      "options": ["Benzyl alcohol", "Phenol", "Ethanol", "Glycerol"],
+      "correct": 0,
+      "explain": "Benzyl alcohol is used in the preparation of benzyl benzoate, which is used in the treatment of asthma and whooping cough. Benzyl alcohol itself is an aromatic alcohol."
+    },
+    {
+      "id": "CHP04023",
+      "type": "mcq",
+      "cat": "CHP_Lab04",
+      "q": "Phenol sprays are used as which combination?",
+      "options": ["Anaesthetic and analgesic", "Antibiotic and antiviral", "Antipyretic and diuretic", "Antihistamine and decongestant"],
+      "correct": 0,
+      "explain": "Phenol sprays are anaesthetic and analgesic combinations that work in painful and irritating areas. Phenol itself is also used as an antiseptic and disinfectant."
+    },
+    {
+      "id": "CHP04024",
+      "type": "mcq",
+      "cat": "CHP_Lab04",
+      "q": "Which reagents are used in the phthalein test for phenol?",
+      "options": ["Phthalic anhydride and concentrated H₂SO₄", "FeCl₃ solution and dilute HCl", "Salicylic acid and concentrated H₂SO₄", "Sodium hydroxide and copper sulphate"],
+      "correct": 0,
+      "explain": "In the phthalein test, the substance is heated with phthalic anhydride and concentrated H₂SO₄, cooled, and poured into 10% NaOH solution. A pink solution then confirms phenol."
+    }
+    ]
+  }
+}

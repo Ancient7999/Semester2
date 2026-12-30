@@ -1,0 +1,791 @@
+{
+  "id": "bio-ch12-the-cell-cycle",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 12 – The Cell Cycle",
+  "formSize": 42,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO12001",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "The continuity of life is based on which process?",
+        "options": [
+          "The reproduction of cells, or cell division",
+          "The synthesis of ATP by mitochondria",
+          "The diffusion of water across membranes",
+          "The digestion of macromolecules"
+        ],
+        "correct": 0,
+        "explain": "The continuity of life is based on the reproduction of cells, or cell division. Cell division is an integral part of the cell cycle."
+      },
+      {
+        "id": "BIO12002",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "Which is an example of tissue renewal by cell division?",
+        "options": [
+          "Dividing bone marrow cells producing new blood cells",
+          "An amoeba dividing into two individuals",
+          "A sand dollar embryo forming two cells",
+          "A sperm fertilising an egg"
+        ],
+        "correct": 0,
+        "explain": "Dividing bone marrow cells give rise to new blood cells, an example of tissue renewal. Cell division continually functions to renew, repair or replace cells as needed."
+      },
+      {
+        "id": "BIO12003",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "The life of a cell from the time it is first formed until its own division into two daughter cells is called what?",
+        "options": [
+          "The cell cycle",
+          "The mitotic spindle",
+          "Interphase",
+          "Meiosis"
+        ],
+        "correct": 0,
+        "explain": "The cell cycle is the life of a cell from formation to its own division. Most cell division results in genetically identical daughter cells."
+      },
+      {
+        "id": "BIO12004",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "All the DNA in a cell constitutes the cell's what?",
+        "options": [
+          "Genome",
+          "Chromatid",
+          "Kinetochore",
+          "Centrosome"
+        ],
+        "correct": 0,
+        "explain": "All the DNA in a cell constitutes the cell's genome. A genome can consist of a single DNA molecule or a number of DNA molecules."
+      },
+      {
+        "id": "BIO12005",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "Most cell division results in daughter cells that are what?",
+        "options": [
+          "Genetically identical",
+          "Genetically unique",
+          "Without a nucleus",
+          "Without chromosomes"
+        ],
+        "correct": 0,
+        "explain": "Most cell division results in the distribution of identical genetic material (DNA) to two daughter cells. DNA is passed from one generation of cells to the next with remarkable fidelity."
+      },
+      {
+        "id": "BIO12006",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "The division of the genetic material in the nucleus is called what?",
+        "options": [
+          "Mitosis",
+          "Cytokinesis",
+          "Meiosis",
+          "Fertilisation"
+        ],
+        "correct": 0,
+        "explain": "Eukaryotic cell division consists of mitosis, the division of the genetic material in the nucleus, and cytokinesis, the division of the cytoplasm. Meiosis is a variation that produces gametes."
+      },
+      {
+        "id": "BIO12007",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "The division of the cytoplasm is called what?",
+        "options": [
+          "Cytokinesis",
+          "Mitosis",
+          "Meiosis",
+          "Interphase"
+        ],
+        "correct": 0,
+        "explain": "Cytokinesis is the division of the cytoplasm. It overlaps with the last stages of mitosis and usually produces two separate daughter cells."
+      },
+      {
+        "id": "BIO12008",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "Somatic cells (non-reproductive cells) have how many sets of chromosomes?",
+        "options": [
+          "Two",
+          "One",
+          "Three",
+          "Four"
+        ],
+        "correct": 0,
+        "explain": "Somatic cells have two sets of chromosomes. Gametes (sperm and eggs) have one set and are produced by meiosis."
+      },
+      {
+        "id": "BIO12009",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "Gametes (sperm and eggs) are produced by which type of cell division?",
+        "options": [
+          "Meiosis",
+          "Mitosis",
+          "Cytokinesis",
+          "Binary fission"
+        ],
+        "correct": 0,
+        "explain": "Gametes are produced by a variation of cell division called meiosis, which yields non-identical daughter cells with one set of chromosomes. Fertilisation fuses two gametes and restores the chromosome number."
+      },
+      {
+        "id": "BIO12010",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "How many chromosomes do human gametes contain?",
+        "options": [
+          "23",
+          "46",
+          "92",
+          "8"
+        ],
+        "correct": 0,
+        "explain": "Meiosis yields daughter cells with 23 chromosomes, half as many as the parent cell (46, two sets). Fertilisation fuses two gametes and returns the chromosome number of 46."
+      },
+      {
+        "id": "BIO12011",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "Interphase accounts for about what percentage of the cell cycle?",
+        "options": [
+          "90%",
+          "50%",
+          "10%",
+          "25%"
+        ],
+        "correct": 0,
+        "explain": "Interphase accounts for about 90% of the cell cycle. It includes cell growth and copying of chromosomes in preparation for cell division."
+      },
+      {
+        "id": "BIO12012",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "Interphase is divided into which three subphases?",
+        "options": [
+          "G1, S and G2",
+          "Prophase, metaphase and anaphase",
+          "G0, M and S",
+          "G1, M and G2"
+        ],
+        "correct": 0,
+        "explain": "Interphase can be divided into the G1 phase (first gap), the S phase (synthesis) and the G2 phase (second gap). The cell grows during all three phases."
+      },
+      {
+        "id": "BIO12013",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "During which phase are chromosomes duplicated?",
+        "options": [
+          "S phase",
+          "G1 phase",
+          "G2 phase",
+          "M phase"
+        ],
+        "correct": 0,
+        "explain": "Chromosomes are duplicated only during the S phase of interphase. The cell grows during all three interphase phases."
+      },
+      {
+        "id": "BIO12014",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "During which interphase subphase does the cell grow by producing proteins and cytoplasmic organelles?",
+        "options": [
+          "G1",
+          "S",
+          "G2",
+          "M"
+        ],
+        "correct": 0,
+        "explain": "In G1 (first gap), the cell continues to grow by producing proteins and cytoplasmic organelles such as mitochondria and ER. G1 lasts about 5-6 hours."
+      },
+      {
+        "id": "BIO12015",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "During which subphase does the cell grow more and complete its preparation for cell division?",
+        "options": [
+          "G2",
+          "G1",
+          "S",
+          "M"
+        ],
+        "correct": 0,
+        "explain": "In G2 (second gap), the cell grows more and completes its preparation for cell division. G2 lasts about 4-6 hours."
+      },
+      {
+        "id": "BIO12016",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "How long does M phase (mitosis and cytokinesis) last approximately?",
+        "options": [
+          "About 1 hour",
+          "About 10-12 hours",
+          "About 5-6 hours",
+          "About 4-6 hours"
+        ],
+        "correct": 0,
+        "explain": "M phase includes mitosis and cytokinesis and lasts about 1 hour. The S phase, by comparison, lasts about 10-12 hours."
+      },
+      {
+        "id": "BIO12017",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "How many phases is mitosis conventionally divided into?",
+        "options": [
+          "Five",
+          "Three",
+          "Four",
+          "Six"
+        ],
+        "correct": 0,
+        "explain": "Mitosis is conventionally divided into five phases: prophase, prometaphase, metaphase, anaphase and telophase. Cytokinesis overlaps with the last stages of mitosis."
+      },
+      {
+        "id": "BIO12018",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "In which phase does chromatin condense into chromosomes, with nucleoli disappearing and the spindle beginning to form?",
+        "options": [
+          "Prophase",
+          "Prometaphase",
+          "Metaphase",
+          "Anaphase"
+        ],
+        "correct": 0,
+        "explain": "In prophase the chromatin fibres coil tightly and condense into discrete chromosomes, and the nucleoli disappear. The mitotic spindle begins to form, and the centrosomes move away from each other."
+      },
+      {
+        "id": "BIO12019",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "What are the radial arrays of shorter microtubules that extend from the centrosomes called?",
+        "options": [
+          "Asters",
+          "Kinetochores",
+          "Cohesins",
+          "Cristae"
+        ],
+        "correct": 0,
+        "explain": "The radial arrays of shorter microtubules that extend from the centrosomes are called asters (stars). The mitotic spindle is composed of the centrosomes and the microtubules that extend from them."
+      },
+      {
+        "id": "BIO12020",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "In which phase does the nuclear envelope fragment, allowing microtubules to invade the nuclear area?",
+        "options": [
+          "Prometaphase",
+          "Prophase",
+          "Metaphase",
+          "Telophase"
+        ],
+        "correct": 0,
+        "explain": "In prometaphase the nuclear envelope fragments, and the microtubules extending from each centrosome can invade the nuclear area. Chromosomes become even more condensed and each chromatid has a kinetochore at its centromere."
+      },
+      {
+        "id": "BIO12021",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "What is the specialised protein structure at the centromere where microtubules attach?",
+        "options": [
+          "Kinetochore",
+          "Aster",
+          "Cohesin",
+          "Centrosome"
+        ],
+        "correct": 0,
+        "explain": "Each of the two chromatids has a kinetochore, a specialised protein structure at the centromere. Microtubules that attach to kinetochores are called kinetochore microtubules."
+      },
+      {
+        "id": "BIO12022",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "In which phase do the chromosomes line up at the metaphase plate?",
+        "options": [
+          "Metaphase",
+          "Prophase",
+          "Prometaphase",
+          "Anaphase"
+        ],
+        "correct": 0,
+        "explain": "In metaphase the chromosomes have all arrived at the metaphase plate. For each chromosome, the kinetochores of the sister chromatids are attached to kinetochore microtubules from opposite poles."
+      },
+      {
+        "id": "BIO12023",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "The metaphase plate is a plane that is equidistant between what?",
+        "options": [
+          "The spindle's two poles",
+          "The Golgi stacks",
+          "The two daughter nuclei",
+          "The nuclear pores"
+        ],
+        "correct": 0,
+        "explain": "The metaphase plate is a plane equidistant between the spindle's two poles. The chromosomes' centromeres lie at the plate."
+      },
+      {
+        "id": "BIO12024",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "Which is the shortest stage of mitosis, often lasting only a few minutes?",
+        "options": [
+          "Anaphase",
+          "Prophase",
+          "Metaphase",
+          "Telophase"
+        ],
+        "correct": 0,
+        "explain": "Anaphase is the shortest stage of mitosis, often lasting only a few minutes. It begins when the cohesion proteins are cleaved."
+      },
+      {
+        "id": "BIO12025",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "Anaphase begins when which proteins are cleaved?",
+        "options": [
+          "Cohesins (cohesion proteins)",
+          "Kinetochores",
+          "Actins",
+          "Asters"
+        ],
+        "correct": 0,
+        "explain": "Anaphase begins when the cohesion proteins are cleaved, allowing the two sister chromatids of each pair to part suddenly. Each chromatid thus becomes a full-fledged chromosome."
+      },
+      {
+        "id": "BIO12026",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "During anaphase, chromosomes move toward the poles with which part leading?",
+        "options": [
+          "The centromere",
+          "The telomere",
+          "The aster",
+          "The nucleolus"
+        ],
+        "correct": 0,
+        "explain": "Because kinetochore microtubules are attached at the centromere region, chromosomes move centromere first, at about 1 µm/min. Non-kinetochore microtubules lengthen and the cell elongates."
+      },
+      {
+        "id": "BIO12027",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "What happens to non-kinetochore microtubules during anaphase?",
+        "options": [
+          "They lengthen and elongate the cell",
+          "They shorten and pull chromatids apart",
+          "They form the nuclear envelope",
+          "They become asters"
+        ],
+        "correct": 0,
+        "explain": "During anaphase the cell elongates as the non-kinetochore microtubules lengthen. By the end of anaphase, the two ends of the cell have equivalent and complete collections of chromosomes."
+      },
+      {
+        "id": "BIO12028",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "During which phase do two daughter nuclei form and nucleoli reappear?",
+        "options": [
+          "Telophase",
+          "Anaphase",
+          "Metaphase",
+          "Prometaphase"
+        ],
+        "correct": 0,
+        "explain": "In telophase two daughter nuclei form, nuclear envelopes arise from fragments of the parent cell's nuclear envelope, and nucleoli reappear. The chromosomes become less condensed and remaining spindle microtubules are depolymerised."
+      },
+      {
+        "id": "BIO12029",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "What happens to the chromosomes during telophase?",
+        "options": [
+          "They become less condensed",
+          "They are duplicated",
+          "They line up at the equator",
+          "They are digested"
+        ],
+        "correct": 0,
+        "explain": "In telophase the chromosomes become less condensed, and any remaining spindle microtubules are depolymerised. Mitosis is then complete."
+      },
+      {
+        "id": "BIO12030",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "In animal cells, cytokinesis involves the formation of what?",
+        "options": [
+          "A cleavage furrow",
+          "A cell plate",
+          "A contractile vacuole",
+          "A nuclear envelope"
+        ],
+        "correct": 0,
+        "explain": "In animal cells, cytokinesis involves the formation of a cleavage furrow, which pinches the cell in two. In plant cells, vesicles instead form a cell plate."
+      },
+      {
+        "id": "BIO12031",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "What forms the contractile ring that pinches an animal cell in two?",
+        "options": [
+          "Actin microfilaments",
+          "Kinetochore microtubules",
+          "Cellulose fibres",
+          "Cohesin proteins"
+        ],
+        "correct": 0,
+        "explain": "A contractile ring of actin microfilaments contracts and deepens until the parent cell is pinched in two. Each new cell will have its own nucleus, cytosol, organelles and subcellular structures."
+      },
+      {
+        "id": "BIO12032",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "In plant cells, vesicles from which organelle arrange in the middle of the cell and form the cell plate?",
+        "options": [
+          "Golgi apparatus",
+          "Lysosome",
+          "Mitochondrion",
+          "Centrosome"
+        ],
+        "correct": 0,
+        "explain": "In plant cells, vesicles derived from the Golgi apparatus arrange in the middle of the cell and coalesce to form a cell plate during cytokinesis. The cell plate enlarges until its membrane fuses with the plasma membrane."
+      },
+      {
+        "id": "BIO12033",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "The cell plate enlarges until it fuses with what?",
+        "options": [
+          "The plasma membrane",
+          "The nuclear envelope",
+          "The centrosome",
+          "The nuclear pore"
+        ],
+        "correct": 0,
+        "explain": "The cell plate enlarges until its membrane fuses with the plasma membrane along the perimeter of the cell. This results in the separation of two daughter cells."
+      },
+      {
+        "id": "BIO12034",
+        "type": "mcq",
+        "cat": "BIO_Ch12",
+        "q": "When is cytokinesis usually well under way?",
+        "options": [
+          "By late telophase",
+          "In G1",
+          "In S phase",
+          "By early prophase"
+        ],
+        "correct": 0,
+        "explain": "Cytokinesis is usually well under way by late telophase, so the two daughter cells appear shortly after the end of mitosis. In plant cells there is no cleavage furrow."
+      },
+      {
+        "id": "BIO12035",
+        "type": "matching",
+        "cat": "BIO_Ch12",
+        "q": "Match each mitotic phase with its key event.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Prophase"
+          },
+          {
+            "id": "2",
+            "text": "Prometaphase"
+          },
+          {
+            "id": "3",
+            "text": "Metaphase"
+          },
+          {
+            "id": "4",
+            "text": "Anaphase"
+          },
+          {
+            "id": "5",
+            "text": "Telophase"
+          },
+          {
+            "id": "6",
+            "text": "Cytokinesis"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Chromatin condenses and the spindle begins to form"
+          },
+          {
+            "id": "B",
+            "text": "The nuclear envelope fragments and kinetochores attach to microtubules"
+          },
+          {
+            "id": "C",
+            "text": "Chromosomes line up at the plate midway between the poles"
+          },
+          {
+            "id": "D",
+            "text": "Sister chromatids separate and move to opposite poles"
+          },
+          {
+            "id": "E",
+            "text": "Two daughter nuclei form and nucleoli reappear"
+          },
+          {
+            "id": "F",
+            "text": "Division of the cytoplasm into two daughter cells"
+          },
+          {
+            "id": "G",
+            "text": "Duplication of chromosomes during the synthesis phase"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "In prophase chromatin condenses and the spindle begins to form; in prometaphase the nuclear envelope fragments and kinetochores attach to microtubules. In metaphase chromosomes line up at the plate midway between the poles, and in anaphase sister chromatids separate and move to opposite poles. In telophase two daughter nuclei form and nucleoli reappear, while cytokinesis divides the cytoplasm into two daughter cells; the unused description, duplication of chromosomes during the synthesis phase, belongs to S phase."
+      },
+      {
+        "id": "BIO12036",
+        "type": "matching",
+        "cat": "BIO_Ch12",
+        "q": "Match each cell-cycle term with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Genome"
+          },
+          {
+            "id": "2",
+            "text": "Sister chromatids"
+          },
+          {
+            "id": "3",
+            "text": "Centromere"
+          },
+          {
+            "id": "4",
+            "text": "Kinetochore"
+          },
+          {
+            "id": "5",
+            "text": "Centrosome"
+          },
+          {
+            "id": "6",
+            "text": "Cohesin"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "All the DNA in a cell"
+          },
+          {
+            "id": "B",
+            "text": "Two identical copies made when DNA is replicated"
+          },
+          {
+            "id": "C",
+            "text": "The narrow region where the two copies are joined"
+          },
+          {
+            "id": "D",
+            "text": "Protein structure where spindle microtubules attach to the chromosome"
+          },
+          {
+            "id": "E",
+            "text": "Region that organises the microtubules of the spindle"
+          },
+          {
+            "id": "F",
+            "text": "Protein that holds the duplicated copies together along their arms"
+          },
+          {
+            "id": "G",
+            "text": "The life of a cell from formation to division"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "The genome is all the DNA in a cell, and sister chromatids are the two identical copies of a duplicated chromosome. The centromere is the region where sister chromatids are joined, while the kinetochore is a protein structure at the centromere where microtubules attach. A centrosome is a region that organises the microtubules of the spindle, and cohesin is the protein that holds sister chromatids together along their arms; the unused description, the life of a cell from formation to division, describes the cell cycle."
+      },
+      {
+        "id": "BIO12037",
+        "type": "stepped",
+        "cat": "BIO_Ch12",
+        "q": "Trace the stages of mitosis in order.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which is the first phase of mitosis, when chromatin condenses and the spindle begins to form?",
+            "options": [
+              "Prophase",
+              "Prometaphase",
+              "Metaphase",
+              "Anaphase"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After prophase, the nuclear envelope fragments during which phase?",
+            "options": [
+              "Prometaphase",
+              "Metaphase",
+              "Anaphase",
+              "Telophase"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "After prometaphase, chromosomes line up at the metaphase plate during which phase?",
+            "options": [
+              "Metaphase",
+              "Anaphase",
+              "Telophase",
+              "Prophase"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "After metaphase, sister chromatids separate during which phase?",
+            "options": [
+              "Anaphase",
+              "Telophase",
+              "Prophase",
+              "Prometaphase"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "5",
+            "prompt": "After anaphase, two daughter nuclei form during which phase?",
+            "options": [
+              "Telophase",
+              "Prophase",
+              "Metaphase",
+              "Prometaphase"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Mitosis proceeds through prophase, prometaphase, metaphase, anaphase and telophase. Chromatin condenses in prophase, chromosomes align at the metaphase plate in metaphase, and sister chromatids separate in anaphase before two nuclei form in telophase."
+      },
+      {
+        "id": "BIO12038",
+        "type": "stepped",
+        "cat": "BIO_Ch12",
+        "q": "Trace how an animal cell divides its cytoplasm after mitosis.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "In animal cells, what is the name of the process by which the cytoplasm is divided?",
+            "options": [
+              "Cleavage",
+              "Meiosis",
+              "Fertilisation",
+              "Condensation"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Cleavage forms an indentation called what?",
+            "options": [
+              "A cleavage furrow",
+              "A cell plate",
+              "A nuclear envelope",
+              "A centrosome"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "A cleavage furrow forms by the contraction of a ring made of what?",
+            "options": [
+              "Actin microfilaments",
+              "Cellulose fibres",
+              "Kinetochore microtubules",
+              "Citrate"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "The contractile ring of actin microfilaments deepens until what happens to the parent cell?",
+            "options": [
+              "It is pinched into two separate cells",
+              "It forms a cell plate",
+              "It re-enters S phase",
+              "It loses its nuclear envelope"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "In animal cells, cytokinesis occurs by cleavage, forming a cleavage furrow. A contractile ring of actin microfilaments deepens until the parent cell is pinched in two."
+      },
+      {
+        "id": "BIO12039",
+        "type": "multi",
+        "cat": "BIO_Ch12",
+        "q": "Which of the following occur during prophase?",
+        "options": [
+          "Chromatin condenses into chromosomes",
+          "Nucleoli disappear",
+          "The mitotic spindle begins to form",
+          "Sister chromatids separate"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "In prophase chromatin condenses into chromosomes, nucleoli disappear and the mitotic spindle begins to form. Sister chromatids separate later, during anaphase."
+      },
+      {
+        "id": "BIO12040",
+        "type": "saq",
+        "cat": "BIO_Ch12",
+        "q": "What is the division of the cytoplasm called?",
+        "answer": "Cytokinesis",
+        "explain": "Cytokinesis is the division of the cytoplasm. In animal cells it forms a cleavage furrow, while in plant cells it forms a cell plate."
+      },
+      {
+        "id": "BIO12041",
+        "type": "saq",
+        "cat": "BIO_Ch12",
+        "q": "What are the radial arrays of shorter microtubules extending from the centrosomes called?",
+        "answer": "Asters",
+        "explain": "Asters are the radial arrays of shorter microtubules that extend from the centrosomes. The mitotic spindle is composed of the centrosomes and the microtubules that extend from them."
+      },
+      {
+        "id": "BIO12042",
+        "type": "saq",
+        "cat": "BIO_Ch12",
+        "q": "What structure forms during plant cytokinesis when Golgi vesicles coalesce in the middle of the dividing cell?",
+        "answer": "Cell plate",
+        "explain": "In plant cells, vesicles derived from the Golgi apparatus arrange in the middle of the cell and coalesce to form a cell plate. The cell plate enlarges until its membrane fuses with the plasma membrane."
+      }
+    ]
+  }
+}

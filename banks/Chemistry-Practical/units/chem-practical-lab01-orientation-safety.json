@@ -1,0 +1,316 @@
+{
+  "id": "chem-practical-lab01-orientation-safety",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 1 – Orientation, Safety and Laboratory Equipment",
+  "formSize": 28,
+  "forms": ["A"],
+  "bank": { "A": [
+    {
+      "id": "CHP01001",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "Which safety aid captures, contains and expels airborne emissions?",
+      "options": ["Chemical fume hood", "Safety shower", "Eyewash station", "Fire extinguisher"],
+      "correct": 0,
+      "explain": "The chemical fume hood is a chemical- and fire-resistant enclosure that captures, contains and expels chemical emissions. A safety shower rinses the skin, the eyewash station rinses the eyes, and a fire extinguisher puts out fires."
+    },
+    {
+      "id": "CHP01002",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "Which description matches the fume hood?",
+      "options": [
+        "Fire-resistant enclosure with a movable front window.",
+        "Wall-mounted cabinet holding flammable liquids.",
+        "Yellow, green and blue disposal containers.",
+        "Hands-free fixture that rinses the eyes."
+      ],
+      "correct": 0,
+      "explain": "A fume hood is a chemical- and fire-resistant enclosure with a movable window at the front that allows the user access to the interior. It captures, contains and expels chemical emissions."
+    },
+    {
+      "id": "CHP01003",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "What is the safety shower used for?",
+      "options": ["Rinsing chemicals from skin or clothing", "Washing splashes out of the eyes", "Smothering burning clothing", "Storing flammable liquids"],
+      "correct": 0,
+      "explain": "A safety shower gives initial treatment when chemicals contaminate the skin or clothing. Rinsing the eyes belongs to the eyewash station, smothering burning clothing to the fire blanket, and flammable liquids to a storage cabinet."
+    },
+    {
+      "id": "CHP01004",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "Which statement about the eyewash station is correct?",
+      "options": [
+        "Water flow needs no hand activation.",
+        "Access is blocked when hands are busy.",
+        "It is mounted inside the fume hood.",
+        "It stores flammable liquids safely."
+      ],
+      "correct": 0,
+      "explain": "The eyewash station is easily accessible, unobstructed and clearly labelled, and the use of the hands must not be required to activate and maintain the water flow. Locking it, hiding it in a fume hood or using it for storage would defeat that purpose."
+    },
+    {
+      "id": "CHP01005",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "Which safety aid is used to smother burning clothing on a person?",
+      "options": ["Fire blanket", "Safety shower", "Eyewash station", "Chemical fume hood"],
+      "correct": 0,
+      "explain": "A fire blanket is used only to put off clothing or body fire. The person should drop to the floor and roll while the blanket smothers the flames."
+    },
+    {
+      "id": "CHP01006",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "A person's clothing catches fire. What should they do immediately?",
+      "options": ["Drop to the floor and roll", "Run towards the exit", "Pull the eyewash chain", "Sit down at the bench"],
+      "correct": 0,
+      "explain": "In the event that a person's body or clothing catches fire, the person should immediately drop to the floor and roll to help extinguish the fire. The fire blanket is used only to put off clothing or body fire."
+    },
+    {
+      "id": "CHP01007",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "Where are liquids that catch fire easily kept?",
+      "options": ["Flammable liquid storage cabinets", "Amber coloured reagent bottles", "Sealed yellow safety bins", "Wall-mounted first-aid boxes"],
+      "correct": 0,
+      "explain": "Flammable liquids must be stored in flammable liquid storage cabinets. Approved cabinets are marked 'FLAMMABLE KEEP FIRE AWAY'."
+    },
+    {
+      "id": "CHP01008",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "Which item is laboratory glassware rather than a safety aid?",
+      "options": ["Burette", "Fire blanket", "Safety goggles", "Eyewash station"],
+      "correct": 0,
+      "explain": "A burette is a piece of basic laboratory glassware. Fire blankets, safety goggles and eyewash stations are safety aids or protective equipment."
+    },
+    {
+      "id": "CHP01009",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "Which item is personal protective equipment?",
+      "options": ["Safety goggles", "Burette", "Watch glass", "Tripod stand"],
+      "correct": 0,
+      "explain": "Goggles, face mask, gloves, lab coat and safety shoes are personal protective equipment. Burettes, watch glasses and tripod stands are laboratory glassware or equipment."
+    },
+    {
+      "id": "CHP01010",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "What is the correct way to dilute an acid safely?",
+      "options": ["Add acid slowly to water", "Pour water slowly into the acid", "Add water to acid in drops", "Add both together quickly"],
+      "correct": 0,
+      "explain": "The safety rule states that water must not be added to acid, and acid is always added to water. The other orders reverse this rule or omit the required order."
+    },
+    {
+      "id": "CHP01011",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "When heating a liquid in a test tube, where should the open end point?",
+      "options": ["Away from yourself and your neighbour", "Towards yourself for close watching", "Towards your neighbour for close watching", "Straight up towards the ceiling"],
+      "correct": 0,
+      "explain": "While heating a substance in a test tube, the open end must point neither at yourself nor at your neighbour. The other directions place a person in the path of hot liquid."
+    },
+    {
+      "id": "CHP01012",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "How should a gas in a test tube be smelled in the laboratory?",
+      "options": [
+        "Waft the gas gently towards your face.",
+        "Bring your nose right to the tube mouth.",
+        "Inhale deeply from the open tube.",
+        "Pour the gas over your hand and sniff."
+      ],
+      "correct": 0,
+      "explain": "Never bring your nose near the open end of the test tube. Smell gases only by wafting them gently towards you."
+    },
+    {
+      "id": "CHP01013",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "What should be done first if a harmful chemical splashes on the skin?",
+      "options": ["Flush the area with water", "Apply a dry bandage", "Rub the area with a towel", "Add a neutralising chemical"],
+      "correct": 0,
+      "explain": "If a harmful chemical falls on the skin or eyes, first flush it out with water. The instructor should then be informed immediately so that proper treatment can be arranged."
+    },
+    {
+      "id": "CHP01014",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "What is the laboratory thermometer used for?",
+      "options": ["Checking boiling or freezing points", "Measuring the mass of a reagent", "Measuring the pH of a solution", "Heating liquids in a water bath"],
+      "correct": 0,
+      "explain": "A laboratory thermometer checks boiling point, freezing point or the temperature of a substance. Mass is measured by an electronic balance, pH by a pH meter, and heating is done with a water bath or burner."
+    },
+    {
+      "id": "CHP01015",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "Which task uses a china dish?",
+      "options": ["Evaporating solvent during reaction", "Drying and sterilising glassware", "Measuring exact volumes of liquid", "Grinding solids into fine powder"],
+      "correct": 0,
+      "explain": "A china dish is used to evaporate solvent during a reaction, for boiling, and for crystallisation of salts. Drying and sterilising belong to the laboratory oven, and volume measurement uses graduated glassware."
+    },
+    {
+      "id": "CHP01016",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "What is the water bath used for?",
+      "options": ["Boiling compounds during reactions", "Drying or heating solids", "Sterilising reagents for assays", "Grinding solids into fine powder"],
+      "correct": 0,
+      "explain": "A water bath is used to boil compounds during chemical reactions. Drying, heating and sterilising reagents are done in the laboratory oven."
+    },
+    {
+      "id": "CHP01017",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "In the ignition test, what does a smoky, luminous flame indicate?",
+      "options": ["An aromatic compound", "An aliphatic compound", "An inorganic salt", "A reducing sugar"],
+      "correct": 0,
+      "explain": "A smoky, luminous (sooty) flame shows that the compound is aromatic. A non-smoky (non-sooty) flame shows that it is aliphatic."
+    },
+    {
+      "id": "CHP01018",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "In the ignition test, what does a non-sooty flame indicate?",
+      "options": ["An aliphatic compound", "An aromatic compound", "A carbonate salt", "A phenolic compound"],
+      "correct": 0,
+      "explain": "A non-smoky (non-sooty) flame identifies an aliphatic compound. Aromatic compounds burn with a smoky, luminous sooty flame."
+    },
+    {
+      "id": "CHP01019",
+      "type": "matching",
+      "cat": "CHP_Lab01",
+      "q": "Link each safety aid to its function.",
+      "leftItems": [
+        {"id": "1", "text": "Fume hood"},
+        {"id": "2", "text": "Safety shower"},
+        {"id": "3", "text": "Eyewash station"},
+        {"id": "4", "text": "Fire blanket"},
+        {"id": "5", "text": "First-aid kit"}
+      ],
+      "rightItems": [
+        {"id": "A", "text": "Captures and expels emissions"},
+        {"id": "B", "text": "Rinses contaminants from skin or clothing"},
+        {"id": "C", "text": "Hands-free fixture that flushes splashes"},
+        {"id": "D", "text": "Smothers burning clothing on a person"},
+        {"id": "E", "text": "Supplies dressings in a wall cabinet"}
+      ],
+      "correct_pairs": {"1": "A", "2": "B", "3": "C", "4": "D", "5": "E"},
+      "explain": "The fume hood captures and expels emissions, the safety shower rinses skin or clothing, and the eyewash station flushes the eyes. A fire blanket smothers burning clothing, and the first-aid kit supplies dressings from its wall cabinet."
+    },
+    {
+      "id": "CHP01020",
+      "type": "matching",
+      "cat": "CHP_Lab01",
+      "q": "Link each piece of equipment to what it is used for.",
+      "leftItems": [
+        {"id": "1", "text": "Laboratory thermometer"},
+        {"id": "2", "text": "China dish"},
+        {"id": "3", "text": "Water bath"},
+        {"id": "4", "text": "Laboratory oven"},
+        {"id": "5", "text": "Electronic balance"}
+      ],
+      "rightItems": [
+        {"id": "A", "text": "Checks boiling or freezing points"},
+        {"id": "B", "text": "Evaporates solvent during a reaction"},
+        {"id": "C", "text": "Boils compounds during reactions"},
+        {"id": "D", "text": "Dries or heats solids and reagents"},
+        {"id": "E", "text": "Measures the mass of a sample"}
+      ],
+      "correct_pairs": {"1": "A", "2": "B", "3": "C", "4": "D", "5": "E"},
+      "explain": "The laboratory thermometer checks boiling or freezing points, the china dish evaporates solvent, and the water bath boils compounds during reactions. The laboratory oven dries or heats solids, and the electronic balance measures mass."
+    },
+    {
+      "id": "CHP01021",
+      "type": "stepped",
+      "cat": "CHP_Lab01",
+      "q": "A student spills a harmful chemical on the forearm during an experiment.",
+      "steps": [
+        {
+          "id": "1",
+          "prompt": "What should the student do first?",
+          "options": ["Flushing the area with water", "Rubbing the area with a towel", "Applying a dry bandage at once", "Neutralising with a base"],
+          "correct": 0
+        },
+        {
+          "id": "2",
+          "prompt": "After flushing the area with water, what should the student do next?",
+          "options": ["Inform the instructor immediately", "Return to the experiment", "Cover the area with a bandage", "Wash the area with a solvent"],
+          "correct": 0
+        }
+      ],
+      "explain": "The first action is to flush the affected area with plenty of water. The student should then inform the lab instructor immediately so that proper treatment, if required, can be arranged."
+    },
+    {
+      "id": "CHP01022",
+      "type": "multi",
+      "cat": "CHP_Lab01",
+      "q": "Which items are safety aids in the chemistry laboratory?",
+      "options": ["Eyewash station", "Safety shower", "Fire extinguisher", "Burette", "Tripod stand"],
+      "correct": [0, 1, 2],
+      "explain": "Eyewash stations, safety showers and fire extinguishers are safety aids listed for the chemistry laboratory. A burette and a tripod stand are pieces of laboratory glassware or equipment."
+    },
+    {
+      "id": "CHP01023",
+      "type": "multi",
+      "cat": "CHP_Lab01",
+      "q": "Which actions follow the laboratory safety rules?",
+      "options": ["Read the bottle label before use", "Dispose of chemicals as instructed", "Replace each bottle after use", "Taste a chemical to identify it", "Pour all waste down the sink"],
+      "correct": [0, 1, 2],
+      "explain": "The rules require reading labels before use, disposing of chemicals as instructed and replacing bottles after use. Tasting chemicals is unsafe, and the sink must not be blocked with chemicals or paper."
+    },
+    {
+      "id": "CHP01024",
+      "type": "saq",
+      "cat": "CHP_Lab01",
+      "q": "Name the emergency facility used to rinse chemicals from the skin or clothing.",
+      "answer": "Safety shower",
+      "accept": ["Safety shower", "Shower"],
+      "explain": "The safety shower provides a means of initial treatment in the event of chemical contamination of the skin or clothing. It is one of the safety aids listed for the chemistry laboratory."
+    },
+    {
+      "id": "CHP01025",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "Which colours are used for the safety bins that hold unwanted material?",
+      "options": ["Yellow, green and blue", "Red, white and black", "Yellow, red and black", "Green, white and blue"],
+      "correct": 0,
+      "explain": "Safety bins are yellow, green and blue containers marked with signs for the disposal of unwanted material. They are provided alongside the other safety aids in the chemistry laboratory."
+    },
+    {
+      "id": "CHP01026",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "Where is the first-aid kit kept in the laboratory?",
+      "options": ["Wall-mounted cabinet", "Flammable-liquid cabinet", "Reagent shelf", "Fume-hood drawer"],
+      "correct": 0,
+      "explain": "A first-aid kit is placed in a cabinet labelled 'First-Aid Kit', which is mounted on the wall for easy access to all. Keeping it in a wall cabinet makes it visible and reachable in an emergency."
+    },
+    {
+      "id": "CHP01027",
+      "type": "mcq",
+      "cat": "CHP_Lab01",
+      "q": "What is the laboratory oven used for?",
+      "options": ["Drying or heating, including sterilising reagents", "Boiling compounds during chemical reactions", "Evaporating solvent during a reaction", "Measuring the mass of a sample"],
+      "correct": 0,
+      "explain": "The laboratory oven is used for drying or heating and to sterilise reagents for aseptic assays. A water bath is used to boil compounds during chemical reactions."
+    },
+    {
+      "id": "CHP01028",
+      "type": "multi",
+      "cat": "CHP_Lab01",
+      "q": "Which actions follow the laboratory safety rules?",
+      "options": ["Keep chemical reactions supervised", "Learn to open the fire extinguisher", "Use only the fume hood when handling toxic substances", "Eat or drink at the bench", "Block the sink with waste paper", "Store flammable liquids on the open bench"],
+      "correct": [0, 1, 2],
+      "explain": "Reactions must be supervised, the fire extinguisher should be learned, and the fume hood is used when handling toxic substances. Eating or drinking, blocking the sink and leaving flammable liquids on the bench all break the laboratory safety rules."
+    }
+    ]
+  }
+}

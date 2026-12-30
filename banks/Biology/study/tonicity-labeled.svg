@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="Outfit,sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" font-family="Space Mono,monospace" font-size="17" font-weight="bold" fill="var(--text-1,#222)">Tonicity — what happens to each cell (A–F)</text>
+  <g font-size="13" font-weight="bold" fill="var(--text-1,#222)">
+    <text x="195" y="44" text-anchor="middle">Animal cell (no cell wall)</text>
+    <text x="455" y="44" text-anchor="middle">Plant cell (with cell wall)</text>
+  </g>
+  <g font-size="12" font-weight="bold">
+    <rect x="28" y="93" width="82" height="24" rx="3" fill="var(--accent-2,#2e7d32)"/>
+    <text x="69" y="109" text-anchor="middle" fill="#fff">hypotonic</text>
+    <rect x="28" y="183" width="82" height="24" rx="3" fill="var(--accent-3,#f9a825)"/>
+    <text x="69" y="199" text-anchor="middle" fill="#3a2a00">isotonic</text>
+    <rect x="28" y="273" width="82" height="24" rx="3" fill="var(--accent-0,#b03030)"/>
+    <text x="69" y="289" text-anchor="middle" fill="#fff">hypertonic</text>
+  </g>
+  <g>
+    <ellipse cx="195" cy="105" rx="58" ry="28" fill="#e3f2fd" stroke="var(--accent-1,#1a73e8)" stroke-width="2"/>
+    <ellipse cx="195" cy="195" rx="46" ry="25" fill="#e3f2fd" stroke="var(--accent-1,#1a73e8)" stroke-width="2"/>
+    <ellipse cx="195" cy="285" rx="34" ry="20" fill="#e3f2fd" stroke="var(--accent-1,#1a73e8)" stroke-width="2"/>
+    <rect x="368" y="78" width="175" height="54" rx="4" fill="#e8f5e9" stroke="#1b5e20" stroke-width="3"/>
+    <rect x="368" y="168" width="175" height="54" rx="4" fill="#e8f5e9" stroke="#1b5e20" stroke-width="3"/>
+    <rect x="368" y="258" width="175" height="54" rx="4" fill="#e8f5e9" stroke="#1b5e20" stroke-width="3"/>
+    <ellipse cx="455" cy="105" rx="72" ry="23" fill="#c8e6c9" stroke="var(--accent-2,#2e7d32)" stroke-width="2"/>
+    <ellipse cx="455" cy="195" rx="66" ry="21" fill="#c8e6c9" stroke="var(--accent-2,#2e7d32)" stroke-width="2"/>
+    <ellipse cx="455" cy="285" rx="40" ry="14" fill="#c8e6c9" stroke="var(--accent-2,#2e7d32)" stroke-width="2" transform="rotate(-9 455 285)"/>
+  </g>
+  <defs>
+    <marker id="w" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="var(--accent-1,#1a73e8)"/></marker>
+  </defs>
+  <path d="M600 96 L600 124" stroke="var(--accent-1,#1a73e8)" stroke-width="2" marker-end="url(#w)"/>
+  <text x="600" y="88" text-anchor="middle" font-size="9" fill="var(--accent-1,#1a73e8)">water in</text>
+  <path d="M600 296 L600 268" stroke="var(--accent-1,#1a73e8)" stroke-width="2" marker-end="url(#w)"/>
+  <text x="600" y="308" text-anchor="middle" font-size="9" fill="var(--accent-1,#1a73e8)">water out</text>
+  <g>
+    <circle cx="120" cy="88" r="11" fill="var(--accent-0,#b03030)"/><text x="120" y="93" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">A</text>
+    <line x1="131" y1="92" x2="150" y2="98" stroke="var(--accent-0,#b03030)" stroke-width="1.5"/>
+    <circle cx="120" cy="178" r="11" fill="var(--accent-0,#b03030)"/><text x="120" y="183" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">B</text>
+    <line x1="131" y1="182" x2="150" y2="188" stroke="var(--accent-0,#b03030)" stroke-width="1.5"/>
+    <circle cx="120" cy="268" r="11" fill="var(--accent-0,#b03030)"/><text x="120" y="273" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">C</text>
+    <line x1="131" y1="272" x2="165" y2="280" stroke="var(--accent-0,#b03030)" stroke-width="1.5"/>
+    <circle cx="350" cy="60" r="11" fill="var(--accent-0,#b03030)"/><text x="350" y="65" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">D</text>
+    <line x1="345" y1="71" x2="372" y2="86" stroke="var(--accent-0,#b03030)" stroke-width="1.5"/>
+    <circle cx="350" cy="150" r="11" fill="var(--accent-0,#b03030)"/><text x="350" y="155" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">E</text>
+    <line x1="345" y1="161" x2="374" y2="176" stroke="var(--accent-0,#b03030)" stroke-width="1.5"/>
+    <circle cx="350" cy="240" r="11" fill="var(--accent-0,#b03030)"/><text x="350" y="245" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">F</text>
+    <line x1="345" y1="251" x2="372" y2="266" stroke="var(--accent-0,#b03030)" stroke-width="1.5"/>
+  </g>
+  <g font-size="11" font-weight="bold">
+    <text x="195" y="149" text-anchor="middle" fill="var(--accent-1,#1a73e8)">swells · may lyse</text>
+    <text x="195" y="239" text-anchor="middle" fill="var(--accent-1,#1a73e8)">normal (stable)</text>
+    <text x="195" y="329" text-anchor="middle" fill="var(--accent-1,#1a73e8)">shrivels</text>
+    <text x="455" y="149" text-anchor="middle" fill="var(--accent-2,#2e7d32)">turgid (firm)</text>
+    <text x="455" y="239" text-anchor="middle" fill="var(--accent-2,#2e7d32)">flaccid (limp)</text>
+    <text x="455" y="329" text-anchor="middle" fill="var(--accent-2,#2e7d32)">plasmolysis</text>
+  </g>
+  <line x1="60" y1="344" x2="620" y2="344" stroke="#999" stroke-width="1"/>
+  <g font-size="11.5" fill="var(--text-1,#222)">
+    <text x="60" y="362">A: hypotonic — swells, may lyse</text>
+    <text x="60" y="380">B: isotonic — normal (stable)</text>
+    <text x="345" y="362">D: hypotonic — turgid (firm)</text>
+    <text x="345" y="380">E: isotonic — flaccid (limp)</text>
+    <text x="60" y="398">C: hypertonic — shrivels</text>
+    <text x="345" y="398">F: hypertonic — plasmolysis</text>
+  </g>
+  <text x="320" y="412" text-anchor="middle" font-size="11" fill="#666">Tonicity = solute concentration of the solution vs the cell; water moves by osmosis. No wall → animal cell lyses/shrivels; wall present → plant cell plasmolyses.</text>
+</svg>

@@ -1,0 +1,1226 @@
+{
+  "id": "ch02-calculation-chemical-change",
+  "subject": "Chemistry – General",
+  "subjectId": "chemistry_general",
+  "title": "Chapter 2 – Calculation, Chemical Change & Chemical Equation",
+  "formSize": 68,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHG02001",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which value is Avogadro's number?",
+        "options": [
+          "6.022 × 10²³",
+          "6.022 × 10⁻²³",
+          "1.008 × 10²³",
+          "3.011 × 10²³"
+        ],
+        "correct": 0,
+        "explain": "Avogadro's number is 6.022 × 10²³ particles per mole. One mole of any substance therefore contains 6.022 × 10²³ particles."
+      },
+      {
+        "id": "CHG02002",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "What is the molar mass of an element?",
+        "options": [
+          "Mass of one mole of atoms",
+          "Mass of one atom in amu",
+          "Number of atoms in one gram",
+          "Volume of one mole of atoms"
+        ],
+        "correct": 0,
+        "explain": "Molar mass is the mass of one mole of atoms, or 6.02 × 10²³ atoms, and is expressed in g/mol. Atomic mass in amu is the mass of one individual atom."
+      },
+      {
+        "id": "CHG02003",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Sulfur has an atomic mass of 32.07 amu. What is its molar mass?",
+        "options": [
+          "32.07 g/mol",
+          "32.07 amu",
+          "6.022 g/mol",
+          "16.00 g/mol"
+        ],
+        "correct": 0,
+        "explain": "Numerically, the atomic mass in amu equals the molar mass in g/mol. So one mole of sulfur atoms has a mass of 32.07 g."
+      },
+      {
+        "id": "CHG02004",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "What is the mass of 3.50 mol of lithium (molar mass 6.941 g/mol)?",
+        "options": [
+          "24.3 g",
+          "3.50 g",
+          "0.504 g",
+          "21.0 g"
+        ],
+        "correct": 0,
+        "explain": "Mass equals moles multiplied by molar mass. Here 3.50 mol × 6.941 g/mol = 24.29 g, which rounds to 24.3 g."
+      },
+      {
+        "id": "CHG02005",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "What is the mass of 6.33 mol of copper (molar mass 63.54 g/mol)?",
+        "options": [
+          "402.2 g",
+          "63.5 g",
+          "0.100 g",
+          "64.0 g"
+        ],
+        "correct": 0,
+        "explain": "Mass equals moles multiplied by molar mass. Here 6.33 mol × 63.54 g/mol = 402.2 g."
+      },
+      {
+        "id": "CHG02006",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which formula converts grams to moles?",
+        "options": [
+          "Moles = mass ÷ molar mass",
+          "Moles = mass × molar mass",
+          "Mass = moles ÷ molar mass",
+          "Moles = molar mass ÷ mass"
+        ],
+        "correct": 0,
+        "explain": "The number of moles is the mass divided by the molar mass, n = m/MM. Rearranged, mass equals moles multiplied by molar mass."
+      },
+      {
+        "id": "CHG02007",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "How many atoms are in 3.50 mol of lithium?",
+        "options": [
+          "2.11 × 10²⁴",
+          "3.50 × 10²³",
+          "6.02 × 10²³",
+          "2.11 × 10²³"
+        ],
+        "correct": 0,
+        "explain": "Number of atoms equals moles multiplied by Avogadro's number. Here 3.50 × 6.02 × 10²³ = 2.11 × 10²⁴ atoms."
+      },
+      {
+        "id": "CHG02008",
+        "type": "stepped",
+        "cat": "CHG_Ch02",
+        "q": "Use lithium (molar mass 6.941 g/mol) for these conversions.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many moles are in 18.2 g of lithium?",
+            "options": [
+              "2.62 mol",
+              "1.82 mol",
+              "6.94 mol",
+              "0.38 mol"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The 18.2 g sample contains 2.62 mol Li. How many atoms are in 2.62 mol of Li?",
+            "options": [
+              "1.58 × 10²⁴ atoms",
+              "2.62 × 10²³ atoms",
+              "6.02 × 10²³ atoms",
+              "1.10 × 10²⁴ atoms"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Using the same 2.62 mol of Li, what is the mass of lithium present?",
+            "options": [
+              "18.2 g",
+              "6.94 g",
+              "24.3 g",
+              "2.62 g"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "18.2 g ÷ 6.941 g/mol gives 2.62 mol Li. Multiplying by 6.02 × 10²³ gives 1.58 × 10²⁴ atoms, and multiplying 2.62 mol by 6.941 g/mol returns 18.2 g."
+      },
+      {
+        "id": "CHG02009",
+        "type": "multi",
+        "cat": "CHG_Ch02",
+        "q": "Which statements about one mole of H₂O are correct?",
+        "options": [
+          "It contains 6.022 × 10²³ H₂O molecules",
+          "It has a mass of 18.02 g",
+          "It contains 2 moles of hydrogen atoms",
+          "It contains 6.022 × 10²³ oxygen atoms",
+          "It has a mass of 17.01 g"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "One mole of H₂O contains 6.022 × 10²³ molecules and has a molar mass of 18.02 g. Each molecule has two hydrogen atoms, so one mole contains 2 moles of H atoms, but only 1 mole of oxygen atoms."
+      },
+      {
+        "id": "CHG02010",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Using H = 1.008 and O = 16.00, what is the molecular mass of H₂O?",
+        "options": [
+          "18.02 amu",
+          "17.01 amu",
+          "16.00 amu",
+          "2.016 amu"
+        ],
+        "correct": 0,
+        "explain": "Molecular mass is the sum of atomic masses in one molecule. For H₂O: 2 × 1.008 + 16.00 = 18.02 amu."
+      },
+      {
+        "id": "CHG02011",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Using S = 32.07 and O = 16.00, what is the molecular mass of SO₂?",
+        "options": [
+          "64.07 amu",
+          "48.07 amu",
+          "32.07 amu",
+          "16.00 amu"
+        ],
+        "correct": 0,
+        "explain": "For SO₂: 32.07 + 2 × 16.00 = 64.07 amu. This is the mass of one SO₂ molecule in atomic mass units."
+      },
+      {
+        "id": "CHG02012",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Using N = 14.00 and H = 1.008, what is the molecular mass of NH₃?",
+        "options": [
+          "17.02 amu",
+          "15.01 amu",
+          "14.00 amu",
+          "3.024 amu"
+        ],
+        "correct": 0,
+        "explain": "For NH₃: 14.00 + 3 × 1.008 = 17.02 amu. This equals the mass of one NH₃ molecule."
+      },
+      {
+        "id": "CHG02013",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Using Ba = 137.3, C = 12.01, H = 1.008 and O = 16.00, what is the molecular mass of Ba(C₂H₃O₂)₂?",
+        "options": [
+          "255.4 amu",
+          "137.3 amu",
+          "118.1 amu",
+          "196.4 amu"
+        ],
+        "correct": 0,
+        "explain": "The formula contains 4 C, 6 H and 4 O atoms: 137.3 + 4(12.01) + 6(1.008) + 4(16.00) = 255.4 amu. This is the mass of one formula unit of barium acetate."
+      },
+      {
+        "id": "CHG02014",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Using C = 12 and O = 16, what is the molar mass of CO₂?",
+        "options": [
+          "44 g/mol",
+          "28 g/mol",
+          "32 g/mol",
+          "22 g/mol"
+        ],
+        "correct": 0,
+        "explain": "For CO₂: 12 + 2 × 16 = 44 g/mol. The molecular mass is 44 amu and one mole has a mass of 44 g."
+      },
+      {
+        "id": "CHG02015",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Using C = 12, H = 1 and O = 16, what is the molar mass of sucrose, C₁₂H₂₂O₁₁?",
+        "options": [
+          "342 g/mol",
+          "264 g/mol",
+          "180 g/mol",
+          "96 g/mol"
+        ],
+        "correct": 0,
+        "explain": "For C₁₂H₂₂O₁₁: 12(12) + 22(1) + 11(16) = 342 g/mol. This is the mass of one mole of sucrose."
+      },
+      {
+        "id": "CHG02016",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Using MM = 44 g/mol, how many moles of CO₂ are in 3.0 g?",
+        "options": [
+          "0.068 mol",
+          "0.68 mol",
+          "0.15 mol",
+          "0.023 mol"
+        ],
+        "correct": 0,
+        "explain": "Moles equal mass divided by molar mass: 3.0 g ÷ 44 g/mol = 0.068 mol CO₂. Dividing by a molar mass always converts grams into moles."
+      },
+      {
+        "id": "CHG02017",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Using MM = 74 g/mol, what is the mass of 2.36 mol Ca(OH)₂?",
+        "options": [
+          "174.6 g",
+          "148.0 g",
+          "31.4 g",
+          "2.36 g"
+        ],
+        "correct": 0,
+        "explain": "Mass equals moles multiplied by molar mass: 2.36 mol × 74 g/mol = 174.64 g. The molar mass is 40 + 2(16) + 2(1) = 74 g/mol."
+      },
+      {
+        "id": "CHG02018",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "How many moles of sucrose (MM 342 g/mol) are in 500 g?",
+        "options": [
+          "1.46 mol",
+          "0.684 mol",
+          "171 mol",
+          "2.92 mol"
+        ],
+        "correct": 0,
+        "explain": "Moles equal mass divided by molar mass: 500 g ÷ 342 g/mol = 1.46 mol sucrose. The molar mass of C₁₂H₂₂O₁₁ is 12(12) + 22(1) + 11(16) = 342 g/mol."
+      },
+      {
+        "id": "CHG02019",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "How many molecules are in 4.0 mol of H₂O₂?",
+        "options": [
+          "2.41 × 10²⁴",
+          "4.0 × 10²³",
+          "6.02 × 10²³",
+          "1.51 × 10²⁴"
+        ],
+        "correct": 0,
+        "explain": "Number of molecules equals moles multiplied by Avogadro's number. Here 4.0 × 6.02 × 10²³ = 2.408 × 10²⁴ molecules of H₂O₂."
+      },
+      {
+        "id": "CHG02020",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "How many atoms of oxygen are in 0.150 mol of aspirin, C₉H₈O₄?",
+        "options": [
+          "3.61 × 10²³",
+          "9.03 × 10²²",
+          "6.02 × 10²³",
+          "1.81 × 10²⁴"
+        ],
+        "correct": 0,
+        "explain": "Each aspirin molecule has 4 O atoms, so 0.150 mol aspirin contains 0.150 × 4 = 0.60 mol O atoms. Then 0.60 × 6.02 × 10²³ = 3.61 × 10²³ O atoms."
+      },
+      {
+        "id": "CHG02021",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which sequence correctly converts grams of a compound into molecules?",
+        "options": [
+          "Grams → moles → molecules",
+          "Grams → molecules → moles",
+          "Molecules → grams → moles",
+          "Moles → grams → molecules"
+        ],
+        "correct": 0,
+        "explain": "To go from mass to number of molecules, divide mass by molar mass to get moles, then multiply moles by Avogadro's number. The reverse path uses division by Avogadro's number and multiplication by molar mass."
+      },
+      {
+        "id": "CHG02022",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "What does the subscript 6 in glucose, C₆H₁₂O₆, indicate?",
+        "options": [
+          "6 atoms of carbon per molecule",
+          "6 moles of glucose",
+          "6 molecules of glucose",
+          "6 atoms of oxygen per molecule"
+        ],
+        "correct": 0,
+        "explain": "Subscripts give the number of atoms of each element in one molecule and the moles of each element in one mole of compound. So C₆H₁₂O₆ has 6 carbon atoms per molecule and 6 moles of C per mole of glucose."
+      },
+      {
+        "id": "CHG02023",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "What is the empirical formula of glucose, C₆H₁₂O₆?",
+        "options": [
+          "CH₂O",
+          "C₆H₁₂O₆",
+          "CHO",
+          "C₂H₄O₂"
+        ],
+        "correct": 0,
+        "explain": "The empirical formula is the simplest ratio of the atoms in the compound. Dividing C₆H₁₂O₆ by 6 gives CH₂O."
+      },
+      {
+        "id": "CHG02024",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "What is the empirical formula of hydrogen peroxide, H₂O₂?",
+        "options": [
+          "HO",
+          "H₂O₂",
+          "H₂O",
+          "HO₂"
+        ],
+        "correct": 0,
+        "explain": "The empirical formula shows the simplest ratio of atoms. Hydrogen peroxide has two H and two O atoms, so the simplest ratio is HO."
+      },
+      {
+        "id": "CHG02025",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Benzene has the molecular formula C₆H₆. What is its empirical formula?",
+        "options": [
+          "CH",
+          "C₆H₆",
+          "CH₆",
+          "C₆H"
+        ],
+        "correct": 0,
+        "explain": "Dividing the molecular formula C₆H₆ by 6 gives the simplest atom ratio, CH. The molecular formula tells the actual number of atoms in one molecule."
+      },
+      {
+        "id": "CHG02026",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which formula is an empirical formula?",
+        "options": [
+          "CH",
+          "C₂H₄",
+          "C₄H₈",
+          "C₃H₆"
+        ],
+        "correct": 0,
+        "explain": "An empirical formula gives the simplest ratio of atoms, as CH does. C₂H₄, C₄H₈ and C₃H₆ all reduce to the same CH ratio."
+      },
+      {
+        "id": "CHG02027",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which statement defines a molecular formula?",
+        "options": [
+          "Actual atom count in one molecule",
+          "Simplest atom ratio in a compound",
+          "Order of bonds between atoms",
+          "Mass percent of each element"
+        ],
+        "correct": 0,
+        "explain": "A molecular formula tells how many atoms are actually in one molecule, such as C₆H₁₂O₆ for glucose. A structural formula shows the order and types of bonds, and an empirical formula gives the simplest ratio."
+      },
+      {
+        "id": "CHG02028",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "What is the mass percent of carbon in ethanol, C₂H₆O (MM = 46.07 g/mol)?",
+        "options": [
+          "52.14%",
+          "13.13%",
+          "34.73%",
+          "26.07%"
+        ],
+        "correct": 0,
+        "explain": "Mass percent of element = (total mass of that element in 1 mol ÷ molar mass) × 100. For carbon: (2 × 12.01 ÷ 46.07) × 100 = 52.14%."
+      },
+      {
+        "id": "CHG02029",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "What is the mass percent of hydrogen in C₂H₆O (MM = 46.07 g/mol)?",
+        "options": [
+          "13.13%",
+          "52.14%",
+          "34.73%",
+          "6.56%"
+        ],
+        "correct": 0,
+        "explain": "For hydrogen: (6 × 1.008 ÷ 46.07) × 100 = 13.13%. Carbon contributes 52.14% and oxygen 34.73%, so the total is 100.0%."
+      },
+      {
+        "id": "CHG02030",
+        "type": "stepped",
+        "cat": "CHG_Ch02",
+        "q": "Calculate the percent composition of carbon in ethanol, C₂H₆O (C = 12.01, H = 1.008, O = 16.00).",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What is the molar mass of C₂H₆O?",
+            "options": [
+              "46.07 g/mol",
+              "32.00 g/mol",
+              "45.04 g/mol",
+              "30.03 g/mol"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "For 1 mole of C₂H₆O with molar mass 46.07 g/mol, what is the mass of carbon present?",
+            "options": [
+              "24.02 g",
+              "12.01 g",
+              "6.008 g",
+              "18.00 g"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "With 24.02 g of carbon in 46.07 g of C₂H₆O, what is the mass percent of carbon?",
+            "options": [
+              "52.14%",
+              "24.02%",
+              "13.13%",
+              "34.73%"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The molar mass is 2(12.01) + 6(1.008) + 16.00 = 46.07 g/mol. One mole contains 2 × 12.01 = 24.02 g of carbon, so (24.02 ÷ 46.07) × 100 = 52.14%."
+      },
+      {
+        "id": "CHG02031",
+        "type": "matching",
+        "cat": "CHG_Ch02",
+        "q": "Match each chemical-formula term to what it shows.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Molecular formula"
+          },
+          {
+            "id": "2",
+            "text": "Empirical formula"
+          },
+          {
+            "id": "3",
+            "text": "Structural formula"
+          },
+          {
+            "id": "4",
+            "text": "Mole ratio"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Order in which atoms are bonded and bond types"
+          },
+          {
+            "id": "B",
+            "text": "Actual atom count in one particle of the compound"
+          },
+          {
+            "id": "C",
+            "text": "Coefficients of a balanced chemical equation"
+          },
+          {
+            "id": "D",
+            "text": "Simplest whole-number ratio of atoms"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "D",
+          "3": "A",
+          "4": "C"
+        },
+        "explain": "A molecular formula gives the actual atom count in one molecule, while an empirical formula is the simplest ratio. A structural formula shows bond order and types, and a mole ratio comes from the coefficients of a balanced equation."
+      },
+      {
+        "id": "CHG02032",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "In a chemical equation, what are the substances on the left side called?",
+        "options": [
+          "Reactants",
+          "Products",
+          "Coefficients",
+          "Catalysts"
+        ],
+        "correct": 0,
+        "explain": "The substances on the left of a chemical equation are the reactants, and those on the right are the products. A chemical reaction changes one or more substances into new substances."
+      },
+      {
+        "id": "CHG02033",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "In 2Mg + O₂ → 2MgO, what does the coefficient 2 before Mg mean?",
+        "options": [
+          "2 moles of Mg react",
+          "2 atoms of Mg in total",
+          "2 grams of Mg react",
+          "2 molecules of MgO form"
+        ],
+        "correct": 0,
+        "explain": "A coefficient gives the number of moles of that substance in the reaction. The equation reads as 2 mol Mg + 1 mol O₂ making 2 mol MgO."
+      },
+      {
+        "id": "CHG02034",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "In the equation 2Mg + O₂ → 2MgO, what is the mole ratio Mg : O₂ : MgO?",
+        "options": [
+          "2 : 1 : 2",
+          "1 : 2 : 1",
+          "2 : 2 : 2",
+          "1 : 1 : 2"
+        ],
+        "correct": 0,
+        "explain": "The mole ratio is the ratio of the coefficients in the balanced equation. For 2Mg + O₂ → 2MgO the coefficients give 2 : 1 : 2."
+      },
+      {
+        "id": "CHG02035",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "How many moles of O₂ react with 2 moles of Mg in 2Mg + O₂ → 2MgO?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correct": 0,
+        "explain": "The balanced equation shows 2 mol Mg reacting with 1 mol O₂. The coefficient ratio Mg : O₂ is 2 : 1."
+      },
+      {
+        "id": "CHG02036",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which is the correctly balanced equation for the synthesis of ammonia?",
+        "options": [
+          "N₂ + 3H₂ → 2NH₃",
+          "N₂ + H₂ → NH₃",
+          "N₂ + 2H₂ → 2NH₃",
+          "N₂ + 3H₂ → NH₃"
+        ],
+        "correct": 0,
+        "explain": "N₂ + 3H₂ → 2NH₃ has 2 N and 6 H on each side. Changing coefficients, not subscripts, is how an equation is balanced."
+      },
+      {
+        "id": "CHG02037",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which is the correctly balanced equation for the combustion of propane?",
+        "options": [
+          "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.",
+          "C₃H₈ + 3O₂ → 3CO₂ + 4H₂O.",
+          "C₃H₈ + 5O₂ → 3CO₂ + 5H₂O.",
+          "C₃H₈ + O₂ → 3CO₂ + 4H₂O."
+        ],
+        "correct": 0,
+        "explain": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O gives 3 C, 8 H and 10 O on both sides. The coefficients may be fraction unless whole numbers are preferred."
+      },
+      {
+        "id": "CHG02038",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "When balancing a chemical equation, what are you allowed to change?",
+        "options": [
+          "Coefficients only",
+          "Subscripts only",
+          "Both coefficients and subscripts",
+          "Neither coefficients nor subscripts"
+        ],
+        "correct": 0,
+        "explain": "Only coefficients in front of formulas may be changed during balancing, never subscripts. For example, 2C₂H₆ is correct but C₄H₁₂ is not."
+      },
+      {
+        "id": "CHG02039",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "In balancing C₂H₆ + O₂ → CO₂ + H₂O, which elements should be balanced first?",
+        "options": [
+          "Carbon and hydrogen",
+          "Oxygen and hydrogen",
+          "Oxygen and carbon",
+          "All elements at once"
+        ],
+        "correct": 0,
+        "explain": "Start with elements that appear in only one reactant and one product, such as carbon or hydrogen, but not oxygen. Then balance oxygen and clear any fraction."
+      },
+      {
+        "id": "CHG02040",
+        "type": "stepped",
+        "cat": "CHG_Ch02",
+        "q": "Balance the combustion of ethane: C₂H₆ + O₂ → CO₂ + H₂O.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "To balance the carbon atoms on the left, what coefficient goes before CO₂?",
+            "options": [
+              "2 CO₂",
+              "1 CO₂",
+              "3 CO₂",
+              "4 CO₂"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "With 2 CO₂ formed, what coefficient goes before H₂O to balance 6 hydrogen atoms?",
+            "options": [
+              "3 H₂O",
+              "2 H₂O",
+              "6 H₂O",
+              "1 H₂O"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Using coefficients 2 CO₂ and 3 H₂O, how many O atoms are on the right?",
+            "options": [
+              "7 O atoms",
+              "5 O atoms",
+              "6 O atoms",
+              "8 O atoms"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "With 7 O atoms needed on the right, what coefficient of O₂ balances the oxygen?",
+            "options": [
+              "7/2",
+              "7",
+              "3",
+              "4"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "5",
+            "prompt": "Doubling the 7/2 coefficient gives what final whole-number coefficient for O₂?",
+            "options": [
+              "7",
+              "14",
+              "2",
+              "4"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Two CO₂ balance 2 C, and three H₂O balance 6 H. That gives 7 O atoms on the right, so O₂ needs 7/2; doubling every coefficient gives 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O."
+      },
+      {
+        "id": "CHG02041",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "What is the limiting reactant?",
+        "options": [
+          "The substance completely consumed first.",
+          "The substance left over in excess.",
+          "The product formed in greatest amount.",
+          "The substance with the largest molar mass."
+        ],
+        "correct": 0,
+        "explain": "The limiting reactant is completely consumed in the reaction, which stops when it is used up. It determines the amount of product formed, while the other reactants remain in excess."
+      },
+      {
+        "id": "CHG02042",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "In a limiting-reagent problem, what do you do after converting each reactant to moles?",
+        "options": [
+          "Divide each by its coefficient",
+          "Multiply each by its coefficient",
+          "Add the moles together",
+          "Divide each by its molar mass"
+        ],
+        "correct": 0,
+        "explain": "Divide the moles of each reactant by its coefficient in the balanced equation. The substance that gives the smallest value is the limiting reagent."
+      },
+      {
+        "id": "CHG02043",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "For CH₄ + 2O₂ → CO₂ + 2H₂O with 3 g CH₄ (0.1875 mol) and 5 g O₂ (0.156 mol), which is limiting?",
+        "options": [
+          "O₂",
+          "CH₄",
+          "CO₂",
+          "H₂O"
+        ],
+        "correct": 0,
+        "explain": "Divide moles by coefficients: CH₄ gives 0.1875/1 = 0.1875, and O₂ gives 0.156/2 = 0.078. The smaller value makes O₂ the limiting reagent."
+      },
+      {
+        "id": "CHG02044",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "In the reaction CH₄ + 2O₂ → CO₂ + 2H₂O, 0.156 mol O₂ reacts completely. How many moles of CO₂ form?",
+        "options": [
+          "0.078 mol",
+          "0.156 mol",
+          "0.312 mol",
+          "0.050 mol"
+        ],
+        "correct": 0,
+        "explain": "The coefficients show 2 mol O₂ produce 1 mol CO₂. Therefore 0.156 mol O₂ produces 0.156 ÷ 2 = 0.078 mol CO₂."
+      },
+      {
+        "id": "CHG02045",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "For C₃H₈ + 5O₂ → 3CO₂ + 4H₂O, 4.4 g C₃H₈ (0.10 mol) reacts with 8 g O₂ (0.25 mol). Which is limiting?",
+        "options": [
+          "O₂",
+          "C₃H₈",
+          "CO₂",
+          "H₂O"
+        ],
+        "correct": 0,
+        "explain": "C₃H₈ gives 0.10/1 = 0.10 and O₂ gives 0.25/5 = 0.05. The smallest value, 0.05, identifies O₂ as the limiting reagent."
+      },
+      {
+        "id": "CHG02046",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Using the limiting reagent O₂, what mass of CO₂ forms from 0.25 mol O₂ in C₃H₈ + 5O₂ → 3CO₂ + 4H₂O?",
+        "options": [
+          "6.6 g",
+          "11.0 g",
+          "4.4 g",
+          "13.2 g"
+        ],
+        "correct": 0,
+        "explain": "5 mol O₂ give 3 mol CO₂, so 0.25 mol O₂ gives 0.25 × 3/5 = 0.15 mol CO₂. Then 0.15 mol × 44 g/mol = 6.6 g CO₂."
+      },
+      {
+        "id": "CHG02047",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "What happens to the excess reactant when the limiting reactant is used up?",
+        "options": [
+          "Some of it remains unreacted",
+          "All of it is consumed",
+          "It becomes the product",
+          "It stops the reaction"
+        ],
+        "correct": 0,
+        "explain": "The reaction stops when the limiting reactant is completely consumed, so some of the excess reactant remains unreacted. The amount of product is set by the limiting reactant."
+      },
+      {
+        "id": "CHG02048",
+        "type": "stepped",
+        "cat": "CHG_Ch02",
+        "q": "Use C₃H₈ + 5O₂ → 3CO₂ + 4H₂O for a mixture of 4.4 g C₃H₈ and 8.0 g O₂.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many moles of C₃H₈ are in 4.4 g? (MM = 44 g/mol)",
+            "options": [
+              "0.10 mol",
+              "0.44 mol",
+              "0.20 mol",
+              "4.4 mol"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "For the 4.4 g sample giving 0.10 mol C₃H₈, what is the mole-to-coefficient ratio?",
+            "options": [
+              "0.10",
+              "1.0",
+              "0.50",
+              "0.20"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Alongside the 0.10 mol of C₃H₈, how many moles of O₂ are in 8.0 g? (MM = 32 g/mol)",
+            "options": [
+              "0.25 mol",
+              "0.50 mol",
+              "0.16 mol",
+              "0.80 mol"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "The O₂ amount of 0.25 mol gives what mole-to-coefficient ratio (coefficient 5)?",
+            "options": [
+              "0.05",
+              "0.25",
+              "1.25",
+              "0.50"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "5",
+            "prompt": "Comparing 0.10 for C₃H₈ with 0.05 for O₂, which is the limiting reactant?",
+            "options": [
+              "O₂",
+              "C₃H₈",
+              "CO₂",
+              "H₂O"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "6",
+            "prompt": "Using the limiting O₂ amount of 0.25 mol, how many moles of CO₂ form (3 CO₂ per 5 O₂)?",
+            "options": [
+              "0.15 mol",
+              "0.25 mol",
+              "0.42 mol",
+              "0.75 mol"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "7",
+            "prompt": "What mass of CO₂ forms from 0.15 mol CO₂ (molar mass 44 g/mol)?",
+            "options": [
+              "6.6 g",
+              "11.0 g",
+              "4.4 g",
+              "13.2 g"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "4.4 g C₃H₈ is 0.10 mol and gives 0.10/1 = 0.10, while 8.0 g O₂ is 0.25 mol and gives 0.25/5 = 0.05. O₂ is limiting, forming 0.25 × 3/5 = 0.15 mol CO₂, which has a mass of 0.15 × 44 = 6.6 g."
+      },
+      {
+        "id": "CHG02049",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "How is theoretical yield defined?",
+        "options": [
+          "Product expected from calculation",
+          "Product recovered in the laboratory",
+          "Reactant left over after reaction",
+          "Mass of the limiting reactant"
+        ],
+        "correct": 0,
+        "explain": "Theoretical yield is the amount of product expected from stoichiometric calculation. Actual yield is the amount of product obtained from the experiment."
+      },
+      {
+        "id": "CHG02050",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "How is actual yield defined?",
+        "options": [
+          "Amount of product obtained experimentally",
+          "Amount predicted by stoichiometric calculation",
+          "Amount of excess reactant",
+          "Mass of the limiting reactant"
+        ],
+        "correct": 0,
+        "explain": "Actual yield is the amount of product obtained from a procedure or experiment, and it is given in the question. It is generally less than the theoretical yield."
+      },
+      {
+        "id": "CHG02051",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which formula gives percent yield?",
+        "options": [
+          "Actual ÷ theoretical × 100",
+          "Theoretical ÷ actual × 100",
+          "Actual × theoretical × 100",
+          "Theoretical − actual × 100"
+        ],
+        "correct": 0,
+        "explain": "Percent yield is the actual yield divided by the theoretical yield, multiplied by 100. A value near 100% means most of the expected product was recovered."
+      },
+      {
+        "id": "CHG02052",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "The theoretical yield of iron is 30.0 g and the actual yield is 25.0 g. What is the percent yield?",
+        "options": [
+          "83.3%",
+          "120%",
+          "55.0%",
+          "16.7%"
+        ],
+        "correct": 0,
+        "explain": "Percent yield = (actual ÷ theoretical) × 100 = (25.0 ÷ 30.0) × 100 = 83.3%. The actual yield is lower than the theoretical yield."
+      },
+      {
+        "id": "CHG02053",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "The theoretical yield is 167.5 g and 153.2 g is recovered. What is the percent yield?",
+        "options": [
+          "91.46%",
+          "109.3%",
+          "14.3%",
+          "88.5%"
+        ],
+        "correct": 0,
+        "explain": "Percent yield = (153.2 ÷ 167.5) × 100 = 91.46%. The recovered mass is the actual yield and 167.5 g is the theoretical yield."
+      },
+      {
+        "id": "CHG02054",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which reaction type has the general form A + B → AB?",
+        "options": [
+          "Combination",
+          "Decomposition",
+          "Single replacement",
+          "Double replacement"
+        ],
+        "correct": 0,
+        "explain": "Combination reactions join two or more elements or compounds into one product, A + B → AB. Decomposition is the reverse, forming two or more products from a single reactant."
+      },
+      {
+        "id": "CHG02055",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which reaction type has the general form AB → A + B?",
+        "options": [
+          "Decomposition",
+          "Combination",
+          "Single replacement",
+          "Double replacement"
+        ],
+        "correct": 0,
+        "explain": "Decomposition produces two or more products from a single reactant, AB → A + B. It is the reverse of a combination reaction."
+      },
+      {
+        "id": "CHG02056",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which reaction type follows A + BC → AC + B?",
+        "options": [
+          "Single replacement",
+          "Double replacement",
+          "Combination",
+          "Decomposition"
+        ],
+        "correct": 0,
+        "explain": "In a single-replacement reaction one atom replaces another in a compound, giving A + BC → AC + B. A double-replacement reaction follows AB + CD → AD + CB."
+      },
+      {
+        "id": "CHG02057",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Which reaction type follows AB + CD → AD + CB?",
+        "options": [
+          "Double replacement",
+          "Single replacement",
+          "Combination",
+          "Decomposition"
+        ],
+        "correct": 0,
+        "explain": "In a double-replacement reaction two compounds exchange atoms, AB + CD → AD + CB. In single replacement, one atom replaces another in a compound."
+      },
+      {
+        "id": "CHG02058",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Two compounds exchange atoms to form two new compounds. Which reaction type is this?",
+        "options": [
+          "Double replacement",
+          "Single replacement",
+          "Combination",
+          "Decomposition"
+        ],
+        "correct": 0,
+        "explain": "Exchange of atoms between two compounds is a double-replacement reaction. The general form is AB + CD → AD + CB."
+      },
+      {
+        "id": "CHG02059",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "In the combustion of methane with insufficient oxygen, what toxic product forms?",
+        "options": [
+          "Carbon monoxide",
+          "Carbon dioxide",
+          "Methane",
+          "Water"
+        ],
+        "correct": 0,
+        "explain": "Methane burned with insufficient oxygen forms carbon monoxide and water instead of carbon dioxide and water. Carbon monoxide is the toxic product because it blocks oxygen transport."
+      },
+      {
+        "id": "CHG02060",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Why is carbon monoxide hazardous?",
+        "options": [
+          "It blocks oxygen transport",
+          "It destroys red blood cells",
+          "It lowers blood pressure",
+          "It removes carbon dioxide"
+        ],
+        "correct": 0,
+        "explain": "Carbon monoxide combines with hemoglobin, the iron-containing compound that carries oxygen, and blocks oxygen transport. Its binding affinity for hemoglobin is about 200 times that of oxygen."
+      },
+      {
+        "id": "CHG02061",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "How much greater is the binding affinity of hemoglobin for carbon monoxide than for oxygen?",
+        "options": [
+          "About 200 times",
+          "About 20 times",
+          "About 2 times",
+          "About 2000 times"
+        ],
+        "correct": 0,
+        "explain": "Hemoglobin binds carbon monoxide about 200 times more strongly than it binds oxygen. This high affinity lets carbon monoxide block oxygen transport even at low levels."
+      },
+      {
+        "id": "CHG02062",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "Carbon monoxide forms when methane burns in which condition?",
+        "options": [
+          "Insufficient oxygen",
+          "Excess oxygen",
+          "Excess water vapor",
+          "Excess nitrogen"
+        ],
+        "correct": 0,
+        "explain": "Methane burned with insufficient oxygen forms carbon monoxide and water. With excess oxygen it forms carbon dioxide and water instead."
+      },
+      {
+        "id": "CHG02063",
+        "type": "multi",
+        "cat": "CHG_Ch02",
+        "q": "Which of the following are types of chemical reactions described as simple patterns?",
+        "options": [
+          "Combination",
+          "Decomposition",
+          "Single replacement",
+          "Double replacement",
+          "Ionization",
+          "Dissociation"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explain": "The simple reaction patterns are combination, decomposition, single replacement and double replacement. Ionization and dissociation are terms for forming ions in solution, not reaction patterns."
+      },
+      {
+        "id": "CHG02064",
+        "type": "matching",
+        "cat": "CHG_Ch02",
+        "q": "Match each reaction type to its general form.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Combination"
+          },
+          {
+            "id": "2",
+            "text": "Decomposition"
+          },
+          {
+            "id": "3",
+            "text": "Single replacement"
+          },
+          {
+            "id": "4",
+            "text": "Double replacement"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "AB + CD → AD + CB"
+          },
+          {
+            "id": "B",
+            "text": "A + BC → AC + B"
+          },
+          {
+            "id": "C",
+            "text": "A + B → AB"
+          },
+          {
+            "id": "D",
+            "text": "AB → A + B"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "D",
+          "3": "B",
+          "4": "A"
+        },
+        "explain": "Combination joins reactants into one product and decomposition splits one reactant into several products. Single replacement has one atom taking the place of another, while double replacement has two compounds exchanging partners."
+      },
+      {
+        "id": "CHG02065",
+        "type": "saq",
+        "cat": "CHG_Ch02",
+        "q": "What is meant by the limiting reagent?",
+        "answer": "The substance completely consumed first",
+        "accept": [
+          "The substance completely consumed first",
+          "The reactant completely consumed first",
+          "The reactant that is completely consumed",
+          "The substance that is completely consumed in the reaction"
+        ],
+        "explain": "The limiting reactant is the one completely consumed in the reaction, and it determines the amount of product formed. The other reactants are left over as excess reactants."
+      },
+      {
+        "id": "CHG02066",
+        "type": "saq",
+        "cat": "CHG_Ch02",
+        "q": "Why is carbon monoxide dangerous to the body?",
+        "answer": "It binds hemoglobin and blocks oxygen transport.",
+        "accept": [
+          "It binds hemoglobin and blocks oxygen transport.",
+          "It combines with hemoglobin and blocks oxygen transport.",
+          "It binds to hemoglobin and prevents oxygen transport.",
+          "It blocks oxygen transport by binding hemoglobin."
+        ],
+        "explain": "Carbon monoxide combines with hemoglobin, the iron-containing compound in blood, and blocks oxygen transport. Hemoglobin's affinity for carbon monoxide is about 200 times greater than for oxygen."
+      },
+      {
+        "id": "CHG02067",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "A compound is 40.0% C, 6.7% H and 53.3% O by mass. What is its empirical formula?",
+        "options": [
+          "CH₂O",
+          "C₂H₄O",
+          "CHO",
+          "C₂H₆O"
+        ],
+        "correct": 0,
+        "explain": "Dividing each percentage by the atomic mass gives C 3.33, H 6.65 and O 3.33 mol. Dividing by the smallest gives the ratio 1 : 2 : 1, so the empirical formula is CH₂O."
+      },
+      {
+        "id": "CHG02068",
+        "type": "mcq",
+        "cat": "CHG_Ch02",
+        "q": "What is the mass percent of oxygen in ethanol, C₂H₆O (molar mass 46.07 g/mol)?",
+        "options": [
+          "34.7%",
+          "52.2%",
+          "13.1%",
+          "26.1%"
+        ],
+        "correct": 0,
+        "explain": "One mole of ethanol contains one mole of oxygen, which has a mass of 16.00 g. Dividing 16.00 g by 46.07 g/mol and multiplying by 100 gives 34.7% oxygen."
+      }
+    ]
+  }
+}

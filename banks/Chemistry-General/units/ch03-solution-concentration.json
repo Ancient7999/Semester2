@@ -1,0 +1,894 @@
+{
+  "id": "ch03-solution-concentration",
+  "subject": "Chemistry – General",
+  "subjectId": "chemistry_general",
+  "title": "Chapter 3 – Solution & Concentration of Solution",
+  "formSize": 52,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHG03001",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "A solution is best described as which type of matter?",
+        "options": [
+          "Homogeneous mixture of two or more substances.",
+          "Heterogeneous mixture of two substances.",
+          "Pure compound in water.",
+          "Suspension of particles over 100 nm."
+        ],
+        "correct": 0,
+        "explain": "A solution is a homogeneous mixture of two or more substances. Its composition is uniform throughout, and the solute and solvent cannot be separated by simple filtration."
+      },
+      {
+        "id": "CHG03002",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "In a solution of a small amount of salt in a large amount of water, which component is the solute?",
+        "options": [
+          "Salt",
+          "Water",
+          "Both components",
+          "Neither component"
+        ],
+        "correct": 0,
+        "explain": "The solute is the substance being dissolved and is usually present in the smaller amount. The solvent is the larger amount and does the dissolving."
+      },
+      {
+        "id": "CHG03003",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "In a 96% H₂SO₄ solution, which component is regarded as the solvent?",
+        "options": [
+          "Water",
+          "Sulfuric acid",
+          "Both equally",
+          "Neither component"
+        ],
+        "correct": 0,
+        "explain": "Water is usually chosen as the solvent when it is present, even in a smaller amount. Thus in a 96% H₂SO₄ solution, water (4%) is the solvent."
+      },
+      {
+        "id": "CHG03004",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Substances that are soluble in each other in any proportion are described as what?",
+        "options": [
+          "Miscible",
+          "Immiscible",
+          "Saturated",
+          "Unsaturated"
+        ],
+        "correct": 0,
+        "explain": "Miscible substances dissolve in each other in any proportion, while immiscible substances do not mix and form two layers. For example, ethanol is miscible with water."
+      },
+      {
+        "id": "CHG03005",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "A true solution has solute particles of what size?",
+        "options": [
+          "Less than 1 nm",
+          "1 to 100 nm",
+          "More than 100 nm",
+          "More than 1 µm"
+        ],
+        "correct": 0,
+        "explain": "A true solution has solute particles smaller than 1 nm and is homogeneous. Colloids have particles of 1–100 nm and suspensions more than 100 nm."
+      },
+      {
+        "id": "CHG03006",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "A mixture whose particles are 1–100 nm and show the Tyndall effect is classified as what?",
+        "options": [
+          "Colloid",
+          "True solution",
+          "Suspension",
+          "Compound"
+        ],
+        "correct": 0,
+        "explain": "Colloids have particles of 1–100 nm, are not completely homogeneous and show the Tyndall effect. Milk and egg white are listed as colloids."
+      },
+      {
+        "id": "CHG03007",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Sand in water separates into layers on standing. What type of mixture is it?",
+        "options": [
+          "Suspension",
+          "Colloid",
+          "True solution",
+          "Compound"
+        ],
+        "correct": 0,
+        "explain": "A suspension has particles larger than 100 nm and is heterogeneous, so it settles on standing. Sand in water and fruit juices are listed as suspensions."
+      },
+      {
+        "id": "CHG03008",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which substance dissolved in water conducts electricity because it produces ions?",
+        "options": [
+          "NaCl",
+          "Ethanol",
+          "Sucrose",
+          "Glucose"
+        ],
+        "correct": 0,
+        "explain": "An electrolyte is a substance whose aqueous solution conducts electricity because it contains ions. NaCl is a strong electrolyte, whereas ethanol, sucrose and glucose are nonelectrolytes."
+      },
+      {
+        "id": "CHG03009",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which of the following is a nonelectrolyte?",
+        "options": [
+          "C₆H₁₂O₆",
+          "NaCl",
+          "HCl",
+          "NaOH"
+        ],
+        "correct": 0,
+        "explain": "A nonelectrolyte dissolves as molecules only and does not conduct electricity; glucose C₆H₁₂O₆ is an example. NaCl, HCl and NaOH are electrolytes."
+      },
+      {
+        "id": "CHG03010",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which statement describes a strong electrolyte?",
+        "options": [
+          "It is completely dissociated in water",
+          "It is partially dissociated in water",
+          "It dissolves as molecules",
+          "It produces no ions in water"
+        ],
+        "correct": 0,
+        "explain": "A strong electrolyte is completely dissociated in aqueous solution, so the solution contains ions only and conducts electricity well. Weak electrolytes are only partially dissociated."
+      },
+      {
+        "id": "CHG03011",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "What is ionization?",
+        "options": [
+          "Ions formed from molecular compounds.",
+          "Separation of ionic compounds into ions.",
+          "Mixing of two nonelectrolytes.",
+          "Precipitation of an insoluble salt."
+        ],
+        "correct": 0,
+        "explain": "Ionization is the formation of ions by molecular compounds when they dissolve, as with HCl. Dissociation is the separation of an ionic compound into its ions, as with NaCl."
+      },
+      {
+        "id": "CHG03012",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which statement describes a saturated solution?",
+        "options": [
+          "It holds maximum solute in contact with excess solute.",
+          "It contains less solute than is needed for saturation.",
+          "It contains more solute than is ordinarily required.",
+          "It contains no solute at all."
+        ],
+        "correct": 0,
+        "explain": "A saturated solution holds as much dissolved solute as it can while in contact with excess solute. An unsaturated solution has less solute, and a supersaturated solution has more than is ordinarily required."
+      },
+      {
+        "id": "CHG03013",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which solution contains more solute than is ordinarily required for saturation?",
+        "options": [
+          "Supersaturated",
+          "Saturated",
+          "Unsaturated",
+          "Dilute"
+        ],
+        "correct": 0,
+        "explain": "A supersaturated solution contains more solute than ordinarily required for saturation. Saturated holds the maximum and unsaturated holds less than saturation."
+      },
+      {
+        "id": "CHG03014",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "For a gas dissolved in a liquid, what happens to its solubility when the temperature is raised?",
+        "options": [
+          "Solubility decreases",
+          "Solubility increases",
+          "Solubility stays unchanged",
+          "Solubility first increases then stops"
+        ],
+        "correct": 0,
+        "explain": "Raising temperature increases the kinetic energy of gas particles, so more escape from solution and solubility decreases. For most solids, raising temperature increases solubility."
+      },
+      {
+        "id": "CHG03015",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Henry's law relates the amount of gas dissolved in a liquid to which factor?",
+        "options": [
+          "Pressure of the gas above the liquid.",
+          "Colour of the gas above the liquid.",
+          "Density of the solute in the liquid.",
+          "Volume of the container holding the liquid."
+        ],
+        "correct": 0,
+        "explain": "Henry's law states that the moles of gas dissolved in a liquid at a given temperature is proportional to the pressure of the gas. Its common form is M = kP, where M is molar concentration and P is partial pressure."
+      },
+      {
+        "id": "CHG03016",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which expression gives concentration in parts per million (ppm)?",
+        "options": [
+          "(Mass of solute ÷ mass of solution) × 10⁶.",
+          "(Mass of solute ÷ mass of solution) × 10³.",
+          "(Mass of solute ÷ mass of solvent) × 10⁶.",
+          "(Moles of solute ÷ liters of solution) × 10⁶."
+        ],
+        "correct": 0,
+        "explain": "Parts per million is the mass of solute divided by the mass of solution, multiplied by 10⁶. Parts per billion uses the same ratio multiplied by 10⁹."
+      },
+      {
+        "id": "CHG03017",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "If 0.6 g of Pb is present in 277 g of solution, what is its concentration in ppm?",
+        "options": [
+          "2166 ppm",
+          "216.6 ppm",
+          "0.00217 ppm",
+          "2.17 ppm"
+        ],
+        "correct": 0,
+        "explain": "ppm = (0.6 ÷ 277) × 10⁶ = 2166 ppm. The same mass ratio multiplied by 10⁹ gives about 2.17 × 10⁶ ppb."
+      },
+      {
+        "id": "CHG03018",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "What is mole fraction defined as?",
+        "options": [
+          "Moles of component ÷ total moles of mixture.",
+          "Moles of solute ÷ kilograms of solvent.",
+          "Moles of solute ÷ liters of solution.",
+          "Mass of solute ÷ mass of solution."
+        ],
+        "correct": 0,
+        "explain": "Mole fraction is the moles of one component divided by the total moles of all components in the mixture. The mole fractions of all components add up to 1.00."
+      },
+      {
+        "id": "CHG03019",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "A solution contains 0.25 mol NaOH and 5.55 mol H₂O. What is the mole fraction of NaOH?",
+        "options": [
+          "0.043",
+          "0.045",
+          "0.956",
+          "0.250"
+        ],
+        "correct": 0,
+        "explain": "Total moles = 0.25 + 5.55 = 5.80 mol, so the mole fraction of NaOH is 0.25 ÷ 5.80 = 0.043. The mole fraction of water is 5.55 ÷ 5.80 = 0.956."
+      },
+      {
+        "id": "CHG03020",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "A solution contains 3.57 g NaCl (58.44 g/mol) and 25.0 g water (18.0 g/mol). What is the mole fraction of NaCl?",
+        "options": [
+          "0.0421",
+          "0.0611",
+          "0.958",
+          "0.145"
+        ],
+        "correct": 0,
+        "explain": "3.57 g NaCl is 0.0611 mol and 25.0 g water is 1.39 mol, giving 1.45 mol total. Then 0.0611 ÷ 1.45 = 0.0421; water has mole fraction 0.958."
+      },
+      {
+        "id": "CHG03021",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "A NaOH-water solution has a mole fraction of water of 0.8. What is the mole fraction of NaOH?",
+        "options": [
+          "0.2",
+          "0.8",
+          "0.1",
+          "1.8"
+        ],
+        "correct": 0,
+        "explain": "The mole fractions of all components must add up to 1.00. Therefore the mole fraction of NaOH is 1.00 − 0.80 = 0.20."
+      },
+      {
+        "id": "CHG03022",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "What is molality defined as?",
+        "options": [
+          "Moles of solute ÷ kilograms of solvent.",
+          "Moles of solute ÷ liters of solution.",
+          "Moles of solute ÷ total moles.",
+          "Mass of solute ÷ mass of solution."
+        ],
+        "correct": 0,
+        "explain": "Molality is moles of solute per kilogram of solvent. It differs from molarity, which uses liters of solution."
+      },
+      {
+        "id": "CHG03023",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "What is the molality of a solution made by dissolving 10 g NaOH (40 g/mol) in 250 g water?",
+        "options": [
+          "1.0 m",
+          "0.25 m",
+          "0.040 m",
+          "4.0 m"
+        ],
+        "correct": 0,
+        "explain": "10 g NaOH is 0.25 mol and 250 g water is 0.250 kg, so molality is 0.25 ÷ 0.250 = 1.0 m. Molality uses kilograms of solvent, not liters of solution."
+      },
+      {
+        "id": "CHG03024",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "What is the molality of a solution containing 5 mol solute in 400 kg solvent?",
+        "options": [
+          "0.0125 m",
+          "0.125 m",
+          "80 m",
+          "1.25 m"
+        ],
+        "correct": 0,
+        "explain": "Molality is moles of solute per kilogram of solvent: 5 mol ÷ 400 kg = 0.0125 m. The symbol m denotes molality, while M denotes molarity."
+      },
+      {
+        "id": "CHG03025",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "What is molarity defined as?",
+        "options": [
+          "Moles of solute ÷ liters of solution.",
+          "Moles of solute ÷ kilograms of solvent.",
+          "Moles of solute ÷ total moles.",
+          "Grams of solute ÷ liters of solvent."
+        ],
+        "correct": 0,
+        "explain": "Molarity is the number of moles of solute per liter of solution. Molality, by contrast, uses kilograms of solvent."
+      },
+      {
+        "id": "CHG03026",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "5.00 g NiCl₂ (MM 129.6 g/mol) is dissolved to make 250 mL solution. What is the molarity?",
+        "options": [
+          "0.154 M",
+          "0.0385 M",
+          "0.771 M",
+          "0.0250 M"
+        ],
+        "correct": 0,
+        "explain": "5.00 g NiCl₂ is 5.00 ÷ 129.6 = 0.0385 mol, and 250 mL is 0.250 L. Molarity = 0.0385 ÷ 0.250 = 0.154 M."
+      },
+      {
+        "id": "CHG03027",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "3 mol HNO₃ is dissolved to make 12 L solution. What is the molarity?",
+        "options": [
+          "0.25 M",
+          "4.0 M",
+          "0.75 M",
+          "3.0 M"
+        ],
+        "correct": 0,
+        "explain": "Molarity is moles of solute divided by liters of solution: 3 mol ÷ 12 L = 0.25 M HNO₃. The volume must be in liters when using this formula."
+      },
+      {
+        "id": "CHG03028",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which expression defines mass percent (% w/w)?",
+        "options": [
+          "(Mass of solute ÷ mass of solution) × 100.",
+          "(Mass of solute ÷ mass of solvent) × 100.",
+          "(Volume of solute ÷ volume of solution) × 100.",
+          "(Grams of solute ÷ mL of solution) × 100."
+        ],
+        "correct": 0,
+        "explain": "Mass percent is the mass of solute divided by the mass of solution, multiplied by 100. Mass of solution includes both solute and solvent."
+      },
+      {
+        "id": "CHG03029",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "3.00 g NaCl is dissolved in 17.00 g water. What is the mass percent of NaCl?",
+        "options": [
+          "15.0%",
+          "17.6%",
+          "3.00%",
+          "20.0%"
+        ],
+        "correct": 0,
+        "explain": "Mass of solution = 3.00 + 17.00 = 20.00 g, so % w/w = (3.00 ÷ 20.00) × 100 = 15.0%. Using solvent mass instead of solution mass would give the wrong value."
+      },
+      {
+        "id": "CHG03030",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which expression defines the concentration unit % v/v?",
+        "options": [
+          "(Volume of solute ÷ volume of solution) × 100.",
+          "(Volume of solute ÷ volume of solvent) × 100.",
+          "(Mass of solute ÷ volume of solution) × 100.",
+          "(Moles of solute ÷ liters of solution) × 100."
+        ],
+        "correct": 0,
+        "explain": "Volume percent is the volume of solute divided by the volume of solution, multiplied by 100. The volume of the solution includes the solute and the solvent."
+      },
+      {
+        "id": "CHG03031",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "20 mL of solute is made up to 50 mL of solution. What is the volume percent?",
+        "options": [
+          "40%",
+          "20%",
+          "30%",
+          "2.5%"
+        ],
+        "correct": 0,
+        "explain": "Volume percent = (20 mL ÷ 50 mL) × 100 = 40%. The denominator is the final solution volume, not the solvent volume."
+      },
+      {
+        "id": "CHG03032",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "3 mL of CH₃OH is made up to 50 mL of solution. What is the volume percent of methanol?",
+        "options": [
+          "6%",
+          "3%",
+          "16.7%",
+          "0.06%"
+        ],
+        "correct": 0,
+        "explain": "Volume percent = (3 mL ÷ 50 mL) × 100 = 6%. This is a dilute methanol solution."
+      },
+      {
+        "id": "CHG03033",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which expression defines mass/volume percent (% w/v)?",
+        "options": [
+          "(Grams of solute ÷ mL of solution) × 100.",
+          "(Grams of solute ÷ mL of solvent) × 100.",
+          "(Moles of solute ÷ mL of solution) × 100.",
+          "(mL of solute ÷ mL of solution) × 100."
+        ],
+        "correct": 0,
+        "explain": "Mass/volume percent is grams of solute per millilitre of solution, multiplied by 100. For example, 5 g solute in 250 mL solution gives 2% w/v."
+      },
+      {
+        "id": "CHG03034",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "5 g of solute is dissolved in enough water to make 250 mL of solution. What is the % w/v?",
+        "options": [
+          "2%",
+          "5%",
+          "0.02%",
+          "20%"
+        ],
+        "correct": 0,
+        "explain": "Mass/volume percent = (5 g ÷ 250 mL) × 100 = 2% w/v. The volume used is the final volume of the solution."
+      },
+      {
+        "id": "CHG03035",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "How many grams of H₂SO₄ (MM 98 g/mol) are needed to prepare 100 mL of 0.10 M solution?",
+        "options": [
+          "0.98 g",
+          "9.8 g",
+          "0.098 g",
+          "98 g"
+        ],
+        "correct": 0,
+        "explain": "Mass = molarity × molar mass × volume in liters = 0.10 × 98 × 0.100 = 0.98 g H₂SO₄. This is the mass needed for the stock solution."
+      },
+      {
+        "id": "CHG03036",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "How many grams of NaCl (MM 58.44 g/mol) are needed to prepare 500 mL of 1.54 M solution?",
+        "options": [
+          "45.0 g",
+          "4.50 g",
+          "90.0 g",
+          "58.44 g"
+        ],
+        "correct": 0,
+        "explain": "Mass = M × MM × V(L) = 1.54 × 58.44 × 0.500 = 45.0 g NaCl. The volume must be converted from mL to liters."
+      },
+      {
+        "id": "CHG03037",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which equation is used for dilution of a solution?",
+        "options": [
+          "M₁V₁ = M₂V₂.",
+          "M₁V₁ = M₂V₂ × 100.",
+          "M₁ + V₁ = M₂ + V₂.",
+          "M₁ ÷ V₁ = M₂ ÷ V₂."
+        ],
+        "correct": 0,
+        "explain": "The dilution equation is M₁V₁ = M₂V₂, because the moles of solute do not change on dilution. Subscript 1 refers to the concentrated stock and subscript 2 to the diluted solution."
+      },
+      {
+        "id": "CHG03038",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "How many mL of 4.00 M H₂SO₄ are needed to prepare 60.0 mL of 0.20 M solution?",
+        "options": [
+          "3.0 mL",
+          "12.0 mL",
+          "30.0 mL",
+          "0.30 mL"
+        ],
+        "correct": 0,
+        "explain": "From M₁V₁ = M₂V₂, V₁ = (0.20 × 60.0) ÷ 4.00 = 3.0 mL. The remaining volume, 57.0 mL, is water."
+      },
+      {
+        "id": "CHG03039",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "How many mL of 1.0 M HCl are needed to prepare 100 mL of 0.025 M solution?",
+        "options": [
+          "2.5 mL",
+          "25 mL",
+          "0.25 mL",
+          "4.0 mL"
+        ],
+        "correct": 0,
+        "explain": "V₁ = (0.025 × 100) ÷ 1.0 = 2.5 mL of 1.0 M HCl. This is diluted with about 97.5 mL water to a total of 100 mL."
+      },
+      {
+        "id": "CHG03040",
+        "type": "multi",
+        "cat": "CHG_Ch03",
+        "q": "Which of the following are colloids?",
+        "options": [
+          "Milk",
+          "Egg white",
+          "Blood",
+          "Fruit juice"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Milk, egg white and blood are listed as colloids with particles of 1–100 nm. Fruit juice is a suspension, with particles larger than 100 nm that settle."
+      },
+      {
+        "id": "CHG03041",
+        "type": "multi",
+        "cat": "CHG_Ch03",
+        "q": "Which of the following are strong electrolytes?",
+        "options": [
+          "NaCl",
+          "HCl",
+          "CH₃OH",
+          "C₆H₁₂O₆"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explain": "NaCl and HCl are strong electrolytes that dissociate completely in water. CH₃OH and C₆H₁₂O₆ are nonelectrolytes that dissolve as molecules only."
+      },
+      {
+        "id": "CHG03042",
+        "type": "matching",
+        "cat": "CHG_Ch03",
+        "q": "Match each concentration unit to its definition.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Molarity"
+          },
+          {
+            "id": "2",
+            "text": "Molality"
+          },
+          {
+            "id": "3",
+            "text": "Mole fraction"
+          },
+          {
+            "id": "4",
+            "text": "ppm"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Mass of solute per mass of solution times 10⁶"
+          },
+          {
+            "id": "B",
+            "text": "Moles of solute per liter of solution"
+          },
+          {
+            "id": "C",
+            "text": "Moles of a component divided by total moles"
+          },
+          {
+            "id": "D",
+            "text": "Moles of solute per kilogram of solvent"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "D",
+          "3": "C",
+          "4": "A"
+        },
+        "explain": "Molarity uses liters of solution, while molality uses kilograms of solvent. Mole fraction is a ratio of moles, and ppm is a mass ratio multiplied by 10⁶."
+      },
+      {
+        "id": "CHG03043",
+        "type": "matching",
+        "cat": "CHG_Ch03",
+        "q": "Match each mixture type to its particle size and behaviour.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "True solution"
+          },
+          {
+            "id": "2",
+            "text": "Colloid"
+          },
+          {
+            "id": "3",
+            "text": "Suspension"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Above 100 nm, heterogeneous, settles on standing"
+          },
+          {
+            "id": "B",
+            "text": "Below 1 nm, homogeneous, no Tyndall effect"
+          },
+          {
+            "id": "C",
+            "text": "1 to 100 nm, not completely homogeneous, Tyndall effect"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "C",
+          "3": "A"
+        },
+        "explain": "True solutions have particles below 1 nm and are homogeneous. Colloids fall between 1 and 100 nm and show the Tyndall effect, while suspensions exceed 100 nm and settle."
+      },
+      {
+        "id": "CHG03044",
+        "type": "saq",
+        "cat": "CHG_Ch03",
+        "q": "How many mL of 4.00 M H₂SO₄ are needed to prepare 60.0 mL of a 0.20 M solution?",
+        "answer": "3.0 mL",
+        "accept": [
+          "3.0 mL",
+          "3 mL",
+          "3.00 mL",
+          "3.0 ml"
+        ],
+        "explain": "Using M₁V₁ = M₂V₂ gives V₁ = (0.20 × 60.0) ÷ 4.00 = 3.0 mL. About 57 mL of water is added to make 60.0 mL of solution."
+      },
+      {
+        "id": "CHG03045",
+        "type": "saq",
+        "cat": "CHG_Ch03",
+        "q": "What mass of H₂SO₄ (MM 98 g/mol) is needed to prepare 100 mL of 0.10 M solution?",
+        "answer": "0.98 g",
+        "accept": [
+          "0.98 g",
+          "0.98g",
+          "0.980 g",
+          "0.98 grams"
+        ],
+        "explain": "Mass = molarity × molar mass × volume in liters = 0.10 × 98 × 0.100 = 0.98 g. The volume of 100 mL must be used as 0.100 L."
+      },
+      {
+        "id": "CHG03046",
+        "type": "stepped",
+        "cat": "CHG_Ch03",
+        "q": "Find the mole fraction of NaCl in a solution of 3.57 g NaCl (58.44 g/mol) in 25.0 g water (18.0 g/mol).",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many moles of NaCl are in 3.57 g?",
+            "options": [
+              "0.0611 mol",
+              "0.357 mol",
+              "0.611 mol",
+              "1.00 mol"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The 3.57 g of NaCl gives 0.0611 mol. How many moles of water are in 25.0 g?",
+            "options": [
+              "1.39 mol",
+              "25.0 mol",
+              "0.720 mol",
+              "18.0 mol"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Adding 0.0611 mol NaCl to 1.39 mol water gives 1.45 mol total. What is the mole fraction of NaCl?",
+            "options": [
+              "0.0421",
+              "0.0430",
+              "0.958",
+              "0.0611"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "3.57 g ÷ 58.44 g/mol = 0.0611 mol NaCl and 25.0 g ÷ 18.0 g/mol = 1.39 mol water. The total is 1.45 mol, so χ(NaCl) = 0.0611 ÷ 1.45 = 0.0421."
+      },
+      {
+        "id": "CHG03047",
+        "type": "stepped",
+        "cat": "CHG_Ch03",
+        "q": "A solution is made from 10 g NaOH (MM 40 g/mol) in 250 g water.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many moles of NaOH are in 10 g?",
+            "options": [
+              "0.25 mol",
+              "0.40 mol",
+              "0.10 mol",
+              "4.0 mol"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The 0.25 mol NaOH is dissolved in 250 g water. What is the solvent mass in kg?",
+            "options": [
+              "0.250 kg",
+              "2.50 kg",
+              "25.0 kg",
+              "0.025 kg"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "With 0.25 mol NaOH in 0.250 kg water, what is the molality?",
+            "options": [
+              "1.0 m",
+              "0.25 m",
+              "0.0625 m",
+              "4.0 m"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "10 g NaOH is 10 ÷ 40 = 0.25 mol and 250 g water is 0.250 kg. Molality is 0.25 ÷ 0.250 = 1.0 m, using kilograms of solvent rather than liters of solution."
+      },
+      {
+        "id": "CHG03048",
+        "type": "stepped",
+        "cat": "CHG_Ch03",
+        "q": "A stock solution is 4.00 M H₂SO₄. Prepare 60.0 mL of 0.20 M acid.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many moles of H₂SO₄ are needed in 60.0 mL of 0.20 M solution?",
+            "options": [
+              "0.012 mol",
+              "0.20 mol",
+              "1.2 mol",
+              "0.00012 mol"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The 0.012 mol H₂SO₄ must come from 4.00 M stock. What volume is needed?",
+            "options": [
+              "3.0 mL",
+              "12.0 mL",
+              "240 mL",
+              "0.30 mL"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "The 3.0 mL stock is diluted to 60.0 mL. How much water is added?",
+            "options": [
+              "57.0 mL",
+              "60.0 mL",
+              "63.0 mL",
+              "3.0 mL"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "60.0 mL of 0.20 M solution contains 0.0600 L × 0.20 mol/L = 0.012 mol H₂SO₄. That amount comes in 0.012 ÷ 4.00 = 3.0 mL of stock, and adding 57.0 mL water brings the total to 60.0 mL."
+      },
+      {
+        "id": "CHG03049",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which term describes the process by which an ionic solid separates into ions in water?",
+        "options": [
+          "Dissociation",
+          "Ionization",
+          "Neutralization",
+          "Dilution"
+        ],
+        "correct": 0,
+        "explain": "Dissociation is the separation of an ionic solid into its ions when it dissolves in water. Ionization, in contrast, is the formation of ions from a molecular solute."
+      },
+      {
+        "id": "CHG03050",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "A grease stain is expected to dissolve best in which type of solvent?",
+        "options": [
+          "Nonpolar",
+          "Polar",
+          "Ionic",
+          "Aqueous"
+        ],
+        "correct": 0,
+        "explain": "The like-dissolves-like rule says that a solute dissolves best in a solvent of similar polarity. Grease is nonpolar, so a nonpolar solvent dissolves it best."
+      },
+      {
+        "id": "CHG03051",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "How does decreasing the temperature affect the solubility of most solid solutes?",
+        "options": [
+          "It decreases their solubility",
+          "It increases their solubility",
+          "It has no effect on solubility",
+          "It doubles their solubility"
+        ],
+        "correct": 0,
+        "explain": "The solubility of most solid solutes increases as temperature rises. Therefore cooling the solution lowers their solubility and some solid may crystallise out."
+      },
+      {
+        "id": "CHG03052",
+        "type": "mcq",
+        "cat": "CHG_Ch03",
+        "q": "Which description fits an unsaturated solution?",
+        "options": [
+          "It can dissolve more solute at that temperature.",
+          "It holds the maximum solute at that temperature.",
+          "It cannot dissolve any more solute.",
+          "It contains undissolved solute at the bottom."
+        ],
+        "correct": 0,
+        "explain": "An unsaturated solution contains less dissolved solute than it can hold at that temperature. More solute can still dissolve in it, unlike a saturated solution."
+      }
+    ]
+  }
+}

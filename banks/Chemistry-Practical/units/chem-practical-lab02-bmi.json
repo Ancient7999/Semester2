@@ -1,0 +1,318 @@
+{
+  "id": "chem-practical-lab02-bmi",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 2 – Calculation of BMI",
+  "formSize": 17,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP02001",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "What does BMI stand for?",
+        "options": [
+          "Body mass index",
+          "Basal metabolic index",
+          "Body mineral index",
+          "Blood mass indicator"
+        ],
+        "correct": 0,
+        "explain": "BMI stands for body mass index, the ratio of a person's weight to height. It is used to quantify obesity, which is a predictor of several potential medical problems."
+      },
+      {
+        "id": "CHP02002",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "Which formula gives BMI in metric units?",
+        "options": [
+          "Weight (kg) ÷ height² (m²)",
+          "Height (m) ÷ weight² (kg²)",
+          "703 × lb ÷ in²",
+          "Weight (kg) × height² (m²)"
+        ],
+        "correct": 0,
+        "explain": "In metric units BMI equals weight in kilograms divided by height in metres squared. The result is expressed in kg/m²."
+      },
+      {
+        "id": "CHP02003",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "What are the units of BMI?",
+        "options": [
+          "Kilograms per square metre (kg/m²)",
+          "Kilograms per metre (kg/m)",
+          "Square metres per kilogram (m²/kg)",
+          "Pounds per square inch (lb/in²)"
+        ],
+        "correct": 0,
+        "explain": "BMI is calculated as weight in kilograms divided by height in metres squared, so its units are kg/m². The other units invert or mix the quantities."
+      },
+      {
+        "id": "CHP02004",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "Which conversion constant is used with pounds and inches?",
+        "options": [
+          "703",
+          "0.703",
+          "70.3",
+          "7.03"
+        ],
+        "correct": 0,
+        "explain": "The number 703 is the common conversion factor used to convert English units (inches and pounds) to metric units (metres and kilograms). It multiplies weight in pounds and is divided by height in inches squared."
+      },
+      {
+        "id": "CHP02005",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "Calculate the BMI of a person who weighs 70 kg and is 1.75 m tall.",
+        "options": [
+          "22.9 kg/m²",
+          "20.5 kg/m²",
+          "24.5 kg/m²",
+          "26.1 kg/m²"
+        ],
+        "correct": 0,
+        "explain": "BMI = 70 ÷ 1.75² = 70 ÷ 3.0625 = 22.9 kg/m². This lies in the healthy range of 18.5 to 24.9."
+      },
+      {
+        "id": "CHP02006",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "A BMI of 22.9 falls in which category?",
+        "options": [
+          "Healthy",
+          "Thin",
+          "Overweight",
+          "Obese"
+        ],
+        "correct": 0,
+        "explain": "A BMI from 18.5 to 24.9 is classified as healthy. Values below 18.5 are thin, 25 to 29.9 overweight, and 30 and above obese."
+      },
+      {
+        "id": "CHP02007",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "A BMI of 27 falls in which category?",
+        "options": [
+          "Overweight",
+          "Healthy",
+          "Thin",
+          "Obese"
+        ],
+        "correct": 0,
+        "explain": "A BMI of 27 falls within 25 to 29.9, which is classified as overweight. Values from 18.5 to 24.9 are healthy, and 30 and above are obese."
+      },
+      {
+        "id": "CHP02008",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "A BMI of 17.2 falls in which category?",
+        "options": [
+          "Thin",
+          "Healthy",
+          "Overweight",
+          "Obese"
+        ],
+        "correct": 0,
+        "explain": "A BMI below 18.5 is classified as thin. The healthy range begins at 18.5."
+      },
+      {
+        "id": "CHP02009",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "A BMI of 32.9 falls in which category?",
+        "options": [
+          "Obese",
+          "Overweight",
+          "Healthy",
+          "Thin"
+        ],
+        "correct": 0,
+        "explain": "A BMI of 30 or above is classified as obese. The overweight range is 25 to 29.9."
+      },
+      {
+        "id": "CHP02010",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "Calculate the BMI of a person who weighs 130 lb and is 64 inches tall.",
+        "options": [
+          "22.3 kg/m²",
+          "20.9 kg/m²",
+          "24.1 kg/m²",
+          "26.4 kg/m²"
+        ],
+        "correct": 0,
+        "explain": "With English units, BMI = 703 × weight (lb) ÷ height² (in²) = 703 × 130 ÷ 64² = 22.3. This is a healthy BMI."
+      },
+      {
+        "id": "CHP02011",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "Calculate and classify the BMI of a person who weighs 95 kg and is 1.70 m tall.",
+        "options": [
+          "32.9 kg/m², obese",
+          "32.9 kg/m², overweight",
+          "28.5 kg/m², overweight",
+          "34.6 kg/m², obese"
+        ],
+        "correct": 0,
+        "explain": "BMI = 95 ÷ 1.70² = 95 ÷ 2.89 = 32.9 kg/m². Because 32.9 is 30 or above, the classification is obese."
+      },
+      {
+        "id": "CHP02012",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "Calculate the BMI for a person who weighs 45 kg and is 1.58 m tall.",
+        "options": [
+          "18.0 kg/m²",
+          "19.1 kg/m²",
+          "17.2 kg/m²",
+          "16.5 kg/m²"
+        ],
+        "correct": 0,
+        "explain": "BMI = 45 ÷ 1.58² = 45 ÷ 2.4964 = 18.0 kg/m². A value of 18.0 is below 18.5, so this person is classified as thin."
+      },
+      {
+        "id": "CHP02013",
+        "type": "mcq",
+        "cat": "CHP_Lab02",
+        "q": "Calculate the BMI for a person who weighs 65 kg and is 1.62 m tall.",
+        "options": [
+          "24.8 kg/m²",
+          "23.6 kg/m²",
+          "25.9 kg/m²",
+          "22.4 kg/m²"
+        ],
+        "correct": 0,
+        "explain": "BMI = 65 ÷ 1.62² = 65 ÷ 2.6244 = 24.8 kg/m². This is just within the healthy range of 18.5 to 24.9."
+      },
+      {
+        "id": "CHP02014",
+        "type": "stepped",
+        "cat": "CHP_Lab02",
+        "q": "A student weighs 64 kg and is 1.68 m tall.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What is the student's height squared?",
+            "options": [
+              "2.8224 m²",
+              "2.88 m²",
+              "3.36 m²",
+              "2.64 m²"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Using 2.8224 m², what is the BMI?",
+            "options": [
+              "22.7 kg/m²",
+              "21.4 kg/m²",
+              "23.9 kg/m²",
+              "24.8 kg/m²"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "With a BMI of 22.7 kg/m², what is the inference?",
+            "options": [
+              "Healthy",
+              "Thin",
+              "Overweight",
+              "Obese"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Squaring 1.68 m gives 2.8224 m², and 64 ÷ 2.8224 gives a BMI of 22.7 kg/m². A BMI of 22.7 falls between 18.5 and 24.9, so the inference is healthy."
+      },
+      {
+        "id": "CHP02015",
+        "type": "matching",
+        "cat": "CHP_Lab02",
+        "q": "Link each BMI category to its reference range.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Thin"
+          },
+          {
+            "id": "2",
+            "text": "Healthy"
+          },
+          {
+            "id": "3",
+            "text": "Overweight"
+          },
+          {
+            "id": "4",
+            "text": "Obese"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Less than 18.5"
+          },
+          {
+            "id": "B",
+            "text": "18.5 to 24.9"
+          },
+          {
+            "id": "C",
+            "text": "25 to 29.9"
+          },
+          {
+            "id": "D",
+            "text": "30 and above"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D"
+        },
+        "explain": "A BMI below 18.5 is thin, 18.5 to 24.9 is healthy, and 25 to 29.9 is overweight. A BMI of 30 and above is obese."
+      },
+      {
+        "id": "CHP02016",
+        "type": "saq",
+        "cat": "CHP_Lab02",
+        "q": "Which number is used as the conversion factor for pounds and inches?",
+        "answer": "703",
+        "accept": [
+          "703",
+          "703.0"
+        ],
+        "explain": "The number 703 is the common conversion factor used with English units of pounds and inches. It is multiplied by weight in pounds and divided by height in inches squared."
+      },
+      {
+        "id": "CHP02017",
+        "type": "multi",
+        "cat": "CHP_Lab02",
+        "q": "Which statements about BMI are correct?",
+        "options": [
+          "It is the ratio of weight to height.",
+          "It is used to quantify obesity.",
+          "It is used by life insurance companies.",
+          "It measures body fat percentage directly.",
+          "It uses height in centimetres in the metric formula."
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "BMI is the ratio of weight to height and is used by physical trainers, medical professionals and life insurance companies to quantify obesity. It is calculated from mass and height, not by measuring body fat percentage directly."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1057 @@
+{
+  "id": "bio-ch07-membrane-structure-and-function",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 7 – Membrane Structure and Function",
+  "formSize": 63,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO07001",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "What is the plasma membrane described as?",
+        "options": [
+          "The boundary that separates the living cell from its surroundings",
+          "A rigid wall made of cellulose",
+          "A fluid-filled storage sac",
+          "The site of cellular respiration"
+        ],
+        "correct": 0,
+        "explain": "The plasma membrane is the boundary that separates the living cell from its surroundings. It exhibits selective permeability, allowing some substances to cross it more easily than others."
+      },
+      {
+        "id": "BIO07002",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Which lipid is the most abundant in the plasma membrane?",
+        "options": [
+          "Phospholipids",
+          "Cholesterol",
+          "Triglycerides",
+          "Glycolipids"
+        ],
+        "correct": 0,
+        "explain": "Phospholipids are the most abundant lipid in the plasma membrane. They are amphipathic molecules with hydrophobic and hydrophilic regions."
+      },
+      {
+        "id": "BIO07003",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Phospholipids are amphipathic molecules, which means they have what?",
+        "options": [
+          "Both hydrophobic and hydrophilic regions",
+          "Hydrophobic regions but no hydrophilic part",
+          "Hydrophilic regions but no hydrophobic part",
+          "Two identical fatty acid chains"
+        ],
+        "correct": 0,
+        "explain": "Phospholipids are amphipathic, containing both hydrophobic and hydrophilic regions. Their hydrophobic tails face the interior of the bilayer while their hydrophilic heads face water."
+      },
+      {
+        "id": "BIO07004",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "In a phospholipid bilayer, how are the molecules oriented?",
+        "options": [
+          "Hydrophobic tails inward and hydrophilic heads toward water",
+          "Hydrophilic tails inward and hydrophobic heads toward water",
+          "All heads inward with tails exposed",
+          "All tails on one side and heads on the other"
+        ],
+        "correct": 0,
+        "explain": "A phospholipid bilayer is a stable boundary between two aqueous compartments. The hydrophobic tails face the interior and the hydrophilic heads are oriented toward water."
+      },
+      {
+        "id": "BIO07005",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "How is the plasma membrane described by the current model?",
+        "options": [
+          "A mosaic of proteins bobbing in a fluid bilayer of phospholipids.",
+          "A rigid sheet of cellulose and protein.",
+          "A single layer of carbohydrate and lipid.",
+          "A double layer of nucleic acid and protein."
+        ],
+        "correct": 0,
+        "explain": "The fluid mosaic model states that a membrane is a mosaic of various proteins bobbing in a fluid bilayer of phospholipids. Proteins are not randomly distributed; groups often associate to carry out a common function."
+      },
+      {
+        "id": "BIO07006",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Most lipids and proteins in the plasma membrane can do what?",
+        "options": [
+          "Shift laterally within the bilayer",
+          "Flip-flop across the bilayer very often",
+          "Remain fixed in one position",
+          "Leave the membrane permanently"
+        ],
+        "correct": 0,
+        "explain": "Most lipids and proteins can shift laterally within the plane of the membrane. Flip-flop across the membrane is very rare, and larger proteins move more slowly than lipids."
+      },
+      {
+        "id": "BIO07007",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Membranes rich in which fatty acids are more fluid?",
+        "options": [
+          "Unsaturated fatty acids",
+          "Saturated fatty acids",
+          "Amino acids",
+          "Nucleic acids"
+        ],
+        "correct": 0,
+        "explain": "Membranes rich in unsaturated fatty acids are more fluid than those rich in saturated fatty acids. The double bonds cause kinks in the hydrocarbon tails."
+      },
+      {
+        "id": "BIO07008",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "As temperatures cool, what happens to membranes?",
+        "options": [
+          "They switch from a fluid state to a solid state",
+          "They become more fluid",
+          "They dissolve into water",
+          "They lose their proteins"
+        ],
+        "correct": 0,
+        "explain": "As temperatures cool, membranes switch from a fluid state to a solid state. The temperature at which a membrane solidifies depends on the types of lipids it contains."
+      },
+      {
+        "id": "BIO07009",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "At warm temperatures, what does cholesterol do to phospholipid movement?",
+        "options": [
+          "It restrains it",
+          "It increases it",
+          "It has no effect on it",
+          "It stops it completely"
+        ],
+        "correct": 0,
+        "explain": "At warm temperatures such as 37°C, cholesterol restrains the movement of phospholipids. At cool temperatures it maintains fluidity by preventing tight packing."
+      },
+      {
+        "id": "BIO07010",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "At cool temperatures, how does cholesterol maintain membrane fluidity?",
+        "options": [
+          "By preventing tight packing of phospholipids",
+          "By increasing tight packing of phospholipids",
+          "By removing fatty acids from the membrane",
+          "By making the membrane solid"
+        ],
+        "correct": 0,
+        "explain": "At cool temperatures cholesterol maintains fluidity by preventing tight packing of phospholipids. Membranes must be fluid to work properly."
+      },
+      {
+        "id": "BIO07011",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Which proteins penetrate the hydrophobic core of the lipid bilayer?",
+        "options": [
+          "Integral proteins",
+          "Peripheral proteins",
+          "Glycolipids",
+          "Glycoproteins"
+        ],
+        "correct": 0,
+        "explain": "Integral proteins penetrate the hydrophobic core of the lipid bilayer. Peripheral proteins are not embedded in the bilayer but are loosely bound to the membrane surface."
+      },
+      {
+        "id": "BIO07012",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "What name is given to an integral protein that spans the membrane?",
+        "options": [
+          "Transmembrane proteins",
+          "Peripheral proteins",
+          "Glycolipids",
+          "Glycoproteins"
+        ],
+        "correct": 0,
+        "explain": "Integral proteins that span the membrane are called transmembrane proteins. Their hydrophobic regions consist of nonpolar amino acids, often coiled into alpha helices."
+      },
+      {
+        "id": "BIO07013",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "The hydrophobic regions of an integral protein consist of what?",
+        "options": [
+          "Nonpolar amino acids coiled into alpha helices.",
+          "Polar amino acids exposed to the aqueous surface.",
+          "Phosphate heads attached to a glycerol backbone.",
+          "Nucleotides paired by hydrogen bonds between bases."
+        ],
+        "correct": 0,
+        "explain": "The hydrophobic regions of an integral protein consist of one or more stretches of nonpolar amino acids, often coiled into alpha helices. Its hydrophilic regions are exposed to the aqueous solution on either side of the membrane."
+      },
+      {
+        "id": "BIO07014",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Peripheral proteins are best described as what?",
+        "options": [
+          "Loosely bound appendages on the membrane surface",
+          "Proteins that span the hydrophobic core",
+          "Proteins attached to DNA in the nucleus",
+          "Rigid channels through the bilayer"
+        ],
+        "correct": 0,
+        "explain": "Peripheral proteins are not embedded in the lipid bilayer; they are appendages loosely bound to the surface of the membrane. They are often attached to exposed parts of integral proteins."
+      },
+      {
+        "id": "BIO07015",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Membrane proteins are held in place by attachments to which structures?",
+        "options": [
+          "Microfilaments of the cytoskeleton and fibres of the extracellular matrix",
+          "Phospholipid heads and cholesterol rings",
+          "Nucleic acids and ribosomes",
+          "Cristae and thylakoids"
+        ],
+        "correct": 0,
+        "explain": "Some membrane proteins are held in place by attachment to microfilaments of the cytoskeleton, and others to fibres of the extracellular matrix. These attachments give animal cells a stronger framework."
+      },
+      {
+        "id": "BIO07016",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "A membrane protein that provides a hydrophilic channel across the membrane performs which function?",
+        "options": [
+          "Transport",
+          "Enzymatic activity",
+          "Signal transduction",
+          "Cell-cell recognition"
+        ],
+        "correct": 0,
+        "explain": "A protein that spans the membrane may provide a hydrophilic channel selective for a particular solute. Other transport proteins shuttle substances by changing shape or by hydrolysing ATP to pump them across."
+      },
+      {
+        "id": "BIO07017",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "A membrane protein with its active site exposed to the adjacent solution performs which function?",
+        "options": [
+          "Enzymatic activity",
+          "Transport",
+          "Intercellular joining",
+          "Cell-cell recognition"
+        ],
+        "correct": 0,
+        "explain": "A protein built into the membrane may be an enzyme with its active site exposed to substances in the adjacent solution. Several enzymes may be organised as a team that carries out sequential steps of a metabolic pathway."
+      },
+      {
+        "id": "BIO07018",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "A receptor protein binds a chemical messenger such as a hormone and relays the message inward. Which function is this?",
+        "options": [
+          "Signal transduction",
+          "Cell-cell recognition",
+          "Intercellular joining",
+          "Enzymatic activity"
+        ],
+        "correct": 0,
+        "explain": "In signal transduction, a membrane receptor has a binding site that fits a chemical messenger such as a hormone. The external messenger causes the protein to change shape and relay the message into the cell."
+      },
+      {
+        "id": "BIO07019",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Glycoproteins serving as identification tags are recognised by proteins of other cells. Which function do they perform?",
+        "options": [
+          "Cell-cell recognition",
+          "Intercellular joining",
+          "Transport",
+          "Signal transduction"
+        ],
+        "correct": 0,
+        "explain": "Some glycoproteins serve as identification tags that are specifically recognised by membrane proteins of other cells. This type of cell-cell binding is usually short-lived."
+      },
+      {
+        "id": "BIO07020",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Membrane proteins of adjacent cells hook together in junctions. Which function is this?",
+        "options": [
+          "Intercellular joining",
+          "Cell-cell recognition",
+          "Signal transduction",
+          "Enzymatic activity"
+        ],
+        "correct": 0,
+        "explain": "Membrane proteins of adjacent cells may hook together in various kinds of junctions. This type of binding is more long-lasting than cell-cell recognition."
+      },
+      {
+        "id": "BIO07021",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Microfilaments bound to membrane proteins help maintain cell shape. Which function is this?",
+        "options": [
+          "Attachment to the cytoskeleton and ECM",
+          "Cell-cell recognition",
+          "Signal transduction",
+          "Transport"
+        ],
+        "correct": 0,
+        "explain": "Attachment to the cytoskeleton and extracellular matrix helps maintain cell shape and stabilises the location of certain membrane proteins. Proteins that bind to ECM molecules can coordinate extracellular and intracellular changes."
+      },
+      {
+        "id": "BIO07022",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "HIV must bind to which two proteins on the immune cell surface to infect it?",
+        "options": [
+          "CD4 and CCR5",
+          "CD4 and LDL",
+          "CCR5 and LDL",
+          "CD4 and insulin"
+        ],
+        "correct": 0,
+        "explain": "HIV must bind to the immune cell surface protein CD4 and a CCR5 co-receptor in order to infect a cell. HIV cannot enter the cells of resistant individuals that lack CCR5."
+      },
+      {
+        "id": "BIO07023",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Some people are resistant to HIV because a gene alteration means they lack which co-receptor?",
+        "options": [
+          "CCR5",
+          "CD4",
+          "LDL",
+          "Insulin"
+        ],
+        "correct": 0,
+        "explain": "Resistant individuals lack CCR5 because of a gene alteration, so HIV cannot enter their cells. Drugs developed to target the CCR5 co-receptor mask the entry and block HIV entry."
+      },
+      {
+        "id": "BIO07024",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Membrane carbohydrates may be covalently bonded to lipids or to proteins, forming what?",
+        "options": [
+          "Glycolipids or glycoproteins",
+          "Phospholipids or steroids",
+          "Nucleic acids or amino acids",
+          "Cholesterol or triglycerides"
+        ],
+        "correct": 0,
+        "explain": "Membrane carbohydrates may be covalently bonded to lipids, forming glycolipids, or more commonly to proteins, forming glycoproteins. They are found on the extracellular surface of the plasma membrane."
+      },
+      {
+        "id": "BIO07025",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Human blood types are determined by variations in which part of surface glycoproteins?",
+        "options": [
+          "The carbohydrate part",
+          "The protein part",
+          "The lipid tail",
+          "The phosphate group"
+        ],
+        "correct": 0,
+        "explain": "The four human blood types are determined by variations in the carbohydrate part of glycoproteins on the surface of red blood cells. Membrane carbohydrates vary among species, individuals and cell types."
+      },
+      {
+        "id": "BIO07026",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Diffusion is the tendency of molecules to do what?",
+        "options": [
+          "Spread out evenly into the available space",
+          "Move against their concentration gradient using ATP",
+          "Bind to specific membrane receptors",
+          "Remain clustered in one region"
+        ],
+        "correct": 0,
+        "explain": "Diffusion is the tendency of molecules to spread out evenly into the available space. Although each molecule moves randomly, diffusion of a population may be directional."
+      },
+      {
+        "id": "BIO07027",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Diffusion of a substance across a membrane with no energy expenditure by the cell is called what?",
+        "options": [
+          "Passive transport",
+          "Active transport",
+          "Phagocytosis",
+          "Exocytosis"
+        ],
+        "correct": 0,
+        "explain": "The diffusion of a substance across a biological membrane is passive transport because no energy is expended by the cell to make it happen. Substances diffuse down their concentration gradient."
+      },
+      {
+        "id": "BIO07028",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Tonicity is the ability of a surrounding solution to do what?",
+        "options": [
+          "Cause a cell to gain or lose water.",
+          "Supply energy for active transport.",
+          "Bind to cell-surface receptors.",
+          "Digest macromolecules in lysosomes."
+        ],
+        "correct": 0,
+        "explain": "Tonicity is the ability of a surrounding solution to cause a cell to gain or lose water. It depends in part on the concentration of solutes that cannot cross the membrane."
+      },
+      {
+        "id": "BIO07029",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "An isotonic solution has what solute concentration?",
+        "options": [
+          "The same as that inside the cell",
+          "Greater than that inside the cell",
+          "Less than that inside the cell",
+          "Twice that inside the cell"
+        ],
+        "correct": 0,
+        "explain": "In an isotonic solution, the solute concentration is the same as that inside the cell, so there is no net water movement across the plasma membrane. Water diffuses at the same rate in both directions."
+      },
+      {
+        "id": "BIO07030",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "What happens to an animal cell in a hypertonic solution?",
+        "options": [
+          "It loses water, shrivels and may die",
+          "It gains water, swells and lyses",
+          "It gains and loses water equally",
+          "It pumps water out with ATP"
+        ],
+        "correct": 0,
+        "explain": "In a hypertonic solution the solute concentration is greater than that inside the cell, so the cell loses water, shrivels and may die. A cell without a cell wall cannot tolerate excessive loss of water."
+      },
+      {
+        "id": "BIO07031",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "What happens to an animal cell in a hypotonic solution?",
+        "options": [
+          "It gains water, swells and lyses",
+          "It loses water and shrivels",
+          "It gains and loses water equally",
+          "It builds a cell wall"
+        ],
+        "correct": 0,
+        "explain": "In a hypotonic solution the solute concentration is less than that inside the cell, so the cell gains water, swells and lyse (burst). A cell without a rigid cell wall tolerates neither excessive uptake nor excessive loss of water."
+      },
+      {
+        "id": "BIO07032",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "What is osmoregulation?",
+        "options": [
+          "The control of solute concentrations and water balance",
+          "The pumping of protons across the membrane",
+          "The synthesis of membrane phospholipids",
+          "The export of hormones by vesicles"
+        ],
+        "correct": 0,
+        "explain": "Osmoregulation is the control of solute concentrations and water balance. It is a necessary adaptation for organisms living in hypertonic or hypotonic environments."
+      },
+      {
+        "id": "BIO07033",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Paramecium is hypertonic to its pond water. Which organelle acts as a bilge pump to force water out?",
+        "options": [
+          "Contractile vacuole",
+          "Central vacuole",
+          "Lysosome",
+          "Stoma"
+        ],
+        "correct": 0,
+        "explain": "The protist Paramecium has a plasma membrane that is less permeable to water and a contractile vacuole that acts as a bilge pump to force water out. This prevents the cell from swelling and bursting in pond water."
+      },
+      {
+        "id": "BIO07034",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "A plant cell in a hypotonic solution swells until the wall opposes uptake. What is this state called?",
+        "options": [
+          "Turgid",
+          "Flaccid",
+          "Plasmolysed",
+          "Lysed"
+        ],
+        "correct": 0,
+        "explain": "A plant cell in a hypotonic solution swells until the wall opposes uptake and is then turgid (firm). Cell walls help plants maintain water balance."
+      },
+      {
+        "id": "BIO07035",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "If a plant cell and its surroundings are isotonic, the cell becomes what?",
+        "options": [
+          "Flaccid",
+          "Turgid",
+          "Plasmolysed",
+          "Lysed"
+        ],
+        "correct": 0,
+        "explain": "If a plant cell and its surroundings are isotonic, there is no net movement of water into the cell, so the cell becomes flaccid (limp). In a hypertonic environment, plant cells lose water."
+      },
+      {
+        "id": "BIO07036",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "In a hypertonic environment, the plant plasma membrane pulls away from the cell wall. What is this called?",
+        "options": [
+          "Plasmolysis",
+          "Turgor pressure",
+          "Osmoregulation",
+          "Diffusion"
+        ],
+        "correct": 0,
+        "explain": "In a hypertonic environment, plant cells lose water and the membrane pulls away from the cell wall, causing the plant to wilt. This usually lethal effect is called plasmolysis."
+      },
+      {
+        "id": "BIO07037",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "In facilitated diffusion, what speeds the passive movement of molecules across the membrane?",
+        "options": [
+          "Transport proteins",
+          "Cholesterol molecules",
+          "Cell wall fibres",
+          "Ribosomes"
+        ],
+        "correct": 0,
+        "explain": "In facilitated diffusion, transport proteins speed the passive movement of molecules across the plasma membrane. Transport proteins include channel proteins and carrier proteins."
+      },
+      {
+        "id": "BIO07038",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Aquaporins are channel proteins that facilitate the diffusion of what?",
+        "options": [
+          "Water",
+          "Sodium ions",
+          "Glucose",
+          "Cholesterol"
+        ],
+        "correct": 0,
+        "explain": "Aquaporins are water channel proteins that facilitate the diffusion of massive amounts of water in plant cells and in animal cells such as red blood cells and kidney cells. The kidneys reclaim water from urine before it is excreted."
+      },
+      {
+        "id": "BIO07039",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Ion channels that open or close in response to a stimulus are called what?",
+        "options": [
+          "Gated channels",
+          "Carrier proteins",
+          "Aquaporins",
+          "Pumps"
+        ],
+        "correct": 0,
+        "explain": "Ion channels are gated channels that open or close in response to a stimulus, often an electrical one. In nerve cells they allow K+ to leave the cell."
+      },
+      {
+        "id": "BIO07040",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Carrier proteins transport solutes by doing what?",
+        "options": [
+          "Changing shape to translocate the binding site",
+          "Forming a pore that stays open",
+          "Hydrolysing ATP at the surface",
+          "Binding the solute covalently"
+        ],
+        "correct": 0,
+        "explain": "Carrier proteins undergo a subtle change in shape that translocates the solute-binding site across the membrane. This change is triggered by binding and release of the transported molecule, so no energy input is required."
+      },
+      {
+        "id": "BIO07041",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Active transport moves substances in which direction?",
+        "options": [
+          "Against their concentration gradient",
+          "Down their concentration gradient",
+          "Randomly in both directions",
+          "Through channel proteins"
+        ],
+        "correct": 0,
+        "explain": "Active transport moves solutes against their concentration gradients, from the side where they are less concentrated to the side where they are more concentrated. It requires energy, usually in the form of ATP."
+      },
+      {
+        "id": "BIO07042",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Active transport requires energy usually in the form of what?",
+        "options": [
+          "ATP",
+          "Glucose",
+          "Sunlight",
+          "NADH"
+        ],
+        "correct": 0,
+        "explain": "Active transport requires energy, usually in the form of ATP. ATP can transfer its terminal phosphate group directly to the transport protein and induce a shape change."
+      },
+      {
+        "id": "BIO07043",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "The sodium-potassium pump moves how many Na+ ions out of the cell for every two K+ ions moved in?",
+        "options": [
+          "Three",
+          "Two",
+          "One",
+          "Four"
+        ],
+        "correct": 0,
+        "explain": "The sodium-potassium pump oscillates between two shapes and moves three Na+ ions out of the cell for every two K+ ions pumped into the cell. Animal cells have a much higher concentration of K+ and a lower concentration of Na+ than their surroundings."
+      },
+      {
+        "id": "BIO07044",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "How does ATP power the sodium-potassium pump?",
+        "options": [
+          "It transfers a phosphate group to the transport protein",
+          "It binds to the Na+ ions directly",
+          "It dissolves in the lipid bilayer",
+          "It enters the cell through a channel"
+        ],
+        "correct": 0,
+        "explain": "ATP transfers its terminal phosphate group directly to the transport protein, phosphorylating it. This induces the protein to change shape and move the bound solute across the membrane."
+      },
+      {
+        "id": "BIO07045",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "In exocytosis, transport vesicles do what?",
+        "options": [
+          "Fuse with the membrane and release contents outside",
+          "Engulf particles with pseudopodia",
+          "Take in droplets of extracellular fluid",
+          "Split into two smaller vesicles"
+        ],
+        "correct": 0,
+        "explain": "In exocytosis, transport vesicles migrate to the membrane, fuse with it and release their contents outside the cell. Secretory cells use exocytosis to export their products."
+      },
+      {
+        "id": "BIO07046",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Which of these is an example of exocytosis?",
+        "options": [
+          "A nerve cell releasing neurotransmitters",
+          "A white blood cell engulfing bacteria",
+          "A cell taking in cholesterol by LDL receptors",
+          "A plant cell losing water and wilting"
+        ],
+        "correct": 0,
+        "explain": "Nerve cells release neurotransmitters by exocytosis to signal other neurons or muscle cells. Pancreas cells also use exocytosis to secrete insulin."
+      },
+      {
+        "id": "BIO07047",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Which process takes in macromolecules by forming vesicles from the plasma membrane?",
+        "options": [
+          "Endocytosis",
+          "Exocytosis",
+          "Diffusion",
+          "Osmosis"
+        ],
+        "correct": 0,
+        "explain": "In endocytosis, the cell takes in macromolecules by forming vesicles from the plasma membrane. Endocytosis is a reversal of exocytosis, involving different proteins."
+      },
+      {
+        "id": "BIO07048",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "In phagocytosis, a cell engulfs a particle by extending what?",
+        "options": [
+          "Pseudopodia",
+          "Microvilli",
+          "Cilia",
+          "Thylakoids"
+        ],
+        "correct": 0,
+        "explain": "In phagocytosis, a cell engulfs a particle by extending pseudopodia around it and packaging it within a membranous sac called a food vacuole. The food vacuole fuses with a lysosome to digest the particle."
+      },
+      {
+        "id": "BIO07049",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Pinocytosis is best described as what?",
+        "options": [
+          "Cellular drinking of extracellular fluid droplets",
+          "Cellular eating of large particles",
+          "The release of hormones by vesicles",
+          "The pumping of ions against a gradient"
+        ],
+        "correct": 0,
+        "explain": "In pinocytosis, a cell continually gulps droplets of extracellular fluid into tiny vesicles formed by infoldings of the plasma membrane. This is called cellular drinking, as opposed to phagocytosis, or cellular eating."
+      },
+      {
+        "id": "BIO07050",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Receptor-mediated endocytosis enables cells to acquire what?",
+        "options": [
+          "Bulk quantities of specific substances",
+          "Large droplets of extracellular fluid",
+          "Energy from sunlight",
+          "Oxygen through the lipid bilayer"
+        ],
+        "correct": 0,
+        "explain": "Receptor-mediated endocytosis enables cells to acquire bulk quantities of specific substances by binding ligands to receptors that trigger vesicle formation. The receptors then cluster in coated pits."
+      },
+      {
+        "id": "BIO07051",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Cholesterol travels in the blood in particles called what?",
+        "options": [
+          "Low-density lipoproteins",
+          "Glycolipids",
+          "Contractile vacuoles",
+          "Phospholipids"
+        ],
+        "correct": 0,
+        "explain": "Cholesterol travels in the blood in particles called low-density lipoproteins (LDLs), each a complex of lipids and proteins. LDLs bind the LDL receptor on the plasma membrane and enter the cell by endocytosis."
+      },
+      {
+        "id": "BIO07052",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Familial hypercholesterolemia results from what?",
+        "options": [
+          "Faulty or missing LDL receptors",
+          "Excess aquaporins in the kidney",
+          "A lack of contractile vacuoles",
+          "A diet rich in unsaturated fats"
+        ],
+        "correct": 0,
+        "explain": "Familial hypercholesterolemia results from faulty or missing LDL receptors, so LDLs cannot enter cells and cholesterol accumulates in the blood. This causes early atherosclerosis, which can lead to heart damage and stroke."
+      },
+      {
+        "id": "BIO07053",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "What is a ligand?",
+        "options": [
+          "Any molecule that binds specifically to a receptor",
+          "A protein that forms a membrane channel",
+          "A carbohydrate attached to a lipid",
+          "A solute that cannot cross the membrane"
+        ],
+        "correct": 0,
+        "explain": "A ligand is any molecule that binds specifically to the receptor of the plasma membrane. LDL is an example of a ligand that is taken in by receptor-mediated endocytosis."
+      },
+      {
+        "id": "BIO07054",
+        "type": "matching",
+        "cat": "BIO_Ch07",
+        "q": "Match each membrane protein function with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Transport"
+          },
+          {
+            "id": "2",
+            "text": "Enzymatic activity"
+          },
+          {
+            "id": "3",
+            "text": "Signal transduction"
+          },
+          {
+            "id": "4",
+            "text": "Cell-cell recognition"
+          },
+          {
+            "id": "5",
+            "text": "Intercellular joining"
+          },
+          {
+            "id": "6",
+            "text": "Attachment to cytoskeleton and ECM"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Provides a selective hydrophilic channel across the bilayer"
+          },
+          {
+            "id": "B",
+            "text": "Binds its substrate at a site exposed to the adjacent solution"
+          },
+          {
+            "id": "C",
+            "text": "Receptor binds a messenger and relays the message inward"
+          },
+          {
+            "id": "D",
+            "text": "Glycoprotein identification tags read by other cells"
+          },
+          {
+            "id": "E",
+            "text": "Adjacent membranes hook together in long-lasting junctions"
+          },
+          {
+            "id": "F",
+            "text": "Links microfilaments and extracellular matrix fibres to the membrane"
+          },
+          {
+            "id": "G",
+            "text": "Carries genetic information from the nucleus to the ribosome"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Transport proteins provide selective channels or pumps across the membrane, and enzymes have an active site exposed to the adjacent solution. Signal transduction receptors bind a messenger and relay the message inward, while glycoprotein identification tags allow cell-cell recognition. Intercellular joining hooks adjacent cells together in long-lasting junctions, and attachment links microfilaments and ECM fibres to the membrane; the unused description, carrying genetic information from the nucleus, is not a membrane protein function."
+      },
+      {
+        "id": "BIO07055",
+        "type": "matching",
+        "cat": "BIO_Ch07",
+        "q": "Match each transport term with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Passive transport"
+          },
+          {
+            "id": "2",
+            "text": "Active transport"
+          },
+          {
+            "id": "3",
+            "text": "Facilitated diffusion"
+          },
+          {
+            "id": "4",
+            "text": "Exocytosis"
+          },
+          {
+            "id": "5",
+            "text": "Endocytosis"
+          },
+          {
+            "id": "6",
+            "text": "Phagocytosis"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Diffusion down a gradient with no energy spent by the cell"
+          },
+          {
+            "id": "B",
+            "text": "Pumping solutes against a gradient using ATP"
+          },
+          {
+            "id": "C",
+            "text": "Passive movement aided by channel or carrier proteins"
+          },
+          {
+            "id": "D",
+            "text": "Vesicles fuse with the membrane and release contents"
+          },
+          {
+            "id": "E",
+            "text": "The cell takes in macromolecules by forming vesicles"
+          },
+          {
+            "id": "F",
+            "text": "A cell engulfs a particle by extending pseudopodia"
+          },
+          {
+            "id": "G",
+            "text": "A colourless organelle that stores starch"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Passive transport is diffusion down a gradient with no energy spent by the cell, while active transport pumps solutes against a gradient using ATP. Facilitated diffusion is passive movement aided by channel or carrier proteins; exocytosis releases vesicle contents outside the cell and endocytosis takes in macromolecules by forming vesicles. Phagocytosis engulfs a particle by extending pseudopodia; the unused description, a colourless organelle that stores starch, belongs to an amyloplast."
+      },
+      {
+        "id": "BIO07056",
+        "type": "stepped",
+        "cat": "BIO_Ch07",
+        "q": "Trace the steps of the sodium-potassium pump.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many Na+ ions are moved out of the cell for every two K+ ions moved in?",
+            "options": [
+              "Three",
+              "Two",
+              "One",
+              "Four"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After three Na+ ions are moved out, how many K+ ions are moved into the cell?",
+            "options": [
+              "Two",
+              "Three",
+              "One",
+              "Four"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "The pump oscillates between two shapes and uses which energy source to power the move?",
+            "options": [
+              "ATP",
+              "Glucose",
+              "NADH",
+              "Sunlight"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The sodium-potassium pump moves three Na+ ions out of the cell for every two K+ ions it moves in. ATP phosphorylates the pump protein, powering the shape change."
+      },
+      {
+        "id": "BIO07057",
+        "type": "stepped",
+        "cat": "BIO_Ch07",
+        "q": "Trace what happens when a cell takes in a cholesterol particle by a specific receptor.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Cholesterol travels in the blood in particles called what?",
+            "options": [
+              "Low-density lipoproteins",
+              "Glycolipids",
+              "Contractile vacuoles",
+              "Phospholipids"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Low-density lipoproteins bind to which structure on the plasma membrane?",
+            "options": [
+              "LDL receptor",
+              "LDL ligand",
+              "Contractile vacuole",
+              "Aquaporin"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "After binding to the LDL receptor, the LDL is taken in by what process?",
+            "options": [
+              "Receptor-mediated endocytosis",
+              "Phagocytosis",
+              "Pinocytosis",
+              "Exocytosis"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "In receptor-mediated endocytosis, the receptors cluster in which structures before vesicles form?",
+            "options": [
+              "Coated pits",
+              "Contractile vacuoles",
+              "Thylakoids",
+              "Cristae"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "LDL binds to the LDL receptor on the plasma membrane and enters the cell by receptor-mediated endocytosis. The receptors cluster in coated pits, which form vesicles containing the bound LDL."
+      },
+      {
+        "id": "BIO07058",
+        "type": "multi",
+        "cat": "BIO_Ch07",
+        "q": "Which of the following are functions of membrane proteins?",
+        "options": [
+          "Transport",
+          "Signal transduction",
+          "Cell-cell recognition",
+          "Energy storage"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Membrane proteins carry out transport, signal transduction and cell-cell recognition, among other functions. Long-term energy storage is a function of fats."
+      },
+      {
+        "id": "BIO07059",
+        "type": "saq",
+        "cat": "BIO_Ch07",
+        "q": "What term describes a molecule having both hydrophobic and hydrophilic regions?",
+        "answer": "Amphipathic",
+        "explain": "Phospholipids are amphipathic molecules, containing both hydrophobic and hydrophilic regions. This property allows them to form a bilayer in water."
+      },
+      {
+        "id": "BIO07060",
+        "type": "saq",
+        "cat": "BIO_Ch07",
+        "q": "What is the control of solute concentrations and water balance called?",
+        "answer": "Osmoregulation",
+        "explain": "Osmoregulation is the control of solute concentrations and water balance. It is a necessary adaptation for life in hypertonic or hypotonic environments."
+      },
+      {
+        "id": "BIO07061",
+        "type": "saq",
+        "cat": "BIO_Ch07",
+        "q": "What is the term for the usually lethal condition in which a plant cell loses water and its membrane pulls away from the wall?",
+        "answer": "Plasmolysis",
+        "explain": "In a hypertonic environment plant cells lose water and the membrane pulls away from the cell wall. This shrinking is called plasmolysis."
+      },
+      {
+        "id": "BIO07062",
+        "type": "saq",
+        "cat": "BIO_Ch07",
+        "q": "Which water channel protein facilitates the diffusion of water across the membrane?",
+        "answer": "Aquaporins",
+        "explain": "Aquaporins are water channel proteins that facilitate the diffusion of massive amounts of water. They are found in plant cells, red blood cells and kidney cells."
+      },
+      {
+        "id": "BIO07063",
+        "type": "mcq",
+        "cat": "BIO_Ch07",
+        "q": "Which process moves molecules passively across a membrane with the help of channel or carrier proteins?",
+        "options": [
+          "Facilitated diffusion",
+          "Active transport",
+          "Phagocytosis",
+          "Receptor-mediated endocytosis"
+        ],
+        "correct": 0,
+        "explain": "In facilitated diffusion, transport proteins speed the passive movement of molecules across the plasma membrane. Channel proteins and carrier proteins are the two types of transport protein involved."
+      }
+    ]
+  }
+}

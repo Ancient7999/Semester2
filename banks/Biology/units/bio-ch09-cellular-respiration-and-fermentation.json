@@ -1,0 +1,766 @@
+{
+  "id": "bio-ch09-cellular-respiration-and-fermentation",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 9 – Cellular Respiration and Fermentation",
+  "formSize": 41,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO09001",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Which process breaks down glucose into two molecules of pyruvate?",
+        "options": [
+          "Glycolysis",
+          "Pyruvate oxidation",
+          "The citric acid cycle",
+          "Oxidative phosphorylation"
+        ],
+        "correct": 0,
+        "explain": "Glycolysis breaks down glucose into two molecules of pyruvate. It occurs in the cytoplasm and can take place whether or not oxygen is present."
+      },
+      {
+        "id": "BIO09002",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Where does glycolysis occur in a eukaryotic cell?",
+        "options": [
+          "In the cytoplasm",
+          "In the mitochondrial matrix",
+          "In the nucleus",
+          "On the inner mitochondrial membrane"
+        ],
+        "correct": 0,
+        "explain": "Glycolysis occurs in the cytoplasm. In the presence of O2, pyruvate enters the mitochondrion, where the oxidation of glucose is completed."
+      },
+      {
+        "id": "BIO09003",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "How many ATP molecules are invested in the energy investment phase of glycolysis?",
+        "options": [
+          "Two",
+          "One",
+          "Four",
+          "Six"
+        ],
+        "correct": 0,
+        "explain": "During the energy investment phase, the cell spends two ATP molecules. The energy pay-off phase then produces four ATP by substrate-level phosphorylation."
+      },
+      {
+        "id": "BIO09004",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "How many ATP molecules are produced during the energy pay-off phase of glycolysis?",
+        "options": [
+          "Four",
+          "Two",
+          "One",
+          "Six"
+        ],
+        "correct": 0,
+        "explain": "In the energy pay-off phase, the cell produces four ATP by substrate-level phosphorylation. Subtracting the two ATP invested leaves a net gain of two ATP."
+      },
+      {
+        "id": "BIO09005",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "What is the net energy yield of glycolysis per glucose molecule?",
+        "options": [
+          "2 ATP and 2 NADH",
+          "4 ATP and 2 NADH",
+          "2 ATP and 4 NADH",
+          "6 ATP and 4 NADH"
+        ],
+        "correct": 0,
+        "explain": "The net energy yield from glycolysis, per glucose molecule, is 2 ATP plus 2 NADH. No carbon or CO2 is released during glycolysis."
+      },
+      {
+        "id": "BIO09006",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "During glycolysis, NAD+ is reduced to what?",
+        "options": [
+          "NADH",
+          "FADH2",
+          "ATP",
+          "Acetyl CoA"
+        ],
+        "correct": 0,
+        "explain": "During glycolysis NAD+ is reduced to NADH. NAD+ is the oxidised form and NADH is the reduced form of the electron carrier."
+      },
+      {
+        "id": "BIO09007",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Which enzyme transfers a phosphate group from ATP to glucose, trapping the sugar in the cell?",
+        "options": [
+          "Hexokinase",
+          "Phosphofructokinase",
+          "Aldolase",
+          "Enolase"
+        ],
+        "correct": 0,
+        "explain": "Hexokinase transfers a phosphate group from ATP to glucose, making it more chemically active. The charge on the phosphate also traps the sugar in the cell."
+      },
+      {
+        "id": "BIO09008",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Which enzyme catalyses the key regulatory step of glycolysis?",
+        "options": [
+          "Phosphofructokinase",
+          "Hexokinase",
+          "Aldolase",
+          "Enolase"
+        ],
+        "correct": 0,
+        "explain": "Phosphofructokinase transfers a phosphate group from ATP to the opposite end of the sugar, investing a second molecule of ATP. This is a key step for regulation of glycolysis."
+      },
+      {
+        "id": "BIO09009",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "What is the production of ATP by transferring a phosphate group from a substrate to ADP called?",
+        "options": [
+          "Substrate-level phosphorylation",
+          "Chemiosmosis",
+          "Oxidative phosphorylation",
+          "Fermentation"
+        ],
+        "correct": 0,
+        "explain": "Substrate-level phosphorylation is the direct transfer of a phosphate group from a substrate to ADP. Glycolysis and the citric acid cycle produce ATP this way."
+      },
+      {
+        "id": "BIO09010",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Which molecule enters the citric acid cycle after pyruvate oxidation?",
+        "options": [
+          "Acetyl CoA",
+          "Pyruvate",
+          "Glucose",
+          "Citrate"
+        ],
+        "correct": 0,
+        "explain": "Pyruvate is converted to acetyl CoA by a multienzyme complex in the mitochondrion. Acetyl CoA then enters the citric acid cycle for further oxidation."
+      },
+      {
+        "id": "BIO09011",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Where does pyruvate oxidation occur in a eukaryotic cell?",
+        "options": [
+          "In the mitochondrial matrix",
+          "In the cytoplasm",
+          "In the nucleus",
+          "On the outer membrane"
+        ],
+        "correct": 0,
+        "explain": "In the presence of oxygen, pyruvate enters the mitochondrion and is oxidised in the matrix. In aerobically respiring prokaryotic cells, this process occurs in the cytosol."
+      },
+      {
+        "id": "BIO09012",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "During pyruvate oxidation, which group is removed and released as CO2?",
+        "options": [
+          "The carboxyl group",
+          "The methyl group",
+          "The phosphate group",
+          "The amino group"
+        ],
+        "correct": 0,
+        "explain": "Pyruvate's carboxyl group is removed and given off as a molecule of CO2. This is the first step in which CO2 is released during respiration."
+      },
+      {
+        "id": "BIO09013",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "How many carbons does the acetyl group of acetyl CoA contain?",
+        "options": [
+          "Two",
+          "One",
+          "Three",
+          "Four"
+        ],
+        "correct": 0,
+        "explain": "The two-carbon fragment is oxidised to form acetate, and coenzyme A attaches via its sulfur atom to form acetyl CoA. Acetyl CoA contains high potential energy and is ready for the citric acid cycle."
+      },
+      {
+        "id": "BIO09014",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "The citric acid cycle is also known as which cycle?",
+        "options": [
+          "The Krebs cycle",
+          "The Calvin cycle",
+          "The urea cycle",
+          "The glyoxylate cycle"
+        ],
+        "correct": 0,
+        "explain": "The citric acid cycle is also called the tricarboxylic acid cycle or Krebs cycle. It is a metabolic furnace that oxidises organic fuel derived from pyruvate."
+      },
+      {
+        "id": "BIO09015",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "The acetyl group of acetyl CoA joins the citric acid cycle by combining with what?",
+        "options": [
+          "Oxaloacetate",
+          "Citrate",
+          "Succinate",
+          "Fumarate"
+        ],
+        "correct": 0,
+        "explain": "The acetyl group of acetyl CoA joins the cycle by combining with oxaloacetate, forming citrate. The next seven steps decompose citrate back to oxaloacetate."
+      },
+      {
+        "id": "BIO09016",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "How many ATP (GTP) molecules are produced per turn of the citric acid cycle?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "correct": 0,
+        "explain": "The cycle generates per turn one ATP (through GTP), three NADH and one FADH2. Two consecutive turns from one glucose give two ATP, six NADH and two FADH2."
+      },
+      {
+        "id": "BIO09017",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "How many NADH molecules are produced per turn of the citric acid cycle?",
+        "options": [
+          "Three",
+          "One",
+          "Two",
+          "Four"
+        ],
+        "correct": 0,
+        "explain": "Each turn of the citric acid cycle produces three NADH, one FADH2 and one ATP. The NADH and FADH2 relay electrons to the electron transport chain."
+      },
+      {
+        "id": "BIO09018",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Including pyruvate oxidation, how many CO2 molecules are released per pyruvate?",
+        "options": [
+          "Three",
+          "One",
+          "Two",
+          "Four"
+        ],
+        "correct": 0,
+        "explain": "Pyruvate is broken down to three CO2 molecules, including the molecule released during conversion of pyruvate to acetyl CoA. Two CO2 are released in the citric acid cycle itself."
+      },
+      {
+        "id": "BIO09019",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Where is the electron transport chain located?",
+        "options": [
+          "In the inner mitochondrial membrane (cristae)",
+          "In the mitochondrial matrix",
+          "In the cytoplasm",
+          "In the nucleus"
+        ],
+        "correct": 0,
+        "explain": "The electron transport chain is in the inner membrane (cristae) of the mitochondrion. The cristae increase the surface area to provide space for thousands of ETC molecules."
+      },
+      {
+        "id": "BIO09020",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "In the electron transport chain, electrons are finally passed to oxygen, forming what?",
+        "options": [
+          "Water",
+          "Carbon dioxide",
+          "Glucose",
+          "Pyruvate"
+        ],
+        "correct": 0,
+        "explain": "Electrons drop in free energy as they go down the chain and are finally passed to O2, forming H2O. The ETC breaks the large free-energy drop from food to O2 into smaller, manageable steps."
+      },
+      {
+        "id": "BIO09021",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Which mobile electron carrier shuttles electrons within the electron transport chain?",
+        "options": [
+          "Ubiquinone",
+          "ATP synthase",
+          "Hexokinase",
+          "Citrate"
+        ],
+        "correct": 0,
+        "explain": "Ubiquinone, also called Q or CoQ, is a mobile electron carrier. It passes electrons on to a succession of carriers in Complexes III and IV, most of which are cytochromes."
+      },
+      {
+        "id": "BIO09022",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "FADH2 enters the electron transport chain at which complex?",
+        "options": [
+          "Complex II",
+          "Complex I",
+          "Complex III",
+          "Complex IV"
+        ],
+        "correct": 0,
+        "explain": "FADH2 enters at Complex II and passes electrons to Q, instead of Complex I. NADH is oxidised at Complex I, reducing flavin mononucleotide (FMN)."
+      },
+      {
+        "id": "BIO09023",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "What is chemiosmosis?",
+        "options": [
+          "The use of energy in a H+ gradient to drive cellular work",
+          "The direct transfer of phosphate from a substrate to ADP",
+          "The breakdown of glucose into pyruvate",
+          "The conversion of pyruvate into lactate"
+        ],
+        "correct": 0,
+        "explain": "Chemiosmosis is the use of energy stored in the form of an H+ gradient across a membrane to drive cellular work. The gradient is referred to as the proton-motive force (PMF)."
+      },
+      {
+        "id": "BIO09024",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Which protein complex uses the flow of H+ back into the matrix to synthesise ATP?",
+        "options": [
+          "ATP synthase",
+          "Ubiquinone",
+          "NADH reductase",
+          "Cytochrome oxidase"
+        ],
+        "correct": 0,
+        "explain": "H+ moves back across the membrane through the protein complex ATP synthase. ATP synthase uses the exergonic flow of H+ to drive phosphorylation of ATP."
+      },
+      {
+        "id": "BIO09025",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Electron transfer in the ETC causes proteins to pump H+ in which direction?",
+        "options": [
+          "From the mitochondrial matrix to the intermembrane space",
+          "From the intermembrane space to the matrix",
+          "From the cytoplasm to the nucleus",
+          "From the matrix to the cytosol"
+        ],
+        "correct": 0,
+        "explain": "Electron transfer in the ETC causes proteins to pump H+ from the mitochondrial matrix to the intermembrane space. The H+ then moves back across the membrane through ATP synthase."
+      },
+      {
+        "id": "BIO09026",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "In alcohol fermentation, pyruvate is converted to acetaldehyde with the release of what?",
+        "options": [
+          "CO2",
+          "O2",
+          "ATP",
+          "NADH"
+        ],
+        "correct": 0,
+        "explain": "In alcohol fermentation the first step releases CO2 from pyruvate, which is converted to the 2-carbon acetaldehyde compound. NADH then reduces acetaldehyde to ethanol."
+      },
+      {
+        "id": "BIO09027",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "In alcohol fermentation, acetaldehyde is reduced to what?",
+        "options": [
+          "Ethanol",
+          "Lactate",
+          "Acetyl CoA",
+          "Citrate"
+        ],
+        "correct": 0,
+        "explain": "In the second step of alcohol fermentation, NADH reduces acetaldehyde to ethanol. Alcohol fermentation by yeast is used in brewing, winemaking and baking."
+      },
+      {
+        "id": "BIO09028",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "In lactic acid fermentation, pyruvate is reduced by NADH to form what?",
+        "options": [
+          "Lactate",
+          "Ethanol",
+          "Acetyl CoA",
+          "Citrate"
+        ],
+        "correct": 0,
+        "explain": "In lactic acid fermentation, pyruvate is reduced by NADH, forming lactate as an end product with no release of CO2. Human muscle cells use it to generate ATP when oxygen is scarce."
+      },
+      {
+        "id": "BIO09029",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Which organism uses alcohol fermentation in brewing, winemaking and baking?",
+        "options": [
+          "Yeast",
+          "Lactic acid bacteria",
+          "Human muscle cells",
+          "Clostridium"
+        ],
+        "correct": 0,
+        "explain": "Yeast uses alcohol fermentation in brewing, winemaking and baking. Some fungi and bacteria use lactic acid fermentation to make cheese and yogurt."
+      },
+      {
+        "id": "BIO09030",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Human muscle cells use which fermentation to generate ATP when oxygen is scarce?",
+        "options": [
+          "Lactic acid fermentation",
+          "Alcohol fermentation",
+          "Aerobic respiration",
+          "Anaerobic respiration"
+        ],
+        "correct": 0,
+        "explain": "Human muscle cells use lactic acid fermentation to generate ATP when O2 is scarce, for example during exercise. It produces lactate without releasing CO2."
+      },
+      {
+        "id": "BIO09031",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Obligate anaerobes carry out only fermentation or anaerobic respiration and cannot survive in the presence of what?",
+        "options": [
+          "Oxygen",
+          "Nitrogen",
+          "Carbon dioxide",
+          "Water"
+        ],
+        "correct": 0,
+        "explain": "Obligate anaerobes carry out only fermentation or anaerobic respiration and cannot survive in the presence of O2. Examples include Clostridium and Methanococcus."
+      },
+      {
+        "id": "BIO09032",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Which of these are facultative anaerobes?",
+        "options": [
+          "Yeast, Bacillus and Escherichia",
+          "Clostridium and Methanococcus",
+          "Human muscle cells",
+          "Plants"
+        ],
+        "correct": 0,
+        "explain": "Facultative anaerobes can survive using either fermentation or cellular respiration. Examples are yeast, Bacillus and Escherichia."
+      },
+      {
+        "id": "BIO09033",
+        "type": "mcq",
+        "cat": "BIO_Ch09",
+        "q": "Fermentation is a partial degradation of sugars that occurs without what?",
+        "options": [
+          "Oxygen",
+          "Enzymes",
+          "ATP",
+          "NADH"
+        ],
+        "correct": 0,
+        "explain": "Fermentation is a partial degradation of sugars that occurs without O2. It yields less ATP than aerobic respiration but allows glycolysis to continue."
+      },
+      {
+        "id": "BIO09034",
+        "type": "matching",
+        "cat": "BIO_Ch09",
+        "q": "Match each stage of cellular respiration with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Glycolysis"
+          },
+          {
+            "id": "2",
+            "text": "Pyruvate oxidation"
+          },
+          {
+            "id": "3",
+            "text": "Citric acid cycle"
+          },
+          {
+            "id": "4",
+            "text": "Oxidative phosphorylation"
+          },
+          {
+            "id": "5",
+            "text": "Fermentation"
+          },
+          {
+            "id": "6",
+            "text": "Chemiosmosis"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Breaks glucose into two molecules of pyruvate in the cytoplasm"
+          },
+          {
+            "id": "B",
+            "text": "Converts a three-carbon acid to acetyl CoA and releases CO2"
+          },
+          {
+            "id": "C",
+            "text": "Oxidises acetyl groups and regenerates oxaloacetate"
+          },
+          {
+            "id": "D",
+            "text": "Uses the ETC and chemiosmosis to account for most ATP synthesis"
+          },
+          {
+            "id": "E",
+            "text": "Partial degradation of sugars without oxygen"
+          },
+          {
+            "id": "F",
+            "text": "Uses a H+ gradient to drive ATP synthesis"
+          },
+          {
+            "id": "G",
+            "text": "Uses sunlight to split water in the chloroplast"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Glycolysis breaks glucose into two molecules of pyruvate in the cytoplasm, and pyruvate oxidation converts a three-carbon acid to acetyl CoA and releases CO2. The citric acid cycle oxidises acetyl groups and regenerates oxaloacetate, while oxidative phosphorylation uses the ETC and chemiosmosis to account for most ATP synthesis. Fermentation is the partial degradation of sugars without oxygen, and chemiosmosis uses a H+ gradient to drive ATP synthesis; the unused description, using sunlight to split water in the chloroplast, belongs to photosynthesis."
+      },
+      {
+        "id": "BIO09035",
+        "type": "matching",
+        "cat": "BIO_Ch09",
+        "q": "Match each molecule with its role in respiration.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "NAD+"
+          },
+          {
+            "id": "2",
+            "text": "FADH2"
+          },
+          {
+            "id": "3",
+            "text": "Ubiquinone"
+          },
+          {
+            "id": "4",
+            "text": "ATP synthase"
+          },
+          {
+            "id": "5",
+            "text": "Acetyl CoA"
+          },
+          {
+            "id": "6",
+            "text": "Citrate"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "The oxidised carrier that accepts electrons and is reduced"
+          },
+          {
+            "id": "B",
+            "text": "The reduced carrier that delivers electrons to Complex II"
+          },
+          {
+            "id": "C",
+            "text": "The mobile electron carrier also called Q"
+          },
+          {
+            "id": "D",
+            "text": "Protein complex that uses the H+ gradient to phosphorylate ADP"
+          },
+          {
+            "id": "E",
+            "text": "The two-carbon group that enters the cycle by joining oxaloacetate"
+          },
+          {
+            "id": "F",
+            "text": "The first product formed when acetyl CoA joins oxaloacetate"
+          },
+          {
+            "id": "G",
+            "text": "An enzyme that cleaves glucose into two three-carbon sugars"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "NAD+ is the oxidised carrier that accepts electrons and is reduced, and FADH2 is the reduced carrier that delivers electrons to Complex II. Ubiquinone is the mobile electron carrier also called Q, while ATP synthase uses the H+ gradient to phosphorylate ADP. Acetyl CoA is the two-carbon group that enters the cycle by joining oxaloacetate, and citrate is the first product formed when acetyl CoA joins oxaloacetate; the unused description, an enzyme that cleaves glucose into two three-carbon sugars, describes aldolase."
+      },
+      {
+        "id": "BIO09036",
+        "type": "stepped",
+        "cat": "BIO_Ch09",
+        "q": "Trace the energy yield from a glucose molecule through aerobic respiration.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "For each glucose, how many pyruvate molecules does glycolysis produce?",
+            "options": [
+              "Two",
+              "One",
+              "Four",
+              "Three"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Each of the two pyruvate molecules is converted to acetyl CoA with the release of how many CO2 molecules?",
+            "options": [
+              "One",
+              "Two",
+              "Three",
+              "Four"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "One acetyl CoA that enters the citric acid cycle yields how many NADH per turn?",
+            "options": [
+              "Three",
+              "Two",
+              "One",
+              "Four"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "Three NADH and one FADH2 per turn are produced. How many ATP (GTP) does each turn of the cycle produce?",
+            "options": [
+              "One",
+              "Two",
+              "Three",
+              "Four"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Glycolysis produces two pyruvate from one glucose, and each pyruvate is oxidised to acetyl CoA with release of one CO2. Each turn of the citric acid cycle yields three NADH, one FADH2 and one ATP (GTP)."
+      },
+      {
+        "id": "BIO09037",
+        "type": "stepped",
+        "cat": "BIO_Ch09",
+        "q": "Trace the flow of electrons and protons during oxidative phosphorylation.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "In the electron transport chain, electrons are finally passed to which molecule?",
+            "options": [
+              "Oxygen",
+              "Carbon dioxide",
+              "Water",
+              "Glucose"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "When oxygen accepts electrons, what is formed?",
+            "options": [
+              "Water",
+              "Carbon dioxide",
+              "Glucose",
+              "ATP"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Before water is formed, electron transfer causes proteins to pump which ions from the matrix to the intermembrane space?",
+            "options": [
+              "H+",
+              "Na+",
+              "K+",
+              "Ca2+"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "After water has formed from oxygen, the flow of H+ back into the matrix through which complex drives ATP synthesis?",
+            "options": [
+              "ATP synthase",
+              "Ubiquinone",
+              "Cytochrome oxidase",
+              "NADH reductase"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Electrons pass down the transport chain and are finally accepted by oxygen, forming water. The energy released pumps H+ into the intermembrane space, and its flow back through ATP synthase drives ATP synthesis."
+      },
+      {
+        "id": "BIO09038",
+        "type": "multi",
+        "cat": "BIO_Ch09",
+        "q": "Which of these are products of one turn of the citric acid cycle?",
+        "options": [
+          "1 ATP",
+          "3 NADH",
+          "1 FADH2",
+          "2 Pyruvate"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Each turn of the citric acid cycle produces one ATP, three NADH and one FADH2. Pyruvate is the input to the pathway, not a product."
+      },
+      {
+        "id": "BIO09039",
+        "type": "saq",
+        "cat": "BIO_Ch09",
+        "q": "In which part of the eukaryotic cell does glycolysis occur?",
+        "answer": "Cytoplasm",
+        "explain": "Glycolysis occurs in the cytoplasm. It breaks down glucose into two molecules of pyruvate and can occur with or without oxygen."
+      },
+      {
+        "id": "BIO09040",
+        "type": "saq",
+        "cat": "BIO_Ch09",
+        "q": "Which molecule is the final electron acceptor of the electron transport chain?",
+        "answer": "Oxygen",
+        "explain": "Electrons are finally passed to oxygen, the final electron acceptor, forming water. This is why oxygen is essential for aerobic respiration."
+      },
+      {
+        "id": "BIO09041",
+        "type": "saq",
+        "cat": "BIO_Ch09",
+        "q": "What is the H+ gradient across the inner mitochondrial membrane called, emphasising its capacity to do work?",
+        "answer": "Proton-motive force",
+        "explain": "The H+ gradient is referred to as the proton-motive force (PMF). It couples the redox reactions of the ETC to ATP synthesis through chemiosmosis."
+      }
+    ]
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "id": "egr-units-07-08",
+  "subject": "English for Medicine",
+  "subjectId": "english_for_medicine",
+  "title": "Grammar in Context – Units 7–8",
+  "formSize": 32,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "EGR07001",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: '___ shown in the diagram, the emergency department is very busy'.",
+        "options": [
+          "As",
+          "In order to",
+          "As well as",
+          "In the case of"
+        ],
+        "correct": 0,
+        "explain": "As shown in, or as shown by, is followed by a noun and is used to refer to a diagram or table. In order to is followed by an infinitive."
+      },
+      {
+        "id": "EGR07002",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: '___ determine whether a break had occurred, the patient was sent to X-ray'.",
+        "options": [
+          "In order to",
+          "As well as",
+          "In the case of",
+          "Known as"
+        ],
+        "correct": 0,
+        "explain": "In order to is followed by an infinitive and gives the purpose of the action. As well as is followed by a noun or gerund."
+      },
+      {
+        "id": "EGR07003",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The ward was organised ___ that patients could be seen quickly'.",
+        "options": [
+          "In such a way",
+          "In order to",
+          "As shown by",
+          "In addition to"
+        ],
+        "correct": 0,
+        "explain": "In such a way that is followed by a subject and verb and describes the result. In order to is followed by an infinitive."
+      },
+      {
+        "id": "EGR07004",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: '___ a priority case, the senior doctor on duty must be notified as soon as possible'.",
+        "options": [
+          "In the case of",
+          "In order to",
+          "As well as",
+          "Known as"
+        ],
+        "correct": 0,
+        "explain": "In the case of is followed by a noun or gerund and introduces a particular topic or case. In order to is followed by an infinitive."
+      },
+      {
+        "id": "EGR07005",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Which phrase is followed by a noun or gerund when adding information?",
+        "options": [
+          "In addition to",
+          "In order to",
+          "In such a way that",
+          "Known as"
+        ],
+        "correct": 0,
+        "explain": "In addition to, like as well as, is followed by a noun or gerund and adds information. In order to takes an infinitive and in such a way that takes a clause."
+      },
+      {
+        "id": "EGR07006",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Which phrase is followed by an infinitive?",
+        "options": [
+          "In order to",
+          "As well as",
+          "In the case of",
+          "In such a way that"
+        ],
+        "correct": 0,
+        "explain": "In order to is followed by an infinitive, as in in order to determine the cause. As well as is followed by a noun or gerund."
+      },
+      {
+        "id": "EGR07007",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Which phrase is followed by a clause with a subject and verb?",
+        "options": [
+          "In such a way that",
+          "In addition to",
+          "As shown by",
+          "Known as"
+        ],
+        "correct": 0,
+        "explain": "In such a way that is followed by a clause with a subject and verb, as in in such a way that pain is minimized. In addition to and as shown by take a noun or gerund."
+      },
+      {
+        "id": "EGR07008",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Which phrase is used to give the special name by which something is known?",
+        "options": [
+          "Known as",
+          "The use of",
+          "Based on",
+          "In the case of"
+        ],
+        "correct": 0,
+        "explain": "Known as is followed by a noun and gives the name given to something, as in a specialist nurse known as a triage nurse. Based on introduces a research basis."
+      },
+      {
+        "id": "EGR07009",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Which phrase means 'on the basis of' or 'using as a foundation'?",
+        "options": [
+          "Based on",
+          "The use of",
+          "In the case of",
+          "As well as"
+        ],
+        "correct": 0,
+        "explain": "Based on is followed by a noun and means on the basis of, as in based on research. The use of refers to using something."
+      },
+      {
+        "id": "EGR07010",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Which phrase introduces the same idea expressed in different words?",
+        "options": [
+          "In other words",
+          "In addition to",
+          "In order to",
+          "In the case of"
+        ],
+        "correct": 0,
+        "explain": "In other words, and looking at it another way, are used to express the same idea in different words. In addition to adds information."
+      },
+      {
+        "id": "EGR07011",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Which phrase is used to say that the same idea can be considered from a different perspective?",
+        "options": [
+          "Looking at it another way",
+          "In addition to that point",
+          "As well as the points above",
+          "In order to explain the point"
+        ],
+        "correct": 0,
+        "explain": "Looking at it another way is used to restate an idea from a different perspective. In addition to adds information to the current point."
+      },
+      {
+        "id": "EGR07012",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Which sentence is grammatically correct?",
+        "options": [
+          "She complained of severe nausea.",
+          "She complained of a severe nausea.",
+          "She complained of many severe nauseas.",
+          "She complained of several nausea."
+        ],
+        "correct": 0,
+        "explain": "Nausea is uncountable, so it is used without a or a plural, as in severe nausea. A severe nausea and several nausea are incorrect because they treat it as countable."
+      },
+      {
+        "id": "EGR07013",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Which sentence is grammatically correct?",
+        "options": [
+          "Fatigue is a common symptom.",
+          "A fatigue is a common symptom.",
+          "Many fatigues are common symptoms.",
+          "Fatigues are common symptoms."
+        ],
+        "correct": 0,
+        "explain": "Fatigue is uncountable, so it is used without a or a plural. The sentence Fatigue is a common symptom is therefore correct."
+      },
+      {
+        "id": "EGR07014",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The doctor gave the patient some ___ about lifestyle'.",
+        "options": [
+          "Advice",
+          "Advices",
+          "Advise",
+          "An advice"
+        ],
+        "correct": 0,
+        "explain": "Advice is an uncountable noun, so it is used without a or a plural. Advise is the verb, as in to advise a patient."
+      },
+      {
+        "id": "EGR07015",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The doctor made a ___ to a specialist'.",
+        "options": [
+          "Referral",
+          "Refer",
+          "Reference",
+          "Referring"
+        ],
+        "correct": 0,
+        "explain": "Referral is the countable noun for the act of referring a patient, so it is used with a. Reference is another noun and refer is the verb."
+      },
+      {
+        "id": "EGR07016",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The ___ of the patient was carried out on admission'.",
+        "options": [
+          "Assessment",
+          "Assess",
+          "Assessing",
+          "Assessed"
+        ],
+        "correct": 0,
+        "explain": "Assessment is the noun formed from the verb assess, and it fits after the article the. Assess is the verb and assessing is its ing-form."
+      },
+      {
+        "id": "EGR07017",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The doctor's ___ of the procedure was clear'.",
+        "options": [
+          "Explanation",
+          "Explain",
+          "Explaining",
+          "Explained"
+        ],
+        "correct": 0,
+        "explain": "Explanation is the noun formed from explain, as in the explanation of the procedure. Explaining is the ing-form of the verb."
+      },
+      {
+        "id": "EGR07018",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The ___ of the new treatment took several months'.",
+        "options": [
+          "Evaluation",
+          "Evaluate",
+          "Evaluating",
+          "Evaluated"
+        ],
+        "correct": 0,
+        "explain": "Evaluation is the noun formed from evaluate and is used with the article the. Evaluate is the verb and evaluating is its ing-form."
+      },
+      {
+        "id": "EGR07019",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The ___ of the data was carried out by two researchers'.",
+        "options": [
+          "Verification",
+          "Verify",
+          "Verifying",
+          "Verified"
+        ],
+        "correct": 0,
+        "explain": "Verification is the noun formed from verify. Verify is the verb and verifying is its ing-form."
+      },
+      {
+        "id": "EGR07020",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The ___ of infection is better than cure'.",
+        "options": [
+          "Prevention",
+          "Prevent",
+          "Preventing",
+          "Prevented"
+        ],
+        "correct": 0,
+        "explain": "Prevention is the noun formed from prevent, as in the prevention of infection. Preventing is the ing-form of the verb."
+      },
+      {
+        "id": "EGR07021",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The ___ of waiting times was a priority'.",
+        "options": [
+          "Reduction",
+          "Reduce",
+          "Reducing",
+          "Reduced"
+        ],
+        "correct": 0,
+        "explain": "Reduction is the noun formed from reduce and is used with the article the. Reducing is the ing-form of the verb."
+      },
+      {
+        "id": "EGR07022",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The doctor expressed ___ for the patient's family'.",
+        "options": [
+          "Sympathy",
+          "Sympathize",
+          "Sympathetic",
+          "Sympathizing"
+        ],
+        "correct": 0,
+        "explain": "Sympathy is the noun formed from sympathize, as in to express sympathy. Sympathetic is an adjective and sympathizing is a verb form."
+      },
+      {
+        "id": "EGR07023",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The ___ of the nurse made the patient feel safe'.",
+        "options": [
+          "Assistance",
+          "Assist",
+          "Assisting",
+          "Assisted"
+        ],
+        "correct": 0,
+        "explain": "Assistance is the noun formed from assist. Assist is the verb and assisting is its ing-form."
+      },
+      {
+        "id": "EGR07024",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The ___ of the patient to the ward took place at noon'.",
+        "options": [
+          "Transfer",
+          "Transferring",
+          "Transferred",
+          "Transferal"
+        ],
+        "correct": 0,
+        "explain": "Transfer can be used as a noun, as in the transfer of the patient. Transferring is a verb form, and transferal is not the unit noun."
+      },
+      {
+        "id": "EGR07025",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Which noun goes with the verb advise?",
+        "options": [
+          "Advice",
+          "Advise",
+          "Advising",
+          "Advised"
+        ],
+        "correct": 0,
+        "explain": "Advice is the noun that corresponds to the verb advise. Advising and advised are verb forms."
+      },
+      {
+        "id": "EGR07026",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The new system was more ___ than the old one'.",
+        "options": [
+          "Efficient",
+          "Efficiency",
+          "Efficiently",
+          "Inefficiency"
+        ],
+        "correct": 0,
+        "explain": "Efficient is the adjective needed after more and before than. Efficiency is a noun and efficiently is an adverb."
+      },
+      {
+        "id": "EGR07027",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "What is the plural of triage nurse?",
+        "options": [
+          "Triage nurses",
+          "Triage nurse",
+          "Triage nursies",
+          "Triage's nurse"
+        ],
+        "correct": 0,
+        "explain": "The plural of a compound noun such as triage nurse is made by adding -s to the second part: triage nurses. The first part stays unchanged."
+      },
+      {
+        "id": "EGR07028",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: '___ gaining informed consent, the consultant explained the procedure'.",
+        "options": [
+          "As well as",
+          "In order to",
+          "In such a way that",
+          "Known as"
+        ],
+        "correct": 0,
+        "explain": "As well as is followed by a noun or gerund and adds information here: as well as gaining informed consent. In order to would need an infinitive."
+      },
+      {
+        "id": "EGR07029",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: '___ the operation, the equipment was checked before the patient was moved'.",
+        "options": [
+          "At the end of",
+          "In order to",
+          "As well as",
+          "Known as"
+        ],
+        "correct": 0,
+        "explain": "At the end of is followed by a noun and refers to the point when something finishes. In order to would need an infinitive."
+      },
+      {
+        "id": "EGR07030",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: '___ the triage nurse, the walking wounded should be treated elsewhere'.",
+        "options": [
+          "From the point of view of",
+          "In order to make use of",
+          "As well as the opinion of",
+          "Based on the report of"
+        ],
+        "correct": 0,
+        "explain": "From the point of view of introduces the perspective from which something is considered. In order to is followed by an infinitive."
+      },
+      {
+        "id": "EGR07031",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Which phrase is used to remind the listener of something already mentioned?",
+        "options": [
+          "As we have seen",
+          "As well as",
+          "In order to",
+          "Known as"
+        ],
+        "correct": 0,
+        "explain": "As we have seen is used to remind the listener of something already mentioned. As well as is followed by a noun or gerund."
+      },
+      {
+        "id": "EGR07032",
+        "type": "mcq",
+        "cat": "EGR_Unit07-08",
+        "q": "Complete the sentence: 'The ___ of the patient's pain was the main aim'.",
+        "options": [
+          "Management",
+          "Manage",
+          "Managing",
+          "Manager"
+        ],
+        "correct": 0,
+        "explain": "Management is the noun formed from manage. Manager is a person, not the act of managing."
+      }
+    ]
+  }
+}

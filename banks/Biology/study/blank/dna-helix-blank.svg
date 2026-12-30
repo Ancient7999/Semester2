@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="Outfit,sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" font-family="Space Mono,monospace" font-size="17" font-weight="bold" fill="var(--text-1,#222)">The DNA double helix — name A to F</text>
+  <line x1="40" y1="330" x2="620" y2="330" stroke="#999" stroke-width="1"/>
+  <g font-size="11.5" fill="var(--text-1,#222)">
+    <text x="60" y="348">A: ____ (sugar–phosphate chain of each strand)</text>
+    <text x="60" y="366">B: ____ (the "rungs" between strands)</text>
+    <text x="60" y="384">C: ____ (the left base pair shown)</text>
+    <text x="340" y="348">D: ____ (the right base pair shown)</text>
+    <text x="340" y="366">E: ____ (direction of the two strands)</text>
+    <text x="340" y="384">F: ____ (the 5-C sugar in DNA)</text>
+  </g>
+  <text x="320" y="412" text-anchor="middle" font-size="11" fill="#666">Hint: in DNA the bases pair A↔ and G↔C; each rung is made of two complementary bases; the two strands run in opposite directions.</text>
+  <g>
+    <path d="M80 60 Q160 40 240 60 T400 60 T560 60" fill="none" stroke="var(--accent-1,#1a73e8)" stroke-width="4"/>
+    <path d="M80 200 Q160 220 240 200 T400 200 T560 200" fill="none" stroke="var(--accent-3,#f9a825)" stroke-width="4"/>
+    <line x1="120" y1="55" x2="120" y2="205" stroke="var(--text-1,#222)" stroke-width="2"/>
+    <line x1="180" y1="47" x2="180" y2="213" stroke="var(--text-1,#222)" stroke-width="2"/>
+    <line x1="240" y1="60" x2="240" y2="200" stroke="var(--text-1,#222)" stroke-width="2"/>
+    <line x1="300" y1="51" x2="300" y2="209" stroke="var(--text-1,#222)" stroke-width="2"/>
+    <line x1="360" y1="58" x2="360" y2="202" stroke="var(--text-1,#222)" stroke-width="2"/>
+    <line x1="420" y1="50" x2="420" y2="210" stroke="var(--text-1,#222)" stroke-width="2"/>
+    <line x1="480" y1="58" x2="480" y2="202" stroke="var(--text-1,#222)" stroke-width="2"/>
+    <line x1="520" y1="54" x2="520" y2="206" stroke="var(--text-1,#222)" stroke-width="2"/>
+    <circle cx="90" cy="45" r="11" fill="var(--accent-0,#b03030)"/><text x="90" y="50" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">A</text>
+    <circle cx="210" cy="30" r="11" fill="var(--accent-0,#b03030)"/><text x="210" y="35" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">B</text>
+    <circle cx="300" cy="228" r="11" fill="var(--accent-0,#b03030)"/><text x="300" y="233" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">C</text>
+    <circle cx="420" cy="228" r="11" fill="var(--accent-0,#b03030)"/><text x="420" y="233" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">D</text>
+    <circle cx="560" cy="110" r="11" fill="var(--accent-0,#b03030)"/><text x="560" y="115" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">E</text>
+    <circle cx="120" cy="228" r="11" fill="var(--accent-0,#b03030)"/><text x="120" y="233" text-anchor="middle" font-size="12" font-weight="bold" fill="#fff">F</text>
+    <text x="118" y="135" text-anchor="end" font-size="12" font-weight="bold" fill="var(--accent-4,#6a1b9a)">?1</text>
+    <text x="122" y="135" font-size="12" font-weight="bold" fill="var(--accent-3,#f9a825)">?2</text>
+    <text x="418" y="135" text-anchor="end" font-size="12" font-weight="bold" fill="var(--accent-4,#6a1b9a)">?3</text>
+    <text x="422" y="135" font-size="12" font-weight="bold" fill="var(--accent-3,#f9a825)">?4</text>
+  </g>
+</svg>

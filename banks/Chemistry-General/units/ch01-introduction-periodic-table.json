@@ -1,0 +1,1253 @@
+{
+  "id": "ch01-introduction-periodic-table",
+  "subject": "Chemistry – General",
+  "subjectId": "chemistry_general",
+  "title": "Chapter 1 – Introduction & Periodic Table",
+  "formSize": 73,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHG01001",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "What is chemistry the study of?",
+        "options": [
+          "Matter",
+          "Energy",
+          "Solutions",
+          "Equations"
+        ],
+        "correct": 0,
+        "explain": "Chemistry is defined as the study of matter. Matter is anything that takes up space and has mass."
+      },
+      {
+        "id": "CHG01002",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which of the following is one of the three states of matter?",
+        "options": [
+          "Gas",
+          "Energy",
+          "Mixture",
+          "Compound"
+        ],
+        "correct": 0,
+        "explain": "Matter exists in three states: gaseous, liquid and solid. Energy, mixtures and compounds are not states of matter."
+      },
+      {
+        "id": "CHG01003",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which statement describes a pure substance?",
+        "options": [
+          "It has only one component.",
+          "It has more than one component.",
+          "It has a nonuniform composition.",
+          "It is a heterogeneous mixture."
+        ],
+        "correct": 0,
+        "explain": "A pure substance has only one component and is either an element or a compound. Mixtures have more than one component."
+      },
+      {
+        "id": "CHG01004",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Intravenous saline solution is classified as which type of matter?",
+        "options": [
+          "Homogeneous mixture",
+          "Heterogeneous mixture",
+          "Pure substance",
+          "Compound"
+        ],
+        "correct": 0,
+        "explain": "Saline solution is uniform throughout, so it is a homogeneous mixture, also called a solution. It is not a pure substance or a compound."
+      },
+      {
+        "id": "CHG01005",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Cloudy urine can signal a bladder infection. How is it classified?",
+        "options": [
+          "Heterogeneous mixture",
+          "Homogeneous mixture",
+          "Pure substance",
+          "Element"
+        ],
+        "correct": 0,
+        "explain": "Cloudy urine has a nonuniform composition, so it is a heterogeneous mixture. A homogeneous mixture would have uniform composition."
+      },
+      {
+        "id": "CHG01006",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which term describes a mixture with uniform composition?",
+        "options": [
+          "Homogeneous",
+          "Heterogeneous",
+          "Compound",
+          "Element"
+        ],
+        "correct": 0,
+        "explain": "A homogeneous mixture has uniform composition and well-mixed particles, as in alcohol and water. A heterogeneous mixture has nonuniform composition."
+      },
+      {
+        "id": "CHG01007",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which statement is true of an element?",
+        "options": [
+          "It consists of one type of atom.",
+          "It contains elements in a fixed ratio.",
+          "It is a mixture of pure substances.",
+          "It is a solution of two or more substances."
+        ],
+        "correct": 0,
+        "explain": "An element is a pure substance made up of one type of atom that generally cannot be changed into a simpler form. A compound contains elements in a fixed ratio."
+      },
+      {
+        "id": "CHG01008",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which statement defines a compound?",
+        "options": [
+          "Two or more elements combined in a definite ratio.",
+          "Two or more pure substances each retaining identity.",
+          "An aggregate of atoms held together by bonds.",
+          "One type of atom that cannot be split simply."
+        ],
+        "correct": 0,
+        "explain": "A compound results from the combination of two or more elements in a definite ratio. Water, H₂O, always has two hydrogen atoms and one oxygen atom."
+      },
+      {
+        "id": "CHG01009",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "In water, the ratio of oxygen to hydrogen by mass is always which value?",
+        "options": [
+          "8:1",
+          "1:8",
+          "2:1",
+          "1:2"
+        ],
+        "correct": 0,
+        "explain": "The law of definite composition gives the oxygen-to-hydrogen mass ratio in water as 16:2, which simplifies to 8:1. This ratio is the same in every sample of water."
+      },
+      {
+        "id": "CHG01010",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which statement about the properties of a compound is correct?",
+        "options": [
+          "They differ from those of its elements.",
+          "They match those of its elements.",
+          "They match one of its elements.",
+          "They are those of a gas at room temperature."
+        ],
+        "correct": 0,
+        "explain": "The physical and chemical properties of a compound differ from those of the elements in it. Hydrogen and oxygen are flammable gases, but water is a nonflammable liquid."
+      },
+      {
+        "id": "CHG01011",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "How can a compound be separated into simpler substances?",
+        "options": [
+          "Chemical means",
+          "Physical means",
+          "Filtration",
+          "Decantation"
+        ],
+        "correct": 0,
+        "explain": "A compound can be separated into simpler substances only by chemical means, not physically. This is part of why it is a pure substance."
+      },
+      {
+        "id": "CHG01012",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which of the following is a diatomic molecule?",
+        "options": [
+          "H₂",
+          "O₃",
+          "H₂O",
+          "CH₄"
+        ],
+        "correct": 0,
+        "explain": "A diatomic molecule contains exactly two atoms, as in H₂, N₂, O₂, Br₂, HCl and CO. O₃, H₂O and CH₄ contain more than two atoms."
+      },
+      {
+        "id": "CHG01013",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which formula represents a polyatomic molecule?",
+        "options": [
+          "NH₃",
+          "N₂",
+          "O₂",
+          "CO"
+        ],
+        "correct": 0,
+        "explain": "A polyatomic molecule contains more than two atoms, such as O₃, H₂O, NH₃ and CH₄. N₂, O₂ and CO are diatomic."
+      },
+      {
+        "id": "CHG01014",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which type of transformation occurs when an ice cube melts into liquid water?",
+        "options": [
+          "Physical change",
+          "Chemical change",
+          "Chemical reaction",
+          "Decomposition"
+        ],
+        "correct": 0,
+        "explain": "A physical change alters appearance without changing composition or identity. Ice and liquid water are both H₂O, so the change is physical."
+      },
+      {
+        "id": "CHG01015",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which statement describes a chemical change?",
+        "options": [
+          "It changes composition through a reaction.",
+          "It changes appearance without changing composition.",
+          "It changes the state of a substance.",
+          "It changes the shape of a substance."
+        ],
+        "correct": 0,
+        "explain": "A chemical change converts a substance into one or more different substances. It can be observed through chemical reactions, such as photosynthesis."
+      },
+      {
+        "id": "CHG01016",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which element is listed as the most abundant in the human body?",
+        "options": [
+          "Oxygen",
+          "Carbon",
+          "Nitrogen",
+          "Hydrogen"
+        ],
+        "correct": 0,
+        "explain": "Oxygen, carbon, hydrogen and nitrogen are the most abundant elements in the human body, and oxygen is listed first. They differ from the elements most common in the earth's crust."
+      },
+      {
+        "id": "CHG01017",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "About how many different elements does the periodic table contain?",
+        "options": [
+          "More than 100",
+          "Exactly 50",
+          "About 20",
+          "Exactly 92"
+        ],
+        "correct": 0,
+        "explain": "The periodic table contains over 100 different elements. Elements are the building blocks of matter and each has a unique chemical symbol."
+      },
+      {
+        "id": "CHG01018",
+        "type": "multi",
+        "cat": "CHG_Ch01",
+        "q": "Which of the following are homogeneous mixtures?",
+        "options": [
+          "Saline solution",
+          "Alcohol and water",
+          "Cloudy urine",
+          "Salt and pepper"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explain": "Saline solution and alcohol and water have uniform composition and are homogeneous mixtures (solutions). Cloudy urine and salt and pepper are heterogeneous mixtures."
+      },
+      {
+        "id": "CHG01019",
+        "type": "matching",
+        "cat": "CHG_Ch01",
+        "q": "Match each type of matter to its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Element"
+          },
+          {
+            "id": "2",
+            "text": "Compound"
+          },
+          {
+            "id": "3",
+            "text": "Homogeneous mixture"
+          },
+          {
+            "id": "4",
+            "text": "Heterogeneous mixture"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "One type of atom that cannot be split simply"
+          },
+          {
+            "id": "B",
+            "text": "Uniform composition with well-mixed particles"
+          },
+          {
+            "id": "C",
+            "text": "Nonuniform composition such as salt and pepper"
+          },
+          {
+            "id": "D",
+            "text": "Two or more elements combined in a fixed ratio"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "D",
+          "3": "B",
+          "4": "C"
+        },
+        "explain": "An element is one type of atom, whereas a compound combines elements in a definite ratio. Homogeneous mixtures have uniform composition and heterogeneous mixtures do not."
+      },
+      {
+        "id": "CHG01020",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "In every reaction, total reactant weight equals total product weight. Which law is this?",
+        "options": [
+          "Conservation of mass",
+          "Definite composition",
+          "Periodic law",
+          "Combining ratios"
+        ],
+        "correct": 0,
+        "explain": "The law of conservation of mass states that mass is neither created nor destroyed in a chemical reaction. The total mass of the reactants therefore equals the total mass of the products."
+      },
+      {
+        "id": "CHG01021",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Every sample of water has elements in the same fixed mass proportion. Which law describes this?",
+        "options": [
+          "Definite composition",
+          "Conservation of mass",
+          "Periodic law",
+          "Henry's law"
+        ],
+        "correct": 0,
+        "explain": "The law of definite composition states that any sample of a pure chemical substance always has the same elements in the same definite proportion of mass. For water, the O:H mass ratio is always 8:1."
+      },
+      {
+        "id": "CHG01022",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "The modern periodic table arranges elements in order of increasing what?",
+        "options": [
+          "Atomic number",
+          "Atomic mass",
+          "Mass number",
+          "Neutron number"
+        ],
+        "correct": 0,
+        "explain": "The elements are arranged in order of increasing atomic numbers. When arranged by increasing number of protons, the properties of the elements repeat at regular intervals."
+      },
+      {
+        "id": "CHG01023",
+        "type": "matching",
+        "cat": "CHG_Ch01",
+        "q": "Match each law to the statement it makes.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Conservation of mass"
+          },
+          {
+            "id": "2",
+            "text": "Definite composition"
+          },
+          {
+            "id": "3",
+            "text": "Periodic law"
+          },
+          {
+            "id": "4",
+            "text": "Dalton's atomic theory"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "A pure substance always has the same elements in a fixed mass proportion"
+          },
+          {
+            "id": "B",
+            "text": "Matter consists of tiny particles called atoms"
+          },
+          {
+            "id": "C",
+            "text": "Total reactant weight equals total product weight"
+          },
+          {
+            "id": "D",
+            "text": "Properties repeat at regular intervals with increasing proton count"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "A",
+          "3": "D",
+          "4": "B"
+        },
+        "explain": "Conservation of mass keeps total mass unchanged, and definite composition fixes the mass proportion of a pure substance. The periodic law describes repeating properties, while Dalton's theory describes atoms as the tiny particles of matter."
+      },
+      {
+        "id": "CHG01024",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "The atomic number (Z) equals the number of which particles?",
+        "options": [
+          "Protons",
+          "Neutrons",
+          "Electrons and neutrons",
+          "Protons and neutrons"
+        ],
+        "correct": 0,
+        "explain": "The atomic number Z is the number of protons in the nucleus. In a neutral atom, the number of electrons also equals Z."
+      },
+      {
+        "id": "CHG01025",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "An atom has 19 protons and 20 neutrons. What is its mass number?",
+        "options": [
+          "39",
+          "19",
+          "20",
+          "38"
+        ],
+        "correct": 0,
+        "explain": "Mass number A equals protons plus neutrons. Here A = 19 + 20 = 39."
+      },
+      {
+        "id": "CHG01026",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Fluorine-19 has atomic number 9. How many neutrons does it contain?",
+        "options": [
+          "10",
+          "9",
+          "19",
+          "28"
+        ],
+        "correct": 0,
+        "explain": "The number of neutrons equals the mass number minus the atomic number. For fluorine-19, 19 − 9 = 10 neutrons."
+      },
+      {
+        "id": "CHG01027",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "How many protons and electrons does ²⁷₁₃Al³⁺ have?",
+        "options": [
+          "13 protons, 10 electrons",
+          "13 protons, 16 electrons",
+          "10 protons, 13 electrons",
+          "13 protons, 13 electrons"
+        ],
+        "correct": 0,
+        "explain": "Aluminium has atomic number 13, so the ion has 13 protons. A 3+ charge means three electrons were lost, leaving 13 − 3 = 10 electrons."
+      },
+      {
+        "id": "CHG01028",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which of the following is a polyatomic ion?",
+        "options": [
+          "OH⁻",
+          "Cl⁻",
+          "Ca²⁺",
+          "Al³⁺"
+        ],
+        "correct": 0,
+        "explain": "A polyatomic ion contains more than one atom; OH⁻ is an example, along with CN⁻, NH₄⁺ and NO₃⁻. Cl⁻, Ca²⁺ and Al³⁺ are monatomic ions."
+      },
+      {
+        "id": "CHG01029",
+        "type": "multi",
+        "cat": "CHG_Ch01",
+        "q": "Which of the following are cations?",
+        "options": [
+          "Na⁺",
+          "Ca²⁺",
+          "Cl⁻",
+          "O²⁻"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explain": "Cations are positively charged ions formed when an atom loses electrons, such as Na⁺ and Ca²⁺. Cl⁻ and O²⁻ are negatively charged anions."
+      },
+      {
+        "id": "CHG01030",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Isotopes are atoms of the same element that differ in what?",
+        "options": [
+          "Number of neutrons",
+          "Number of protons",
+          "Atomic number",
+          "Number of electrons"
+        ],
+        "correct": 0,
+        "explain": "Isotopes have the same atomic number (same number of protons) but different mass numbers. The difference in mass number comes from a different number of neutrons."
+      },
+      {
+        "id": "CHG01031",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Hydrogen-1, deuterium and tritium are examples of what?",
+        "options": [
+          "Isotopes",
+          "Ions",
+          "Molecules",
+          "Polyatomic ions"
+        ],
+        "correct": 0,
+        "explain": "These are the three hydrogen isotopes. Hydrogen has 1 proton and 0 neutrons, deuterium has 1 proton and 1 neutron, and tritium has 1 proton and 2 neutrons."
+      },
+      {
+        "id": "CHG01032",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which property is true of radioactive isotopes?",
+        "options": [
+          "They spontaneously decay",
+          "They have zero mass",
+          "They contain no protons",
+          "They are chemically inert"
+        ],
+        "correct": 0,
+        "explain": "Some isotopes are radioactive because they spontaneously decay, giving off energy in the form of rays and subatomic particles. They can be used as tracers and are mutagenic."
+      },
+      {
+        "id": "CHG01033",
+        "type": "multi",
+        "cat": "CHG_Ch01",
+        "q": "Which medical uses for low-level radiation are listed in the course?",
+        "options": [
+          "MRI",
+          "CT",
+          "Nuclear medicine",
+          "Dialysis"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "MRI, CT and nuclear medicine are listed as medical uses for low-level radiation. Dialysis is not a radiation-based use."
+      },
+      {
+        "id": "CHG01034",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Radioactive isotopes that can cause cancer are described as what?",
+        "options": [
+          "Mutagenic",
+          "Tracers",
+          "Stable",
+          "Inert"
+        ],
+        "correct": 0,
+        "explain": "Radioactive isotopes are mutagenic, meaning they can cause cancer. They can also be used as tracers in medicine."
+      },
+      {
+        "id": "CHG01035",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which elements are components of major biological molecules?",
+        "options": [
+          "H, C, O, N, P, S",
+          "K, Na, Cl",
+          "Ca, Mg",
+          "Cd, Hg, Pb"
+        ],
+        "correct": 0,
+        "explain": "H, C, O, N, P and S are the components of major biological molecules. K, Na and Cl are responsible for fluid balance and nerve transmission."
+      },
+      {
+        "id": "CHG01036",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which elements are responsible for fluid balance and nerve transmission?",
+        "options": [
+          "K, Na, Cl",
+          "Ca, Mg",
+          "H, C, O, N",
+          "Zn, Fe, Cu"
+        ],
+        "correct": 0,
+        "explain": "K, Na and Cl are responsible for fluid balance and nerve transmission. Ca and Mg are necessary for bones and nerve function."
+      },
+      {
+        "id": "CHG01037",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which elements are necessary for bones and nerve function?",
+        "options": [
+          "Ca, Mg",
+          "K, Na, Cl",
+          "Zn, Fe, Cu",
+          "Cd, Hg, Pb"
+        ],
+        "correct": 0,
+        "explain": "Ca and Mg are necessary for bones and nerve function. K, Na and Cl handle fluid balance and nerve transmission."
+      },
+      {
+        "id": "CHG01038",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which set lists heavy metals that are toxic to living systems?",
+        "options": [
+          "Cd, Hg, Pb",
+          "Ca, Mg",
+          "K, Na, Cl",
+          "Zn, Fe, Cu"
+        ],
+        "correct": 0,
+        "explain": "Cd, Hg and Pb are the heavy metals listed as toxic to living systems. Zn, Sr, Fe, Cu, Co and Mn are essential in very small quantities for human metabolism."
+      },
+      {
+        "id": "CHG01039",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which set lists the elements needed in very small quantities for human metabolism?",
+        "options": [
+          "Zn, Sr, Fe, Cu, Co, Mn",
+          "Cd, Sr, Fe, Cu, Co, Mn",
+          "Zn, Sr, Ca, Cu, Co, Mn",
+          "Zn, Sr, Fe, Cu, Co, Pb"
+        ],
+        "correct": 0,
+        "explain": "Zn, Sr, Fe, Cu, Co and Mn are needed in very small quantities for human metabolism. Cd, Pb and Ca belong to other groups in the table of biological elements."
+      },
+      {
+        "id": "CHG01040",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "What is the name for the horizontal rows of the periodic table?",
+        "options": [
+          "Periods",
+          "Groups",
+          "Families",
+          "Columns"
+        ],
+        "correct": 0,
+        "explain": "The horizontal rows of the periodic table are called periods. There are seven periods, and the elements in each period have the same number of electron shells."
+      },
+      {
+        "id": "CHG01041",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "What is another name for a vertical column of the periodic table?",
+        "options": [
+          "Group",
+          "Period",
+          "Series",
+          "Shell"
+        ],
+        "correct": 0,
+        "explain": "Vertical columns are called groups or families. Elements in the same group have similar chemical and physical properties."
+      },
+      {
+        "id": "CHG01042",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which elements belong to Group 1A?",
+        "options": [
+          "Li, Na, K, Rb, Cs, Fr",
+          "Be, Mg, Ca, Sr, Ba, Ra",
+          "F, Cl, Br, I, At",
+          "He, Ne, Ar, Kr, Xe, Rn"
+        ],
+        "correct": 0,
+        "explain": "Group 1A elements, Li, Na, K, Rb, Cs and Fr, are the alkali metals. Group 2A holds the alkaline earth metals and Group 7A the halogens."
+      },
+      {
+        "id": "CHG01043",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "What is the family name for Group 2A elements?",
+        "options": [
+          "Alkaline earth metals",
+          "Alkali metal elements",
+          "Halogen elements",
+          "Noble gas elements"
+        ],
+        "correct": 0,
+        "explain": "Group 2A elements Be, Mg, Ca, Sr, Ba and Ra are called alkaline earth metals. Group 1A elements are the alkali metals."
+      },
+      {
+        "id": "CHG01044",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which group contains the halogens?",
+        "options": [
+          "Group 7A",
+          "Group 1A",
+          "Group 2A",
+          "Group 8A"
+        ],
+        "correct": 0,
+        "explain": "Group 7A elements F, Cl, Br, I and At are the halogens. Group 8A elements are the noble gases."
+      },
+      {
+        "id": "CHG01045",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which elements are called noble gases?",
+        "options": [
+          "He, Ne, Ar, Kr, Xe, Rn",
+          "F, Cl, Br, I, At",
+          "Li, Na, K, Rb, Cs, Fr",
+          "Be, Mg, Ca, Sr, Ba, Ra"
+        ],
+        "correct": 0,
+        "explain": "Group 8A elements He, Ne, Ar, Kr, Xe and Rn are the noble gases. They are monoatomic and do not form ionic compounds with metals."
+      },
+      {
+        "id": "CHG01046",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "The periodic table's three broad classes are main, transition and what?",
+        "options": [
+          "Rare earth",
+          "Metalloid",
+          "Halogen",
+          "Alkali"
+        ],
+        "correct": 0,
+        "explain": "The three broad classes are main (representative), transition metals, and rare earth (lanthanides and actinides). Halogens and alkali metals are families within the main group."
+      },
+      {
+        "id": "CHG01047",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which physical property is characteristic of metals?",
+        "options": [
+          "High electrical conductivity",
+          "Poor electrical conductivity",
+          "Brittle in solid state",
+          "Good heat insulation"
+        ],
+        "correct": 0,
+        "explain": "Metals have high electrical conductivity, high thermal conductivity, metallic luster, and are malleable and ductile. Nonmetals are poor conductors and brittle."
+      },
+      {
+        "id": "CHG01048",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which physical property is characteristic of nonmetals?",
+        "options": [
+          "Brittle in solid state",
+          "Malleable",
+          "Ductile",
+          "High thermal conductivity"
+        ],
+        "correct": 0,
+        "explain": "Nonmetals are brittle in the solid state and are poor conductors of heat and electricity. Metals are malleable, ductile and good conductors."
+      },
+      {
+        "id": "CHG01049",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which property of metals means they can be drawn into wires?",
+        "options": [
+          "Ductile",
+          "Malleable",
+          "Brittle",
+          "Lustrous"
+        ],
+        "correct": 0,
+        "explain": "Ductile means a metal can be drawn into wires, while malleable means it can be hammered into sheets. Nonmetals are brittle and not ductile."
+      },
+      {
+        "id": "CHG01050",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which property of metals means they can be hammered into sheets?",
+        "options": [
+          "Malleable",
+          "Ductile",
+          "Brittle",
+          "Lustrous"
+        ],
+        "correct": 0,
+        "explain": "Malleable means a metal can be hammered into sheets. Ductile means it can be drawn into wires."
+      },
+      {
+        "id": "CHG01051",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Metals typically have how many electrons in their outer shell?",
+        "options": [
+          "Three or fewer",
+          "Four or more",
+          "Exactly six",
+          "Exactly eight"
+        ],
+        "correct": 0,
+        "explain": "Metals have few outer-shell electrons, three or fewer. Nonmetals have outer shells containing four or more electrons."
+      },
+      {
+        "id": "CHG01052",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "What type of bonding characterizes the solid state of metals?",
+        "options": [
+          "Metallic bonding",
+          "Ionic bonding",
+          "Covalent bonding",
+          "Hydrogen bonding"
+        ],
+        "correct": 0,
+        "explain": "The solid state of metals is characterized by metallic bonding. Nonmetals form covalent bonds with other nonmetals."
+      },
+      {
+        "id": "CHG01053",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which statement about a nonmetal is correct?",
+        "options": [
+          "They form covalent bonds with other nonmetals.",
+          "They form ionic compounds with nonmetals.",
+          "Their outer shells hold three or fewer electrons.",
+          "They are all solid at room temperature."
+        ],
+        "correct": 0,
+        "explain": "Nonmetals form ionic compounds with metals and molecular (covalent) compounds with nonmetals. Their outer shells hold four or more electrons, and they may be solid, liquid or gas."
+      },
+      {
+        "id": "CHG01054",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Noble gases are described as what kind of molecules?",
+        "options": [
+          "Monoatomic",
+          "Diatomic",
+          "Polyatomic",
+          "Triatomic"
+        ],
+        "correct": 0,
+        "explain": "Noble gases are monoatomic, while most nonmetals form covalently bonded molecules. Diatomic molecules contain two atoms and polyatomic molecules more than two."
+      },
+      {
+        "id": "CHG01055",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Copper aids in the absorption of which mineral from the intestine?",
+        "options": [
+          "Iron",
+          "Calcium",
+          "Sodium",
+          "Potassium"
+        ],
+        "correct": 0,
+        "explain": "Copper aids in the absorption of iron from the intestine and facilitates iron metabolism. It is also critical for hemoglobin and red blood cell formation in bone marrow."
+      },
+      {
+        "id": "CHG01056",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Copper is critical for the formation of hemoglobin and red blood cells in which tissue?",
+        "options": [
+          "Bone marrow",
+          "Liver",
+          "Kidney",
+          "Spleen"
+        ],
+        "correct": 0,
+        "explain": "Copper is critical for the formation of hemoglobin and red blood cells in the bone marrow. It also aids iron absorption from the intestine."
+      },
+      {
+        "id": "CHG01057",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Copper is necessary for the synthesis of which connective-tissue protein?",
+        "options": [
+          "Collagen",
+          "Hemoglobin",
+          "Cholesterol",
+          "Keratin"
+        ],
+        "correct": 0,
+        "explain": "Copper is necessary for the synthesis of collagen, a major protein component of connective tissue. It also helps form hemoglobin and red blood cells."
+      },
+      {
+        "id": "CHG01058",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which symptom is associated with copper deficiency?",
+        "options": [
+          "Anemia",
+          "Greenish ring around the cornea",
+          "Cirrhosis of the liver",
+          "Copper in the urine"
+        ],
+        "correct": 0,
+        "explain": "Copper deficiency causes anemia, decreased red and white blood cell counts, heart disease and other defects. The greenish corneal ring and cirrhosis belong to Wilson's disease from copper excess."
+      },
+      {
+        "id": "CHG01059",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "In Wilson's disease, excess copper accumulates in which sites?",
+        "options": [
+          "Cornea, liver, kidneys, brain",
+          "Cornea, lungs, heart, spleen",
+          "Liver, lungs, pancreas, skin",
+          "Kidneys, heart, brain, bone"
+        ],
+        "correct": 0,
+        "explain": "Wilson's disease is a genetic disorder in which excess copper cannot be removed and accumulates in the cornea of the eye, liver, kidneys and brain. This produces a greenish ring around the cornea and cirrhosis."
+      },
+      {
+        "id": "CHG01060",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which eye sign is associated with Wilson's disease?",
+        "options": [
+          "Greenish ring around the cornea",
+          "Yellowish ring around the iris",
+          "Clouding of the eye lens",
+          "Loss of peripheral vision"
+        ],
+        "correct": 0,
+        "explain": "Wilson's disease shows a greenish ring around the cornea, along with cirrhosis of the liver and copper in the urine. It can be treated with medication and diet modification if recognised early."
+      },
+      {
+        "id": "CHG01061",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which treatment is described for Wilson's disease?",
+        "options": [
+          "Medication and diet modification",
+          "Surgery and radiation",
+          "Antibiotics and bed rest",
+          "Iron supplements and dialysis"
+        ],
+        "correct": 0,
+        "explain": "Wilson's disease can be treated with medication and diet modification with moderate success. Treatment works best if the disease is recognised early, before permanent tissue damage."
+      },
+      {
+        "id": "CHG01062",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which set lists all four items shown for each element in the periodic table?",
+        "options": [
+          "Name, atomic number, symbol, atomic mass",
+          "Name, mass number, isotope, symbol",
+          "Name, atomic number, neutrons, electrons",
+          "Name, symbol, valence, oxidation state"
+        ],
+        "correct": 0,
+        "explain": "The periodic table entry shows the element name, atomic number, chemical symbol and atomic mass. Atomic number is the number of protons in its atom."
+      },
+      {
+        "id": "CHG01063",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "What does the atomic mass value in a periodic table entry represent?",
+        "options": [
+          "Mass of one atom of the element.",
+          "Mass of one mole of the element.",
+          "Mass of the protons of the element.",
+          "Mass of one electron of the element."
+        ],
+        "correct": 0,
+        "explain": "Atomic mass is the mass of one atom of the element, expressed in atomic mass units. Atomic number, by contrast, is the number of protons in its atom."
+      },
+      {
+        "id": "CHG01064",
+        "type": "saq",
+        "cat": "CHG_Ch01",
+        "q": "Name the four most abundant elements in the human body.",
+        "answer": "Oxygen, carbon, hydrogen, nitrogen",
+        "accept": [
+          "Oxygen, carbon, hydrogen, nitrogen",
+          "Oxygen, carbon, hydrogen and nitrogen",
+          "O, C, H, N"
+        ],
+        "explain": "The four most abundant elements in the human body are oxygen, carbon, hydrogen and nitrogen. They differ from the elements most common in the earth's crust."
+      },
+      {
+        "id": "CHG01065",
+        "type": "saq",
+        "cat": "CHG_Ch01",
+        "q": "Name the two types of pure substances.",
+        "answer": "Elements and compounds",
+        "accept": [
+          "Elements and compounds",
+          "Elements, compounds",
+          "Compounds and elements"
+        ],
+        "explain": "A pure substance is either an element or a compound. Elements have one type of atom, while compounds combine elements in a definite ratio."
+      },
+      {
+        "id": "CHG01066",
+        "type": "saq",
+        "cat": "CHG_Ch01",
+        "q": "Which law states that total reactant weight equals total product weight during a reaction?",
+        "answer": "Conservation of mass",
+        "accept": [
+          "Conservation of mass",
+          "The law of conservation of mass",
+          "Law of conservation of mass"
+        ],
+        "explain": "The law of conservation of mass states that mass is neither created nor destroyed in a chemical reaction. Therefore total mass of reactants equals total mass of products."
+      },
+      {
+        "id": "CHG01067",
+        "type": "stepped",
+        "cat": "CHG_Ch01",
+        "q": "Use the notation ¹⁹₉F to work through the composition of a fluorine atom.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many protons does a fluorine-19 atom with Z = 9 contain?",
+            "options": [
+              "9 protons",
+              "19 protons",
+              "10 protons",
+              "28 protons"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "In the neutral fluorine-19 atom with 9 protons, how many electrons are present?",
+            "options": [
+              "9 electrons",
+              "19 electrons",
+              "10 electrons",
+              "28 electrons"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "The fluorine atom has 9 protons and 9 electrons. How many neutrons does the fluorine-19 atom contain?",
+            "options": [
+              "10 neutrons",
+              "9 neutrons",
+              "19 neutrons",
+              "28 neutrons"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Fluorine has Z = 9, so it has 9 protons and, when neutral, 9 electrons. Mass number 19 = protons + neutrons gives 19 − 9 = 10 neutrons."
+      },
+      {
+        "id": "CHG01068",
+        "type": "stepped",
+        "cat": "CHG_Ch01",
+        "q": "Consider the aluminium ion ²⁷₁₃Al³⁺ and work through its particle counts.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many protons does ²⁷₁₃Al³⁺ contain?",
+            "options": [
+              "13 protons",
+              "10 protons",
+              "27 protons",
+              "16 protons"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "How many electrons does the Al³⁺ ion with 13 protons contain?",
+            "options": [
+              "10 electrons",
+              "13 electrons",
+              "16 electrons",
+              "3 electrons"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "The Al³⁺ ion has 13 protons and 10 electrons. How many neutrons does ²⁷₁₃Al³⁺ contain?",
+            "options": [
+              "14 neutrons",
+              "13 neutrons",
+              "27 neutrons",
+              "10 neutrons"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Aluminium has Z = 13, giving 13 protons, and the 3+ charge means 3 electrons are lost so 13 − 3 = 10 electrons remain. The mass number 27 gives 27 − 13 = 14 neutrons."
+      },
+      {
+        "id": "CHG01069",
+        "type": "stepped",
+        "cat": "CHG_Ch01",
+        "q": "Use the composition scheme to classify a sample of water, H₂O.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Water (H₂O) contains two elements in a fixed ratio. What is it?",
+            "options": [
+              "Compound",
+              "Element",
+              "Heterogeneous mixture",
+              "Solution"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The compound water can be separated into hydrogen and oxygen by what means?",
+            "options": [
+              "Chemical means",
+              "Physical means",
+              "Filtration",
+              "Decantation"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "The compound water is a liquid, while hydrogen and oxygen are gases. Which conclusion follows?",
+            "options": [
+              "Properties differ from its elements",
+              "Elements keep their properties",
+              "Water is a heterogeneous mixture",
+              "Water is an element"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Water is a compound because two elements, hydrogen and oxygen, are combined in a definite 2:1 ratio. It can be separated only by chemical means, and its liquid, nonflammable behaviour differs from the gaseous, flammable elements."
+      },
+      {
+        "id": "CHG01070",
+        "type": "stepped",
+        "cat": "CHG_Ch01",
+        "q": "Use the layout of the periodic table across its rows.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What are the horizontal rows of the periodic table called?",
+            "options": [
+              "Periods",
+              "Groups",
+              "Families",
+              "Columns"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The periods are horizontal rows. How many periods are there?",
+            "options": [
+              "7",
+              "8",
+              "18",
+              "6"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Within the 7 periods, elements in one period share which feature?",
+            "options": [
+              "Same number of electron shells",
+              "Same number of protons",
+              "Same number of neutrons",
+              "Same number of valence electrons"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Horizontal rows are periods, and the table has 7 periods. Elements in the same period have the same number of electron shells."
+      },
+      {
+        "id": "CHG01071",
+        "type": "stepped",
+        "cat": "CHG_Ch01",
+        "q": "Use outer-shell electrons and ion formation to classify elements.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many electrons does a metal typically have in its outer shell?",
+            "options": [
+              "Three or fewer",
+              "Four or more",
+              "Exactly six",
+              "Exactly eight"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "A metal with three or fewer outer electrons forms which kind of ion?",
+            "options": [
+              "Cation by losing electrons",
+              "Anion by gaining electrons",
+              "Cation by gaining electrons",
+              "Anion by losing electrons"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "A cation by losing electrons forms an ionic compound with which type of element?",
+            "options": [
+              "Nonmetal",
+              "Metal",
+              "Noble gas",
+              "Metalloid"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Metals have three or fewer outer-shell electrons and lose them to form cations. Those cations bond ionically with nonmetals, which gain electrons to form anions."
+      },
+      {
+        "id": "CHG01072",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which of the following is a one-letter chemical symbol?",
+        "options": [
+          "C",
+          "Ca",
+          "Cu",
+          "Cl"
+        ],
+        "correct": 0,
+        "explain": "Carbon is represented by the one-letter symbol C. Calcium, copper and chlorine use two-letter symbols, where the second letter is lowercase."
+      },
+      {
+        "id": "CHG01073",
+        "type": "mcq",
+        "cat": "CHG_Ch01",
+        "q": "Which particles are located inside the nucleus of an atom?",
+        "options": [
+          "Protons and neutrons",
+          "Protons and electrons",
+          "Neutrons and electrons",
+          "Electrons"
+        ],
+        "correct": 0,
+        "explain": "Protons and neutrons make up the nucleus at the centre of the atom. Electrons move outside the nucleus in shells around it."
+      }
+    ]
+  }
+}

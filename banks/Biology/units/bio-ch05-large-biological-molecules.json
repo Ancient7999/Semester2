@@ -1,0 +1,1436 @@
+{
+  "id": "bio-ch05-large-biological-molecules",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 5 – The Structure and Function of Large Biological Molecules",
+  "formSize": 91,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO05001",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which list gives the four classes of large biological molecules?",
+        "options": [
+          "Carbohydrates, lipids, proteins and nucleic acids.",
+          "Carbohydrates, lipids, proteins and vitamins.",
+          "Carbohydrates, lipids, proteins and minerals.",
+          "Carbohydrates, lipids, proteins and water."
+        ],
+        "correct": 0,
+        "explain": "All living things are made up of four classes of large biological molecules: carbohydrates, lipids, proteins and nucleic acids. Lipids include fats, phospholipids and steroids."
+      },
+      {
+        "id": "BIO05002",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "What is a polymer?",
+        "options": [
+          "A long molecule made of many similar building blocks.",
+          "A small molecule with a single reactive group.",
+          "A large molecule containing carbon and hydrogen.",
+          "A molecule that separates from water."
+        ],
+        "correct": 0,
+        "explain": "A polymer is a long molecule consisting of many similar building blocks. These small building-block molecules are called monomers."
+      },
+      {
+        "id": "BIO05003",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which small building-block molecules make up a polymer?",
+        "options": [
+          "Monomers",
+          "Polymers",
+          "Isomers",
+          "Polypeptides"
+        ],
+        "correct": 0,
+        "explain": "A polymer is a long molecule built from many similar small molecules called monomers. Three of the four classes of life's organic molecules are polymers."
+      },
+      {
+        "id": "BIO05004",
+        "type": "multi",
+        "cat": "BIO_Ch05",
+        "q": "Which classes of life's organic molecules are polymers?",
+        "options": [
+          "Carbohydrates",
+          "Proteins",
+          "Nucleic acids",
+          "Lipids"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Carbohydrates, proteins and nucleic acids are polymers built from monomers. Lipids do not form polymers and are not big enough to be considered macromolecules."
+      },
+      {
+        "id": "BIO05005",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which class of large biological molecules does not form polymers?",
+        "options": [
+          "Lipids",
+          "Proteins",
+          "Carbohydrates",
+          "Nucleic acids"
+        ],
+        "correct": 0,
+        "explain": "Lipids are the one class of large biological molecules that do not form polymers. They are not considered macromolecules."
+      },
+      {
+        "id": "BIO05006",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which process joins two monomers by removing a water molecule?",
+        "options": [
+          "Dehydration reaction",
+          "Hydrolysis",
+          "Hydrogenation",
+          "Complementary base pairing"
+        ],
+        "correct": 0,
+        "explain": "A dehydration reaction occurs when two monomers bond together through the loss of a water molecule. Hydrolysis is the reverse process."
+      },
+      {
+        "id": "BIO05007",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "During a dehydration reaction, one monomer provides a hydroxyl group and the other provides what?",
+        "options": [
+          "A hydrogen atom",
+          "A phosphate group",
+          "An amino group",
+          "A methyl group"
+        ],
+        "correct": 0,
+        "explain": "In a dehydration reaction, one monomer provides a hydroxyl group while the other provides a hydrogen atom. A water molecule is lost as the monomers bond."
+      },
+      {
+        "id": "BIO05008",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which reaction breaks polymers into monomers by adding water?",
+        "options": [
+          "Hydrolysis",
+          "Dehydration",
+          "Hydrogenation",
+          "Isomerisation"
+        ],
+        "correct": 0,
+        "explain": "Hydrolysis is the addition of water that disassembles polymers into monomers. It is essentially the reverse of the dehydration reaction."
+      },
+      {
+        "id": "BIO05009",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "The simplest carbohydrates are called what?",
+        "options": [
+          "Monosaccharides",
+          "Disaccharides",
+          "Polysaccharides",
+          "Nucleotides"
+        ],
+        "correct": 0,
+        "explain": "The simplest carbohydrates are monosaccharides, or single sugars. Carbohydrate macromolecules are polysaccharides, polymers of many sugar building blocks."
+      },
+      {
+        "id": "BIO05010",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "A polysaccharide is a polymer composed of many building blocks of what kind?",
+        "options": [
+          "Sugars",
+          "Amino acids",
+          "Nucleotides",
+          "Fatty acids"
+        ],
+        "correct": 0,
+        "explain": "Carbohydrate macromolecules are polysaccharides, polymers composed of many sugar building blocks. Starch and cellulose are examples."
+      },
+      {
+        "id": "BIO05011",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Monosaccharides usually have molecular formulas that are multiples of what?",
+        "options": [
+          "CH2O",
+          "NH2",
+          "COOH",
+          "C6H12O6"
+        ],
+        "correct": 0,
+        "explain": "Monosaccharides usually have molecular formulas that are multiples of CH2O. Glucose, C6H12O6, is the most common monosaccharide."
+      },
+      {
+        "id": "BIO05012",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which sugar is the most common monosaccharide?",
+        "options": [
+          "Glucose",
+          "Sucrose",
+          "Glycogen",
+          "Cellulose"
+        ],
+        "correct": 0,
+        "explain": "Glucose, C6H12O6, is the most common monosaccharide. It is a major fuel for cellular work and a building block of polysaccharides."
+      },
+      {
+        "id": "BIO05013",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Monosaccharides are classified by the number of carbons and by what?",
+        "options": [
+          "The location of their carbonyl group",
+          "The colour of their solution",
+          "The number of phosphate groups",
+          "The length of their hydrocarbon tails"
+        ],
+        "correct": 0,
+        "explain": "Monosaccharides are classified by the location of the carbonyl group as aldoses or ketoses, and by the number of carbons in the carbon skeleton. Hexoses, pentoses and trioses are common sugars."
+      },
+      {
+        "id": "BIO05014",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "How many carbon atoms does a hexose contain?",
+        "options": [
+          "Six",
+          "Three",
+          "Five",
+          "Twelve"
+        ],
+        "correct": 0,
+        "explain": "Hexoses are six-carbon sugars such as glucose. Pentoses have five carbons and trioses have three."
+      },
+      {
+        "id": "BIO05015",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "What do many monosaccharides form when dissolved in water?",
+        "options": [
+          "Ring structures",
+          "Double helices",
+          "Microfibrils",
+          "Peptide bonds"
+        ],
+        "correct": 0,
+        "explain": "Although sugars are often drawn as linear skeletons, in aqueous solutions many of them form rings. The ring forms differ between alpha and beta glucose."
+      },
+      {
+        "id": "BIO05016",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Monosaccharides serve as a major fuel for cells through which process?",
+        "options": [
+          "Cellular respiration",
+          "Photosynthesis",
+          "Transcription",
+          "Translation"
+        ],
+        "correct": 0,
+        "explain": "Monosaccharides serve as a major fuel for cellular work, for example as glucose is broken down through cellular respiration. They are also raw material for building amino acids and fatty acids."
+      },
+      {
+        "id": "BIO05017",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "A disaccharide is formed when a dehydration reaction joins what?",
+        "options": [
+          "Two monosaccharides",
+          "Two fatty acids",
+          "Many amino acids",
+          "Two nucleotides"
+        ],
+        "correct": 0,
+        "explain": "A disaccharide is formed when a dehydration reaction joins two monosaccharides. A covalent glycosidic linkage forms between them."
+      },
+      {
+        "id": "BIO05018",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "What is the covalent bond between two monosaccharides called?",
+        "options": [
+          "Glycosidic linkage",
+          "Peptide bond",
+          "Ester linkage",
+          "Hydrogen bond"
+        ],
+        "correct": 0,
+        "explain": "A glycosidic linkage is the covalent bond that joins two monosaccharides into a disaccharide. Sucrose and lactose are examples of disaccharides."
+      },
+      {
+        "id": "BIO05019",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which disaccharide is transported from leaves to roots by plants?",
+        "options": [
+          "Sucrose",
+          "Lactose",
+          "Glycogen",
+          "Cellulose"
+        ],
+        "correct": 0,
+        "explain": "Plants transport carbohydrates from leaves to roots as sucrose. Lactose in milk is a different disaccharide."
+      },
+      {
+        "id": "BIO05020",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Lactose in milk forms by joining glucose with which sugar?",
+        "options": [
+          "Galactose",
+          "Amylose",
+          "Glycogen",
+          "Cellulose"
+        ],
+        "correct": 0,
+        "explain": "Lactose in milk is formed by joining glucose with galactose. Both are monosaccharides."
+      },
+      {
+        "id": "BIO05021",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "The structure and function of a polysaccharide are determined by its sugar monomers and by what?",
+        "options": [
+          "The positions of its glycosidic linkages",
+          "The length of its hydrocarbon tails",
+          "The number of phosphate groups present",
+          "The sequence of its nucleotide bases"
+        ],
+        "correct": 0,
+        "explain": "The structure and function of a polysaccharide are determined by its sugar monomers and by the positions of its glycosidic linkages. Alpha and beta linkages produce different shapes."
+      },
+      {
+        "id": "BIO05022",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which storage polysaccharide do plants store as granules within chloroplasts?",
+        "options": [
+          "Starch",
+          "Glycogen",
+          "Cellulose",
+          "Chitin"
+        ],
+        "correct": 0,
+        "explain": "Plants store surplus starch as granules within chloroplasts and other plastids. Starch consists entirely of glucose monomers."
+      },
+      {
+        "id": "BIO05023",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which form of starch is unbranched?",
+        "options": [
+          "Amylose",
+          "Amylopectin",
+          "Glycogen",
+          "Chitin"
+        ],
+        "correct": 0,
+        "explain": "The simplest form of starch is amylose, which is unbranched. Amylopectin is a somewhat branched form."
+      },
+      {
+        "id": "BIO05024",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Glycogen is a storage polysaccharide found in which organisms?",
+        "options": [
+          "Animals",
+          "Plants",
+          "Fungi",
+          "Bacteria"
+        ],
+        "correct": 0,
+        "explain": "Glycogen is a storage polysaccharide in animals. Plants use starch for storage instead."
+      },
+      {
+        "id": "BIO05025",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Where do humans and other vertebrates store glycogen mainly?",
+        "options": [
+          "Liver and muscle cells",
+          "Chloroplasts and plastids",
+          "Exoskeletons and cell walls",
+          "Nuclei and ribosomes"
+        ],
+        "correct": 0,
+        "explain": "Humans and other vertebrates store glycogen mainly in liver and muscle cells. Hydrolysis releases glucose when the demand for sugar increases."
+      },
+      {
+        "id": "BIO05026",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which polysaccharide is a major component of the tough wall of plant cells?",
+        "options": [
+          "Cellulose",
+          "Starch",
+          "Glycogen",
+          "Chitin"
+        ],
+        "correct": 0,
+        "explain": "Cellulose is a major component of the tough walls of plant cells. Like starch, cellulose is a polymer of glucose, but the glycosidic linkages differ."
+      },
+      {
+        "id": "BIO05027",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "The difference between starch and cellulose is based on which two ring forms of glucose?",
+        "options": [
+          "Alpha and beta",
+          "Cis and trans",
+          "Aldose and ketose",
+          "Purine and pyrimidine"
+        ],
+        "correct": 0,
+        "explain": "The difference between the two polysaccharides is based on two ring forms of glucose, alpha and beta. Polymers of alpha glucose are helical, while polymers of beta glucose are straight."
+      },
+      {
+        "id": "BIO05028",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Parallel cellulose molecules are held together to form strong units called what?",
+        "options": [
+          "Microfibrils",
+          "Chloroplasts",
+          "Ribosomes",
+          "Amylopectins"
+        ],
+        "correct": 0,
+        "explain": "Parallel cellulose molecules are held together and grouped into units called microfibrils. These form strong building materials for plants and for making paper and cotton."
+      },
+      {
+        "id": "BIO05029",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "In humans, cellulose passes through the digestive tract as what?",
+        "options": [
+          "Insoluble fibre",
+          "A saturated fat",
+          "Stored glycogen",
+          "A nucleotide"
+        ],
+        "correct": 0,
+        "explain": "Cellulose in human food passes through the digestive tract as insoluble fibre. Some microbes use enzymes to digest cellulose."
+      },
+      {
+        "id": "BIO05030",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Cows and termites digest cellulose with the help of what?",
+        "options": [
+          "Symbiotic microbes",
+          "Chlorophyll",
+          "Insulin",
+          "Platelets"
+        ],
+        "correct": 0,
+        "explain": "Many herbivores, from cows to termites, have symbiotic relationships with microbes that use enzymes to digest cellulose. The microbes break the cellulose down for their hosts."
+      },
+      {
+        "id": "BIO05031",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Chitin is a structural polysaccharide found in the exoskeleton of which animals?",
+        "options": [
+          "Arthropods",
+          "Mammals",
+          "Fish",
+          "Birds"
+        ],
+        "correct": 0,
+        "explain": "Chitin is found in the exoskeleton of arthropods. It also provides structural support for the cell walls of many fungi."
+      },
+      {
+        "id": "BIO05032",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "What is the unifying feature of lipids?",
+        "options": [
+          "They have little or no affinity for water.",
+          "They are all built from identical monomers.",
+          "They all contain nitrogen and phosphorus.",
+          "They dissolve readily in water."
+        ],
+        "correct": 0,
+        "explain": "The unifying feature of lipids is having little or no affinity for water. They are hydrophobic because they consist mostly of hydrocarbons, which form nonpolar covalent bonds."
+      },
+      {
+        "id": "BIO05033",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which are the three most biologically important types of lipids?",
+        "options": [
+          "Fats, phospholipids and steroids",
+          "Fats, proteins and nucleic acids",
+          "Sugars, amino acids and nucleotides",
+          "Cellulose, chitin and starch"
+        ],
+        "correct": 0,
+        "explain": "The most biologically important lipids are fats, phospholipids and steroids. Lipids are the only class of large biological molecules that does not form polymers."
+      },
+      {
+        "id": "BIO05034",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Fats are constructed from which two types of smaller molecules?",
+        "options": [
+          "Glycerol and fatty acids",
+          "Glycerol and amino acids",
+          "Fatty acids and nucleotides",
+          "Steroids and phospholipids"
+        ],
+        "correct": 0,
+        "explain": "Fats are constructed from two types of smaller molecules: glycerol and fatty acids. Three fatty acids are joined to glycerol to form a fat."
+      },
+      {
+        "id": "BIO05035",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Glycerol is a three-carbon alcohol with which group attached to each carbon?",
+        "options": [
+          "Hydroxyl",
+          "Carboxyl",
+          "Amino",
+          "Phosphate"
+        ],
+        "correct": 0,
+        "explain": "Glycerol is a three-carbon alcohol with a hydroxyl group attached to each carbon. A fatty acid consists of a carboxyl group attached to a long carbon skeleton."
+      },
+      {
+        "id": "BIO05036",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "A fatty acid consists of a carboxyl group attached to what?",
+        "options": [
+          "A long carbon skeleton",
+          "A four-ring skeleton",
+          "A pentose sugar",
+          "A phosphate group"
+        ],
+        "correct": 0,
+        "explain": "A fatty acid consists of a carboxyl group attached to a long carbon skeleton. Fat molecules also contain a glycerol backbone."
+      },
+      {
+        "id": "BIO05037",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "In a fat, three fatty acids are joined to glycerol by which bond type?",
+        "options": [
+          "Ester linkage",
+          "Peptide bond",
+          "Glycosidic linkage",
+          "Hydrogen bond"
+        ],
+        "correct": 0,
+        "explain": "In a fat, three fatty acids are joined to glycerol by an ester linkage. This creates a triacylglycerol, or triglyceride."
+      },
+      {
+        "id": "BIO05038",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "A fat made of glycerol joined to three fatty acids is called what?",
+        "options": [
+          "Triacylglycerol",
+          "Phospholipid",
+          "Steroid",
+          "Polypeptide"
+        ],
+        "correct": 0,
+        "explain": "Three fatty acids joined to glycerol by ester linkages create a triacylglycerol, or triglyceride. This is the main form of stored fat."
+      },
+      {
+        "id": "BIO05039",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Saturated fatty acids have which feature?",
+        "options": [
+          "The maximum number of hydrogen atoms and no double bonds.",
+          "One or more carbon-carbon double bonds in the chain.",
+          "Chains that lack carbon atoms altogether.",
+          "A carbon skeleton of four fused rings."
+        ],
+        "correct": 0,
+        "explain": "Saturated fatty acids have the maximum number of hydrogen atoms possible and no double bonds. Unsaturated fatty acids have one or more double bonds."
+      },
+      {
+        "id": "BIO05040",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Saturated fats are what at room temperature?",
+        "options": [
+          "Solid",
+          "Liquid",
+          "Gas",
+          "Clear"
+        ],
+        "correct": 0,
+        "explain": "Fats made from saturated fatty acids are solid at room temperature. Most animal fats, such as lard and butter, are saturated."
+      },
+      {
+        "id": "BIO05041",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which fats are usually unsaturated?",
+        "options": [
+          "Plant and fish fats",
+          "Lard and butter",
+          "Most animal fats",
+          "Tallow and suet"
+        ],
+        "correct": 0,
+        "explain": "Plant fats such as olive oil and fish fats such as cod liver oil are usually unsaturated. Most animal fats are saturated."
+      },
+      {
+        "id": "BIO05042",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "A diet rich in saturated fats may contribute to cardiovascular disease through what?",
+        "options": [
+          "Plaque deposits",
+          "Loss of red blood cells",
+          "Excess urine production",
+          "Low blood sugar"
+        ],
+        "correct": 0,
+        "explain": "A diet rich in saturated fats may contribute to cardiovascular disease through plaque deposits. Hydrogenation can convert unsaturated fats to saturated fats."
+      },
+      {
+        "id": "BIO05043",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Hydrogenation converts unsaturated fats into saturated fats by doing what?",
+        "options": [
+          "Adding hydrogen",
+          "Removing water",
+          "Adding phosphate",
+          "Removing glycerol"
+        ],
+        "correct": 0,
+        "explain": "Hydrogenation is the process of converting unsaturated fats to saturated fats by adding hydrogen. It is used in making foods such as peanut butter and margarine."
+      },
+      {
+        "id": "BIO05044",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "What is a major function of fats?",
+        "options": [
+          "Energy storage",
+          "Transport of oxygen",
+          "Defence against foreign substances",
+          "Catalysing reactions"
+        ],
+        "correct": 0,
+        "explain": "The major function of fats is energy storage. Humans and other mammals store their fat in adipose cells."
+      },
+      {
+        "id": "BIO05045",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "In which cells do mammals store their fat?",
+        "options": [
+          "Adipose cells",
+          "Epidermal cells",
+          "Muscle cells",
+          "Nerve cells"
+        ],
+        "correct": 0,
+        "explain": "Humans and other mammals store their fat in adipose cells. Adipose tissue also cushions vital organs and insulates the body."
+      },
+      {
+        "id": "BIO05046",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "A phospholipid has two fatty acids and a phosphate group attached to what?",
+        "options": [
+          "Glycerol",
+          "A four-ring steroid skeleton",
+          "A pentose sugar",
+          "A nitrogenous base"
+        ],
+        "correct": 0,
+        "explain": "In a phospholipid, two fatty acids and a phosphate group are attached to glycerol. The phosphate group and its attachments form a hydrophilic head."
+      },
+      {
+        "id": "BIO05047",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "When phospholipids are added to water, what do they form?",
+        "options": [
+          "A bilayer",
+          "A double helix",
+          "Microfibrils",
+          "A polypeptide"
+        ],
+        "correct": 0,
+        "explain": "When phospholipids are added to water, they self-assemble into a bilayer with the hydrophobic tails pointing toward the interior. Phospholipids are the major component of all cell membranes."
+      },
+      {
+        "id": "BIO05048",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Steroids are lipids with a carbon skeleton consisting of what?",
+        "options": [
+          "Four fused rings",
+          "A straight hydrocarbon chain",
+          "Three fatty acids",
+          "Many glucose units"
+        ],
+        "correct": 0,
+        "explain": "Steroids are lipids characterised by a carbon skeleton consisting of four fused rings. Cholesterol is an important steroid."
+      },
+      {
+        "id": "BIO05049",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Cholesterol is an important component of animal cell membranes and a precursor for what?",
+        "options": [
+          "Sex hormones",
+          "Fatty acids",
+          "Nucleotides",
+          "Amino acids"
+        ],
+        "correct": 0,
+        "explain": "Cholesterol is a component in animal cell membranes and acts as a precursor for sex hormones. It is synthesised in the liver and can also come from the diet."
+      },
+      {
+        "id": "BIO05050",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "High blood levels of cholesterol may contribute to which condition?",
+        "options": [
+          "Atherosclerosis",
+          "Anaemia",
+          "Diabetes insipidus",
+          "Albinism"
+        ],
+        "correct": 0,
+        "explain": "High cholesterol levels in the blood may contribute to atherosclerosis. Cholesterol is transported in the blood as lipoproteins."
+      },
+      {
+        "id": "BIO05051",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Androstenedione is a pro-hormone for oestrogen and which other hormone?",
+        "options": [
+          "Testosterone",
+          "Insulin",
+          "Adrenaline",
+          "Thyroxine"
+        ],
+        "correct": 0,
+        "explain": "Androstenedione is a pro-hormone that gives rise to oestrogen and testosterone. Both are steroid sex hormones made from cholesterol."
+      },
+      {
+        "id": "BIO05052",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Proteins account for what percentage of the dry mass of most cells?",
+        "options": [
+          "More than 50%",
+          "Less than 1%",
+          "About 10%",
+          "Exactly 25%"
+        ],
+        "correct": 0,
+        "explain": "Proteins account for more than 50% of the dry mass of most cells. They carry out many different functions."
+      },
+      {
+        "id": "BIO05053",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which of these is a function of proteins?",
+        "options": [
+          "Defence against foreign substances",
+          "Long-term energy storage",
+          "Forming the plant cell wall",
+          "Carrying the genetic code"
+        ],
+        "correct": 0,
+        "explain": "Protein functions include structural support, storage, transport, cellular communications, movement and defence against foreign substances. Long-term energy storage is the main function of fats."
+      },
+      {
+        "id": "BIO05054",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "How many amino acids are used to build proteins?",
+        "options": [
+          "20",
+          "4",
+          "64",
+          "100"
+        ],
+        "correct": 0,
+        "explain": "Tens of thousands of different proteins are derived from a set of 20 amino acids. Amino acids differ in their properties because of their side chains."
+      },
+      {
+        "id": "BIO05055",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Amino acids differ from each other mainly because of which part?",
+        "options": [
+          "Their R groups",
+          "Their amino groups",
+          "Their carboxyl groups",
+          "Their hydrogen atoms"
+        ],
+        "correct": 0,
+        "explain": "Amino acids differ in their properties due to differing side chains called R groups. All amino acids share a carboxyl group and an amino group."
+      },
+      {
+        "id": "BIO05056",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "What is the asymmetric atom at the centre of an amino acid called?",
+        "options": [
+          "Alpha carbon",
+          "Beta carbon",
+          "C-terminus",
+          "N-terminus"
+        ],
+        "correct": 0,
+        "explain": "At the centre of an amino acid is an asymmetric carbon atom called the alpha carbon. It is attached to an amino group, a carboxyl group, a hydrogen atom and an R group."
+      },
+      {
+        "id": "BIO05057",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "The bond that links two amino acids in a protein is called what?",
+        "options": [
+          "Peptide bond",
+          "Ester linkage",
+          "Glycosidic linkage",
+          "Hydrogen bond"
+        ],
+        "correct": 0,
+        "explain": "Amino acids are linked by covalent peptide bonds. A polymer of amino acids is called a polypeptide."
+      },
+      {
+        "id": "BIO05058",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "What is a polypeptide?",
+        "options": [
+          "A polymer of amino acids",
+          "A polymer of nucleotides",
+          "A polymer of monosaccharides",
+          "A polymer of fatty acids"
+        ],
+        "correct": 0,
+        "explain": "A polypeptide is a polymer of amino acids linked by peptide bonds. Polypeptides range in length from a few to more than a thousand amino acids."
+      },
+      {
+        "id": "BIO05059",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which end of a polypeptide carries the carboxyl group?",
+        "options": [
+          "The C-terminus",
+          "The N-terminus",
+          "The R group",
+          "The alpha carbon"
+        ],
+        "correct": 0,
+        "explain": "Each polypeptide has an amino end called the N-terminus and a carboxyl end called the C-terminus. The kind and sequence of side chains determine the chemical nature of the molecule."
+      },
+      {
+        "id": "BIO05060",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "The primary structure of a protein is what?",
+        "options": [
+          "Its unique sequence of amino acids",
+          "Its coils and folds",
+          "Its interactions among R groups",
+          "Its multiple polypeptide chains"
+        ],
+        "correct": 0,
+        "explain": "The primary structure of a protein is its unique sequence of amino acids. The sequence of amino acids determines the protein's three-dimensional structure."
+      },
+      {
+        "id": "BIO05061",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which level of protein structure consists of coils and folds in the polypeptide chain?",
+        "options": [
+          "Secondary structure",
+          "Primary structure",
+          "Tertiary structure",
+          "Quaternary structure"
+        ],
+        "correct": 0,
+        "explain": "Secondary structure consists of coils and folds in the polypeptide chain, such as alpha helices and beta sheets. They are produced by hydrogen bonds."
+      },
+      {
+        "id": "BIO05062",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Tertiary structure is determined by interactions among what?",
+        "options": [
+          "Various side chains known as R groups.",
+          "The sequence of amino acids.",
+          "Two or more polypeptide chains.",
+          "Amino and carboxyl groups."
+        ],
+        "correct": 0,
+        "explain": "Tertiary structure is determined by interactions among various side chains, or R groups. These interactions include hydrogen bonds and ionic bonds."
+      },
+      {
+        "id": "BIO05063",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Quaternary structure results when a protein consists of what?",
+        "options": [
+          "Multiple polypeptide chains",
+          "A single alpha helix",
+          "A single coiled region",
+          "No amino acid chains"
+        ],
+        "correct": 0,
+        "explain": "Quaternary structure results when a protein consists of multiple polypeptide chains. Haemoglobin is a globular protein of four polypeptides."
+      },
+      {
+        "id": "BIO05064",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Haemoglobin is made of how many polypeptide chains?",
+        "options": [
+          "Four",
+          "One",
+          "Two",
+          "Six"
+        ],
+        "correct": 0,
+        "explain": "Haemoglobin is a globular protein consisting of four polypeptides: two alpha and two beta chains. Its quaternary structure depends on these chains coming together."
+      },
+      {
+        "id": "BIO05065",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "A protein's function usually depends on its ability to do what?",
+        "options": [
+          "Recognise and bind to another molecule",
+          "Store energy in adipose tissue",
+          "Form glycosidic linkages with water",
+          "Separate from water in a bilayer"
+        ],
+        "correct": 0,
+        "explain": "A protein's function usually depends on its ability to recognise and bind to some other molecule. The specific activities of proteins result from their intricate three-dimensional architecture."
+      },
+      {
+        "id": "BIO05066",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Proteins shaped like long fibres rather than roughly spherical are called what?",
+        "options": [
+          "Fibrous proteins",
+          "Globular proteins",
+          "Conjugated proteins",
+          "Simple proteins"
+        ],
+        "correct": 0,
+        "explain": "Many proteins are roughly spherical, known as globular proteins. Others are shaped like long fibres and are called fibrous proteins."
+      },
+      {
+        "id": "BIO05067",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "The amino acid sequence of a polypeptide is programmed by a unit of inheritance called what?",
+        "options": [
+          "Gene",
+          "Nucleoside",
+          "Copolymer",
+          "Ester"
+        ],
+        "correct": 0,
+        "explain": "The amino acid sequence of a polypeptide is programmed by a unit of inheritance called a gene. Genes are made of DNA."
+      },
+      {
+        "id": "BIO05068",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Genes are made of DNA, which is a polymer of monomers called what?",
+        "options": [
+          "Nucleotides",
+          "Amino acids",
+          "Monosaccharides",
+          "Fatty acids"
+        ],
+        "correct": 0,
+        "explain": "Genes are made of DNA, a nucleic acid made of monomers called nucleotides. DNA and RNA are the two types of nucleic acids."
+      },
+      {
+        "id": "BIO05069",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which two types of nucleic acids exist?",
+        "options": [
+          "DNA and RNA",
+          "DNA and ATP",
+          "RNA and protein",
+          "Starch and cellulose"
+        ],
+        "correct": 0,
+        "explain": "The two types of nucleic acids are deoxyribonucleic acid, DNA, and ribonucleic acid, RNA. DNA provides directions for its own replication and directs the synthesis of mRNA."
+      },
+      {
+        "id": "BIO05070",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which process is summarised by the sequence DNA → RNA → protein?",
+        "options": [
+          "Gene expression",
+          "Hydrogenation",
+          "Hydrolysis",
+          "Dehydration"
+        ],
+        "correct": 0,
+        "explain": "Gene expression is the process by which DNA directs protein synthesis through mRNA, as in DNA → RNA → protein. Protein synthesis occurs on ribosomes."
+      },
+      {
+        "id": "BIO05071",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Each nucleotide consists of a nitrogenous base, one or more phosphate groups and which type of carbohydrate?",
+        "options": [
+          "A pentose sugar",
+          "A hexose sugar",
+          "A four-ring steroid",
+          "A glycerol molecule"
+        ],
+        "correct": 0,
+        "explain": "Each nucleotide consists of a nitrogenous base, a pentose sugar and one or more phosphate groups. The portion of a nucleotide without the phosphate group is called a nucleoside."
+      },
+      {
+        "id": "BIO05072",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "A nucleoside is a nucleotide without a what?",
+        "options": [
+          "Phosphate group",
+          "Nitrogenous base",
+          "Pentose sugar",
+          "Hydrogen bond"
+        ],
+        "correct": 0,
+        "explain": "The portion of a nucleotide without the phosphate group is called a nucleoside. A nucleoside with at least one phosphate attached to the 5' carbon is a nucleotide."
+      },
+      {
+        "id": "BIO05073",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which of the following are pyrimidines?",
+        "options": [
+          "Cytosine, thymine and uracil",
+          "Adenine and guanine",
+          "Adenine, guanine and thymine",
+          "Cytosine and guanine"
+        ],
+        "correct": 0,
+        "explain": "Pyrimidines include cytosine, thymine and uracil. Purines include adenine and guanine."
+      },
+      {
+        "id": "BIO05074",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which nitrogenous base is found only in DNA and not in RNA?",
+        "options": [
+          "Thymine",
+          "Uracil",
+          "Cytosine",
+          "Guanine"
+        ],
+        "correct": 0,
+        "explain": "Thymine is found only in DNA, and uracil only in RNA. Cytosine and guanine are found in both."
+      },
+      {
+        "id": "BIO05075",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "What is the sugar found in RNA?",
+        "options": [
+          "Ribose",
+          "Deoxyribose",
+          "Glucose",
+          "Galactose"
+        ],
+        "correct": 0,
+        "explain": "The sugar in DNA is deoxyribose and the sugar in RNA is ribose. Deoxyribose lacks an oxygen atom on the second carbon in the ring."
+      },
+      {
+        "id": "BIO05076",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Adjacent nucleotides in a polynucleotide are joined by a bond formed between what?",
+        "options": [
+          "A 3' carbon and a 5' carbon.",
+          "Two 5' carbons.",
+          "Two nitrogenous bases.",
+          "Two phosphate groups."
+        ],
+        "correct": 0,
+        "explain": "Adjacent nucleotides are joined by covalent bonds between the hydroxyl group on the 3' carbon of one nucleotide and the phosphate on the 5' carbon of the next. The result is a sugar-phosphate backbone."
+      },
+      {
+        "id": "BIO05077",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "In the DNA double helix, the two backbones run in opposite 5' → 3' directions. What is this arrangement called?",
+        "options": [
+          "Antiparallel",
+          "Complementary",
+          "Parallel",
+          "Helical"
+        ],
+        "correct": 0,
+        "explain": "In the DNA double helix, the two backbones run in opposite 5' → 3' directions, an arrangement called antiparallel. The bases point inward and form hydrogen bonds."
+      },
+      {
+        "id": "BIO05078",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "In DNA, adenine pairs with which nitrogenous base?",
+        "options": [
+          "Thymine",
+          "Uracil",
+          "Guanine",
+          "Cytosine"
+        ],
+        "correct": 0,
+        "explain": "In DNA, adenine pairs with thymine and guanine pairs with cytosine. This complementary base pairing holds the two strands together."
+      },
+      {
+        "id": "BIO05079",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "In RNA, adenine pairs with which nitrogenous base?",
+        "options": [
+          "Uracil",
+          "Thymine",
+          "Cytosine",
+          "Guanine"
+        ],
+        "correct": 0,
+        "explain": "In RNA, adenine pairs with uracil, and thymine is not present. RNA usually exists as a single strand that can fold into shapes."
+      },
+      {
+        "id": "BIO05080",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which molecule carries amino acids to the ribosome during translation?",
+        "options": [
+          "Transfer RNA (tRNA)",
+          "Messenger RNA (mRNA)",
+          "Ribosomal RNA (rRNA)",
+          "DNA"
+        ],
+        "correct": 0,
+        "explain": "Transfer RNA, tRNA, carries amino acids to the ribosome and matches them to the coded mRNA. A tRNA molecule is about 80 nucleotides in length."
+      },
+      {
+        "id": "BIO05081",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which molecule carries instructions for polypeptide synthesis to the ribosome?",
+        "options": [
+          "Messenger RNA (mRNA)",
+          "Transfer RNA (tRNA)",
+          "Ribosomal RNA (rRNA)",
+          "DNA"
+        ],
+        "correct": 0,
+        "explain": "Messenger RNA, mRNA, carries the instructions for polypeptide synthesis from DNA to the ribosome. Transfer RNA brings the amino acids."
+      },
+      {
+        "id": "BIO05082",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which molecule forms the protein polymer chain in the ribosome?",
+        "options": [
+          "Ribosomal RNA (rRNA)",
+          "Messenger RNA (mRNA)",
+          "Transfer RNA (tRNA)",
+          "DNA"
+        ],
+        "correct": 0,
+        "explain": "Ribosomal RNA, rRNA, forms the protein polymer chain in the ribosome. Messenger RNA carries the coded instructions and transfer RNA brings amino acids."
+      },
+      {
+        "id": "BIO05083",
+        "type": "matching",
+        "cat": "BIO_Ch05",
+        "q": "Match each level of protein structure with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Primary structure"
+          },
+          {
+            "id": "2",
+            "text": "Secondary structure"
+          },
+          {
+            "id": "3",
+            "text": "Tertiary structure"
+          },
+          {
+            "id": "4",
+            "text": "Quaternary structure"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "The unique sequence of amino acids"
+          },
+          {
+            "id": "B",
+            "text": "Coils and folds in the polypeptide chain"
+          },
+          {
+            "id": "C",
+            "text": "Interactions among side chains known as R groups"
+          },
+          {
+            "id": "D",
+            "text": "Multiple polypeptide chains joined into one protein"
+          },
+          {
+            "id": "E",
+            "text": "A sugar-phosphate backbone with nitrogenous bases"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D"
+        },
+        "explain": "Primary structure is the unique sequence of amino acids, secondary structure consists of coils and folds in the polypeptide chain, tertiary structure depends on interactions among R groups, and quaternary structure arises from multiple polypeptide chains. The unused description, a sugar-phosphate backbone with nitrogenous bases, belongs to a nucleic acid."
+      },
+      {
+        "id": "BIO05084",
+        "type": "matching",
+        "cat": "BIO_Ch05",
+        "q": "Match each type of RNA with its role.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Messenger RNA"
+          },
+          {
+            "id": "2",
+            "text": "Transfer RNA"
+          },
+          {
+            "id": "3",
+            "text": "Ribosomal RNA"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Carries instructions for polypeptide synthesis to the ribosome"
+          },
+          {
+            "id": "B",
+            "text": "Carries amino acids to the ribosome"
+          },
+          {
+            "id": "C",
+            "text": "Forms the protein polymer chain during translation"
+          },
+          {
+            "id": "D",
+            "text": "A double helix of two antiparallel strands"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C"
+        },
+        "explain": "Messenger RNA carries the instructions for polypeptide synthesis to the ribosome, transfer RNA brings amino acids to the ribosome, and ribosomal RNA forms the protein polymer chain. The unused description, a double helix of antiparallel strands, belongs to DNA."
+      },
+      {
+        "id": "BIO05085",
+        "type": "stepped",
+        "cat": "BIO_Ch05",
+        "q": "Trace how a protein is built from its amino acid sequence.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which bond joins amino acids into a polypeptide?",
+            "options": [
+              "Peptide bond",
+              "Ester linkage",
+              "Glycosidic linkage",
+              "Hydrogen bond"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The amino acid sequence of a polypeptide linked by peptide bonds is which level of protein structure?",
+            "options": [
+              "Primary structure",
+              "Secondary structure",
+              "Tertiary structure",
+              "Quaternary structure"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Which level of protein structure consists of coils and folds in the primary structure?",
+            "options": [
+              "Secondary structure",
+              "Tertiary structure",
+              "Quaternary structure",
+              "Amino acid sequence"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "Interactions among R groups of a folded secondary structure produce which level?",
+            "options": [
+              "Tertiary structure",
+              "Primary structure",
+              "Quaternary structure",
+              "Peptide bond"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "5",
+            "prompt": "Which level arises when several polypeptide chains with tertiary structure come together, as in haemoglobin?",
+            "options": [
+              "Quaternary structure",
+              "Primary structure",
+              "Secondary structure",
+              "Amino acid sequence"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Amino acids are joined by peptide bonds into a polypeptide, whose unique sequence of amino acids is its primary structure. Secondary structure consists of coils and folds, tertiary structure arises from interactions among R groups, and quaternary structure arises when multiple polypeptide chains come together."
+      },
+      {
+        "id": "BIO05086",
+        "type": "stepped",
+        "cat": "BIO_Ch05",
+        "q": "Trace how a nucleotide is built and how the two strands pair their bases.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which sugar is found in a nucleotide of DNA?",
+            "options": [
+              "Deoxyribose",
+              "Ribose",
+              "Glucose",
+              "Galactose"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Which nucleic acid is built from nucleotides containing deoxyribose?",
+            "options": [
+              "DNA",
+              "RNA",
+              "Protein",
+              "Starch"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "In DNA, adenine pairs with which base?",
+            "options": [
+              "Thymine",
+              "Uracil",
+              "Guanine",
+              "Cytosine"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "In DNA, guanine pairs with which base?",
+            "options": [
+              "Cytosine",
+              "Thymine",
+              "Adenine",
+              "Uracil"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The sugar in DNA is deoxyribose, and a nucleotide also contains a nitrogenous base and one or more phosphate groups. In DNA, adenine pairs with thymine and guanine pairs with cytosine."
+      },
+      {
+        "id": "BIO05087",
+        "type": "multi",
+        "cat": "BIO_Ch05",
+        "q": "Which of the following are functions of proteins?",
+        "options": [
+          "Structural support",
+          "Transport",
+          "Defence against foreign substances",
+          "Long-term energy storage"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Protein functions include structural support, transport and defence against foreign substances. Long-term energy storage is the main function of fats."
+      },
+      {
+        "id": "BIO05088",
+        "type": "saq",
+        "cat": "BIO_Ch05",
+        "q": "What is the covalent bond between two amino acids called?",
+        "answer": "Peptide bond",
+        "explain": "Amino acids are linked by peptide bonds to form a polypeptide. A polypeptide is a polymer of amino acids."
+      },
+      {
+        "id": "BIO05089",
+        "type": "saq",
+        "cat": "BIO_Ch05",
+        "q": "What is the covalent bond between two monosaccharides called?",
+        "answer": "Glycosidic linkage",
+        "explain": "A glycosidic linkage is the covalent bond between two monosaccharides. It forms when a dehydration reaction joins the two sugars."
+      },
+      {
+        "id": "BIO05090",
+        "type": "saq",
+        "cat": "BIO_Ch05",
+        "q": "What are the small building-block molecules that make up a polymer called?",
+        "answer": "Monomers",
+        "explain": "A polymer is a long molecule consisting of many similar building blocks called monomers. Carbohydrates, proteins and nucleic acids are the three classes of polymers."
+      },
+      {
+        "id": "BIO05091",
+        "type": "mcq",
+        "cat": "BIO_Ch05",
+        "q": "Which two nitrogenous bases belong to the purine family?",
+        "options": [
+          "Adenine and guanine",
+          "Cytosine and thymine",
+          "Thymine and uracil",
+          "Cytosine and uracil"
+        ],
+        "correct": 0,
+        "explain": "Purines include adenine and guanine, whereas cytosine, thymine and uracil are pyrimidines. Thymine is found only in DNA and uracil only in RNA."
+      }
+    ]
+  }
+}

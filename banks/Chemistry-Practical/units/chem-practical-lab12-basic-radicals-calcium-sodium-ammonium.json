@@ -1,0 +1,323 @@
+{
+  "id": "chem-practical-lab12-basic-radicals-calcium-sodium-ammonium",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 12 – Identification of Basic Radicals: Calcium, Sodium and Ammonium",
+  "formSize": 19,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP12001",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "Which flame colour confirms Ca²⁺?",
+        "options": [
+          "Brick red",
+          "Apple green",
+          "Golden yellow",
+          "Violet"
+        ],
+        "correct": 0,
+        "explain": "In the flame test, the compound is introduced on a steel spatula into the flame. A brick red flame confirms the presence of Ca²⁺, while barium gives an apple green flame."
+      },
+      {
+        "id": "CHP12002",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "A calcium salt gives a white precipitate with NH₄Cl, NH₄OH and (NH₄)₂CO₃. Which group cation is present?",
+        "options": [
+          "Group V",
+          "Group III",
+          "Group IV",
+          "Group VI"
+        ],
+        "correct": 0,
+        "explain": "A white precipitate with NH₄Cl, NH₄OH and solid (NH₄)₂CO₃ shows that a Group V cation is present. Calcium is a Group V cation and is precipitated as calcium carbonate."
+      },
+      {
+        "id": "CHP12003",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "A calcium salt gives no precipitate with dilute HCl. Which group is ruled out?",
+        "options": [
+          "Group I",
+          "Group II",
+          "Group III",
+          "Group V"
+        ],
+        "correct": 0,
+        "explain": "No white precipitate with dilute HCl shows that a Group I basic radical is absent. Calcium gives no precipitate with HCl, HCl + H₂S, NH₄Cl + NH₄OH or NH₄Cl + NH₄OH + H₂S."
+      },
+      {
+        "id": "CHP12004",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "Calcium sulphate is used as which surgical material?",
+        "options": [
+          "Plaster of Paris",
+          "Plaster of zinc",
+          "Baking powder",
+          "Saline solution"
+        ],
+        "correct": 0,
+        "explain": "Calcium sulphate (CaSO₄) is used as surgical plaster of Paris. Calcium phosphate is the main stiff structural compound of bone."
+      },
+      {
+        "id": "CHP12005",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "Calcium phosphate forms the main stiff structural compound of which tissue?",
+        "options": [
+          "Bone",
+          "Skin",
+          "Liver",
+          "Blood"
+        ],
+        "correct": 0,
+        "explain": "Calcium phosphate (Ca₃(PO₄)₂) forms the main stiff structural compound of bone. Calcium is the main component of teeth and bones and is also important for muscle function."
+      },
+      {
+        "id": "CHP12006",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "Over 99% of total body calcium is found in which structures?",
+        "options": [
+          "Teeth and bones",
+          "Muscles and liver",
+          "Blood and lymph",
+          "Skin and hair"
+        ],
+        "correct": 0,
+        "explain": "Over 99% of total body calcium is found in teeth and bones. Calcium comprises about 1.5% of the total body weight and is responsible for blood clotting and hormone secretion."
+      },
+      {
+        "id": "CHP12007",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "Calcium is responsible for blood clotting and which other process?",
+        "options": [
+          "Hormone secretion",
+          "Oxygen transport",
+          "Bile production",
+          "Urine formation"
+        ],
+        "correct": 0,
+        "explain": "Calcium is responsible for blood clotting and hormone secretion. It is also important for muscle function and makes up about 1.5% of total body weight."
+      },
+      {
+        "id": "CHP12008",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "A compound gives a smell of ammonia in the grinding test. Which ion is confirmed?",
+        "options": [
+          "NH₄⁺",
+          "Na⁺",
+          "Ca²⁺",
+          "Ba²⁺"
+        ],
+        "correct": 0,
+        "explain": "In the grinding test, the compound is ground with solid Na₂CO₃ and a drop of water on the palm. A smell of ammonia confirms the presence of NH₄⁺."
+      },
+      {
+        "id": "CHP12009",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "Ammonium hydroxide is used for the treatment of which skin condition?",
+        "options": [
+          "Abnormally dry skin",
+          "Fungal nail infection",
+          "Psoriasis",
+          "Tinea versicolor"
+        ],
+        "correct": 0,
+        "explain": "Ammonium hydroxide is used for the treatment of abnormally dry skin and other conditions. The ammonium ion is confirmed in the laboratory by the grinding test."
+      },
+      {
+        "id": "CHP12010",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "Which flame colour confirms Na⁺?",
+        "options": [
+          "Golden yellow",
+          "Brick red",
+          "Apple green",
+          "Violet"
+        ],
+        "correct": 0,
+        "explain": "The flame test with a sodium compound on a steel spatula gives a golden yellow flame, which confirms Na⁺. Calcium gives a brick red flame and barium an apple green flame."
+      },
+      {
+        "id": "CHP12011",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "A sodium salt gives no precipitate with NH₄Cl, NH₄OH and (NH₄)₂CO₃. What does this indicate?",
+        "options": [
+          "Group V cation absent",
+          "Group V cation present",
+          "Group IV cation present",
+          "Group III cation present"
+        ],
+        "correct": 0,
+        "explain": "No precipitate with NH₄Cl, NH₄OH and (NH₄)₂CO₃ shows that a Group V cation is absent. Sodium therefore does not belong to Group V."
+      },
+      {
+        "id": "CHP12012",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "In the grinding test, a salt gives no smell of ammonia. What does this show?",
+        "options": [
+          "Ammonium is absent",
+          "Ammonium is present",
+          "Calcium is present",
+          "Barium is present"
+        ],
+        "correct": 0,
+        "explain": "No smell of ammonia in the grinding test shows that NH₄⁺ is absent, so the cation may be sodium. A golden yellow flame then confirms Na⁺."
+      },
+      {
+        "id": "CHP12013",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "Sodium ions initiate and maintain contraction of which organ?",
+        "options": [
+          "Heart",
+          "Lungs",
+          "Liver",
+          "Kidneys"
+        ],
+        "correct": 0,
+        "explain": "Sodium ions initiate and maintain contraction of the heart. They also control normal cell function, regulate muscle contraction and excite nerves."
+      },
+      {
+        "id": "CHP12014",
+        "type": "mcq",
+        "cat": "CHP_Lab12",
+        "q": "Sodium is an essential electrolyte that is commonly present in which body compartment?",
+        "options": [
+          "Extracellular fluid",
+          "Intracellular fluid",
+          "Bone matrix",
+          "Nucleic acids"
+        ],
+        "correct": 0,
+        "explain": "Sodium is a human body extracellular element and an essential electrolyte. It is commonly present in living organisms and in various minerals as a monovalent ion."
+      },
+      {
+        "id": "CHP12015",
+        "type": "matching",
+        "cat": "CHP_Lab12",
+        "q": "Link each cation to the observation that confirms it.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Calcium"
+          },
+          {
+            "id": "2",
+            "text": "Sodium"
+          },
+          {
+            "id": "3",
+            "text": "Ammonium"
+          },
+          {
+            "id": "4",
+            "text": "Barium"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Brick red flame"
+          },
+          {
+            "id": "B",
+            "text": "Golden yellow flame"
+          },
+          {
+            "id": "C",
+            "text": "Pungent smell in grinding test"
+          },
+          {
+            "id": "D",
+            "text": "Apple green flame"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D"
+        },
+        "explain": "Calcium gives a brick red flame and sodium a golden yellow flame. Ammonium is confirmed by the smell in the grinding test, while barium gives an apple green flame."
+      },
+      {
+        "id": "CHP12016",
+        "type": "stepped",
+        "cat": "CHP_Lab12",
+        "q": "A calcium salt solution gives no precipitate with dilute HCl, HCl + H₂S, NH₄Cl + NH₄OH, or NH₄Cl + NH₄OH + H₂S.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "A white precipitate then forms with NH₄Cl + NH₄OH + (NH₄)₂CO₃. Which group is present?",
+            "options": [
+              "Group V",
+              "Group III",
+              "Group IV",
+              "Group VI"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The flame test confirms calcium as the Group V cation. Which flame colour is observed?",
+            "options": [
+              "Brick red",
+              "Apple green",
+              "Golden yellow",
+              "Violet"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "No precipitate with the earlier group reagents shows that Groups I to IV are absent. A white precipitate with (NH₄)₂CO₃ shows a Group V cation, and a brick red flame confirms calcium."
+      },
+      {
+        "id": "CHP12017",
+        "type": "saq",
+        "cat": "CHP_Lab12",
+        "q": "Which ion gives a golden yellow flame in the flame test?",
+        "answer": "Sodium",
+        "accept": [
+          "Sodium",
+          "Na⁺",
+          "Na+",
+          "Sodium ion",
+          "Na"
+        ],
+        "explain": "A sodium compound gives a golden yellow flame when introduced on a steel spatula into the flame. This observation confirms Na⁺."
+      },
+    {
+      "id": "CHP12018",
+      "type": "mcq",
+      "cat": "CHP_Lab12",
+      "q": "Sodium ions control normal cell function and regulate muscle contraction. Which additional action do they have?",
+      "options": ["Excite nerves", "Block nerve impulses", "Insulate nerve fibres", "Slow nerve repair"],
+      "correct": 0,
+      "explain": "Sodium ions initiate and maintain contraction of the heart, control normal cell function, regulate muscle contraction and excite nerves. Sodium is an essential electrolyte present in extracellular fluid."
+    },
+    {
+      "id": "CHP12019",
+      "type": "mcq",
+      "cat": "CHP_Lab12",
+      "q": "Calcium comprises about what percentage of the total body weight?",
+      "options": ["1.5%", "0.15%", "15%", "25%"],
+      "correct": 0,
+      "explain": "Calcium comprises about 1.5% of the total body weight, and over 99% of total body calcium is found in teeth and bones. It is responsible for blood clotting and hormone secretion."
+    }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="Outfit,sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <text x="320" y="26" text-anchor="middle" font-family="Space Mono,monospace" font-size="17" font-weight="bold" fill="var(--text-1,#222)">The ten levels of biological organisation — name A–F (big → small)</text>
+  <g transform="translate(120,240)">
+    <rect x="40" y="0" width="240" height="26" rx="4" fill="var(--accent-4,#6a1b9a)" opacity="0.85"/>
+    <rect x="60" y="-28" width="200" height="26" rx="4" fill="var(--accent-2,#2e7d32)" opacity="0.85"/>
+    <rect x="85" y="-56" width="150" height="26" rx="4" fill="var(--accent-2,#2e7d32)"/>
+    <rect x="110" y="-84" width="100" height="26" rx="4" fill="var(--accent-3,#f9a825)"/>
+    <rect x="125" y="-112" width="70" height="26" rx="4" fill="var(--accent-3,#f9a825)"/>
+    <rect x="105" y="-140" width="110" height="26" rx="4" fill="var(--accent-1,#1a73e8)"/>
+    <rect x="80" y="-168" width="160" height="26" rx="4" fill="var(--accent-0,#b03030)"/>
+    <rect x="60" y="-196" width="200" height="26" rx="4" fill="var(--accent-0,#b03030)" opacity="0.85"/>
+    <rect x="40" y="-224" width="240" height="26" rx="4" fill="var(--accent-1,#1a73e8)" opacity="0.7"/>
+    <rect x="10" y="-252" width="300" height="26" rx="4" fill="var(--accent-4,#6a1b9a)"/>
+  </g>
+  <g>
+    <circle cx="70" cy="80" r="11" fill="var(--accent-0,#b03030)"/><text x="70" y="85" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">A</text>
+    <line x1="81" y1="84" x2="211" y2="84" stroke="var(--accent-0,#b03030)" stroke-width="2"/>
+    <circle cx="70" cy="132" r="11" fill="var(--accent-0,#b03030)"/><text x="70" y="137" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">B</text>
+    <line x1="81" y1="136" x2="201" y2="136" stroke="var(--accent-0,#b03030)" stroke-width="2"/>
+    <circle cx="70" cy="184" r="11" fill="var(--accent-0,#b03030)"/><text x="70" y="189" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">C</text>
+    <line x1="81" y1="188" x2="226" y2="188" stroke="var(--accent-0,#b03030)" stroke-width="2"/>
+    <circle cx="560" cy="300" r="11" fill="var(--accent-0,#b03030)"/><text x="560" y="305" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">D</text>
+    <line x1="549" y1="304" x2="419" y2="304" stroke="var(--accent-0,#b03030)" stroke-width="2"/>
+    <circle cx="560" cy="272" r="11" fill="var(--accent-0,#b03030)"/><text x="560" y="277" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">E</text>
+    <line x1="549" y1="276" x2="409" y2="276" stroke="var(--accent-0,#b03030)" stroke-width="2"/>
+    <circle cx="560" cy="244" r="11" fill="var(--accent-0,#b03030)"/><text x="560" y="249" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">F</text>
+    <line x1="549" y1="248" x2="429" y2="248" stroke="var(--accent-0,#b03030)" stroke-width="2"/>
+  </g>
+  <line x1="60" y1="330" x2="620" y2="330" stroke="#999" stroke-width="1"/>
+  <g font-size="12.5" fill="var(--text-1,#222)">
+    <text x="60" y="348">A: ____</text>
+    <text x="60" y="366">B: ____</text>
+    <text x="60" y="384">C: ____</text>
+    <text x="340" y="348">D: ____</text>
+    <text x="340" y="366">E: ____</text>
+    <text x="340" y="384">F: ____</text>
+  </g>
+  <text x="320" y="408" text-anchor="middle" font-size="12.5" fill="#666">Hint: the top level is the whole world ecosystem; the bottom is the small building blocks (each level = smaller parts of the one above).</text>
+</svg>

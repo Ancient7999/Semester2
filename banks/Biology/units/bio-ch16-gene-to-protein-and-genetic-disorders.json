@@ -1,0 +1,762 @@
+{
+  "id": "bio-ch16-gene-to-protein-and-genetic-disorders",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 16 – Chromosomal and Genetic Disorders, Gene to Protein and Genetic Counselling",
+  "formSize": 42,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO16001",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Which of these is a chromosomal disorder caused by an error in the number of chromosomes?",
+        "options": [
+          "Patau syndrome (trisomy 13)",
+          "Cri-du-chat syndrome",
+          "Cystic fibrosis",
+          "Colour blindness"
+        ],
+        "correct": 0,
+        "explain": "Chromosomal disorders can be grouped into three categories: errors in chromosome number, deletion of genetic material on a specific chromosome, and point mutation or insertion/deletion inside one gene. Patau syndrome is an error in chromosome number."
+      },
+      {
+        "id": "BIO16002",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Patau syndrome is also known as which trisomy?",
+        "options": [
+          "Trisomy 13",
+          "Trisomy 18",
+          "Trisomy 21",
+          "Triple X"
+        ],
+        "correct": 0,
+        "explain": "Patau syndrome, or trisomy 13, is a chromosomal condition associated with severe intellectual disability and physical abnormalities in many parts of the body. Individuals often have heart defects and eye abnormalities."
+      },
+      {
+        "id": "BIO16003",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Edwards syndrome is also known as which trisomy?",
+        "options": [
+          "Trisomy 18",
+          "Trisomy 13",
+          "Trisomy 21",
+          "Trisomy X"
+        ],
+        "correct": 0,
+        "explain": "Edwards syndrome, or trisomy 18, is a chromosomal condition in which the individual has an extra chromosome 18. Affected individuals often have slow growth before birth and low birth weight."
+      },
+      {
+        "id": "BIO16004",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Down syndrome is also known as which trisomy?",
+        "options": [
+          "Trisomy 21",
+          "Trisomy 18",
+          "Trisomy 13",
+          "Turner syndrome"
+        ],
+        "correct": 0,
+        "explain": "Down syndrome, or trisomy 21, is a chromosomal condition in which the individual has an extra chromosome 21. It is associated with intellectual disability and a characteristic facial appearance."
+      },
+      {
+        "id": "BIO16005",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Klinefelter syndrome is caused by which sex chromosome constitution?",
+        "options": [
+          "47, XXY",
+          "45, X",
+          "47, XXX",
+          "46, XY"
+        ],
+        "correct": 0,
+        "explain": "Boys with Klinefelter syndrome have two, or occasionally more, X chromosomes along with their Y chromosome, usually 47, XXY. It is a chromosomal condition in boys and men that can affect physical and intellectual development."
+      },
+      {
+        "id": "BIO16006",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Cri-du-chat syndrome results from what chromosomal alteration?",
+        "options": [
+          "Deletion of the short arm of chromosome 5",
+          "Trisomy of chromosome 5",
+          "Deletion of the short arm of chromosome 15",
+          "Extra copy of chromosome 21"
+        ],
+        "correct": 0,
+        "explain": "Cri-du-chat (cat cry) syndrome, also called 5p syndrome, is a chromosomal condition that results when a piece of chromosome 5 is missing. It is caused by deletion of the short arm."
+      },
+      {
+        "id": "BIO16007",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Colour blindness is carried on which chromosome?",
+        "options": [
+          "Chromosome X",
+          "Chromosome 7",
+          "Chromosome 11",
+          "Chromosome 5"
+        ],
+        "correct": 0,
+        "explain": "Colour blindness is carried on chromosome X, and males with the gene have the disorder. Cystic fibrosis is carried on chromosome 7 as a recessive trait."
+      },
+      {
+        "id": "BIO16008",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Cystic fibrosis is carried on which chromosome and as what kind of trait?",
+        "options": [
+          "Chromosome 7 as a recessive trait",
+          "Chromosome 11 as a dominant trait",
+          "Chromosome X as a recessive trait",
+          "Chromosome 5 as a deletion"
+        ],
+        "correct": 0,
+        "explain": "Cystic fibrosis is carried on chromosome 7 as a recessive trait. Sickle-cell anemia is carried on chromosome 11, while haemophilia is carried on chromosome X."
+      },
+      {
+        "id": "BIO16009",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Sickle-cell anemia is carried on which chromosome?",
+        "options": [
+          "Chromosome 11",
+          "Chromosome 7",
+          "Chromosome 21",
+          "Chromosome X"
+        ],
+        "correct": 0,
+        "explain": "Sickle-cell anemia is carried on chromosome 11. Cystic fibrosis is carried on chromosome 7 and haemophilia on chromosome X."
+      },
+      {
+        "id": "BIO16010",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Haemophilia disease is carried on which chromosome?",
+        "options": [
+          "Chromosome X",
+          "Chromosome 7",
+          "Chromosome 11",
+          "Chromosome 5"
+        ],
+        "correct": 0,
+        "explain": "Haemophilia disease is carried on chromosome X. Colour blindness is also carried on chromosome X."
+      },
+      {
+        "id": "BIO16011",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Which features are common in Patau syndrome (trisomy 13)?",
+        "options": [
+          "Cleft lip and palate, extra fingers or toes and heart defects",
+          "Clenched fists with overlapping fingers",
+          "High-pitched cat-like cry",
+          "Webbed neck and lymphedema"
+        ],
+        "correct": 0,
+        "explain": "Individuals with trisomy 13 often have heart defects, brain or spinal cord abnormalities, microphthalmia, extra fingers or toes, cleft lip or palate and weak muscle tone. Many die within their first days or weeks of life."
+      },
+      {
+        "id": "BIO16012",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Which features are common in Edwards syndrome (trisomy 18)?",
+        "options": [
+          "Clenched fists with overlapping fingers and a small jaw",
+          "Cleft lip and extra toes",
+          "Webbed neck and low hairline",
+          "High-pitched cat-like cry"
+        ],
+        "correct": 0,
+        "explain": "Individuals with trisomy 18 may have a small, abnormally shaped head, a small jaw and mouth, and clenched fists with overlapping fingers. Many die before birth or within their first month."
+      },
+      {
+        "id": "BIO16013",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Down syndrome is associated with which of the following?",
+        "options": [
+          "Intellectual disability, characteristic facial appearance and weak muscle tone",
+          "Heart defects",
+          "High-pitched cat-like cry",
+          "Normal muscle tone and no cognitive effects"
+        ],
+        "correct": 0,
+        "explain": "Down syndrome is associated with intellectual disability (cognitive delays), a characteristic facial appearance and weak muscle tone (hypotonia) in infancy. About half of affected children are born with a heart defect."
+      },
+      {
+        "id": "BIO16014",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What fraction of children with Down syndrome are born with a heart defect?",
+        "options": [
+          "About half",
+          "About one quarter",
+          "All of them",
+          "None"
+        ],
+        "correct": 0,
+        "explain": "About half of all affected children with Down syndrome are born with a heart defect. Digestive abnormalities are less common."
+      },
+      {
+        "id": "BIO16015",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Why does the frequency of Down syndrome rise sharply with maternal age?",
+        "options": [
+          "The phenomenon is clear but the explanation is not",
+          "Older mothers have more chromosomes",
+          "Younger mothers have more mutations",
+          "It is caused by maternal diet"
+        ],
+        "correct": 0,
+        "explain": "The frequency of Down syndrome rises sharply with maternal age: the phenomenon is clear but the explanation is not. At age 40 the chance is about 1 in 110, rising to 1 in 32 at age 45."
+      },
+      {
+        "id": "BIO16016",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Triple X syndrome (47, XXX) is characterised by what?",
+        "options": [
+          "An additional X chromosome in each of a female's cells",
+          "An additional Y chromosome",
+          "One X chromosome",
+          "An extra chromosome 21"
+        ],
+        "correct": 0,
+        "explain": "Triple X syndrome (47, XXX aneuploidy, or super female syndrome) is characterised by the presence of an additional X chromosome in each of a female's cells. Most females have normal sexual development and are able to conceive."
+      },
+      {
+        "id": "BIO16017",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Which statement about triple X syndrome is correct?",
+        "options": [
+          "Females may be taller than average but usually have no unusual physical features",
+          "Females have severe physical abnormalities",
+          "Females have no learning difficulties",
+          "Females have one X chromosome"
+        ],
+        "correct": 0,
+        "explain": "Although females with triple X may be taller than average, this chromosomal change typically causes no unusual physical features. Most have normal sexual development and are able to conceive, though some have learning disabilities."
+      },
+      {
+        "id": "BIO16018",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Turner syndrome is caused by which chromosome constitution?",
+        "options": [
+          "45, X",
+          "47, XXY",
+          "47, XXX",
+          "46, XY"
+        ],
+        "correct": 0,
+        "explain": "Turner syndrome is 45, X, a chromosomal condition that affects development in females. The most common feature is short stature, which becomes evident by about age 5."
+      },
+      {
+        "id": "BIO16019",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What is the most common feature of Turner syndrome?",
+        "options": [
+          "Short stature",
+          "High-pitched cry",
+          "Clenched fists",
+          "Extra fingers"
+        ],
+        "correct": 0,
+        "explain": "The most common feature of Turner syndrome is short stature, which becomes evident by about age 5. An early loss of ovarian function is also very common."
+      },
+      {
+        "id": "BIO16020",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What is a common reproductive feature of Turner syndrome?",
+        "options": [
+          "Early loss of ovarian function and infertility",
+          "Normal fertility in all cases",
+          "Extra testosterone",
+          "Delayed puberty"
+        ],
+        "correct": 0,
+        "explain": "An early loss of ovarian function is very common in Turner syndrome, and most affected females are unable to conceive. Egg cells usually die prematurely and ovarian tissue degenerates before birth."
+      },
+      {
+        "id": "BIO16021",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Which features are typical of Turner syndrome?",
+        "options": [
+          "Webbed neck, low hairline and lymphedema of hands and feet",
+          "Clenched fists with overlapping fingers",
+          "Cleft lip and palate",
+          "Extra fingers and toes"
+        ],
+        "correct": 0,
+        "explain": "Turner syndrome may include extra folds of skin on the neck (webbed neck), a low hairline at the back of the neck, and puffiness or swelling (lymphedema) of the hands and feet. About one third may have a heart defect."
+      },
+      {
+        "id": "BIO16022",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Which features are typical of Klinefelter syndrome?",
+        "options": [
+          "Small testes, reduced testosterone and breast enlargement",
+          "Short stature and webbed neck",
+          "High-pitched cat-like cry",
+          "Opening in the lip"
+        ],
+        "correct": 0,
+        "explain": "Boys and men with Klinefelter syndrome typically have small testes that produce a reduced amount of testosterone. The shortage of testosterone can lead to delayed puberty and breast enlargement (gynecomastia)."
+      },
+      {
+        "id": "BIO16023",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What is a common feature of Klinefelter syndrome?",
+        "options": [
+          "Infertility",
+          "Normal fertility in all cases",
+          "Extra fingers",
+          "High-pitched cry"
+        ],
+        "correct": 0,
+        "explain": "Klinefelter syndrome is often associated with infertility: affected men cannot become fathers without assisted reproductive technologies. Small testes and reduced testosterone are also typical."
+      },
+      {
+        "id": "BIO16024",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What are the four major types of chromosomes classified by centromere position?",
+        "options": [
+          "Metacentric, submetacentric, acrocentric and telocentric",
+          "Autosomes, sex chromosomes, X and Y",
+          "Diploid, haploid, triploid and tetraploid",
+          "Monosomic, trisomic, polyploid and aneuploid"
+        ],
+        "correct": 0,
+        "explain": "Chromosome taxonomy describes four major types of chromosomes according to the position of the centromere: metacentric, submetacentric, acrocentric and telocentric. Humans do not possess telocentric chromosomes."
+      },
+      {
+        "id": "BIO16025",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What is a metacentric chromosome?",
+        "options": [
+          "One whose centromere is in the centre with equal-length sections",
+          "One whose centromere is slightly offset",
+          "One whose centromere is severely offset",
+          "One whose centromere is at the very end"
+        ],
+        "correct": 0,
+        "explain": "Metacentric chromosomes have the centromere in the centre, such that both sections are of equal length. Human chromosomes 1, 3, 16, 19 and 20 are metacentric."
+      },
+      {
+        "id": "BIO16026",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What is a submetacentric chromosome?",
+        "options": [
+          "One whose centromere is slightly offset from the centre",
+          "One whose centromere is in the centre",
+          "One whose centromere is at the end",
+          "One whose centromere is severely offset"
+        ],
+        "correct": 0,
+        "explain": "Submetacentric chromosomes have the centromere slightly offset from the centre, leading to slight asymmetry in the two sections. Human chromosomes 2, 4 to 12, 17, 18 and X are submetacentric."
+      },
+      {
+        "id": "BIO16027",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What is an acrocentric chromosome?",
+        "options": [
+          "One whose centromere is severely offset giving one very long and one very short section",
+          "One whose centromere is in the centre",
+          "One whose centromere is slightly offset",
+          "One with no centromere"
+        ],
+        "correct": 0,
+        "explain": "Acrocentric chromosomes have a centromere severely offset from the centre, giving one very long and one very short section. Human chromosomes 13 to 15, 21, 22 and Y are acrocentric."
+      },
+      {
+        "id": "BIO16028",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Which human chromosomes are acrocentric?",
+        "options": [
+          "13, 14, 15, 21, 22 and Y",
+          "1, 3, 16, 19 and 20",
+          "2, 4 to 12, 17, 18 and X",
+          "The X chromosome"
+        ],
+        "correct": 0,
+        "explain": "Human chromosomes 13 to 15, 21, 22 and Y are acrocentric. Humans do not possess telocentric chromosomes, which are found in other species such as mice."
+      },
+      {
+        "id": "BIO16029",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What is a telocentric chromosome?",
+        "options": [
+          "One whose centromere is at the very end",
+          "One whose centromere is in the centre",
+          "One whose centromere is slightly offset",
+          "One with two centromeres"
+        ],
+        "correct": 0,
+        "explain": "Telocentric chromosomes have the centromere at the very end of the chromosome. Humans do not possess telocentric chromosomes, but they are found in other species such as mice."
+      },
+      {
+        "id": "BIO16030",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What is genetic testing?",
+        "options": [
+          "A type of medical test that identifies changes in chromosomes, genes or proteins",
+          "A surgical treatment for genetic disorders",
+          "A type of vaccination",
+          "A method of cloning"
+        ],
+        "correct": 0,
+        "explain": "Genetic testing is a type of medical test that identifies changes in chromosomes, genes or proteins. Results can confirm or rule out a suspected condition or determine the chance of developing or passing on a disorder."
+      },
+      {
+        "id": "BIO16031",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What do molecular genetic tests study?",
+        "options": [
+          "Single genes or short lengths of DNA",
+          "Whole chromosomes",
+          "Protein activity levels",
+          "Blood pressure"
+        ],
+        "correct": 0,
+        "explain": "Molecular genetic tests study single genes or short lengths of DNA to identify variations or mutations that lead to a genetic disorder. Chromosomal genetic tests analyse whole chromosomes or long lengths of DNA."
+      },
+      {
+        "id": "BIO16032",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What do chromosomal genetic tests analyse?",
+        "options": [
+          "Whole chromosomes or long lengths of DNA",
+          "Single genes",
+          "Protein activity levels",
+          "Short DNA segments"
+        ],
+        "correct": 0,
+        "explain": "Chromosomal genetic tests analyse whole chromosomes or long lengths of DNA to see whether there are large changes, such as an extra copy of a chromosome. Molecular tests study single genes or short lengths of DNA."
+      },
+      {
+        "id": "BIO16033",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "What do biochemical genetic tests study?",
+        "options": [
+          "The amount or activity level of proteins",
+          "Whole chromosomes",
+          "Single genes",
+          "Blood group antigens"
+        ],
+        "correct": 0,
+        "explain": "Biochemical genetic tests study the amount or activity level of proteins. Abnormalities in either can indicate changes to the DNA that result in a genetic disorder."
+      },
+      {
+        "id": "BIO16034",
+        "type": "mcq",
+        "cat": "BIO_Ch16",
+        "q": "Which of these is a reason a person might be referred for genetic consultation?",
+        "options": [
+          "Pregnancy at or after age 35",
+          "A minor cold",
+          "A broken bone",
+          "A dental cavity"
+        ],
+        "correct": 0,
+        "explain": "A woman who is pregnant or plans to become pregnant at or after age 35 may be referred, because some chromosomal disorders occur more frequently in children born to older women. Other reasons include a family history of a genetic condition and abnormal test results."
+      },
+      {
+        "id": "BIO16035",
+        "type": "matching",
+        "cat": "BIO_Ch16",
+        "q": "Match each syndrome with its chromosomal cause.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Patau syndrome"
+          },
+          {
+            "id": "2",
+            "text": "Edwards syndrome"
+          },
+          {
+            "id": "3",
+            "text": "Down syndrome"
+          },
+          {
+            "id": "4",
+            "text": "Klinefelter syndrome"
+          },
+          {
+            "id": "5",
+            "text": "Turner syndrome"
+          },
+          {
+            "id": "6",
+            "text": "Cri-du-chat syndrome"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Trisomy 13"
+          },
+          {
+            "id": "B",
+            "text": "Trisomy 18"
+          },
+          {
+            "id": "C",
+            "text": "Trisomy 21"
+          },
+          {
+            "id": "D",
+            "text": "47, XXY"
+          },
+          {
+            "id": "E",
+            "text": "45, X"
+          },
+          {
+            "id": "F",
+            "text": "Deletion of the short arm of chromosome 5"
+          },
+          {
+            "id": "G",
+            "text": "47, XXX"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Patau syndrome is trisomy 13, Edwards syndrome is trisomy 18, and Down syndrome is trisomy 21. Klinefelter syndrome is 47, XXY, whereas Turner syndrome is 45, X. Cri-du-chat syndrome is a deletion of the short arm of chromosome 5; the unused description, 47, XXX, describes triple X syndrome."
+      },
+      {
+        "id": "BIO16036",
+        "type": "matching",
+        "cat": "BIO_Ch16",
+        "q": "Match each chromosome type with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Metacentric"
+          },
+          {
+            "id": "2",
+            "text": "Submetacentric"
+          },
+          {
+            "id": "3",
+            "text": "Acrocentric"
+          },
+          {
+            "id": "4",
+            "text": "Telocentric"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Centromere in the centre, both sections of equal length"
+          },
+          {
+            "id": "B",
+            "text": "Centromere slightly offset, giving slight asymmetry"
+          },
+          {
+            "id": "C",
+            "text": "Centromere severely offset, giving one very long and one very short section"
+          },
+          {
+            "id": "D",
+            "text": "Centromere at the very end of the chromosome"
+          },
+          {
+            "id": "E",
+            "text": "A chromosome with no centromere at all"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D"
+        },
+        "explain": "Metacentric chromosomes have the centromere in the centre, with both sections of equal length. Submetacentric chromosomes have the centromere slightly offset, giving slight asymmetry, whereas acrocentric chromosomes have it severely offset, giving one very long and one very short section. Telocentric chromosomes have the centromere at the very end of the chromosome; the unused description, a chromosome with no centromere at all, belongs to no normal chromosome type."
+      },
+      {
+        "id": "BIO16037",
+        "type": "stepped",
+        "cat": "BIO_Ch16",
+        "q": "Trace the classification of chromosomal disorders.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Patau syndrome is caused by an extra copy of which chromosome?",
+            "options": [
+              "Chromosome 13",
+              "Chromosome 18",
+              "Chromosome 21",
+              "Chromosome 5"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Like Patau syndrome with its extra chromosome 13, Edwards syndrome has an extra copy of which chromosome?",
+            "options": [
+              "Chromosome 18",
+              "Chromosome 13",
+              "Chromosome 21",
+              "Chromosome 5"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Unlike the extra chromosome 18 of Edwards syndrome, cri-du-chat is a deletion: the individual is missing the short arm of which chromosome?",
+            "options": [
+              "Chromosome 5",
+              "Chromosome 13",
+              "Chromosome 18",
+              "Chromosome 21"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "Cri-du-chat involves chromosome 5. Which syndrome results from an extra chromosome 21?",
+            "options": [
+              "Down syndrome",
+              "Patau syndrome",
+              "Edwards syndrome",
+              "Turner syndrome"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Patau syndrome is trisomy 13, Edwards syndrome is trisomy 18, and Down syndrome is trisomy 21. Cri-du-chat is different because it results from deletion of the short arm of chromosome 5."
+      },
+      {
+        "id": "BIO16038",
+        "type": "stepped",
+        "cat": "BIO_Ch16",
+        "q": "Trace the steps of genetic testing.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Genetic testing identifies changes in chromosomes, genes or what?",
+            "options": [
+              "Proteins",
+              "Lipids",
+              "Carbohydrates",
+              "Water"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Unlike biochemical tests of proteins, a molecular genetic test studies single genes or what?",
+            "options": [
+              "Short lengths of DNA",
+              "Whole chromosomes",
+              "Protein activity levels",
+              "Blood pressure"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Unlike short lengths of DNA, chromosomal genetic tests analyse whole chromosomes or long lengths of DNA. What do chromosomal genetic tests look for?",
+            "options": [
+              "Large genetic changes",
+              "Single base substitutions",
+              "Protein activity levels",
+              "Antibody levels"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "Unlike chromosomal tests that detect large genetic changes, biochemical genetic tests study the amount or activity level of what?",
+            "options": [
+              "Proteins",
+              "Chromosomes",
+              "Genes",
+              "DNA"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Genetic testing identifies changes in chromosomes, genes or proteins. Molecular tests study single genes, chromosomal tests detect large changes, and biochemical tests measure protein amount or activity."
+      },
+      {
+        "id": "BIO16039",
+        "type": "multi",
+        "cat": "BIO_Ch16",
+        "q": "Which of these are reasons a person might be referred for genetic consultation?",
+        "options": [
+          "Personal or family history of a genetic condition",
+          "Two or more pregnancy losses",
+          "Pregnancy at or after age 35",
+          "A common cold"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "A personal or family history of a genetic condition, two or more pregnancy losses, and pregnancy at or after age 35 are reasons for genetic consultation. A common cold is not."
+      },
+      {
+        "id": "BIO16040",
+        "type": "saq",
+        "cat": "BIO_Ch16",
+        "q": "Which syndrome is also known as trisomy 13?",
+        "answer": "Patau syndrome",
+        "explain": "Patau syndrome is trisomy 13, a chromosomal condition associated with severe intellectual disability and physical abnormalities. Individuals often have heart defects and cleft lip or palate."
+      },
+      {
+        "id": "BIO16041",
+        "type": "saq",
+        "cat": "BIO_Ch16",
+        "q": "Which chromosomal condition, 45, X, affects development in females and causes short stature?",
+        "answer": "Turner syndrome",
+        "explain": "Turner syndrome is 45, X, a chromosomal condition that affects development in females. Its most common feature is short stature, which becomes evident by about age 5."
+      },
+      {
+        "id": "BIO16042",
+        "type": "saq",
+        "cat": "BIO_Ch16",
+        "q": "What type of chromosome has its centromere in the centre so that both sections are of equal length?",
+        "answer": "Metacentric",
+        "explain": "Metacentric chromosomes have the centromere in the centre, so both sections are of equal length. Human chromosomes 1, 3, 16, 19 and 20 are metacentric."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1274 @@
+{
+ "title": "Picture Study — Biology",
+ "chapters": [
+  {
+   "lecture": "ch01",
+   "images": [
+    {
+     "id": "levels-of-organisation",
+     "title": "The ten levels of biological organisation",
+     "alt": "The ten levels of biological organisation",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/levels-of-organisation-labeled.svg",
+     "blank": "banks/Biology/study/blank/levels-of-organisation-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "biosphere",
+       "accept": [
+        "biosphere (all life + all places where life exists)"
+       ],
+       "x": 9.22,
+       "y": 16.43,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 10.94,
+        "y": 19.05
+       }
+      },
+      {
+       "id": "B",
+       "answer": "community",
+       "accept": [
+        "community (all populations in an ecosystem)"
+       ],
+       "x": 9.22,
+       "y": 28.81,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 10.94,
+        "y": 31.43
+       }
+      },
+      {
+       "id": "C",
+       "answer": "organism",
+       "accept": [
+        "organism (an individual living thing)"
+       ],
+       "x": 9.22,
+       "y": 41.19,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 10.94,
+        "y": 43.81
+       }
+      },
+      {
+       "id": "D",
+       "answer": "cells",
+       "accept": [
+        "cells (fundamental unit of structure & function)"
+       ],
+       "x": 85.78,
+       "y": 68.81,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 87.5,
+        "y": 71.43
+       }
+      },
+      {
+       "id": "E",
+       "answer": "organelles",
+       "accept": [
+        "organelles (functional components of cells)"
+       ],
+       "x": 85.78,
+       "y": 62.14,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 87.5,
+        "y": 64.76
+       }
+      },
+      {
+       "id": "F",
+       "answer": "molecules",
+       "accept": [
+        "molecules (e.g. chlorophyll)"
+       ],
+       "x": 85.78,
+       "y": 55.48,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 87.5,
+        "y": 58.1
+       }
+      }
+     ]
+    },
+    {
+     "id": "gene-to-protein",
+     "title": "Gene expression: DNA → protein",
+     "alt": "Gene expression: DNA → protein",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/gene-to-protein-labeled.svg",
+     "blank": "banks/Biology/study/blank/gene-to-protein-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "DNA (the gene",
+       "accept": [
+        "DNA (the gene — information source)"
+       ],
+       "x": 16.25,
+       "y": 14.05,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 17.97,
+        "y": 16.67
+       }
+      },
+      {
+       "id": "B",
+       "answer": "transcription",
+       "accept": [
+        "transcription (DNA sequence → a specific mRNA)"
+       ],
+       "x": 29.53,
+       "y": 14.05,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 31.25,
+        "y": 16.67
+       }
+      },
+      {
+       "id": "C",
+       "answer": "translation",
+       "accept": [
+        "translation (mRNA → a protein; linked amino acids, on ribosomes)"
+       ],
+       "x": 57.66,
+       "y": 14.05,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 59.38,
+        "y": 16.67
+       }
+      },
+      {
+       "id": "D",
+       "answer": "mRNA",
+       "accept": [
+        "mRNA (carries instructions to the ribosome)"
+       ],
+       "x": 44.38,
+       "y": 39.05,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 46.09,
+        "y": 41.67
+       }
+      },
+      {
+       "id": "E",
+       "answer": "tRNA",
+       "accept": [
+        "tRNA (carries amino acids; ~80 nucleotides)"
+       ],
+       "x": 45.94,
+       "y": 54.52,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 47.66,
+        "y": 57.14
+       }
+      },
+      {
+       "id": "F",
+       "answer": "rRNA",
+       "accept": [
+        "rRNA (part of the ribosome structure)"
+       ],
+       "x": 67.81,
+       "y": 54.52,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 69.53,
+        "y": 57.14
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch06",
+   "images": [
+    {
+     "id": "animal-cell",
+     "title": "The eukaryotic animal cell",
+     "alt": "The eukaryotic animal cell",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/animal-cell-labeled.svg",
+     "blank": "banks/Biology/study/blank/animal-cell-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "nucleus",
+       "accept": [
+        "nucleus (double membrane + nucleolus)"
+       ],
+       "x": 9.69,
+       "y": 20.48,
+       "w": 3.12,
+       "h": 4.76,
+       "anchor": {
+        "x": 11.25,
+        "y": 22.86
+       }
+      },
+      {
+       "id": "B",
+       "answer": "rough ER",
+       "accept": [
+        "rough ER (ribosomes on the surface; secretory proteins)"
+       ],
+       "x": 9.69,
+       "y": 35.71,
+       "w": 3.12,
+       "h": 4.76,
+       "anchor": {
+        "x": 11.25,
+        "y": 38.1
+       }
+      },
+      {
+       "id": "C",
+       "answer": "lysosome",
+       "accept": [
+        "lysosome (digestion / breakdown)"
+       ],
+       "x": 9.69,
+       "y": 52.38,
+       "w": 3.12,
+       "h": 4.76,
+       "anchor": {
+        "x": 11.25,
+        "y": 54.76
+       }
+      },
+      {
+       "id": "D",
+       "answer": "centriole",
+       "accept": [
+        "centriole (nine triplet microtubules in a ring)"
+       ],
+       "x": 9.69,
+       "y": 67.14,
+       "w": 3.12,
+       "h": 4.76,
+       "anchor": {
+        "x": 11.25,
+        "y": 69.52
+       }
+      },
+      {
+       "id": "E",
+       "answer": "mitochondrion",
+       "accept": [
+        "mitochondrion (ATP factory)"
+       ],
+       "x": 87.19,
+       "y": 20.48,
+       "w": 3.12,
+       "h": 4.76,
+       "anchor": {
+        "x": 88.75,
+        "y": 22.86
+       }
+      },
+      {
+       "id": "F",
+       "answer": "Golgi apparatus",
+       "accept": [
+        "Golgi apparatus (cis face in, trans face out; sorts & secretes)"
+       ],
+       "x": 87.19,
+       "y": 35.71,
+       "w": 3.12,
+       "h": 4.76,
+       "anchor": {
+        "x": 88.75,
+        "y": 38.1
+       }
+      },
+      {
+       "id": "G",
+       "answer": "smooth ER",
+       "accept": [
+        "smooth ER (lipids, Ca²⁺ storage, detox)",
+        "smooth ER (lipids, Ca²+ storage, detox)"
+       ],
+       "x": 87.19,
+       "y": 52.38,
+       "w": 3.12,
+       "h": 4.76,
+       "anchor": {
+        "x": 88.75,
+        "y": 54.76
+       }
+      },
+      {
+       "id": "H",
+       "answer": "peroxisome",
+       "accept": [
+        "peroxisome (H₂O₂ → H₂O + O₂)",
+        "peroxisome (H2O2 → H2O + O2)"
+       ],
+       "x": 87.19,
+       "y": 67.14,
+       "w": 3.12,
+       "h": 4.76,
+       "anchor": {
+        "x": 88.75,
+        "y": 69.52
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch07",
+   "images": [
+    {
+     "id": "plasma-membrane",
+     "title": "The plasma membrane (fluid mosaic model)",
+     "alt": "The plasma membrane (fluid mosaic model)",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/plasma-membrane-labeled.svg",
+     "blank": "banks/Biology/study/blank/plasma-membrane-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "channel protein",
+       "accept": [
+        "channel protein (transmembrane pore)"
+       ],
+       "x": 7.66,
+       "y": 9.76,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 9.38,
+        "y": 12.38
+       }
+      },
+      {
+       "id": "B",
+       "answer": "phospholipid head",
+       "accept": [
+        "phospholipid head (hydrophilic)"
+       ],
+       "x": 7.66,
+       "y": 33.1,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 9.38,
+        "y": 35.71
+       }
+      },
+      {
+       "id": "C",
+       "answer": "phospholipid tail",
+       "accept": [
+        "phospholipid tail (hydrophobic)"
+       ],
+       "x": 7.66,
+       "y": 45.0,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 9.38,
+        "y": 47.62
+       }
+      },
+      {
+       "id": "D",
+       "answer": "peripheral protein",
+       "accept": [
+        "peripheral protein (surface only)"
+       ],
+       "x": 7.66,
+       "y": 66.9,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 9.38,
+        "y": 69.52
+       }
+      },
+      {
+       "id": "E",
+       "answer": "integral protein",
+       "accept": [
+        "integral protein (spans the bilayer)"
+       ],
+       "x": 88.91,
+       "y": 9.76,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 90.62,
+        "y": 12.38
+       }
+      },
+      {
+       "id": "F",
+       "answer": "carbohydrate chain (glycolipid label",
+       "accept": [
+        "carbohydrate chain (glycolipid label — cell-cell recognition)"
+       ],
+       "x": 88.91,
+       "y": 52.14,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 90.62,
+        "y": 54.76
+       }
+      },
+      {
+       "id": "G",
+       "answer": "cholesterol",
+       "accept": [
+        "cholesterol (regulates fluidity)"
+       ],
+       "x": 88.91,
+       "y": 75.95,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 90.62,
+        "y": 78.57
+       }
+      },
+      {
+       "id": "H",
+       "answer": "phospholipid head",
+       "accept": [
+        "phospholipid head (bottom surface)"
+       ],
+       "x": 48.28,
+       "y": 87.38,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 50.0,
+        "y": 90.0
+       }
+      }
+     ]
+    },
+    {
+     "id": "membrane-transport",
+     "title": "Transport across the membrane",
+     "alt": "Transport across the membrane",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/membrane-transport-labeled.svg",
+     "blank": "banks/Biology/study/blank/membrane-transport-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "simple diffusion",
+       "accept": [
+        "simple diffusion (small non-polar, e.g. O₂, no protein)",
+        "simple diffusion (small non-polar, e.g. O2, no protein)"
+       ],
+       "x": 17.03,
+       "y": 42.62,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 18.75,
+        "y": 45.24
+       }
+      },
+      {
+       "id": "B",
+       "answer": "facilitated diffusion",
+       "accept": [
+        "facilitated diffusion (channel/carrier, no ATP)"
+       ],
+       "x": 34.22,
+       "y": 42.62,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 35.94,
+        "y": 45.24
+       }
+      },
+      {
+       "id": "C",
+       "answer": "active transport",
+       "accept": [
+        "active transport (against gradient, needs ATP)"
+       ],
+       "x": 51.41,
+       "y": 42.62,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 53.12,
+        "y": 45.24
+       }
+      },
+      {
+       "id": "D",
+       "answer": "phagocytosis (\"cell eating\"",
+       "accept": [
+        "phagocytosis (\"cell eating\" — engulf a particle)"
+       ],
+       "x": 68.59,
+       "y": 42.62,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 70.31,
+        "y": 45.24
+       }
+      },
+      {
+       "id": "E",
+       "answer": "pinocytosis (\"cell drinking\"",
+       "accept": [
+        "pinocytosis (\"cell drinking\" — droplet of fluid)"
+       ],
+       "x": 79.53,
+       "y": 42.62,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 81.25,
+        "y": 45.24
+       }
+      },
+      {
+       "id": "F",
+       "answer": "exocytosis",
+       "accept": [
+        "exocytosis (vesicle fuses, releases contents)"
+       ],
+       "x": 92.03,
+       "y": 42.62,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 93.75,
+        "y": 45.24
+       }
+      }
+     ]
+    },
+    {
+     "id": "tonicity",
+     "title": "Osmosis & tonicity",
+     "alt": "Osmosis & tonicity",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/tonicity-labeled.svg",
+     "blank": "banks/Biology/study/blank/tonicity-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "hypotonic solution",
+       "accept": [
+        "hypotonic solution (less solute outside)"
+       ],
+       "x": 24.06,
+       "y": 11.67,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 25.78,
+        "y": 14.29
+       }
+      },
+      {
+       "id": "B",
+       "answer": "isotonic solution",
+       "accept": [
+        "isotonic solution (equal solute inside and outside)"
+       ],
+       "x": 24.06,
+       "y": 30.71,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 25.78,
+        "y": 33.33
+       }
+      },
+      {
+       "id": "C",
+       "answer": "hypertonic solution",
+       "accept": [
+        "hypertonic solution (more solute outside)"
+       ],
+       "x": 24.06,
+       "y": 49.76,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 25.78,
+        "y": 52.38
+       }
+      },
+      {
+       "id": "D",
+       "answer": "animal cell in hypotonic solution",
+       "accept": [
+        "animal cell in hypotonic solution — swells and may lyse (burst)"
+       ],
+       "x": 48.28,
+       "y": 13.57,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 50.0,
+        "y": 16.19
+       }
+      },
+      {
+       "id": "E",
+       "answer": "plant cell in hypertonic solution",
+       "accept": [
+        "plant cell in hypertonic solution — plasmolysis (membrane pulls away from the wall)"
+       ],
+       "x": 48.28,
+       "y": 68.81,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 50.0,
+        "y": 71.43
+       }
+      },
+      {
+       "id": "F",
+       "answer": "cell wall",
+       "accept": [
+        "cell wall (stays in place while the membrane shrinks)"
+       ],
+       "x": 88.12,
+       "y": 68.81,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 89.84,
+        "y": 71.43
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch08",
+   "images": [
+    {
+     "id": "enzyme-action",
+     "title": "Enzyme action",
+     "alt": "Enzyme action",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/enzyme-action-labeled.svg",
+     "blank": "banks/Biology/study/blank/enzyme-action-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "active site",
+       "accept": [
+        "active site (pocket/groove on the enzyme)"
+       ],
+       "x": 10.78,
+       "y": 18.81,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 12.5,
+        "y": 21.43
+       }
+      },
+      {
+       "id": "B",
+       "answer": "substrate",
+       "accept": [
+        "substrate (the molecule the enzyme acts on)"
+       ],
+       "x": 26.41,
+       "y": 18.81,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 28.12,
+        "y": 21.43
+       }
+      },
+      {
+       "id": "C",
+       "answer": "enzyme–substrate complex",
+       "accept": [],
+       "x": 42.03,
+       "y": 18.81,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 43.75,
+        "y": 21.43
+       }
+      },
+      {
+       "id": "D",
+       "answer": "product(s) leaving",
+       "accept": [],
+       "x": 57.66,
+       "y": 18.81,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 59.38,
+        "y": 21.43
+       }
+      },
+      {
+       "id": "E",
+       "answer": "free enzyme",
+       "accept": [
+        "free enzyme (reusable)"
+       ],
+       "x": 73.28,
+       "y": 18.81,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 75.0,
+        "y": 21.43
+       }
+      },
+      {
+       "id": "F",
+       "answer": "transition state",
+       "accept": [
+        "transition state (unstable shape, Eₐ lowered)"
+       ],
+       "x": 88.91,
+       "y": 18.81,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 90.62,
+        "y": 21.43
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch09",
+   "images": [
+    {
+     "id": "cellular-respiration",
+     "title": "Cellular respiration: the 3 stages",
+     "alt": "Cellular respiration: the 3 stages",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/cellular-respiration-labeled.svg",
+     "blank": "banks/Biology/study/blank/cellular-respiration-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "glycolysis",
+       "accept": [
+        "glycolysis (cytoplasm; net 2 ATP + 2 NADH; no CO₂)",
+        "glycolysis (cytoplasm; net 2 ATP + 2 NADH; no CO2)"
+       ],
+       "x": 17.03,
+       "y": 9.76,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 18.75,
+        "y": 12.38
+       }
+      },
+      {
+       "id": "B",
+       "answer": "pyruvate oxidation",
+       "accept": [
+        "pyruvate oxidation (first CO₂ released; → acetyl CoA)",
+        "pyruvate oxidation (first CO2 released; → acetyl CoA)"
+       ],
+       "x": 40.47,
+       "y": 9.76,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 42.19,
+        "y": 12.38
+       }
+      },
+      {
+       "id": "C",
+       "answer": "citric acid cycle",
+       "accept": [
+        "citric acid cycle (matrix; 1 ATP + 3 NADH + 1 FADH₂ per turn)",
+        "citric acid cycle (matrix; 1 ATP + 3 NADH + 1 FADH2 per turn)"
+       ],
+       "x": 63.91,
+       "y": 9.76,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 65.62,
+        "y": 12.38
+       }
+      },
+      {
+       "id": "D",
+       "answer": "electron transport chain",
+       "accept": [
+        "electron transport chain (cristae of inner membrane)"
+       ],
+       "x": 85.0,
+       "y": 9.76,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 86.72,
+        "y": 12.38
+       }
+      },
+      {
+       "id": "E",
+       "answer": "chemiosmosis",
+       "accept": [
+        "chemiosmosis (H⁺ gradient → ATP synthase; PMF)",
+        "chemiosmosis (H+ gradient → ATP synthase; PMF)"
+       ],
+       "x": 74.84,
+       "y": 9.76,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 76.56,
+        "y": 12.38
+       }
+      },
+      {
+       "id": "F",
+       "answer": "fermentation",
+       "accept": [
+        "fermentation (no O₂; lactate or ethanol + CO₂)",
+        "fermentation (no O2; lactate or ethanol + CO2)"
+       ],
+       "x": 31.09,
+       "y": 35.48,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 32.81,
+        "y": 38.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch12",
+   "images": [
+    {
+     "id": "mitosis",
+     "title": "Mitosis: the 5 phases",
+     "alt": "Mitosis: the 5 phases",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/mitosis-labeled.svg",
+     "blank": "banks/Biology/study/blank/mitosis-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "prophase",
+       "accept": [
+        "prophase (chromosomes condense; spindle forms)"
+       ],
+       "x": 10.78,
+       "y": 11.67,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 12.5,
+        "y": 14.29
+       }
+      },
+      {
+       "id": "B",
+       "answer": "pro-metaphase",
+       "accept": [
+        "pro-metaphase (spindle fibres attach to kinetochores)"
+       ],
+       "x": 27.97,
+       "y": 11.67,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 29.69,
+        "y": 14.29
+       }
+      },
+      {
+       "id": "C",
+       "answer": "metaphase",
+       "accept": [
+        "metaphase (chromosomes line up at the metaphase plate)"
+       ],
+       "x": 45.16,
+       "y": 11.67,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 46.88,
+        "y": 14.29
+       }
+      },
+      {
+       "id": "D",
+       "answer": "anaphase",
+       "accept": [
+        "anaphase (sister chromatids pull apart to opposite poles)"
+       ],
+       "x": 62.34,
+       "y": 11.67,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 64.06,
+        "y": 14.29
+       }
+      },
+      {
+       "id": "E",
+       "answer": "telophase",
+       "accept": [
+        "telophase (two daughter nuclei form; chromosomes decondense)"
+       ],
+       "x": 79.53,
+       "y": 11.67,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 81.25,
+        "y": 14.29
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch13",
+   "images": [
+    {
+     "id": "meiosis",
+     "title": "Meiosis: the reduction division",
+     "alt": "Meiosis: the reduction division",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/meiosis-labeled.svg",
+     "blank": "banks/Biology/study/blank/meiosis-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "prophase I",
+       "accept": [
+        "prophase I (homologues pair; crossing-over at chiasmata)"
+       ],
+       "x": 17.03,
+       "y": 14.05,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 18.75,
+        "y": 16.67
+       }
+      },
+      {
+       "id": "B",
+       "answer": "metaphase I",
+       "accept": [
+        "metaphase I (tetrads line up at the plate)"
+       ],
+       "x": 35.78,
+       "y": 14.05,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 37.5,
+        "y": 16.67
+       }
+      },
+      {
+       "id": "C",
+       "answer": "anaphase I",
+       "accept": [
+        "anaphase I (homologues separate)"
+       ],
+       "x": 54.53,
+       "y": 14.05,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 56.25,
+        "y": 16.67
+       }
+      },
+      {
+       "id": "D",
+       "answer": "meiosis II (like mitosis",
+       "accept": [
+        "meiosis II (like mitosis — sister chromatids separate)"
+       ],
+       "x": 76.41,
+       "y": 14.05,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 78.12,
+        "y": 16.67
+       }
+      },
+      {
+       "id": "E",
+       "answer": "4 haploid daughter cells (n), each genetically distinct",
+       "accept": [],
+       "x": 77.97,
+       "y": 41.43,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 79.69,
+        "y": 44.05
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch05",
+   "images": [
+    {
+     "id": "dna-helix",
+     "title": "DNA double helix structure",
+     "alt": "DNA double helix structure",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/dna-helix-labeled.svg",
+     "blank": "banks/Biology/study/blank/dna-helix-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "sugar–phosphate (phosphodiester) backbone",
+       "accept": [],
+       "x": 12.34,
+       "y": 8.1,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 14.06,
+        "y": 10.71
+       }
+      },
+      {
+       "id": "B",
+       "answer": "base pair",
+       "accept": [
+        "base pair (complementary rungs held by H-bonds)"
+       ],
+       "x": 31.09,
+       "y": 4.52,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 32.81,
+        "y": 7.14
+       }
+      },
+      {
+       "id": "C",
+       "answer": "A–T pair",
+       "accept": [
+        "A–T pair (2 H-bonds)"
+       ],
+       "x": 45.16,
+       "y": 51.67,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 46.88,
+        "y": 54.29
+       }
+      },
+      {
+       "id": "D",
+       "answer": "G–C pair",
+       "accept": [
+        "G–C pair (3 H-bonds)"
+       ],
+       "x": 63.91,
+       "y": 51.67,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 65.62,
+        "y": 54.29
+       }
+      },
+      {
+       "id": "E",
+       "answer": "anti-parallel strands",
+       "accept": [
+        "anti-parallel strands (3′→5′ & 5′→3′)"
+       ],
+       "x": 85.78,
+       "y": 23.57,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 87.5,
+        "y": 26.19
+       }
+      },
+      {
+       "id": "F",
+       "answer": "deoxyribose sugar",
+       "accept": [
+        "deoxyribose sugar (2′ C lacks an O)"
+       ],
+       "x": 17.03,
+       "y": 51.67,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 18.75,
+        "y": 54.29
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture": "ch14",
+   "images": [
+    {
+     "id": "punnett-square",
+     "title": "Punnett square: monohybrid cross",
+     "alt": "Punnett square: monohybrid cross",
+     "width": 640,
+     "height": 420,
+     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
+     "labeled": "banks/Biology/study/punnett-square-labeled.svg",
+     "blank": "banks/Biology/study/blank/punnett-square-blank.svg",
+     "labels": [
+      {
+       "id": "A",
+       "answer": "father's genotype",
+       "accept": [
+        "father's genotype (heterozygous Aa)"
+       ],
+       "x": 35.78,
+       "y": 12.62,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 37.5,
+        "y": 15.24
+       }
+      },
+      {
+       "id": "B",
+       "answer": "mother's genotype",
+       "accept": [
+        "mother's genotype (heterozygous Aa)"
+       ],
+       "x": 67.03,
+       "y": 12.62,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 68.75,
+        "y": 15.24
+       }
+      },
+      {
+       "id": "E",
+       "answer": "a homozygous-dominant offspring",
+       "accept": [
+        "a homozygous-dominant offspring (AA)"
+       ],
+       "x": 47.5,
+       "y": 41.67,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 49.22,
+        "y": 44.29
+       }
+      },
+      {
+       "id": "F",
+       "answer": "the recessive offspring",
+       "accept": [
+        "the recessive offspring (aa)"
+       ],
+       "x": 62.34,
+       "y": 70.24,
+       "w": 3.44,
+       "h": 5.24,
+       "anchor": {
+        "x": 64.06,
+        "y": 72.86
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

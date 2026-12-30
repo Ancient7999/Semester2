@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="Segoe UI, Arial, sans-serif">
+<text x="320" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">Functional-group map — who is who?  (Ch 1)</text>
+<circle cx="70" cy="215" r="38" fill="#dfe8f5" stroke="#3b6ea5" stroke-width="2"/>
+<text x="70" y="222" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">R</text>
+<text x="70" y="272" text-anchor="middle" font-size="12" fill="#1c2733">(carbon skeleton)</text>
+<rect x="150" y="42" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="235" y="64" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">R–OH</text>
+<text x="235" y="96" text-anchor="middle" font-size="13" fill="#1c2733">alcohol</text>
+<line x1="108" y1="215" x2="150" y2="59" stroke="#9fb2c8" stroke-width="1.2"/>
+<rect x="150" y="92" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="235" y="114" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">R–CHO</text>
+<text x="235" y="146" text-anchor="middle" font-size="13" fill="#1c2733">aldehyde</text>
+<line x1="108" y1="215" x2="150" y2="109" stroke="#9fb2c8" stroke-width="1.2"/>
+<rect x="150" y="142" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="235" y="164" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">R–CO–R′</text>
+<text x="235" y="196" text-anchor="middle" font-size="13" fill="#1c2733">ketone</text>
+<line x1="108" y1="215" x2="150" y2="159" stroke="#9fb2c8" stroke-width="1.2"/>
+<rect x="150" y="192" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="235" y="214" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">R–COOH</text>
+<text x="235" y="246" text-anchor="middle" font-size="13" fill="#1c2733">carboxylic acid</text>
+<line x1="108" y1="215" x2="150" y2="209" stroke="#9fb2c8" stroke-width="1.2"/>
+<rect x="150" y="242" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="235" y="264" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">R–COO–R′</text>
+<text x="235" y="296" text-anchor="middle" font-size="13" fill="#1c2733">ester</text>
+<line x1="108" y1="215" x2="150" y2="259" stroke="#9fb2c8" stroke-width="1.2"/>
+<rect x="150" y="292" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="235" y="314" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">R–CONH₂</text>
+<text x="235" y="346" text-anchor="middle" font-size="13" fill="#1c2733">amide</text>
+<line x1="108" y1="215" x2="150" y2="309" stroke="#9fb2c8" stroke-width="1.2"/>
+<rect x="400" y="42" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="485" y="64" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">R–O–R′</text>
+<line x1="108" y1="215" x2="400" y2="59" stroke="#9fb2c8" stroke-width="1.2"/>
+<text x="485" y="96" text-anchor="middle" font-size="13" fill="#1c2733">ether</text>
+<rect x="400" y="92" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="485" y="114" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">R–NH₂</text>
+<line x1="108" y1="215" x2="400" y2="109" stroke="#9fb2c8" stroke-width="1.2"/>
+<text x="485" y="146" text-anchor="middle" font-size="13" fill="#1c2733">amine</text>
+<rect x="400" y="142" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="485" y="164" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">R–Cl</text>
+<line x1="108" y1="215" x2="400" y2="159" stroke="#9fb2c8" stroke-width="1.2"/>
+<text x="485" y="196" text-anchor="middle" font-size="13" fill="#1c2733">alkyl halide</text>
+<rect x="400" y="192" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="485" y="214" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">C=C</text>
+<line x1="108" y1="215" x2="400" y2="209" stroke="#9fb2c8" stroke-width="1.2"/>
+<text x="485" y="246" text-anchor="middle" font-size="13" fill="#1c2733">alkene</text>
+<rect x="400" y="242" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="485" y="264" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">C≡C</text>
+<line x1="108" y1="215" x2="400" y2="259" stroke="#9fb2c8" stroke-width="1.2"/>
+<text x="485" y="296" text-anchor="middle" font-size="13" fill="#1c2733">alkyne</text>
+<rect x="400" y="292" width="170" height="34" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="485" y="314" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">C₆H₆ ring</text>
+<line x1="108" y1="215" x2="400" y2="309" stroke="#9fb2c8" stroke-width="1.2"/>
+<text x="485" y="346" text-anchor="middle" font-size="13" fill="#1c2733">aromatic (benzene)</text>
+</svg>

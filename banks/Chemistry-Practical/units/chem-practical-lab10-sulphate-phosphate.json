@@ -1,0 +1,298 @@
+{
+  "id": "chem-practical-lab10-sulphate-phosphate",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 10 – Identification of Acid Radicals: Sulphate and Phosphate",
+  "formSize": 17,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP10001",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "A salt gives no reaction with dilute HCl and no reaction with hot concentrated H₂SO₄. Which acid radical groups are absent?",
+        "options": [
+          "Groups I and II are absent",
+          "Groups I and III are absent",
+          "Groups II and III are absent",
+          "All three groups are absent"
+        ],
+        "correct": 0,
+        "explain": "No reaction with dilute HCl shows that Group I is absent, and no reaction with concentrated H₂SO₄ shows that Group II is absent. Sulphate and phosphate are Group III radicals and are tested individually."
+      },
+      {
+        "id": "CHP10002",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "In the sulphate test, salt solution with AgNO₃ solution gives which observation?",
+        "options": [
+          "White precipitate",
+          "Canary yellow precipitate",
+          "Curdy white precipitate",
+          "No reaction"
+        ],
+        "correct": 0,
+        "explain": "In the silver nitrate test, the salt solution with AgNO₃ gives a white precipitate, which confirms sulphate. Sulphate belongs to Group III acid radicals."
+      },
+      {
+        "id": "CHP10003",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "Phosphate is confirmed by a canary yellow precipitate with which reagent?",
+        "options": [
+          "AgNO₃",
+          "BaCl₂",
+          "Lead acetate",
+          "FeCl₃"
+        ],
+        "correct": 0,
+        "explain": "In the silver nitrate test, the salt solution with AgNO₃ solution forms a canary yellow precipitate. This confirms phosphate."
+      },
+      {
+        "id": "CHP10004",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "A salt solution gives a canary yellow precipitate with AgNO₃. Which radical is present?",
+        "options": [
+          "Phosphate",
+          "Sulphate",
+          "Carbonate",
+          "Chloride"
+        ],
+        "correct": 0,
+        "explain": "A canary yellow precipitate with AgNO₃ identifies phosphate. Sulphate gives a white precipitate with AgNO₃ instead."
+      },
+      {
+        "id": "CHP10005",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "Sulphate and phosphate belong to which group of acid radicals?",
+        "options": [
+          "Group III",
+          "Group I",
+          "Group II",
+          "Group IV"
+        ],
+        "correct": 0,
+        "explain": "Sulphate and phosphate are Group III acid radicals. They are unaffected by dilute HCl or concentrated H₂SO₄ and have no group reagent, so they are tested individually."
+      },
+      {
+        "id": "CHP10006",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "Magnesium sulphate is used for the prevention and treatment of seizures in which condition?",
+        "options": [
+          "Eclampsia",
+          "Epilepsy",
+          "Asthma",
+          "Rickets"
+        ],
+        "correct": 0,
+        "explain": "Magnesium sulphate is used for the prevention and treatment of seizures in eclampsia. Ferrous sulphate is used to treat iron deficiency anaemia."
+      },
+      {
+        "id": "CHP10007",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "Ferrous sulphate is used to treat which condition?",
+        "options": [
+          "Iron deficiency anaemia",
+          "Eclampsia",
+          "Tinea versicolor",
+          "Lead poisoning"
+        ],
+        "correct": 0,
+        "explain": "Ferrous sulphate is an essential body mineral used to treat iron deficiency anaemia. This anaemia is a lack of red blood cells caused by too little iron in the body."
+      },
+      {
+        "id": "CHP10008",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "Calcium sulphate is used in which material?",
+        "options": [
+          "Plaster of Paris",
+          "Dettol",
+          "Baking powder",
+          "Saline solution"
+        ],
+        "correct": 0,
+        "explain": "Calcium sulphate is used in plaster of Paris. Copper sulphate is used as an antifungal agent for topical use."
+      },
+      {
+        "id": "CHP10009",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "Phosphate is needed by the body to build and repair which structures?",
+        "options": [
+          "Bones and teeth",
+          "Blood vessels and skin",
+          "Cartilage and tendons",
+          "Hair and nails"
+        ],
+        "correct": 0,
+        "explain": "The body needs phosphorus to build and repair bones and teeth, help nerves function and make muscles contract. The kidneys help control the amount of phosphate in the blood."
+      },
+      {
+        "id": "CHP10010",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "Which organ helps control the amount of phosphate in the blood?",
+        "options": [
+          "Kidneys",
+          "Lungs",
+          "Spleen",
+          "Thyroid gland"
+        ],
+        "correct": 0,
+        "explain": "The kidneys help control the amount of phosphate in the blood. Too much phosphate can cause health problems such as kidney damage and osteoporosis."
+      },
+      {
+        "id": "CHP10011",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "Which phosphate salt is dominant in nature and found in vertebrate bones?",
+        "options": [
+          "Calcium phosphate",
+          "Sodium phosphate",
+          "Potassium phosphate",
+          "Magnesium phosphate"
+        ],
+        "correct": 0,
+        "explain": "Calcium phosphate, Ca₃(PO₄)₂, is a water-insoluble phosphate salt that is dominant in nature and found in vertebrates in bones. Too much phosphate can cause health problems such as kidney damage and osteoporosis."
+      },
+      {
+        "id": "CHP10012",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "Too much phosphate can cause which health problems?",
+        "options": [
+          "Kidney damage and osteoporosis",
+          "Iron deficiency anaemia",
+          "Seizures in eclampsia",
+          "Cyanide poisoning"
+        ],
+        "correct": 0,
+        "explain": "Too much phosphate can cause health problems such as kidney damage and osteoporosis. The kidneys normally help control the amount of phosphate in the blood."
+      },
+      {
+        "id": "CHP10013",
+        "type": "matching",
+        "cat": "CHP_Lab10",
+        "q": "Link each sulphate salt to its medical or industrial use.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Magnesium sulphate"
+          },
+          {
+            "id": "2",
+            "text": "Ferrous sulphate"
+          },
+          {
+            "id": "3",
+            "text": "Copper sulphate"
+          },
+          {
+            "id": "4",
+            "text": "Calcium sulphate"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Seizures in eclampsia"
+          },
+          {
+            "id": "B",
+            "text": "Iron deficiency anaemia"
+          },
+          {
+            "id": "C",
+            "text": "Topical antifungal use"
+          },
+          {
+            "id": "D",
+            "text": "Plaster of Paris"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D"
+        },
+        "explain": "Magnesium sulphate is used for seizures in eclampsia and ferrous sulphate for iron deficiency anaemia. Copper sulphate is a topical antifungal agent, and calcium sulphate is used in plaster of Paris."
+      },
+      {
+        "id": "CHP10014",
+        "type": "stepped",
+        "cat": "CHP_Lab10",
+        "q": "A salt solution gives no reaction with dilute HCl or hot concentrated H₂SO₄, then gives a canary yellow result in the silver nitrate test.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which acid radical is confirmed?",
+            "options": [
+              "Phosphate",
+              "Sulphate",
+              "Carbonate",
+              "Chloride"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After phosphate is confirmed by the canary yellow result, which observation would have confirmed sulphate instead?",
+            "options": [
+              "White precipitate with AgNO₃",
+              "Canary yellow precipitate with AgNO₃",
+              "Curdy white precipitate with AgNO₃",
+              "Colourless gas with dilute HCl"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "No reaction with dilute HCl or concentrated H₂SO₄ shows that Group I and Group II radicals are absent. A canary yellow precipitate with AgNO₃ confirms phosphate, whereas a white precipitate indicates sulphate."
+      },
+      {
+        "id": "CHP10015",
+        "type": "saq",
+        "cat": "CHP_Lab10",
+        "q": "Which reagent gives a canary yellow precipitate with phosphate?",
+        "answer": "AgNO₃",
+        "accept": [
+          "AgNO₃",
+          "AgNO3",
+          "Silver nitrate"
+        ],
+        "explain": "Silver nitrate solution added to a phosphate salt solution forms a canary yellow precipitate. This observation confirms phosphate."
+      },
+      {
+        "id": "CHP10016",
+        "type": "mcq",
+        "cat": "CHP_Lab10",
+        "q": "Phosphate is a charged particle that contains which mineral?",
+        "options": [
+          "Phosphorus",
+          "Sulphur",
+          "Chlorine",
+          "Calcium"
+        ],
+        "correct": 0,
+        "explain": "Phosphate is a charged particle (ion) that contains the mineral phosphorus. The body needs phosphorus to build and repair bones and teeth, help nerves function and make muscles contract."
+      },
+    {
+      "id": "CHP10017",
+      "type": "mcq",
+      "cat": "CHP_Lab10",
+      "q": "In the reaction Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl, which product is the precipitate?",
+      "options": ["Barium sulphate", "Sodium chloride", "Sodium sulphate", "Barium chloride"],
+      "correct": 0,
+      "explain": "Sodium sulphate reacts with barium chloride to form barium sulphate and sodium chloride as shown by Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl. Barium sulphate is the precipitate in this reaction."
+    }
+    ]
+  }
+}

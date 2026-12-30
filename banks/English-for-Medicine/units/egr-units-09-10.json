@@ -1,0 +1,434 @@
+{
+  "id": "egr-units-09-10",
+  "subject": "English for Medicine",
+  "subjectId": "english_for_medicine",
+  "title": "Grammar in Context – Units 9–10",
+  "formSize": 30,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "EGR09001",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to begin talking about several points?",
+        "options": [
+          "To start with",
+          "On the other hand",
+          "In terms of",
+          "The real question is"
+        ],
+        "correct": 0,
+        "explain": "To start with, like firstly and to begin with, is used to begin talking about several points. On the other hand compares two ideas."
+      },
+      {
+        "id": "EGR09002",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to mention an idea that many people have?",
+        "options": [
+          "Many people think",
+          "On the grounds that",
+          "To some extent",
+          "As we shall see"
+        ],
+        "correct": 0,
+        "explain": "Many people think, and some people think, are used to mention an idea held by other people. On the grounds that gives a reason for a point."
+      },
+      {
+        "id": "EGR09003",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to compare two ideas?",
+        "options": [
+          "On the other hand",
+          "On the grounds that",
+          "To start with",
+          "In terms of"
+        ],
+        "correct": 0,
+        "explain": "On the other hand, and on the one hand, are used to compare two ideas. On the grounds that gives a reason for a point."
+      },
+      {
+        "id": "EGR09004",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to agree only partly with a point?",
+        "options": [
+          "To some extent",
+          "On the one hand",
+          "The real question is",
+          "In a case like this"
+        ],
+        "correct": 0,
+        "explain": "To some extent is used to agree only partly with a point. On the one hand is used to compare two ideas."
+      },
+      {
+        "id": "EGR09005",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to give a reason for a point?",
+        "options": [
+          "On the grounds that",
+          "To some extent",
+          "That would be great, except",
+          "In terms of"
+        ],
+        "correct": 0,
+        "explain": "On the grounds that is used to give a reason for a point, as in on the grounds that it is too expensive. To some extent agrees only partly."
+      },
+      {
+        "id": "EGR09006",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to mention a problem with someone else's idea?",
+        "options": [
+          "That would be great, except.",
+          "On the one hand, as we have seen.",
+          "As we shall see in the next section.",
+          "In terms of the point we discussed."
+        ],
+        "correct": 0,
+        "explain": "That would be great, except is used to mention a problem with someone else's idea. On the one hand compares two ideas."
+      },
+      {
+        "id": "EGR09007",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to talk about certain circumstances?",
+        "options": [
+          "In this sort of situation",
+          "In terms of",
+          "The real question is",
+          "Many people think"
+        ],
+        "correct": 0,
+        "explain": "In this sort of situation is used to talk about certain circumstances. In terms of introduces the aspect of a topic."
+      },
+      {
+        "id": "EGR09008",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to focus on an important point?",
+        "options": [
+          "The real question is",
+          "On the other hand",
+          "To some extent",
+          "Many people think"
+        ],
+        "correct": 0,
+        "explain": "The real question is is used to focus on an important point. Many people think introduces an idea held by others."
+      },
+      {
+        "id": "EGR09009",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to refer to something the speaker will explain later?",
+        "options": [
+          "As we shall see",
+          "As well as",
+          "In order to",
+          "Known as"
+        ],
+        "correct": 0,
+        "explain": "As we shall see is used to refer to something the speaker will explain later in the talk. As well as simply adds information."
+      },
+      {
+        "id": "EGR09010",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase introduces the perspective from which a topic is considered?",
+        "options": [
+          "From the point of view of",
+          "On the grounds that",
+          "In this sort of situation",
+          "The real question is"
+        ],
+        "correct": 0,
+        "explain": "From the point of view of introduces the perspective from which a topic is considered. On the grounds that gives a reason."
+      },
+      {
+        "id": "EGR09011",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to explain the aspect of a topic that is being focused on?",
+        "options": [
+          "In terms of",
+          "On the grounds that",
+          "To some extent",
+          "That would be great, except"
+        ],
+        "correct": 0,
+        "explain": "In terms of introduces the aspect of a topic on which the speaker is focusing. To some extent agrees only partly."
+      },
+      {
+        "id": "EGR09012",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to explain a cause?",
+        "options": [
+          "That's the reason why",
+          "In terms of",
+          "The real question is",
+          "To some extent"
+        ],
+        "correct": 0,
+        "explain": "That's the reason why is used to explain a cause. In terms of introduces the aspect being discussed."
+      },
+      {
+        "id": "EGR09013",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase introduces a trend that is becoming more common?",
+        "options": [
+          "Increasingly, we find that",
+          "Many people think",
+          "The real question is",
+          "To some extent"
+        ],
+        "correct": 0,
+        "explain": "Increasingly, we find that introduces a trend that is becoming more common. To some extent agrees only partly."
+      },
+      {
+        "id": "EGR09014",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase introduces an idea that the speaker may not agree with?",
+        "options": [
+          "It could be argued that",
+          "Research has shown that",
+          "So it should be clear that",
+          "The real question is"
+        ],
+        "correct": 0,
+        "explain": "It could be argued that introduces an idea that the speaker may not agree with. Research has shown that introduces evidence."
+      },
+      {
+        "id": "EGR09015",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase admits that something is true?",
+        "options": [
+          "It's true to say that",
+          "It could be argued that",
+          "The real question is",
+          "To start with"
+        ],
+        "correct": 0,
+        "explain": "It's true to say that admits that something is true. It could be argued that introduces an idea the speaker may not accept."
+      },
+      {
+        "id": "EGR09016",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase introduces evidence from studies?",
+        "options": [
+          "Research has shown that",
+          "Many people think",
+          "To some extent",
+          "That's the reason why"
+        ],
+        "correct": 0,
+        "explain": "Research has shown that introduces evidence from studies. Many people think only mentions an idea held by others."
+      },
+      {
+        "id": "EGR09017",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to draw a conclusion?",
+        "options": [
+          "So it should be clear that",
+          "Many people think",
+          "On the one hand",
+          "Increasingly, we find that"
+        ],
+        "correct": 0,
+        "explain": "So it should be clear that is used to draw a conclusion. Many people think introduces an idea held by others."
+      },
+      {
+        "id": "EGR09018",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase normally follows on the one hand?",
+        "options": [
+          "On the other hand",
+          "On the grounds that",
+          "To start with",
+          "In terms of"
+        ],
+        "correct": 0,
+        "explain": "On the one hand is normally balanced by on the other hand. Together they compare two ideas."
+      },
+      {
+        "id": "EGR09019",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which phrase is used to mention a particular case of this kind?",
+        "options": [
+          "In a case like this",
+          "In terms of",
+          "As we shall see",
+          "To some extent"
+        ],
+        "correct": 0,
+        "explain": "In a case like this introduces a particular case of the kind just mentioned. In terms of introduces the aspect being discussed."
+      },
+      {
+        "id": "EGR09020",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which word is the noun form of eradicate?",
+        "options": [
+          "Eradication",
+          "Eradicator",
+          "Eradicating",
+          "Eradicated"
+        ],
+        "correct": 0,
+        "explain": "Eradication is the noun formed from the verb eradicate, as in the eradication of disease. Eradicating is the ing-form of the verb."
+      },
+      {
+        "id": "EGR09021",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Complete the sentence: 'The disease is ___ with a vaccine'.",
+        "options": [
+          "Preventable",
+          "Prevention",
+          "Preventing",
+          "Prevent"
+        ],
+        "correct": 0,
+        "explain": "Preventable is the adjective meaning able to be prevented. Prevention is the noun."
+      },
+      {
+        "id": "EGR09022",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Complete the sentence: 'The disease is ___ by mosquitoes'.",
+        "options": [
+          "Transmitted",
+          "Transmission",
+          "Transmitting",
+          "Transmitter"
+        ],
+        "correct": 0,
+        "explain": "Transmitted is the past participle needed in this passive sentence. Transmission is the noun."
+      },
+      {
+        "id": "EGR09023",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Complete the sentence: 'Measles is a highly ___ disease'.",
+        "options": [
+          "Infectious",
+          "Infection",
+          "Infect",
+          "Infecting"
+        ],
+        "correct": 0,
+        "explain": "Infectious is the adjective meaning able to cause infection. Infection is the noun."
+      },
+      {
+        "id": "EGR09024",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Complete the sentence: 'The ___ rate of the disease was high'.",
+        "options": [
+          "Fatality",
+          "Fatal",
+          "Fatally",
+          "Fatalistic"
+        ],
+        "correct": 0,
+        "explain": "Fatality is the noun used in the compound noun fatality rate. Fatal is an adjective and fatally is an adverb."
+      },
+      {
+        "id": "EGR09025",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Complete the sentence: 'The programme aims to ___ the disease completely'.",
+        "options": [
+          "Eradicate",
+          "Eradication",
+          "Eradicated",
+          "Eradicating"
+        ],
+        "correct": 0,
+        "explain": "Eradicate is the verb needed after to, as in to eradicate the disease. Eradication is the noun."
+      },
+      {
+        "id": "EGR09026",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Complete the sentence: 'The ___ of the disease required a global campaign'.",
+        "options": [
+          "Elimination",
+          "Eliminate",
+          "Eliminating",
+          "Eliminated"
+        ],
+        "correct": 0,
+        "explain": "Elimination is the noun formed from eliminate. Eliminate is the verb."
+      },
+      {
+        "id": "EGR09027",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which of these nouns is countable?",
+        "options": [
+          "Placebo",
+          "Evidence",
+          "Data",
+          "Significance"
+        ],
+        "correct": 0,
+        "explain": "Placebo is a countable noun, as in a placebo or two placebos. Evidence, data and significance are uncountable."
+      },
+      {
+        "id": "EGR09028",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which sentence is grammatically correct?",
+        "options": [
+          "The study provided valuable evidence.",
+          "The study provided a valuable evidence.",
+          "The study provided many valuable evidences.",
+          "The study provided several valuable evidence."
+        ],
+        "correct": 0,
+        "explain": "Evidence is uncountable, so it is used without a or a plural, as in valuable evidence. A evidence, evidences and several evidence are incorrect."
+      },
+      {
+        "id": "EGR09029",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Which word is an adverb?",
+        "options": [
+          "Crucially",
+          "Crucial",
+          "Cruciality",
+          "Crucible"
+        ],
+        "correct": 0,
+        "explain": "Crucially is an adverb made from the adjective crucial by adding -ly. Crucial is the adjective and cruciality is a noun."
+      },
+      {
+        "id": "EGR09030",
+        "type": "mcq",
+        "cat": "EGR_Unit09-10",
+        "q": "Complete the sentence: 'The ___ of the results took several weeks'.",
+        "options": [
+          "Evaluation",
+          "Evaluate",
+          "Evaluated",
+          "Evaluating"
+        ],
+        "correct": 0,
+        "explain": "Evaluation is the noun formed from evaluate and is used with the article the. Evaluating is the ing-form of the verb."
+      }
+    ]
+  }
+}

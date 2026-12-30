@@ -1,0 +1,923 @@
+{
+  "id": "bio-ch06-a-tour-of-the-cell",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 6 – A Tour of the Cell",
+  "formSize": 53,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO06001",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which level is described as the simplest collection of matter that can be alive?",
+        "options": [
+          "The cell",
+          "The organelle",
+          "The tissue",
+          "The molecule"
+        ],
+        "correct": 0,
+        "explain": "The cell is the simplest collection of matter that can be alive and the basic structural and functional unit of every organism. Cells can be arranged into tissues, organs and organ systems."
+      },
+      {
+        "id": "BIO06002",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Organisms of the domains Bacteria and Archaea consist of which cell type?",
+        "options": [
+          "Prokaryotic cells",
+          "Eukaryotic cells",
+          "Plant cells",
+          "Fungal cells"
+        ],
+        "correct": 0,
+        "explain": "Only organisms of the domains Bacteria and Archaea consist of prokaryotic cells. Protists, fungi, animals and plants all consist of eukaryotic cells."
+      },
+      {
+        "id": "BIO06003",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which features are shared by all cells?",
+        "options": [
+          "Plasma membrane, cytosol, chromosomes and ribosomes",
+          "Nucleus, chloroplasts and cell wall",
+          "Mitochondria, Golgi apparatus and lysosomes",
+          "Nuclear envelope, nucleolus and chromatin"
+        ],
+        "correct": 0,
+        "explain": "All cells have a plasma membrane, a semi-fluid cytosol, chromosomes that carry genes, and ribosomes that make proteins. Only eukaryotic cells have a nucleus and membrane-bound organelles."
+      },
+      {
+        "id": "BIO06004",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which feature is characteristic of a prokaryotic cell?",
+        "options": [
+          "DNA in an unbound region called the nucleoid.",
+          "DNA enclosed by a nuclear envelope.",
+          "Membrane-bound organelles in the cytoplasm.",
+          "A nucleus with a nucleolus."
+        ],
+        "correct": 0,
+        "explain": "A prokaryotic cell has no nucleus and no membrane-bound organelles. Its DNA lies in an unbound region called the nucleoid, and its cytoplasm is bound by the plasma membrane."
+      },
+      {
+        "id": "BIO06005",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "The plasma membrane is described as what kind of boundary?",
+        "options": [
+          "A selective barrier",
+          "An impermeable barrier",
+          "A rigid cell wall",
+          "A fully permeable membrane"
+        ],
+        "correct": 0,
+        "explain": "The plasma membrane is a selective barrier that allows sufficient passage of oxygen, nutrients and waste to service the volume of every cell. It encloses the cell and regulates passage of materials."
+      },
+      {
+        "id": "BIO06006",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "How many chromosomes does a human body cell have?",
+        "options": [
+          "46",
+          "23",
+          "8",
+          "92"
+        ],
+        "correct": 0,
+        "explain": "A human body cell has 46 chromosomes (2n). Human sex cells such as sperm and ovum have 23 chromosomes (n)."
+      },
+      {
+        "id": "BIO06007",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "How many chromosomes does a human sperm or ovum have?",
+        "options": [
+          "23",
+          "46",
+          "8",
+          "4"
+        ],
+        "correct": 0,
+        "explain": "Human sex cells have 23 chromosomes (n), while body cells have 46 (2n). A fruit fly has 8 chromosomes in its body cells and 4 in its sex cells."
+      },
+      {
+        "id": "BIO06008",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which organelle contains most of the DNA in a eukaryotic cell?",
+        "options": [
+          "Nucleus",
+          "Ribosome",
+          "Lysosome",
+          "Golgi apparatus"
+        ],
+        "correct": 0,
+        "explain": "The nucleus contains most of the DNA in a eukaryotic cell and usually is the most conspicuous organelle. Ribosomes use the information from the DNA to make proteins."
+      },
+      {
+        "id": "BIO06009",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "The nuclear envelope consists of how many membranes?",
+        "options": [
+          "Two",
+          "One",
+          "Three",
+          "Four"
+        ],
+        "correct": 0,
+        "explain": "The nuclear envelope is a double membrane; each membrane is a lipid bilayer, and it is continuous with the endoplasmic reticulum. It encloses the nucleus, separating its contents from the cytoplasm."
+      },
+      {
+        "id": "BIO06010",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which net-like array of proteins lining the envelope maintains the shape of the nucleus?",
+        "options": [
+          "Nuclear lamina",
+          "Nuclear pore",
+          "Nucleolus",
+          "Chromatin"
+        ],
+        "correct": 0,
+        "explain": "The nuclear envelope is lined by the nuclear lamina, a net-like array of proteins that maintains the shape of the nucleus. The envelope is perforated by pore structures that regulate entry and exit."
+      },
+      {
+        "id": "BIO06011",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "What is chromatin?",
+        "options": [
+          "DNA complexed with protein",
+          "A pair of centrioles",
+          "A stack of thylakoids",
+          "A sac of hydrolytic enzymes"
+        ],
+        "correct": 0,
+        "explain": "Chromatin is the complex of DNA and proteins that makes up chromosomes. During cell division the chromatin condenses into visible chromosomes."
+      },
+      {
+        "id": "BIO06012",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which structure is involved in producing ribosomes?",
+        "options": [
+          "Nucleolus",
+          "Nuclear pore",
+          "Nuclear lamina",
+          "Central vacuole"
+        ],
+        "correct": 0,
+        "explain": "The nucleolus is a non-membranous structure involved in the production of ribosomes. A nucleus has one or more nucleoli."
+      },
+      {
+        "id": "BIO06013",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Ribosomes are complexes made of what?",
+        "options": [
+          "Ribosomal RNA and protein",
+          "DNA and protein",
+          "Phospholipids and protein",
+          "Messenger RNA and amino acids"
+        ],
+        "correct": 0,
+        "explain": "Ribosomes are complexes made of ribosomal RNA (rRNA) and protein. They are the sites of protein synthesis."
+      },
+      {
+        "id": "BIO06014",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Why are ribosomes not considered organelles?",
+        "options": [
+          "They are not membrane-bound",
+          "They contain RNA",
+          "They are smaller than lysosomes",
+          "They are found in the cytosol"
+        ],
+        "correct": 0,
+        "explain": "Ribosomes are not membrane-bound and are therefore not considered organelles. Cells that have high rates of protein synthesis, such as pancreatic cells, have large numbers of ribosomes."
+      },
+      {
+        "id": "BIO06015",
+        "type": "multi",
+        "cat": "BIO_Ch06",
+        "q": "Where can ribosomes be found in a cell?",
+        "options": [
+          "Free in the cytosol",
+          "Bound to the rough endoplasmic reticulum",
+          "Bound to the nuclear envelope",
+          "Inside the Golgi cisternae"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Ribosomes carry out protein synthesis in the cytosol as free ribosomes, or on the outside of the rough ER and nuclear envelope as bound ribosomes. Free ribosomes make proteins that function in the cytosol, while bound ribosomes make proteins for organelles or secretion."
+      },
+      {
+        "id": "BIO06016",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "The ER membrane is continuous with which structure?",
+        "options": [
+          "Nuclear envelope",
+          "Golgi apparatus",
+          "Plasma membrane",
+          "Lysosome"
+        ],
+        "correct": 0,
+        "explain": "The ER membrane is continuous with the nuclear envelope. The ER accounts for more than half of the total membrane in many eukaryotic cells."
+      },
+      {
+        "id": "BIO06017",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which kind of endoplasmic reticulum lacks ribosomes?",
+        "options": [
+          "Smooth ER",
+          "Rough ER",
+          "Golgi apparatus",
+          "Nuclear envelope"
+        ],
+        "correct": 0,
+        "explain": "Smooth ER lacks ribosomes, while rough ER has a surface studded with ribosomes. The ER consists of membranous tubules and sacs called cisternae."
+      },
+      {
+        "id": "BIO06018",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which is a function of smooth ER?",
+        "options": [
+          "Synthesis of lipids such as steroids",
+          "Digestion of macromolecules inside lysosomes",
+          "Production of ribosomes in the nucleolus",
+          "Formation of spindle fibres during mitosis"
+        ],
+        "correct": 0,
+        "explain": "Smooth ER enzymes are important in the synthesis of lipids, including oils, steroids and new membrane phospholipids. Cells of the testes, ovaries and adrenal glands are rich in smooth ER."
+      },
+      {
+        "id": "BIO06019",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which ion does smooth ER store in muscle cells?",
+        "options": [
+          "Calcium",
+          "Sodium",
+          "Chloride",
+          "Potassium"
+        ],
+        "correct": 0,
+        "explain": "Smooth ER stores calcium ions (Ca2+) in muscle cells. It pumps Ca2+ from the cytosol into the ER lumen, which triggers muscle contraction."
+      },
+      {
+        "id": "BIO06020",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which organelle detoxifies drugs and poisons in liver cells?",
+        "options": [
+          "Smooth ER",
+          "Rough ER",
+          "Lysosome",
+          "Golgi apparatus"
+        ],
+        "correct": 0,
+        "explain": "Smooth ER enzymes help detoxify drugs and poisons, for example in liver cells, where hydroxyl groups are added to drug molecules to make them more soluble. Phenobarbital, barbiturates and alcohol induce the proliferation of smooth ER."
+      },
+      {
+        "id": "BIO06021",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which is a function of rough ER?",
+        "options": [
+          "Synthesising secretory proteins",
+          "Digesting macromolecules",
+          "Storing starch grains",
+          "Forming spindle fibres"
+        ],
+        "correct": 0,
+        "explain": "Rough ER synthesises secretory proteins, such as insulin in pancreatic cells. Polypeptide chains made by bound ribosomes become functional in the ER lumen."
+      },
+      {
+        "id": "BIO06022",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Glycoproteins are proteins covalently bonded to what?",
+        "options": [
+          "Carbohydrates",
+          "Lipids",
+          "Nucleotides",
+          "Phosphate ions"
+        ],
+        "correct": 0,
+        "explain": "Glycoproteins are proteins covalently bonded to carbohydrates. They are made in the rough ER and then processed and secreted."
+      },
+      {
+        "id": "BIO06023",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which organelle is described as the membrane factory for the cell?",
+        "options": [
+          "Rough ER",
+          "Golgi apparatus",
+          "Lysosome",
+          "Mitochondrion"
+        ],
+        "correct": 0,
+        "explain": "Rough ER is also a membrane factory for the cell: it grows in place by adding membrane proteins and phospholipids to its own membrane. Enzymes built into the ER membrane assemble phospholipids from precursors in the cytosol."
+      },
+      {
+        "id": "BIO06024",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which organelle modifies, sorts and packages cell products?",
+        "options": [
+          "Golgi apparatus",
+          "Lysosome",
+          "Smooth ER",
+          "Mitochondrion"
+        ],
+        "correct": 0,
+        "explain": "The Golgi apparatus is active in the synthesis, modification, sorting and secretion of cell products. It is found extensively in cells specialised for secretion."
+      },
+      {
+        "id": "BIO06025",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Transport vesicles fuse with the Golgi apparatus at which face?",
+        "options": [
+          "Cis face",
+          "Trans face",
+          "Luminal face",
+          "Inner face"
+        ],
+        "correct": 0,
+        "explain": "The cis and trans faces act as receiving and shipping departments. Transport vesicles fuse with the Golgi membrane at the cis face and pinch off from the trans face."
+      },
+      {
+        "id": "BIO06026",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "From which face of the Golgi apparatus do transport vesicles pinch off?",
+        "options": [
+          "Trans face",
+          "Cis face",
+          "Outer face",
+          "Inner face"
+        ],
+        "correct": 0,
+        "explain": "New vesicles pinch off from the trans face of the Golgi apparatus and travel to other sites. Products are modified, stored and sorted on their way through."
+      },
+      {
+        "id": "BIO06027",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which organelle manufactures pectins and non-cellulose polysaccharides?",
+        "options": [
+          "Golgi apparatus",
+          "Lysosome",
+          "Smooth ER",
+          "Mitochondrion"
+        ],
+        "correct": 0,
+        "explain": "The Golgi apparatus manufactures certain macromolecules such as pectins in fruits and non-cellulose polysaccharides in cereals. It also sorts and packages materials into transport vesicles."
+      },
+      {
+        "id": "BIO06028",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "A lysosome is a membranous sac of what?",
+        "options": [
+          "Hydrolytic enzymes",
+          "Phospholipids",
+          "Chromatin",
+          "Ribosomes"
+        ],
+        "correct": 0,
+        "explain": "A lysosome is a membranous sac of hydrolytic enzymes that can digest macromolecules. Lysosomal enzymes work best in the acidic environment inside the lysosome."
+      },
+      {
+        "id": "BIO06029",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Lysosomal enzymes work best in what kind of environment?",
+        "options": [
+          "An acidic environment",
+          "An alkaline environment",
+          "A neutral environment",
+          "A dry environment"
+        ],
+        "correct": 0,
+        "explain": "Lysosomal enzymes work best in the acidic environment inside the lysosome. Hydrolytic enzymes and lysosomal membranes are made by rough ER and transferred to the Golgi apparatus."
+      },
+      {
+        "id": "BIO06030",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "When a cell engulfs another cell by phagocytosis, what forms?",
+        "options": [
+          "A food vacuole",
+          "A transport vesicle",
+          "A central vacuole",
+          "A mitochondrion"
+        ],
+        "correct": 0,
+        "explain": "Some cells engulf another cell by phagocytosis, which forms a food vacuole. A lysosome fuses with the food vacuole and its enzymes digest the macromolecules."
+      },
+      {
+        "id": "BIO06031",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Human liver cells recycle about how much of their macromolecules each week?",
+        "options": [
+          "Half",
+          "One quarter",
+          "One tenth",
+          "All"
+        ],
+        "correct": 0,
+        "explain": "A human liver cell recycles about half of its macromolecules each week. Lysosomes use enzymes to dismantle old organelles and macromolecules and release the materials in the cytosol for reuse."
+      },
+      {
+        "id": "BIO06032",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which organelle is the site of cellular respiration?",
+        "options": [
+          "Mitochondria",
+          "Chloroplast",
+          "Lysosome",
+          "Golgi apparatus"
+        ],
+        "correct": 0,
+        "explain": "Mitochondria are the sites of cellular respiration, a metabolic process that uses oxygen to generate ATP from sugars, fats and other fuels. They are in nearly all eukaryotic cells."
+      },
+      {
+        "id": "BIO06033",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "The highly folded inner membrane of a mitochondrion is called what?",
+        "options": [
+          "Cristae",
+          "Thylakoids",
+          "Cisternae",
+          "Stroma"
+        ],
+        "correct": 0,
+        "explain": "A mitochondrion has two membranes: a smooth outer membrane and a highly folded inner membrane called the cristae. The cristae present a large surface area for the enzymes that synthesise ATP."
+      },
+      {
+        "id": "BIO06034",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "What does the matrix inside a mitochondrion contain?",
+        "options": [
+          "Enzymes, mitochondrial DNA and ribosomes",
+          "Thylakoids stacked into grana",
+          "Hydrolytic enzymes in an acidic lumen",
+          "Chlorophyll and starch grains"
+        ],
+        "correct": 0,
+        "explain": "The mitochondrial matrix contains many enzymes, mitochondrial DNA and ribosomes. Some metabolic steps of cellular respiration are catalysed in the matrix."
+      },
+      {
+        "id": "BIO06035",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which organelle is the site of photosynthesis?",
+        "options": [
+          "Chloroplast",
+          "Mitochondrion",
+          "Lysosome",
+          "Peroxisome"
+        ],
+        "correct": 0,
+        "explain": "Chloroplasts are found in plants and algae and are the sites of photosynthesis. They contain the green pigment chlorophyll and enzymes that function in photosynthesis."
+      },
+      {
+        "id": "BIO06036",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Membranous sacs stacked to form a granum are called what?",
+        "options": [
+          "Thylakoids",
+          "Cristae",
+          "Cisternae",
+          "Stromata"
+        ],
+        "correct": 0,
+        "explain": "Chloroplasts contain thylakoids, membranous sacs stacked to form a granum. The stroma is the fluid surrounding them."
+      },
+      {
+        "id": "BIO06037",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "What is the fluid inside a chloroplast containing DNA, ribosomes and enzymes called?",
+        "options": [
+          "Stroma",
+          "Cristae",
+          "Cytosol",
+          "Thylakoid lumen"
+        ],
+        "correct": 0,
+        "explain": "The stroma is the internal fluid of the chloroplast and contains chloroplast DNA, ribosomes and enzymes. Chloroplasts are part of a group of plant organelles called plastids."
+      },
+      {
+        "id": "BIO06038",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which colourless plastid stores starch in roots and tubers?",
+        "options": [
+          "Amyloplast",
+          "Chromoplast",
+          "Chloroplast",
+          "Peroxisome"
+        ],
+        "correct": 0,
+        "explain": "Amyloplasts are colourless organelles that store starch in roots and tubers. Chromoplasts provide orange and yellow pigments to fruits and flowers."
+      },
+      {
+        "id": "BIO06039",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which plastid provides orange and yellow pigments to fruits and flowers?",
+        "options": [
+          "Chromoplast",
+          "Amyloplast",
+          "Chloroplast",
+          "Mitochondrion"
+        ],
+        "correct": 0,
+        "explain": "Chromoplasts provide pigments to fruits and flowers, giving orange and yellow hues. Amyloplasts are colourless and store starch."
+      },
+      {
+        "id": "BIO06040",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "In animal cells, microtubules grow out from which structure near the nucleus?",
+        "options": [
+          "Centrosome",
+          "Lysosome",
+          "Golgi apparatus",
+          "Central vacuole"
+        ],
+        "correct": 0,
+        "explain": "In animal cells, microtubules grow out from a centrosome near the nucleus. Each centrosome consists of a pair of centrioles."
+      },
+      {
+        "id": "BIO06041",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Each centriole is composed of how many sets of triplet microtubules arranged in a ring?",
+        "options": [
+          "Nine",
+          "Three",
+          "Four",
+          "Twenty"
+        ],
+        "correct": 0,
+        "explain": "Each centriole is composed of nine sets of triplet microtubules arranged in a ring. Centrioles are part of the centrosome, the microtubule organising center."
+      },
+      {
+        "id": "BIO06042",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Centrosomes produce spindle fibres required during which stage of mitosis?",
+        "options": [
+          "Metaphase",
+          "Prophase",
+          "Interphase",
+          "Cytokinesis"
+        ],
+        "correct": 0,
+        "explain": "Centrosomes are key to the division of cells and produce the spindle fibres required during metaphase of mitosis. Centrioles also help form cilia and flagella."
+      },
+      {
+        "id": "BIO06043",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which three filament types make up the cytoskeleton?",
+        "options": [
+          "Microfilaments, intermediate filaments and microtubules.",
+          "Microtubules, cristae and cisternae of the ER.",
+          "Microvilli, flagella and cilia on the cell surface.",
+          "Thylakoids, grana and stroma of the chloroplast."
+        ],
+        "correct": 0,
+        "explain": "The cytoskeleton is made of microfilaments, intermediate filaments and microtubules. It reinforces the cell's shape, functions in cell movement and has important roles in transport."
+      },
+      {
+        "id": "BIO06044",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which organelles are prominent in older plant cells and function in storage and waste breakdown?",
+        "options": [
+          "Central vacuoles",
+          "Lysosomes",
+          "Peroxisomes",
+          "Centrosomes"
+        ],
+        "correct": 0,
+        "explain": "The central vacuole is a prominent organelle in older plant cells. Its functions include storage, breakdown of waste products and hydrolysis of macromolecules."
+      },
+      {
+        "id": "BIO06045",
+        "type": "matching",
+        "cat": "BIO_Ch06",
+        "q": "Match each organelle with its main function.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Nucleus"
+          },
+          {
+            "id": "2",
+            "text": "Rough ER"
+          },
+          {
+            "id": "3",
+            "text": "Golgi apparatus"
+          },
+          {
+            "id": "4",
+            "text": "Lysosome"
+          },
+          {
+            "id": "5",
+            "text": "Mitochondrion"
+          },
+          {
+            "id": "6",
+            "text": "Chloroplast"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Contains most of the DNA and directs protein synthesis"
+          },
+          {
+            "id": "B",
+            "text": "Synthesises secretory proteins and membrane phospholipids"
+          },
+          {
+            "id": "C",
+            "text": "Modifies, sorts and packages products for secretion"
+          },
+          {
+            "id": "D",
+            "text": "Membranous sac of hydrolytic enzymes"
+          },
+          {
+            "id": "E",
+            "text": "Site of cellular respiration that generates ATP"
+          },
+          {
+            "id": "F",
+            "text": "Site of photosynthesis, containing thylakoids and stroma"
+          },
+          {
+            "id": "G",
+            "text": "Produces hydrogen peroxide as a metabolic by-product"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "The nucleus contains most of the cell's DNA, the rough ER synthesises secretory proteins, and the Golgi apparatus modifies, sorts and packages products for secretion. The lysosome is a membranous sac of hydrolytic enzymes, the mitochondrion is the site of cellular respiration that generates ATP, and the chloroplast is the site of photosynthesis. The unused description, producing hydrogen peroxide as a metabolic by-product, belongs to a peroxisome."
+      },
+      {
+        "id": "BIO06046",
+        "type": "matching",
+        "cat": "BIO_Ch06",
+        "q": "Match each cell structure with its role.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Microvilli"
+          },
+          {
+            "id": "2",
+            "text": "Plasmodesmata"
+          },
+          {
+            "id": "3",
+            "text": "Centrosome"
+          },
+          {
+            "id": "4",
+            "text": "Ribosome"
+          },
+          {
+            "id": "5",
+            "text": "Central vacuole"
+          },
+          {
+            "id": "6",
+            "text": "Flagellum"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Projections that increase the cell's surface area"
+          },
+          {
+            "id": "B",
+            "text": "Cytoplasmic channels connecting adjacent plant cells"
+          },
+          {
+            "id": "C",
+            "text": "Microtubule organising center near the nucleus"
+          },
+          {
+            "id": "D",
+            "text": "Complex of RNA and protein that makes polypeptides"
+          },
+          {
+            "id": "E",
+            "text": "Stores water and wastes in mature plant cells"
+          },
+          {
+            "id": "F",
+            "text": "Cluster of microtubules that provides motility"
+          },
+          {
+            "id": "G",
+            "text": "Produces hydrogen peroxide as a metabolic by-product"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Microvilli are projections that increase surface area, and plasmodesmata are channels connecting adjacent plant cells. The centrosome is the microtubule organising center near the nucleus, the ribosome is a complex of RNA and protein that makes polypeptides, the central vacuole stores water and wastes in mature plant cells, and the flagellum is a cluster of microtubules that provides motility. The unused description, producing hydrogen peroxide as a by-product, belongs to a peroxisome."
+      },
+      {
+        "id": "BIO06047",
+        "type": "stepped",
+        "cat": "BIO_Ch06",
+        "q": "Trace the path of a secretory protein through the endomembrane system.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which organelle makes secretory proteins such as insulin?",
+            "options": [
+              "Rough ER",
+              "Smooth ER",
+              "Lysosome",
+              "Golgi apparatus"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Secretory proteins leave the rough ER wrapped in what?",
+            "options": [
+              "Transport vesicles",
+              "Lysosomes",
+              "Peroxisomes",
+              "Centrioles"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Transport vesicles fuse with which organelle at its cis face?",
+            "options": [
+              "Golgi apparatus",
+              "Lysosome",
+              "Mitochondrion",
+              "Smooth ER"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "From the trans face of the Golgi apparatus, what pinches off to carry products to their destination?",
+            "options": [
+              "Vesicles",
+              "Ribosomes",
+              "Cristae",
+              "Centrioles"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Secretory proteins are made by bound ribosomes on the rough ER and leave in transport vesicles. These fuse with the cis face of the Golgi apparatus, and new vesicles pinch off from the trans face for delivery."
+      },
+      {
+        "id": "BIO06048",
+        "type": "stepped",
+        "cat": "BIO_Ch06",
+        "q": "Trace the journey of a cell that engulfs a bacterium.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which process engulfs a bacterium into a food vacuole?",
+            "options": [
+              "Phagocytosis",
+              "Exocytosis",
+              "Hydrolysis",
+              "Dehydration"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "A lysosome fuses with the food vacuole formed by phagocytosis. What do the lysosomal enzymes do?",
+            "options": [
+              "Digest the macromolecules into monomers",
+              "Build glycogen from glucose stores",
+              "Synthesise new phospholipids for membranes",
+              "Store calcium ions in the ER"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "After lysosomal enzymes digest the macromolecules into monomers, where do the nutrients pass?",
+            "options": [
+              "Into the cytosol",
+              "Into the nucleus",
+              "Into the Golgi lumen",
+              "Into the mitochondrial matrix"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Phagocytosis engulfs a bacterium into a food vacuole, and a lysosome fuses with it. The hydrolytic enzymes digest the macromolecules into monomers that pass into the cytosol."
+      },
+      {
+        "id": "BIO06049",
+        "type": "saq",
+        "cat": "BIO_Ch06",
+        "q": "Which organelle is a membrane-bound sac of hydrolytic enzymes that digests macromolecules?",
+        "answer": "Lysosome",
+        "explain": "A lysosome is a membranous sac of hydrolytic enzymes that can digest macromolecules. Its enzymes work best in the acidic environment inside the lysosome."
+      },
+      {
+        "id": "BIO06050",
+        "type": "saq",
+        "cat": "BIO_Ch06",
+        "q": "What is the folded inner membrane of a mitochondrion called?",
+        "answer": "Cristae",
+        "explain": "A mitochondrion has a smooth outer membrane and a highly folded inner membrane called the cristae. The cristae provide a large surface area for the enzymes that synthesise ATP."
+      },
+      {
+        "id": "BIO06051",
+        "type": "saq",
+        "cat": "BIO_Ch06",
+        "q": "Which organelle modifies, sorts and packages cell products for secretion?",
+        "answer": "Golgi apparatus",
+        "explain": "The Golgi apparatus modifies, sorts and packages products of the ER for transport to their destination. It has a cis receiving face and a trans shipping face."
+      },
+      {
+        "id": "BIO06052",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which organelle produces hydrogen peroxide as a by-product and then converts it to water?",
+        "options": [
+          "Peroxisome",
+          "Lysosome",
+          "Vacuole",
+          "Mitochondrion"
+        ],
+        "correct": 0,
+        "explain": "A peroxisome is an organelle with specialized metabolic functions that produces hydrogen peroxide as a by-product and then converts it to water. Lysosomes digest macromolecules, vacuoles store materials, and mitochondria carry out cellular respiration."
+      },
+      {
+        "id": "BIO06053",
+        "type": "mcq",
+        "cat": "BIO_Ch06",
+        "q": "Which structures are cytoplasmic channels through cell walls that connect the cytoplasm of adjacent cells?",
+        "options": [
+          "Plasmodesmata",
+          "Microvilli",
+          "Peroxisomes",
+          "Centrioles"
+        ],
+        "correct": 0,
+        "explain": "Plasmodesmata are cytoplasmic channels through cell walls that connect the cytoplasm of adjacent cells. Microvilli increase surface area, peroxisomes carry out specialized metabolic functions, and centrioles are involved in cell division."
+      }
+    ]
+  }
+}

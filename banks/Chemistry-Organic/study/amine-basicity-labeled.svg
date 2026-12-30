@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="Segoe UI, Arial, sans-serif">
+<text x="320" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#1c2733">Amine basicity — from lone pair to drug salt  (Ch 6)</text>
+<rect x="30" y="70" width="230" height="120" rx="8" fill="#fdeeda" stroke="#c77f1e" stroke-width="1.5"/>
+<text x="145" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">amine</text>
+<text x="145" y="135" text-anchor="middle" font-size="26" font-weight="700" fill="#1c2733">R–NH₂</text>
+<circle cx="172" cy="96" r="3.5" fill="#b0413e"/><circle cx="182" cy="90" r="3.5" fill="#b0413e"/>
+<line x1="190" y1="88" x2="216" y2="118" stroke="#b0413e" stroke-width="1.5"/>
+<text x="222" y="116" text-anchor="middle" font-size="12" fill="#b0413e">lone pair on N</text>
+<text x="145" y="220" text-anchor="middle" font-size="13" fill="#1c2733">the non-bonding (lone) pair of electrons — makes the amine a WEAK BASE</text>
+<line x1="262" y1="130" x2="330" y2="130" stroke="#3b6ea5" stroke-width="2.5"/><polygon points="330,130 321.8,133.7 321.8,126.3" fill="#3b6ea5"/>
+<text x="296" y="115" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">+ HCl</text>
+<rect x="332" y="70" width="280" height="120" rx="8" fill="#e9f6ec" stroke="#3a7d44" stroke-width="1.5"/>
+<text x="472" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2733">ammonium salt</text>
+<text x="472" y="140" text-anchor="middle" font-size="24" font-weight="700" fill="#1c2733">R–NH₃⁺  Cl⁻</text>
+<text x="472" y="170" text-anchor="middle" font-size="13" fill="#1c2733">e.g.  CH₃NH₂ + HCl → CH₃NH₃⁺Cl⁻</text>
+<text x="472" y="220" text-anchor="middle" font-size="13" fill="#1c2733">ammonium (alkylammonium) ion</text>
+<rect x="30" y="250" width="582" height="130" rx="8" fill="#eef3fb" stroke="#3b6ea5" stroke-width="1.5"/>
+<text x="320" y="278" text-anchor="middle" font-size="15" font-weight="700" fill="#1c2733">why doctors dose amine drugs as salts:</text>
+<text x="320" y="320" text-anchor="middle" font-size="14" fill="#1c2733">the salt is IONIC → much more soluble in aqueous solutions and body fluids → better absorption</text>
+<text x="320" y="348" text-anchor="middle" font-size="13" fill="#5a6b7c">histamine → inflammation   ·   ephedrine → antihistamine/decongestant</text>
+<text x="320" y="370" text-anchor="middle" font-size="13" fill="#5a6b7c">peptide bond: amino group + carboxyl group of amino acids</text>
+</svg>

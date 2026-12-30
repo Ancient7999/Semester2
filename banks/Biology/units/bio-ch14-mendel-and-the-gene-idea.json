@@ -1,0 +1,864 @@
+{
+  "id": "bio-ch14-mendel-and-the-gene-idea",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 14 – Mendel and the Gene Idea",
+  "formSize": 48,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO14001",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "A heritable feature that varies among individuals, such as flower colour, is called what?",
+        "options": [
+          "A character",
+          "A trait",
+          "A gene",
+          "An allele"
+        ],
+        "correct": 0,
+        "explain": "A heritable feature that varies among individuals, such as flower colour, is called a character. Each variant for a character is called a trait."
+      },
+      {
+        "id": "BIO14002",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Each variant for a character, such as purple or white flower colour, is called what?",
+        "options": [
+          "A trait",
+          "A character",
+          "A genome",
+          "A phenotype"
+        ],
+        "correct": 0,
+        "explain": "Each variant for a character, such as purple or white flower colour, is called a trait. Mendel chose to track characters that occurred in two distinct alternative forms."
+      },
+      {
+        "id": "BIO14003",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Which feature of garden peas made them suitable for Mendel's experiments?",
+        "options": [
+          "Short generation time and large numbers of offspring",
+          "Long generation time and few offspring",
+          "Unable to self-pollinate",
+          "A haploid genome"
+        ],
+        "correct": 0,
+        "explain": "Peas were suitable because they have a short generation time, large numbers of offspring and mating that could be controlled. Mendel could allow self-pollination or cross-pollinate plants."
+      },
+      {
+        "id": "BIO14004",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Plants that produce offspring of the same variety when they self-pollinate in successive generations are called what?",
+        "options": [
+          "True-breeding",
+          "Hybrid",
+          "Heterozygous",
+          "Codominant"
+        ],
+        "correct": 0,
+        "explain": "Mendel used varieties that were true-breeding, producing offspring of the same variety in successive generations. For example, true-breeding purple plants only produce purple flowers."
+      },
+      {
+        "id": "BIO14005",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Mating two contrasting, true-breeding varieties is called what?",
+        "options": [
+          "Hybridization",
+          "Self-pollination",
+          "Fertilisation",
+          "Segregation"
+        ],
+        "correct": 0,
+        "explain": "In a typical experiment, Mendel mated two contrasting, true-breeding varieties, a process called hybridization. The true-breeding parents are the parental (P) generation."
+      },
+      {
+        "id": "BIO14006",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "The hybrid offspring of the P generation are called what?",
+        "options": [
+          "The F1 generation",
+          "The F2 generation",
+          "The P generation",
+          "The filial twins"
+        ],
+        "correct": 0,
+        "explain": "The hybrid offspring of the P generation are called the F1 generation. When F1 individuals self-pollinate or cross-pollinate, the F2 generation is produced."
+      },
+      {
+        "id": "BIO14007",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "When Mendel crossed contrasting true-breeding purple and white flowered plants, what did the F1 hybrids look like?",
+        "options": [
+          "All purple",
+          "All white",
+          "All pink",
+          "Half purple and half white"
+        ],
+        "correct": 0,
+        "explain": "When Mendel crossed contrasting true-breeding white and purple flowered pea plants, all of the F1 hybrids were purple. The white flower factor was not diluted or destroyed; it reappeared in the F2 generation."
+      },
+      {
+        "id": "BIO14008",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "What was the phenotypic ratio in the F2 generation of Mendel's monohybrid cross?",
+        "options": [
+          "3 purple : 1 white",
+          "1 purple : 1 white",
+          "1 purple : 2 pink : 1 white",
+          "9 purple : 3 white"
+        ],
+        "correct": 0,
+        "explain": "Mendel discovered a ratio of about 3 purple : 1 white in the F2 generation. He called purple the dominant trait and white the recessive trait."
+      },
+      {
+        "id": "BIO14009",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Mendel called the heritable factor for a character what is now called what?",
+        "options": [
+          "A gene",
+          "A character",
+          "A phenotype",
+          "A chromosome"
+        ],
+        "correct": 0,
+        "explain": "Mendel called the heritable factor for a character what we now call a gene. A capital letter represents a dominant allele and a lowercase letter represents a recessive allele."
+      },
+      {
+        "id": "BIO14010",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "What does the law of segregation state?",
+        "options": [
+          "Each gene separates during gamete formation so each gamete carries only one allele per gene",
+          "Each pair of alleles segregates independently of other pairs of alleles",
+          "Both alleles are expressed fully in the phenotype",
+          "The alleles for a character blend in the offspring"
+        ],
+        "correct": 0,
+        "explain": "The law of segregation states that during the formation of gametes, each gene separates from the other so that each gamete carries only one allele for each gene. The two alleles for a heritable character segregate during gamete production."
+      },
+      {
+        "id": "BIO14011",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "An organism with two identical alleles for a character is described as what?",
+        "options": [
+          "Homozygous",
+          "Heterozygous",
+          "Hemizygous",
+          "Dominant"
+        ],
+        "correct": 0,
+        "explain": "An organism with two identical alleles for a character is homozygous for the gene controlling that character. An organism with two different alleles is heterozygous."
+      },
+      {
+        "id": "BIO14012",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "An organism that has two different alleles for a gene is what?",
+        "options": [
+          "Heterozygous",
+          "Homozygous",
+          "True-breeding",
+          "Polygenic"
+        ],
+        "correct": 0,
+        "explain": "An organism that has two different alleles for a gene is heterozygous for that gene. PP and Pp plants have the same phenotype (purple) but different genotypes."
+      },
+      {
+        "id": "BIO14013",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "What is an organism's genotype?",
+        "options": [
+          "Its genetic makeup",
+          "Its physical appearance",
+          "Its number of chromosomes",
+          "Its environment"
+        ],
+        "correct": 0,
+        "explain": "An organism's genotype is its genetic makeup, while its phenotype is its physical appearance. PP and Pp plants have the same phenotype (purple) but different genotypes."
+      },
+      {
+        "id": "BIO14014",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Breeding an individual of unknown genotype (with a dominant phenotype) with a homozygous recessive individual is called what?",
+        "options": [
+          "A test cross",
+          "A dihybrid cross",
+          "Self-pollination",
+          "Hybridization"
+        ],
+        "correct": 0,
+        "explain": "An individual with the dominant phenotype could be homozygous dominant or heterozygous. A test cross, breeding the mystery individual with a homozygous recessive individual, reveals its genotype."
+      },
+      {
+        "id": "BIO14015",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Mendel identified his second law by following which two characters at the same time?",
+        "options": [
+          "Seed colour and seed shape",
+          "Flower colour and pod shape",
+          "Plant height and flower position",
+          "Seed colour and flower colour"
+        ],
+        "correct": 0,
+        "explain": "Mendel identified his second law of inheritance by following two characters at the same time, seed colour and seed shape. The dihybrid cross is a cross between F1 dihybrids."
+      },
+      {
+        "id": "BIO14016",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "What does the law of independent assortment state?",
+        "options": [
+          "Each pair of alleles segregates independently of each other pair during gamete formation",
+          "Alleles for a gene separate so each gamete gets one",
+          "Both alleles for a gene blend in the heterozygote",
+          "Genes near each other on a chromosome are inherited together"
+        ],
+        "correct": 0,
+        "explain": "The law of independent assortment states that two or more genes assort independently, so each pair of alleles segregates independently of each other pair during gamete formation. It applies to genes on different chromosomes or far apart on the same chromosome."
+      },
+      {
+        "id": "BIO14017",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "The law of independent assortment applies only to genes that are what?",
+        "options": [
+          "On different chromosomes or far apart on the same chromosome",
+          "On the same chromosome close together",
+          "Inherited together",
+          "In mitochondria"
+        ],
+        "correct": 0,
+        "explain": "This law applies only to genes on chromosomes, or to genes far apart on the same chromosome. Genes located near each other on the same chromosome tend to be inherited together."
+      },
+      {
+        "id": "BIO14018",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Incomplete dominance is shown when the F1 hybrids have what kind of phenotype?",
+        "options": [
+          "One that is somewhere between the two parental varieties",
+          "The same phenotype as the dominant homozygote",
+          "Both parental phenotypes expressed separately",
+          "No phenotype at all"
+        ],
+        "correct": 0,
+        "explain": "In incomplete dominance, the phenotype of F1 hybrids is somewhere between the phenotypes of the two parental varieties; neither allele is completely dominant. For example, red and white snapdragons give pink F1 hybrids."
+      },
+      {
+        "id": "BIO14019",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Red and white snapdragons are crossed and all F1 hybrids are pink. This is an example of what?",
+        "options": [
+          "Incomplete dominance",
+          "Complete dominance",
+          "Codominance",
+          "Pleiotropy"
+        ],
+        "correct": 0,
+        "explain": "Red and white snapdragon flowers produce all pink F1 hybrids, an example of incomplete dominance. The heterozygotes have less red pigment than the red homozygote."
+      },
+      {
+        "id": "BIO14020",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "What is the F2 phenotypic ratio from inbreeding the pink F1 snapdragons?",
+        "options": [
+          "1 red : 2 pink : 1 white",
+          "3 red : 1 white",
+          "3 pink : 1 white",
+          "9 red : 3 white"
+        ],
+        "correct": 0,
+        "explain": "Inbreeding the pink F1 hybrids produces F2 offspring with a 1 red : 2 pink : 1 white phenotypic ratio. This confirms that the alleles for flower colour are heritable factors that maintain their identity in the hybrids."
+      },
+      {
+        "id": "BIO14021",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "In codominance, what happens?",
+        "options": [
+          "Two dominant alleles affect the phenotype in separate ways",
+          "Neither allele is expressed",
+          "One allele completely hides the other",
+          "The phenotype is intermediate"
+        ],
+        "correct": 0,
+        "explain": "In codominance, two dominant alleles affect the phenotype in separate, distinguishable ways. The ABO blood group system shows codominance."
+      },
+      {
+        "id": "BIO14022",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "How many alleles determine the ABO blood group in humans?",
+        "options": [
+          "Three",
+          "Two",
+          "One",
+          "Four"
+        ],
+        "correct": 0,
+        "explain": "The ABO blood group in humans is determined by three alleles for the enzyme that attaches A or B carbohydrates to red blood cells: IA, IB and i. They produce four different blood groups."
+      },
+      {
+        "id": "BIO14023",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "How many different genotypes are possible in the ABO blood group system?",
+        "options": [
+          "Six",
+          "Four",
+          "Three",
+          "Eight"
+        ],
+        "correct": 0,
+        "explain": "There are six possible genotypes in the ABO system, resulting in four different phenotypes: blood groups A, B, AB and O. IA and IB are codominant to each other and both are dominant to i."
+      },
+      {
+        "id": "BIO14024",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Which relationship describes alleles IA and IB in the ABO system?",
+        "options": [
+          "They are codominant to each other",
+          "IA is completely dominant over IB",
+          "They are incomplete dominant",
+          "Both are recessive to i"
+        ],
+        "correct": 0,
+        "explain": "IA and IB are codominant to each other and both are dominant to the allele i. The i allele is recessive."
+      },
+      {
+        "id": "BIO14025",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "What does the recessive i allele of the ABO system add to the red blood cell?",
+        "options": [
+          "Neither A nor B carbohydrate",
+          "The A carbohydrate",
+          "The B carbohydrate",
+          "The A and B carbohydrates"
+        ],
+        "correct": 0,
+        "explain": "The enzyme encoded by the i allele adds neither A nor B carbohydrate. The IA allele adds the A carbohydrate and the IB allele adds the B carbohydrate."
+      },
+      {
+        "id": "BIO14026",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "One allele having multiple phenotypic effects is called what?",
+        "options": [
+          "Pleiotropy",
+          "Polygenic inheritance",
+          "Codominance",
+          "Epistasis"
+        ],
+        "correct": 0,
+        "explain": "When one allele has multiple phenotypic effects and influences many traits, the property is called pleiotropy. For example, pleiotropic alleles are responsible for the multiple symptoms of sickle-cell disease."
+      },
+      {
+        "id": "BIO14027",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "A single trait influenced by many genes, such as height and skin colour, is called what?",
+        "options": [
+          "Polygenic inheritance",
+          "Pleiotropy",
+          "Codominance",
+          "Complete dominance"
+        ],
+        "correct": 0,
+        "explain": "When a single trait is influenced by many genes, it is called polygenic inheritance. Height, weight and skin colour are polygenic traits."
+      },
+      {
+        "id": "BIO14028",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Why are humans not good subjects for genetic research?",
+        "options": [
+          "Long generation time, few offspring and unacceptable breeding experiments",
+          "They have too many chromosomes",
+          "They reproduce too rapidly",
+          "They cannot inherit single-gene disorders"
+        ],
+        "correct": 0,
+        "explain": "Humans are not good subjects because their generation time is too long, parents produce relatively few offspring, and breeding experiments are unacceptable. Basic Mendelian genetics still endures as the foundation of human genetics."
+      },
+      {
+        "id": "BIO14029",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Recessively inherited disorders show up only in which individuals?",
+        "options": [
+          "Individuals homozygous for the allele",
+          "Heterozygous carriers",
+          "Individuals with one dominant allele",
+          "All offspring of carrier parents"
+        ],
+        "correct": 0,
+        "explain": "Recessively inherited disorders show up only in individuals homozygous for the allele. Carriers are heterozygous individuals who carry the recessive allele but are phenotypically normal."
+      },
+      {
+        "id": "BIO14030",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "What is a carrier?",
+        "options": [
+          "A heterozygous individual who carries a recessive allele but is phenotypically normal",
+          "An individual homozygous for a recessive disorder",
+          "An individual with two dominant alleles",
+          "An individual with a chromosomal deletion"
+        ],
+        "correct": 0,
+        "explain": "Carriers are heterozygous individuals who carry the recessive allele but are phenotypically normal. Most individuals with recessive disorders are born to carrier parents."
+      },
+      {
+        "id": "BIO14031",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Why do consanguineous matings increase the risk of inherited diseases?",
+        "options": [
+          "They increase the chance of mating between two carriers of the same rare allele",
+          "They cause new point mutations",
+          "They double the number of chromosomes",
+          "They prevent crossing over"
+        ],
+        "correct": 0,
+        "explain": "Consanguineous matings are matings between close relatives, which increase the chance of mating between two carriers of the same rare allele. Most societies have laws or taboos forbidding marriages between close relatives."
+      },
+      {
+        "id": "BIO14032",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Sickle-cell disease is caused by what kind of change in the hemoglobin protein?",
+        "options": [
+          "The substitution of a single amino acid",
+          "The deletion of an entire chromosome",
+          "The loss of the whole beta-globin gene",
+          "The doubling of hemoglobin"
+        ],
+        "correct": 0,
+        "explain": "Sickle-cell disease is caused by the substitution of a single amino acid in the hemoglobin protein of red blood cells. A single base change in the gene for beta-globin changes one amino acid in this protein of more than 300 amino acids."
+      },
+      {
+        "id": "BIO14033",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Why is the heterozygous sickle-cell trait advantageous in tropical Africa?",
+        "options": [
+          "Heterozygotes are resistant to malarial parasite infection",
+          "Heterozygotes have more hemoglobin",
+          "Heterozygotes are immune to all infections",
+          "Heterozygotes cannot pass on the allele"
+        ],
+        "correct": 0,
+        "explain": "Sickle-cell traits are resistant to malarial parasite infection because the cell does not allow the parasite to complete its life cycle within red blood cells. Thus among tropical African populations, the heterozygous state is advantageous."
+      },
+      {
+        "id": "BIO14034",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "What proportion of the offspring of two carriers of a recessive allele are expected to show the homozygous recessive trait?",
+        "options": [
+          "One quarter",
+          "One half",
+          "Three quarters",
+          "All"
+        ],
+        "correct": 0,
+        "explain": "About one quarter of the offspring of two carriers of a recessive allele are expected to show the homozygous recessive trait, and one half are expected to be heterozygote carriers. Most individuals with recessive disorders are born to carrier parents."
+      },
+      {
+        "id": "BIO14035",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Huntington's disease normally has no obvious phenotypic effects until about what age?",
+        "options": [
+          "35 to 45 years",
+          "5 to 10 years",
+          "15 to 20 years",
+          "65 to 75 years"
+        ],
+        "correct": 0,
+        "explain": "Huntington's disease has no obvious phenotypic effects until the individual is about 35 to 45 years of age. Once the deterioration of the nervous system begins, the condition is irreversible and fatal."
+      },
+      {
+        "id": "BIO14036",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "What is the chance that a child inherits the Huntington's allele if one parent is affected?",
+        "options": [
+          "50%",
+          "25%",
+          "75%",
+          "100%"
+        ],
+        "correct": 0,
+        "explain": "The child has a 50% chance of inheriting the allele if one parent is affected, and a 75% chance if both parents are affected. Onset of symptoms historically was the only way to know that the allele was inherited."
+      },
+      {
+        "id": "BIO14037",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Which disorders are examples of multifactorial disorders with both genetic and environmental components?",
+        "options": [
+          "Heart disease, diabetes, alcoholism and cancer",
+          "Sickle-cell disease",
+          "Huntington's disease",
+          "Cystic fibrosis"
+        ],
+        "correct": 0,
+        "explain": "Many diseases have both genetic and environmental components, including heart disease, diabetes, alcoholism, mental illnesses and cancer. In these cases the hereditary component is polygenic."
+      },
+      {
+        "id": "BIO14038",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "Why is the lifestyle of an individual important in multifactorial disorders?",
+        "options": [
+          "Lifestyle has a tremendous effect on phenotype regardless of genotype",
+          "Lifestyle changes the genes inherited",
+          "Lifestyle has no effect on phenotype",
+          "Lifestyle affects blood group"
+        ],
+        "correct": 0,
+        "explain": "No matter what the genotype, lifestyle has a tremendous effect on phenotype. Exercise, healthy diet, smoking abstinence and stress management can reduce the risk of certain heart disease and some cancers."
+      },
+      {
+        "id": "BIO14039",
+        "type": "matching",
+        "cat": "BIO_Ch14",
+        "q": "Match each genetics term with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Character"
+          },
+          {
+            "id": "2",
+            "text": "Trait"
+          },
+          {
+            "id": "3",
+            "text": "True-breeding"
+          },
+          {
+            "id": "4",
+            "text": "Hybridization"
+          },
+          {
+            "id": "5",
+            "text": "Phenotype"
+          },
+          {
+            "id": "6",
+            "text": "Genotype"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "A heritable feature that varies among individuals"
+          },
+          {
+            "id": "B",
+            "text": "Each variant of a character, such as purple or white"
+          },
+          {
+            "id": "C",
+            "text": "Plants that produce offspring of the same variety across generations"
+          },
+          {
+            "id": "D",
+            "text": "Mating two contrasting true-breeding varieties"
+          },
+          {
+            "id": "E",
+            "text": "The physical appearance of an organism"
+          },
+          {
+            "id": "F",
+            "text": "The genetic makeup of an organism"
+          },
+          {
+            "id": "G",
+            "text": "A cross with a homozygous recessive individual"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "A character is a heritable feature that varies among individuals, and a trait is each variant of a character such as purple or white. True-breeding plants produce offspring of the same variety across generations, while hybridization is mating two contrasting true-breeding varieties. Phenotype is the physical appearance of an organism, and genotype is its genetic makeup; the unused description, a cross with a homozygous recessive individual, describes a test cross."
+      },
+      {
+        "id": "BIO14040",
+        "type": "matching",
+        "cat": "BIO_Ch14",
+        "q": "Match each pattern of inheritance with its description or example.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Complete dominance"
+          },
+          {
+            "id": "2",
+            "text": "Incomplete dominance"
+          },
+          {
+            "id": "3",
+            "text": "Codominance"
+          },
+          {
+            "id": "4",
+            "text": "Multiple alleles"
+          },
+          {
+            "id": "5",
+            "text": "Pleiotropy"
+          },
+          {
+            "id": "6",
+            "text": "Polygenic inheritance"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Heterozygote has the same phenotype as the parent with two copies of the allele"
+          },
+          {
+            "id": "B",
+            "text": "F1 hybrids show a phenotype between the two parents, as pink snapdragons"
+          },
+          {
+            "id": "C",
+            "text": "Both alleles affect the phenotype in separate ways, as in the ABO system"
+          },
+          {
+            "id": "D",
+            "text": "Three forms of one gene produce four blood groups"
+          },
+          {
+            "id": "E",
+            "text": "One allele has multiple phenotypic effects, as in sickle-cell disease"
+          },
+          {
+            "id": "F",
+            "text": "One trait is influenced by many genes, as in height and skin colour"
+          },
+          {
+            "id": "G",
+            "text": "A cross used to reveal the genotype of a dominant individual"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "In complete dominance the heterozygote and dominant homozygote have identical phenotypes, while incomplete dominance gives F1 hybrids a phenotype between the two parents, as in pink snapdragons. Codominance is when both alleles affect the phenotype in separate ways, as in the ABO system; multiple alleles is when three forms of one gene produce four blood groups. Pleiotropy is when one allele has multiple phenotypic effects, as in sickle-cell disease, and polygenic inheritance is when one trait is influenced by many genes, as in height and skin colour; the unused description, a cross used to reveal the genotype of a dominant individual, describes a test cross."
+      },
+      {
+        "id": "BIO14041",
+        "type": "stepped",
+        "cat": "BIO_Ch14",
+        "q": "Trace the steps of a monohybrid cross from parents to F2.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "In a monohybrid cross, what kind of parent is true-breeding for purple flowers?",
+            "options": [
+              "Homozygous dominant",
+              "Heterozygous",
+              "Homozygous recessive",
+              "Hemizygous"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "When a homozygous dominant PP parent is crossed with pp, what is the genotype of the F1 hybrids?",
+            "options": [
+              "Heterozygous (Pp)",
+              "Homozygous dominant (PP)",
+              "Homozygous recessive (pp)",
+              "Hemizygous (P)"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "The heterozygous (Pp) F1 hybrids self-pollinate. What is the phenotypic ratio of the F2?",
+            "options": [
+              "3 purple : 1 white",
+              "1 purple : 1 white",
+              "1 purple : 2 pink : 1 white",
+              "9 purple : 3 white"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "In the 3 purple : 1 white F2 generation, the ratio of PP to Pp is 1 to 2. What fraction of the purple plants are heterozygous?",
+            "options": [
+              "Two thirds",
+              "One half",
+              "One quarter",
+              "Three quarters"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "True-breeding PP and pp parents produce Pp F1 hybrids. Self-pollination of the F1 gives an F2 ratio of 3 purple to 1 white, in which two thirds of the purple plants are heterozygous (Pp)."
+      },
+      {
+        "id": "BIO14042",
+        "type": "stepped",
+        "cat": "BIO_Ch14",
+        "q": "Trace a test cross of an unknown purple pea plant.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "In a test cross, the unknown individual is crossed with which type of individual?",
+            "options": [
+              "Homozygous recessive",
+              "Homozygous dominant",
+              "Heterozygous",
+              "Pure-breeding purple"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Homozygous recessive test plants have which flower colour in the cross?",
+            "options": [
+              "White",
+              "Purple",
+              "Pink",
+              "Both purple and white"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "If a purple test parent crossed with a white-flowered plant produces all purple offspring, what must its genotype be?",
+            "options": [
+              "Homozygous dominant (PP)",
+              "Heterozygous (Pp)",
+              "Homozygous recessive (pp)",
+              "Cannot be determined"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "A heterozygous (Pp) parent crossed with a white-flowered plant gives what fraction of white offspring?",
+            "options": [
+              "One half",
+              "One quarter",
+              "Three quarters",
+              "All of the offspring"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "A test cross mates the unknown individual with a homozygous recessive partner. If all offspring are purple the parent is PP, whereas a Pp heterozygote gives about one half white offspring."
+      },
+      {
+        "id": "BIO14043",
+        "type": "multi",
+        "cat": "BIO_Ch14",
+        "q": "Which of the following are examples of polygenic traits in humans?",
+        "options": [
+          "Height",
+          "Weight",
+          "Skin colour",
+          "Blood group"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Height, weight and skin colour are polygenic traits influenced by many genes. Blood group is determined by multiple alleles of a single gene."
+      },
+      {
+        "id": "BIO14044",
+        "type": "saq",
+        "cat": "BIO_Ch14",
+        "q": "What term describes an organism with two identical alleles for a gene controlling a character?",
+        "answer": "Homozygous",
+        "explain": "An organism with two identical alleles for a character is homozygous for the gene controlling that character. An organism with two different alleles is heterozygous."
+      },
+      {
+        "id": "BIO14045",
+        "type": "saq",
+        "cat": "BIO_Ch14",
+        "q": "What is the property called when one allele has multiple phenotypic effects?",
+        "answer": "Pleiotropy",
+        "explain": "When one allele has multiple phenotypic effects and influences many traits, the property is called pleiotropy. Pleiotropic alleles cause the multiple symptoms of sickle-cell disease."
+      },
+      {
+        "id": "BIO14046",
+        "type": "saq",
+        "cat": "BIO_Ch14",
+        "q": "What is the term for a single trait influenced by many genes?",
+        "answer": "Polygenic inheritance",
+        "explain": "When a single trait is influenced by many genes, it is called polygenic inheritance. Height, weight and skin colour are polygenic traits."
+      },
+      {
+        "id": "BIO14047",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "In a dihybrid cross between two heterozygous (YyRr) plants, what is the expected F2 phenotypic ratio?",
+        "options": [
+          "9:3:3:1",
+          "3:1",
+          "1:2:1",
+          "1:1:1:1"
+        ],
+        "correct": 0,
+        "explain": "A dihybrid cross between two heterozygous plants yields four phenotypic classes in a 9:3:3:1 ratio. The 3:1 ratio is typical of a monohybrid cross, while 1:2:1 is the genotypic ratio of a monohybrid cross."
+      },
+      {
+        "id": "BIO14048",
+        "type": "mcq",
+        "cat": "BIO_Ch14",
+        "q": "What term describes a gene interaction in which the phenotype of one gene alters that of another gene?",
+        "options": [
+          "Epistasis",
+          "Pleiotropy",
+          "Codominance",
+          "Incomplete dominance"
+        ],
+        "correct": 0,
+        "explain": "Epistasis is a gene interaction in which the phenotypic expression of one gene alters that of another independently inherited gene. Pleiotropy is one allele having multiple phenotypic effects, whereas codominance and incomplete dominance describe relationships between alleles of one gene."
+      }
+    ]
+  }
+}

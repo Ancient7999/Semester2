@@ -1,0 +1,367 @@
+{
+  "id": "chem-practical-lab09-acid-radicals-group1",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 9 – Identification of Acid Radicals: Carbonate, Thiosulphate and Chloride",
+  "formSize": 22,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP09001",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "The part of a salt derived from an acid is called which of the following?",
+        "options": [
+          "Acid radical",
+          "Basic radical",
+          "Group reagent",
+          "Buffer ion"
+        ],
+        "correct": 0,
+        "explain": "A salt is made up of two parts: the part derived from the acid is the acid radical and the part derived from the base is the basic radical. In HCl + NaOH → NaCl + H₂O, the acid radical is Cl⁻ and the basic radical is Na⁺."
+      },
+      {
+        "id": "CHP09002",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "Acid radicals are divided into three groups according to their behaviour towards which acids?",
+        "options": [
+          "Dilute HCl and concentrated H₂SO₄",
+          "Dilute HNO₃ and concentrated HCl",
+          "Acetic acid and carbonic acid",
+          "Dilute H₂SO₄ and concentrated HNO₃"
+        ],
+        "correct": 0,
+        "explain": "Acid radicals are grouped by their behaviour towards dilute hydrochloric acid and concentrated sulphuric acid. Group I radicals evolve gases with dilute HCl, Group II with concentrated H₂SO₄, and Group III are unaffected by either acid."
+      },
+      {
+        "id": "CHP09003",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "Which radicals belong to Group I acid radicals?",
+        "options": [
+          "Carbonate and thiosulphate",
+          "Chloride and bromide",
+          "Sulphate and phosphate",
+          "Carbonate and chloride"
+        ],
+        "correct": 0,
+        "explain": "Group I acid radicals evolve gases with dilute HCl. The Group I radicals are carbonate (CO₃²⁻) and thiosulphate (S₂O₃²⁻), with dilute HCl as the group reagent."
+      },
+      {
+        "id": "CHP09004",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "Which pair belongs to Group II acid radicals?",
+        "options": [
+          "Chloride and bromide",
+          "Carbonate and thiosulphate",
+          "Sulphate and phosphate",
+          "Chloride and sulphate"
+        ],
+        "correct": 0,
+        "explain": "Group II acid radicals evolve gases with concentrated H₂SO₄. They include chloride (Cl⁻) and bromide (Br⁻), and salts of this group do not react with dilute HCl."
+      },
+      {
+        "id": "CHP09005",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "Which acid radicals belong to Group III?",
+        "options": [
+          "Sulphate and phosphate",
+          "Carbonate and thiosulphate",
+          "Chloride and bromide",
+          "Carbonate and sulphate"
+        ],
+        "correct": 0,
+        "explain": "Group III acid radicals are unaffected by dilute HCl or concentrated H₂SO₄ and have no group reagent. They are sulphate (SO₄²⁻) and phosphate (PO₄³⁻), and are tested individually."
+      },
+      {
+        "id": "CHP09006",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "What is observed when a carbonate is treated with dilute HCl?",
+        "options": [
+          "Colourless odourless gas with effervescence",
+          "Colourless gas with burnt sulphur smell",
+          "Curdy white precipitate",
+          "Pale yellow precipitate of sulphur"
+        ],
+        "correct": 0,
+        "explain": "Carbonates react with dilute HCl to liberate carbon dioxide gas with effervescence. The gas is colourless and odourless, and it turns lime water milky."
+      },
+      {
+        "id": "CHP09007",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "A salt gives a colourless gas with a suffocating smell of burnt sulphur on adding dilute HCl. Which radical is present?",
+        "options": [
+          "Thiosulphate",
+          "Carbonate",
+          "Chloride",
+          "Sulphate"
+        ],
+        "correct": 0,
+        "explain": "Thiosulphate reacts with dilute HCl to liberate sulphur dioxide gas, which has a suffocating smell of burnt sulphur. A pale yellow precipitate of sulphur is also formed in the reaction mixture."
+      },
+      {
+        "id": "CHP09008",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "A carbonate salt solution gives a white precipitate with BaCl₂. This precipitate is which of the following?",
+        "options": [
+          "Soluble in mineral acids",
+          "Insoluble in mineral acids",
+          "Yellow and curdy",
+          "Pale yellow"
+        ],
+        "correct": 0,
+        "explain": "In the barium chloride test, the salt solution with BaCl₂ gives a white precipitate that is soluble in mineral acids such as HCl and H₂SO₄. This confirms carbonate, and the silver nitrate test also gives a white precipitate soluble in NH₄OH."
+      },
+      {
+        "id": "CHP09009",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "What is observed in the lead acetate test for thiosulphate?",
+        "options": [
+          "White precipitate turns black on boiling",
+          "White precipitate soluble in hot water",
+          "Yellow precipitate turns red",
+          "Curdy white precipitate"
+        ],
+        "correct": 0,
+        "explain": "In the lead acetate test, the salt solution with lead acetate gives a white precipitate that turns black after boiling, confirming thiosulphate. With AgNO₃ solution, a white precipitate slowly changes yellowish and finally black."
+      },
+      {
+        "id": "CHP09010",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "What happens when a chloride salt is treated with dilute HCl?",
+        "options": [
+          "No reaction",
+          "Colourless gas is liberated",
+          "White precipitate forms",
+          "Pale yellow sulphur separates"
+        ],
+        "correct": 0,
+        "explain": "A chloride salt gives no reaction with dilute HCl, showing that a Group I acid radical is absent. A Group II test must then be done with concentrated H₂SO₄."
+      },
+      {
+        "id": "CHP09011",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "A salt gives no reaction with dilute HCl but liberates a colourless gas with hot concentrated H₂SO₄. Which gas is liberated?",
+        "options": [
+          "Hydrogen chloride",
+          "Carbon dioxide",
+          "Sulphur dioxide",
+          "Ammonia"
+        ],
+        "correct": 0,
+        "explain": "Chlorides react with hot concentrated H₂SO₄ to liberate hydrogen chloride gas. The reaction is NaCl + H₂SO₄ → NaHSO₄ + HCl, and HCl forms white fumes of NH₄Cl with ammonia."
+      },
+      {
+        "id": "CHP09012",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "In the lead acetate test for chloride, the precipitate is which of the following?",
+        "options": [
+          "Soluble in hot water",
+          "Insoluble in hot water",
+          "Black on boiling",
+          "Pale yellow"
+        ],
+        "correct": 0,
+        "explain": "The salt solution with lead acetate gives a white precipitate that is soluble in hot water, which confirms chloride. The silver nitrate test also confirms chloride."
+      },
+      {
+        "id": "CHP09013",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "A chloride salt solution with AgNO₃ gives which precipitate?",
+        "options": [
+          "Curdy white, soluble in NH₄OH",
+          "White, soluble in mineral acids",
+          "Black, on boiling",
+          "Pale yellow"
+        ],
+        "correct": 0,
+        "explain": "With AgNO₃ solution, a chloride gives a curdy white precipitate that is readily soluble in ammonium hydroxide. This confirms chloride."
+      },
+      {
+        "id": "CHP09014",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "Which sodium salt is used to treat cyanide poisoning?",
+        "options": [
+          "Sodium thiosulphate",
+          "Sodium carbonate",
+          "Sodium chloride",
+          "Sodium sulphate"
+        ],
+        "correct": 0,
+        "explain": "Sodium thiosulphate is used as a medicine to treat cyanide poisoning. It is also used to treat tinea versicolor, a fungal infection of the skin."
+      },
+      {
+        "id": "CHP09015",
+        "type": "matching",
+        "cat": "CHP_Lab09",
+        "q": "Link each test to the observation that confirms the radical.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Carbonate with BaCl₂"
+          },
+          {
+            "id": "2",
+            "text": "Thiosulphate with lead acetate"
+          },
+          {
+            "id": "3",
+            "text": "Chloride with lead acetate"
+          },
+          {
+            "id": "4",
+            "text": "Chloride with AgNO₃"
+          },
+          {
+            "id": "5",
+            "text": "Carbonate with AgNO₃"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "White precipitate soluble in mineral acids"
+          },
+          {
+            "id": "B",
+            "text": "White precipitate turning black on boiling"
+          },
+          {
+            "id": "C",
+            "text": "White precipitate soluble in hot water"
+          },
+          {
+            "id": "D",
+            "text": "Curdy white precipitate soluble in NH₄OH"
+          },
+          {
+            "id": "E",
+            "text": "White precipitate soluble in NH₄OH"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "Carbonate with BaCl₂ gives a white precipitate soluble in mineral acids, and with AgNO₃ gives a white precipitate soluble in NH₄OH. Thiosulphate with lead acetate gives a white precipitate that turns black on boiling, while chloride gives a hot-water-soluble precipitate with lead acetate and a curdy white precipitate with AgNO₃."
+      },
+      {
+        "id": "CHP09016",
+        "type": "stepped",
+        "cat": "CHP_Lab09",
+        "q": "A salt gives a colourless, odourless gas with effervescence when dilute HCl is added.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which Group I radical is likely present?",
+            "options": [
+              "Carbonate",
+              "Thiosulphate",
+              "Chloride",
+              "Sulphate"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "To confirm carbonate, BaCl₂ is added to the salt solution. Which result confirms carbonate?",
+            "options": [
+              "White precipitate soluble in mineral acids",
+              "White precipitate turning black on boiling",
+              "Curdy white precipitate",
+              "Pale yellow precipitate"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Dilute HCl liberates a colourless, odourless gas with effervescence, so a Group I acid radical such as carbonate or bicarbonate may be present. A white precipitate with BaCl₂ that is soluble in mineral acids confirms carbonate."
+      },
+      {
+        "id": "CHP09017",
+        "type": "saq",
+        "cat": "CHP_Lab09",
+        "q": "Which gas turns lime water milky?",
+        "answer": "Carbon dioxide",
+        "accept": [
+          "Carbon dioxide",
+          "CO₂",
+          "CO2"
+        ],
+        "explain": "Carbon dioxide gas is colourless and odourless and turns lime water milky. It is liberated with effervescence when a carbonate reacts with dilute HCl."
+      },
+      {
+        "id": "CHP09018",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "The carbonate ion works as a buffer in which body fluid?",
+        "options": [
+          "Blood",
+          "Gastric juice",
+          "Urine",
+          "Bile"
+        ],
+        "correct": 0,
+        "explain": "The carbonate ion works as a buffer in the blood. Calcium carbonate is also a dietary supplement used when calcium intake is not enough."
+      },
+      {
+        "id": "CHP09019",
+        "type": "mcq",
+        "cat": "CHP_Lab09",
+        "q": "Which is a medical use of saline solution?",
+        "options": [
+          "IV drips and wound cleaning",
+          "Treating cyanide poisoning",
+          "Treating tinea versicolor",
+          "Dissolving kidney stones"
+        ],
+        "correct": 0,
+        "explain": "Sodium chloride mixed with water makes a saline solution. Medical uses include IV drips, saline flush injections, nasal drops, eye drops and cleaning wounds."
+      },
+    {
+      "id": "CHP09020",
+      "type": "mcq",
+      "cat": "CHP_Lab09",
+      "q": "In the reaction of a thiosulphate with dilute HCl, which pale yellow precipitate is formed?",
+      "options": ["Sulphur", "Silver chloride", "Sodium chloride", "Sulphur dioxide"],
+      "correct": 0,
+      "explain": "Thiosulphate reacts with dilute HCl to liberate sulphur dioxide gas, which has a suffocating smell of burnt sulphur. A pale yellow precipitate of sulphur is also formed in the test tube."
+    },
+    {
+      "id": "CHP09021",
+      "type": "mcq",
+      "cat": "CHP_Lab09",
+      "q": "A thiosulphate salt solution with AgNO₃ gives a white precipitate that changes in which way?",
+      "options": ["Slowly yellowish and finally black.", "To a curdy white precipitate soluble in NH₄OH.", "To a canary yellow precipitate.", "To a green precipitate."],
+      "correct": 0,
+      "explain": "A thiosulphate salt solution with AgNO₃ gives a white precipitate that slowly changes yellowish and finally black. A chloride, in contrast, gives a curdy white precipitate readily soluble in ammonium hydroxide."
+    },
+    {
+      "id": "CHP09022",
+      "type": "mcq",
+      "cat": "CHP_Lab09",
+      "q": "Chloride is described as a very important anion present in blood serum and in which medium?",
+      "options": ["Other extracellular media", "Intracellular fluid", "Bone mineral", "Bile"],
+      "correct": 0,
+      "explain": "Chloride is a very important anion, present in blood serum and in other extracellular media. Sodium chloride mixed with water gives saline solution, which is used in IV drips and for cleaning wounds."
+    }
+    ]
+  }
+}

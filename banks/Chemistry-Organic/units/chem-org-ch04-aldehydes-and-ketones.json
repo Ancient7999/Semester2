@@ -1,0 +1,689 @@
+{
+  "id": "chem-org-ch04-aldehydes-and-ketones",
+  "subject": "Chemistry – Organic",
+  "subjectId": "chemistry_organic",
+  "title": "Chapter 4 – Aldehydes and Ketones",
+  "formSize": 43,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHO04001",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Which functional group is present in both aldehydes and ketones?",
+        "options": [
+          "Carbonyl group",
+          "Hydroxyl group",
+          "Carboxyl group",
+          "Amino group"
+        ],
+        "correct": 0,
+        "explain": "Both aldehydes and ketones contain a carbonyl group, a carbon double-bonded to oxygen. In an aldehyde the carbonyl carbon is also bonded to hydrogen; in a ketone it is bonded to two carbon groups."
+      },
+      {
+        "id": "CHO04002",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Which carbon number is assigned to the carbonyl carbon of an aldehyde?",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correct": 0,
+        "explain": "The carbon carrying the aldehyde group is given the number 1. This carbon is at the end of the chain and has a hydrogen attached."
+      },
+      {
+        "id": "CHO04003",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Which suffix is used in IUPAC names for an aldehyde?",
+        "options": [
+          "-al",
+          "-one",
+          "-ol",
+          "-oic acid"
+        ],
+        "correct": 0,
+        "explain": "An aldehyde is named by dropping the -e of the root and adding -al, as in ethanal. A ketone uses -one and an alcohol uses -ol."
+      },
+      {
+        "id": "CHO04004",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Which suffix is used in IUPAC names for a ketone?",
+        "options": [
+          "-one",
+          "-al",
+          "-ol",
+          "-ene"
+        ],
+        "correct": 0,
+        "explain": "A ketone is named by dropping the -e of the root and adding -one, as in propanone. The carbonyl group receives the lowest possible locant."
+      },
+      {
+        "id": "CHO04005",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the correct IUPAC name of CH₃CHO?",
+        "options": [
+          "Ethanal",
+          "Ethanoic acid",
+          "Ethanol",
+          "Ethanone"
+        ],
+        "correct": 0,
+        "explain": "CH₃CHO is a two-carbon aldehyde, so the root is eth- with the suffix -al, giving ethanal. Its common name is acetaldehyde."
+      },
+      {
+        "id": "CHO04006",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the correct IUPAC name of CH₃COCH₃?",
+        "options": [
+          "Propanone",
+          "Propanal",
+          "Propanoic acid",
+          "Propan-2-ol"
+        ],
+        "correct": 0,
+        "explain": "The three-carbon chain has a carbonyl group at carbon 2, so the compound is propanone. Its common name is acetone."
+      },
+      {
+        "id": "CHO04007",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the correct IUPAC name of CH₃CH₂COCH₃?",
+        "options": [
+          "2-Butanone",
+          "1-Butanone",
+          "Butanal",
+          "Butanoic acid"
+        ],
+        "correct": 0,
+        "explain": "The four-carbon chain contains a carbonyl group at carbon 2, giving 2-butanone. The carbonyl group receives the lowest possible number."
+      },
+      {
+        "id": "CHO04008",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the correct IUPAC name of CH₃CH(CH₃)CHO?",
+        "options": [
+          "2-Methylpropanal",
+          "3-Methylpropanal",
+          "2-Methylpropanone",
+          "Butanal"
+        ],
+        "correct": 0,
+        "explain": "The longest chain that contains the aldehyde carbon has three carbons, so the root is propanal. The methyl branch is on carbon 2, giving 2-methylpropanal."
+      },
+      {
+        "id": "CHO04009",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the correct IUPAC name of CHOCH₂CH₂CH(Br)CH₃?",
+        "options": [
+          "4-Bromopentanal",
+          "2-Bromopentanal",
+          "3-Bromopentanal",
+          "4-Bromopentanone"
+        ],
+        "correct": 0,
+        "explain": "The aldehyde carbon is C1, so the five-carbon chain is numbered from the CHO end. Bromine is then on carbon 4, giving 4-bromopentanal."
+      },
+      {
+        "id": "CHO04010",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "How many carbon atoms are in the parent chain of 6,8-dimethyl-2-nonanal?",
+        "options": [
+          "Nine",
+          "Eight",
+          "Six",
+          "Ten"
+        ],
+        "correct": 0,
+        "explain": "The root non- means nine carbons in the parent chain. The aldehyde carbon is C1, and methyl groups sit at carbons 6 and 8."
+      },
+      {
+        "id": "CHO04011",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the correct IUPAC name of CH₃CH(CH₃)CH(CH₃)CHO?",
+        "options": [
+          "2,3-Dimethylbutanal",
+          "2,3-Dimethylbutanone",
+          "3,4-Dimethylbutanal",
+          "2,3-Dimethylpentanal"
+        ],
+        "correct": 0,
+        "explain": "Numbering from the aldehyde carbon gives a four-carbon chain with methyl groups at carbons 2 and 3. The compound is 2,3-dimethylbutanal."
+      },
+      {
+        "id": "CHO04012",
+        "type": "stepped",
+        "cat": "CHO_Ch04",
+        "q": "Consider the aldehyde CH₃CH(CH₃)CH₂CH₂CHO.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "How many carbons are in the longest chain containing the aldehyde carbon of CH₃CH(CH₃)CH₂CH₂CHO?",
+            "options": [
+              "Five carbons",
+              "Four carbons",
+              "Six carbons",
+              "Three carbons"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The aldehyde CH₃CH(CH₃)CH₂CH₂CHO has five carbons in its chain. What is the locant of the methyl group when the aldehyde carbon is C1?",
+            "options": [
+              "4",
+              "3",
+              "2",
+              "5"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "What is the IUPAC name of the aldehyde with five carbons and a methyl group at carbon 4?",
+            "options": [
+              "4-Methylpentanal",
+              "3-Methylpentanal",
+              "4-Methylpentanoic acid",
+              "4-Methylpentanone"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The aldehyde carbon is C1, so the longest chain containing it runs through five carbons to the methyl end. The methyl branch on carbon 4 makes the name 4-methylpentanal."
+      },
+      {
+        "id": "CHO04013",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the common name of C₆H₅CHO?",
+        "options": [
+          "Benzaldehyde",
+          "Benzoic acid",
+          "Acetophenone",
+          "Benzophenone"
+        ],
+        "correct": 0,
+        "explain": "C₆H₅CHO is benzaldehyde, a benzene ring bearing an aldehyde group. Benzoic acid is the corresponding carboxylic acid."
+      },
+      {
+        "id": "CHO04014",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the common name of C₆H₅COCH₃?",
+        "options": [
+          "Acetophenone",
+          "Benzophenone",
+          "Benzaldehyde",
+          "Acetone"
+        ],
+        "correct": 0,
+        "explain": "C₆H₅COCH₃ has a benzene ring attached to a carbonyl that also bears a methyl group, so it is acetophenone. Benzophenone has two benzene rings on the carbonyl."
+      },
+      {
+        "id": "CHO04015",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Which formula represents benzophenone?",
+        "options": [
+          "C₆H₅COC₆H₅",
+          "C₆H₅COCH₃",
+          "C₆H₅CHO",
+          "C₆H₅CH₂OH"
+        ],
+        "correct": 0,
+        "explain": "Benzophenone has two benzene rings attached to the same carbonyl group, C₆H₅COC₆H₅. C₆H₅COCH₃ is acetophenone."
+      },
+      {
+        "id": "CHO04016",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the IUPAC name of isobutyraldehyde?",
+        "options": [
+          "2-Methylpropanal",
+          "Butanal",
+          "2-Methylbutanal",
+          "Propanal"
+        ],
+        "correct": 0,
+        "explain": "Isobutyraldehyde is the common name of 2-methylpropanal. The three-carbon chain carries a methyl branch at carbon 2."
+      },
+      {
+        "id": "CHO04017",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the IUPAC name of acetaldehyde?",
+        "options": [
+          "Ethanal",
+          "Ethanoic acid",
+          "Propanal",
+          "Methanal"
+        ],
+        "correct": 0,
+        "explain": "Acetaldehyde has a two-carbon chain with an aldehyde group, so it is ethanal. Formaldehyde is the common name of methanal."
+      },
+      {
+        "id": "CHO04018",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the IUPAC name of formaldehyde?",
+        "options": [
+          "Methanal",
+          "Methanol",
+          "Methanoic acid",
+          "Ethanal"
+        ],
+        "correct": 0,
+        "explain": "Formaldehyde is the common name of methanal, the one-carbon aldehyde. Its formula is HCHO."
+      },
+      {
+        "id": "CHO04019",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Why do aldehydes and ketones boil at lower temperatures than alcohols of similar molar mass?",
+        "options": [
+          "They lack an O–H bond, so they cannot hydrogen bond.",
+          "Their molecules are completely nonpolar.",
+          "They have no oxygen atom in the molecule.",
+          "They are ionic compounds at room temperature."
+        ],
+        "correct": 0,
+        "explain": "Aldehydes and ketones have no hydrogen-oxygen bond, so they cannot form hydrogen bonds between their molecules. They do have dipole-dipole attraction, so they boil above hydrocarbons of similar molar mass."
+      },
+      {
+        "id": "CHO04020",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Which force between aldehyde and ketone molecules raises their boiling points above those of hydrocarbons of similar molar mass?",
+        "options": [
+          "Dipole-dipole attraction",
+          "Hydrogen bonding",
+          "Ionic bonding",
+          "London dispersion forces"
+        ],
+        "correct": 0,
+        "explain": "The polar carbonyl group gives dipole-dipole attraction between the molecules. There is no O–H bond, so hydrogen bonding is absent."
+      },
+      {
+        "id": "CHO04021",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Which compound has the highest boiling point?",
+        "options": [
+          "Propanone",
+          "Propanal",
+          "Ethane",
+          "Propane"
+        ],
+        "correct": 0,
+        "explain": "Ketones have higher boiling points than aldehydes of similar size, so propanone boils higher than propanal. Hydrocarbons such as ethane and propane have only weak dispersion forces."
+      },
+      {
+        "id": "CHO04022",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Why do aldehydes and ketones boil higher than hydrocarbons of similar molar mass?",
+        "options": [
+          "Dipole–dipole attraction between polar carbonyl groups.",
+          "Hydrogen bonding between the polar carbonyl molecules.",
+          "Their much larger molar mass and molecular size.",
+          "Ionic bonds within the polar carbonyl group."
+        ],
+        "correct": 0,
+        "explain": "The polar C=O group bears a partial negative oxygen and a partial positive carbon, producing dipole-dipole attraction. These attractions are stronger than the dispersion forces in hydrocarbons of similar mass."
+      },
+      {
+        "id": "CHO04023",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Methanal (formalin) is used as what?",
+        "options": [
+          "A preservative for tissues and embalming fluid.",
+          "A solvent used to remove nail polish quickly.",
+          "A fuel used in racing cars.",
+          "A sugar-free sweetening agent."
+        ],
+        "correct": 0,
+        "explain": "Methanal, HCHO, is a gas; its solution formalin is used as a preservative for tissues and as embalming fluid. It is the simplest aldehyde."
+      },
+      {
+        "id": "CHO04024",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Ethanal is produced from ethanol in the liver and is responsible for what?",
+        "options": [
+          "Hangover symptoms",
+          "Blindness",
+          "Fetal alcohol syndrome",
+          "Tooth decay"
+        ],
+        "correct": 0,
+        "explain": "Ethanal, CH₃CHO, is produced from ethanol in the liver and is responsible for the symptoms of a hangover. It is the aldehyde formed when ethanol is oxidized."
+      },
+      {
+        "id": "CHO04025",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Propanone is used for which purpose?",
+        "options": [
+          "Nail polish remover and industrial solvent",
+          "Preservation of tissues and embalming",
+          "General anesthesia during surgery",
+          "Sugar substitute in diet drinks"
+        ],
+        "correct": 0,
+        "explain": "Propanone, CH₃COCH₃, is an important solvent that dissolves organic compounds; it is used as nail polish remover, varnish and glue. It is the simplest ketone."
+      },
+      {
+        "id": "CHO04026",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Vanillin is used as what?",
+        "options": [
+          "A vanilla flavouring agent",
+          "A local anesthetic",
+          "A biological preservative",
+          "A nail polish remover"
+        ],
+        "correct": 0,
+        "explain": "Vanillin imparts the aroma of vanilla and is used as a flavouring agent. It is an aromatic aldehyde."
+      },
+      {
+        "id": "CHO04027",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Which oxidizing agents are used to prepare aldehydes and ketones from alcohols?",
+        "options": [
+          "K₂CrO₄ and KMnO₄",
+          "H₂ and Ni",
+          "H₂SO₄ and heat",
+          "Cl₂ and FeCl₃"
+        ],
+        "correct": 0,
+        "explain": "K₂CrO₄ and KMnO₄ are the oxidizing agents used to oxidize alcohols to aldehydes or ketones. Hydrogen and nickel are used for reduction instead."
+      },
+      {
+        "id": "CHO04028",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the product of oxidation of a secondary alcohol with K₂CrO₄?",
+        "options": [
+          "A ketone",
+          "An aldehyde",
+          "A carboxylic acid",
+          "An ether"
+        ],
+        "correct": 0,
+        "explain": "A secondary alcohol is oxidized to a ketone; for example 2-propanol gives propanone. A primary alcohol gives an aldehyde, which can be oxidized further to a carboxylic acid."
+      },
+      {
+        "id": "CHO04029",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What happens when a tertiary alcohol is treated with K₂CrO₄?",
+        "options": [
+          "No reaction",
+          "A ketone forms",
+          "An aldehyde forms",
+          "A carboxylic acid forms"
+        ],
+        "correct": 0,
+        "explain": "A tertiary alcohol does not react with K₂CrO₄ because it has no hydrogen on the carbinol carbon. Oxidation requires the removal of that hydrogen together with the hydroxyl hydrogen."
+      },
+      {
+        "id": "CHO04030",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is the first product of oxidation of 2-methyl-1-propanol?",
+        "options": [
+          "2-Methylpropanal",
+          "2-Methylpropanone",
+          "2-Methylpropanoic acid",
+          "2-Methyl-2-propanol"
+        ],
+        "correct": 0,
+        "explain": "2-Methyl-1-propanol is a primary alcohol, so it is oxidized first to 2-methylpropanal. Further oxidation gives 2-methylpropanoic acid."
+      },
+      {
+        "id": "CHO04031",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Which statement about oxidation is correct?",
+        "options": [
+          "Aldehydes are easily oxidized to carboxylic acids; ketones are not.",
+          "Ketones are easily oxidized to aldehydes; aldehydes are not.",
+          "Both aldehydes and ketones are oxidized to alcohols.",
+          "Neither aldehydes nor ketones can be oxidized."
+        ],
+        "correct": 0,
+        "explain": "Aldehydes are easily oxidized to carboxylic acids, whereas ketones do not undergo oxidation. Ethanal with K₂CrO₄, for example, gives ethanoic acid."
+      },
+      {
+        "id": "CHO04032",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Ethanal on oxidation with K₂CrO₄ gives which acid?",
+        "options": [
+          "Ethanoic acid",
+          "Methanoic acid",
+          "Propanoic acid",
+          "Butanoic acid"
+        ],
+        "correct": 0,
+        "explain": "Ethanal is oxidized to ethanoic acid by K₂CrO₄. The carbon number is unchanged: a two-carbon aldehyde gives a two-carbon acid."
+      },
+      {
+        "id": "CHO04033",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is Tollen's reagent?",
+        "options": [
+          "Ammoniacal silver nitrate",
+          "Acidified potassium permanganate",
+          "Aqueous sodium hydroxide",
+          "Bromine water"
+        ],
+        "correct": 0,
+        "explain": "Tollen's reagent is ammoniacal silver nitrate, an oxidizing agent. It provides the Ag(NH₃)₂⁺ ion used in the silver mirror test."
+      },
+      {
+        "id": "CHO04034",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What is observed when an aldehyde reacts with Tollen's reagent?",
+        "options": [
+          "A silver mirror forms",
+          "A red precipitate forms",
+          "A yellow gas evolves",
+          "A green colour appears"
+        ],
+        "correct": 0,
+        "explain": "Silver is reduced from Ag⁺ to Ag⁰, which deposits as a shiny silver mirror on the glass. The aldehyde is oxidized to a carboxylic acid at the same time."
+      },
+      {
+        "id": "CHO04035",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "What happens when a ketone is treated with Tollen's reagent?",
+        "options": [
+          "No reaction",
+          "A silver mirror forms",
+          "A carboxylic acid forms",
+          "An alcohol forms"
+        ],
+        "correct": 0,
+        "explain": "Ketones give no reaction with Tollen's reagent, because they are not oxidized under these conditions. This is the basis for distinguishing an aldehyde from a ketone."
+      },
+      {
+        "id": "CHO04036",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "In Tollen's test, what happens to the silver ion?",
+        "options": [
+          "It is reduced from Ag⁺ to Ag⁰.",
+          "It is oxidized from Ag⁰ to Ag⁺.",
+          "It is decomposed to hydrogen.",
+          "It remains unchanged as a complex."
+        ],
+        "correct": 0,
+        "explain": "The silver ion accepts an electron and is reduced from Ag⁺ to Ag⁰, which appears as a silver mirror. The aldehyde that supplies the electrons is oxidized to a carboxylic acid."
+      },
+      {
+        "id": "CHO04037",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Tollen's test is used to distinguish an aldehyde from what?",
+        "options": [
+          "A ketone",
+          "An alcohol",
+          "An alkene",
+          "A carboxylic acid"
+        ],
+        "correct": 0,
+        "explain": "Tollen's test distinguishes an aldehyde from a ketone: the aldehyde gives a silver mirror while the ketone does not react. Alcohols and carboxylic acids are not the pair distinguished by this test."
+      },
+      {
+        "id": "CHO04038",
+        "type": "mcq",
+        "cat": "CHO_Ch04",
+        "q": "Which substance oxidizes an aldehyde to a carboxylic acid while producing a silver mirror?",
+        "options": [
+          "Tollen's reagent",
+          "K₂CrO₄",
+          "H₂ with Ni",
+          "H₂SO₄"
+        ],
+        "correct": 0,
+        "explain": "Tollen's reagent oxidizes an aldehyde to a carboxylic acid and is itself reduced to silver metal. The silver coating on the glass is the silver mirror."
+      },
+      {
+        "id": "CHO04039",
+        "type": "multi",
+        "cat": "CHO_Ch04",
+        "q": "Which listed compounds are ketones?",
+        "options": [
+          "CH₃COCH₃",
+          "CH₃CH₂COCH₃",
+          "CH₃CHO",
+          "CH₃CH₂CHO",
+          "CH₃COOH",
+          "CH₃CH₂OH"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explain": "CH₃COCH₃ and CH₃CH₂COCH₃ have a carbonyl group bonded to two carbon groups, so they are ketones. CH₃CHO and CH₃CH₂CHO are aldehydes, CH₃COOH is an acid and CH₃CH₂OH is an alcohol."
+      },
+      {
+        "id": "CHO04040",
+        "type": "matching",
+        "cat": "CHO_Ch04",
+        "q": "Match each common name with its accepted IUPAC name.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Formaldehyde"
+          },
+          {
+            "id": "2",
+            "text": "Acetaldehyde"
+          },
+          {
+            "id": "3",
+            "text": "Propionaldehyde"
+          },
+          {
+            "id": "4",
+            "text": "Isobutyraldehyde"
+          },
+          {
+            "id": "5",
+            "text": "Butyraldehyde"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "2-Methylpropanal"
+          },
+          {
+            "id": "B",
+            "text": "Methanal"
+          },
+          {
+            "id": "C",
+            "text": "Butanal"
+          },
+          {
+            "id": "D",
+            "text": "Ethanal"
+          },
+          {
+            "id": "E",
+            "text": "Propanal"
+          }
+        ],
+        "correct_pairs": {
+          "1": "B",
+          "2": "D",
+          "3": "E",
+          "4": "A",
+          "5": "C"
+        },
+        "explain": "Formaldehyde is methanal and acetaldehyde is ethanal. Propionaldehyde is propanal, isobutyraldehyde is 2-methylpropanal and butyraldehyde is butanal."
+      },
+      {
+        "id": "CHO04041",
+        "type": "saq",
+        "cat": "CHO_Ch04",
+        "q": "Name the product formed when propan-1-ol is oxidized completely with KMnO₄.",
+        "answer": "Propanoic acid",
+        "accept": [
+          "Propanoic acid",
+          "Propionic acid"
+        ],
+        "explain": "Propan-1-ol is a primary alcohol, so it is oxidized first to propanal and then to propanoic acid. Complete oxidation therefore gives the three-carbon carboxylic acid."
+      },
+      {
+        "id": "CHO04042",
+        "type": "saq",
+        "cat": "CHO_Ch04",
+        "q": "Name the reagent used in Tollen's test.",
+        "answer": "Ammoniacal silver nitrate",
+        "accept": [
+          "Ammoniacal silver nitrate",
+          "Tollens reagent",
+          "Tollen's reagent",
+          "Ammoniacal silver nitrate solution"
+        ],
+        "explain": "Tollen's reagent is ammoniacal silver nitrate, which contains the Ag(NH₃)₂⁺ ion. It oxidizes aldehydes to carboxylic acids and deposits silver metal."
+      },
+      {
+        "id": "CHO04043",
+        "type": "saq",
+        "cat": "CHO_Ch04",
+        "q": "Give the IUPAC name of CH₃CH₂COCH₃.",
+        "answer": "2-Butanone",
+        "accept": [
+          "2-Butanone",
+          "Butan-2-one"
+        ],
+        "explain": "The four-carbon chain contains a carbonyl group at carbon 2, so the name is 2-butanone. Its common name is methyl ethyl ketone."
+      }
+    ]
+  }
+}

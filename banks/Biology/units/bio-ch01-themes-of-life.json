@@ -1,0 +1,1431 @@
+{
+  "id": "bio-ch01-themes-of-life",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 1 – Themes of Life",
+  "formSize": 70,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO01001",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "The scientific study of life is called what?",
+        "options": [
+          "Biology",
+          "Evolution",
+          "Reductionism",
+          "Systems biology"
+        ],
+        "correct": 0,
+        "explain": "Biology is the scientific study of life. Life defies a simple, one-sentence definition and is recognized by what living things do."
+      },
+      {
+        "id": "BIO01002",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which definition matches evolution?",
+        "options": [
+          "An organism's adaptation to its environment",
+          "Maintenance of constant body temperature",
+          "Passing traits from parents to offspring",
+          "Conversion of sunlight to chemical energy"
+        ],
+        "correct": 0,
+        "explain": "Evolution is an organism's adaptation to its environment and a process of change that transformed life on Earth. The other options describe regulation, reproduction or energy processing."
+      },
+      {
+        "id": "BIO01003",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which set lists the seven properties of life?",
+        "options": [
+          "Order; Evolutionary adaptation; Regulation; Reproduction; Energy processing; Growth and development; Response to the environment.",
+          "Evolution; Evolutionary adaptation; Regulation; Reproduction; Energy processing; Growth and development; Response to the environment.",
+          "Order; Evolutionary adaptation; Regulation; Respiration; Energy processing; Growth and development; Response to the environment.",
+          "Order; Evolutionary adaptation; Regulation; Reproduction; Energy processing; Growth and development; Heredity."
+        ],
+        "correct": 0,
+        "explain": "The seven properties are order, evolutionary adaptation, regulation, reproduction, energy processing, growth and development, and response to the environment. Each wrong list replaces one real property."
+      },
+      {
+        "id": "BIO01004",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "A jack rabbit adjusts ear blood flow to control heat exchange. Which property of life does this show?",
+        "options": [
+          "Regulation",
+          "Reproduction",
+          "Order",
+          "Energy processing"
+        ],
+        "correct": 0,
+        "explain": "Regulation is the control of an organism's internal conditions, such as adjusting heat exchange to maintain body temperature. The jack rabbit's ear vessels are the example given for regulation."
+      },
+      {
+        "id": "BIO01005",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "The appearance of a pygmy seahorse camouflages it in its habitat. Which property of life does this illustrate?",
+        "options": [
+          "Evolutionary adaptation",
+          "Response to the environment",
+          "Growth and development",
+          "Energy processing"
+        ],
+        "correct": 0,
+        "explain": "Evolutionary adaptation is the inherited match of an organism to its environment. The pygmy seahorse's camouflage is the example given for this property."
+      },
+      {
+        "id": "BIO01006",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "A Venus flytrap snaps shut as a damselfly lands on its trap. Which property of life does this show?",
+        "options": [
+          "Response to the environment",
+          "Energy processing",
+          "Evolutionary adaptation",
+          "Reproduction"
+        ],
+        "correct": 0,
+        "explain": "Response to the environment is a reaction to an external stimulus. The Venus flytrap closing on the damselfly is the example given for this property."
+      },
+      {
+        "id": "BIO01007",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "A butterfly uses fuel from nectar to power its flight. Which property of life does this show?",
+        "options": [
+          "Energy processing",
+          "Regulation",
+          "Order",
+          "Response to the environment"
+        ],
+        "correct": 0,
+        "explain": "Energy processing uses chemical energy stored in food to power work such as flight. The butterfly feeding on nectar is the example given for this property."
+      },
+      {
+        "id": "BIO01008",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "An oak seedling's body pattern is directed by inherited information in its genes. Which property of life does this illustrate?",
+        "options": [
+          "Growth and development",
+          "Reproduction",
+          "Regulation",
+          "Evolutionary adaptation"
+        ],
+        "correct": 0,
+        "explain": "Inherited information carried by genes controls the pattern of growth and development. The oak seedling is the example given for this property."
+      },
+      {
+        "id": "BIO01009",
+        "type": "matching",
+        "cat": "BIO_Ch01",
+        "q": "Match each property of life with the example that illustrates it.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Order"
+          },
+          {
+            "id": "2",
+            "text": "Evolutionary adaptation"
+          },
+          {
+            "id": "3",
+            "text": "Regulation"
+          },
+          {
+            "id": "4",
+            "text": "Growth and development"
+          },
+          {
+            "id": "5",
+            "text": "Response to the environment"
+          },
+          {
+            "id": "6",
+            "text": "Energy processing"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Spiral arrangement of a sunflower's florets"
+          },
+          {
+            "id": "B",
+            "text": "Camouflage of a pygmy seahorse in its habitat"
+          },
+          {
+            "id": "C",
+            "text": "Jack rabbit adjusting blood flow through its ears"
+          },
+          {
+            "id": "D",
+            "text": "Oak seedling following inherited instructions"
+          },
+          {
+            "id": "E",
+            "text": "Venus flytrap snapping on a damselfly"
+          },
+          {
+            "id": "F",
+            "text": "Butterfly fuelling flight from nectar"
+          },
+          {
+            "id": "G",
+            "text": "Organisms producing their own kind"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Order is shown by the spiral arrangement of a sunflower's florets, and evolutionary adaptation by the camouflage of a pygmy seahorse. Regulation is shown by a jack rabbit adjusting ear blood flow, energy processing by a butterfly fuelling flight from nectar, growth and development by an oak seedling, and response to the environment by a Venus flytrap snapping on a damselfly."
+      },
+      {
+        "id": "BIO01010",
+        "type": "multi",
+        "cat": "BIO_Ch01",
+        "q": "Which of the following are among the seven properties of life?",
+        "options": [
+          "Order",
+          "Regulation",
+          "Reproduction",
+          "Reductionism",
+          "Systems biology"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Order, regulation and reproduction are three of the seven properties of life. Reductionism and systems biology are approaches to studying life, not properties."
+      },
+      {
+        "id": "BIO01011",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which theme is described as the core theme of biology?",
+        "options": [
+          "Evolution",
+          "Organization",
+          "Information",
+          "Energy and matter"
+        ],
+        "correct": 0,
+        "explain": "Evolution is the core theme that makes logical sense of everything known about living organisms. It accounts for the unity and diversity of life."
+      },
+      {
+        "id": "BIO01012",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which answer lists the themes of biology?",
+        "options": [
+          "Organization; Information; Energy and matter; Interactions; Evolution.",
+          "Organization; Information; Energy and matter; Reproduction; Evolution.",
+          "Organization; Information; Energy and matter; Interactions; Reductionism.",
+          "Organization; Information; Regulation; Interactions; Evolution."
+        ],
+        "correct": 0,
+        "explain": "The themes are organization, information, energy and matter, interactions, and evolution. Evolution is the core theme."
+      },
+      {
+        "id": "BIO01013",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "What approach studies life by moving from the globe to microscopic cells to molecules?",
+        "options": [
+          "Reductionism",
+          "Systems biology",
+          "Gene expression",
+          "Feedback regulation"
+        ],
+        "correct": 0,
+        "explain": "Reductionism studies life at different levels, from the globe to microscopic cells to molecules. It breaks a complex system down into simpler components."
+      },
+      {
+        "id": "BIO01014",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "What term describes what arises from the arrangement and interaction of parts within a system?",
+        "options": [
+          "Emergent properties",
+          "Reductionism",
+          "Systems biology",
+          "Feedback regulation"
+        ],
+        "correct": 0,
+        "explain": "Emergent properties result from the arrangement and interaction of parts within a system. An intact chloroplast carrying out photosynthesis is an example."
+      },
+      {
+        "id": "BIO01015",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which example best illustrates an emergent property?",
+        "options": [
+          "Photosynthesis carried out by an intact chloroplast.",
+          "Blood flow through the ear vessels of a jack rabbit.",
+          "Camouflage of a pygmy seahorse.",
+          "Closing of a Venus flytrap on a damselfly."
+        ],
+        "correct": 0,
+        "explain": "An emergent property arises from the arrangement and interaction of parts in an intact system. An isolated chloroplast component cannot carry out photosynthesis the way an intact chloroplast does."
+      },
+      {
+        "id": "BIO01016",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which approach models the dynamic behavior of an entire network of components?",
+        "options": [
+          "Systems biology",
+          "Reductionism",
+          "Genomics",
+          "Bioinformatics"
+        ],
+        "correct": 0,
+        "explain": "Systems biology integrates all the dynamic behavior of a network of components. It can model how a drug that lowers blood pressure affects organs throughout the body."
+      },
+      {
+        "id": "BIO01017",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which sequence lists levels of biological organization from simplest to most complex?",
+        "options": [
+          "Molecule → Organelle → Cell → Tissue → Organ.",
+          "Organelle → Molecule → Cell → Tissue → Organ.",
+          "Molecule → Organelle → Cell → Population → Organ.",
+          "Molecule → Organelle → Cell → Tissue → Community."
+        ],
+        "correct": 0,
+        "explain": "The levels rise from molecules to organelles, cells, tissues, organs and organ systems. Atoms are the simplest level and are made into molecules."
+      },
+      {
+        "id": "BIO01018",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which level of biological organization includes all life on Earth and all the places where life exists?",
+        "options": [
+          "Biosphere",
+          "Ecosystem",
+          "Community",
+          "Population"
+        ],
+        "correct": 0,
+        "explain": "The biosphere consists of all life on Earth and all the places where life exists. It is the most inclusive level of biological organization."
+      },
+      {
+        "id": "BIO01019",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "All living things in an area together with the nonliving components of the environment form which level?",
+        "options": [
+          "Ecosystem",
+          "Community",
+          "Population",
+          "Biosphere"
+        ],
+        "correct": 0,
+        "explain": "An ecosystem includes all living things in a particular area plus all the nonliving components such as soil, water, atmospheric gases and light. A community includes only the living organisms."
+      },
+      {
+        "id": "BIO01020",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which level includes all the different species living together in a particular area?",
+        "options": [
+          "Community",
+          "Population",
+          "Organisms",
+          "Ecosystem"
+        ],
+        "correct": 0,
+        "explain": "A biological community is the array of organisms inhabiting a particular ecosystem, including many kinds of plants, animals, fungi and microorganisms. A community is the set of populations that inhabit a particular area."
+      },
+      {
+        "id": "BIO01021",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "All individuals of one species living within the bounds of a specified area form which level?",
+        "options": [
+          "Population",
+          "Community",
+          "Organisms",
+          "Ecosystem"
+        ],
+        "correct": 0,
+        "explain": "A population consists of all individuals of a species living within the bounds of a specified area. A forest could contain a population of sugar maple trees and a population of white-tailed deer."
+      },
+      {
+        "id": "BIO01022",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "A single maple tree in a forest is an example of which level of biological organization?",
+        "options": [
+          "Organism",
+          "Organ",
+          "Population",
+          "Cell"
+        ],
+        "correct": 0,
+        "explain": "Individual living things are called organisms. A maple tree is a single living thing at the organism level."
+      },
+      {
+        "id": "BIO01023",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "A maple leaf is an example of which level of biological organization?",
+        "options": [
+          "Organ",
+          "Tissue",
+          "Organelle",
+          "Organ system"
+        ],
+        "correct": 0,
+        "explain": "An organ is a body part that carries out a particular function in the body. A maple leaf is an example of an organ, and stems and roots are other major plant organs."
+      },
+      {
+        "id": "BIO01024",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "A group of cells that work together performing a specialized function is called what?",
+        "options": [
+          "Tissue",
+          "Organ",
+          "Organelle",
+          "Organ system"
+        ],
+        "correct": 0,
+        "explain": "Each tissue is a group of cells that work together, performing a specialized function. A leaf contains tissues such as the honeycombed interior and the epidermis."
+      },
+      {
+        "id": "BIO01025",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Chloroplasts are examples of which level of biological organization?",
+        "options": [
+          "Organelles",
+          "Tissues",
+          "Molecules",
+          "Organs"
+        ],
+        "correct": 0,
+        "explain": "Chloroplasts are organelles, the various functional components present in cells. They are responsible for photosynthesis."
+      },
+      {
+        "id": "BIO01026",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which level is described as life's fundamental unit of structure and function?",
+        "options": [
+          "Cell",
+          "Organelle",
+          "Tissue",
+          "Molecule"
+        ],
+        "correct": 0,
+        "explain": "The cell is life's fundamental unit of structure and function. A single cell performs all the functions of life, whereas a multicellular organism has a division of labor among specialized cells."
+      },
+      {
+        "id": "BIO01027",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "The honeycombed tissue in the interior of a leaf is the main location of which process?",
+        "options": [
+          "Photosynthesis",
+          "Cellular respiration",
+          "Gene expression",
+          "Protein folding"
+        ],
+        "correct": 0,
+        "explain": "The honeycombed tissue in the interior of a leaf is the main location of photosynthesis. This process converts light energy into the chemical energy of sugar."
+      },
+      {
+        "id": "BIO01028",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which tissue forms the jigsaw puzzle-like skin on the surface of a leaf?",
+        "options": [
+          "Epidermis",
+          "Chloroplast",
+          "Chlorophyll",
+          "Cellulose"
+        ],
+        "correct": 0,
+        "explain": "The jigsaw puzzle-like skin on the surface of a leaf is a tissue called epidermis. Pores through the epidermis allow entry of carbon dioxide."
+      },
+      {
+        "id": "BIO01029",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which raw material for sugar production enters a leaf through pores in its epidermis?",
+        "options": [
+          "Carbon dioxide",
+          "Oxygen",
+          "Glucose",
+          "Chlorophyll"
+        ],
+        "correct": 0,
+        "explain": "Pores through the epidermis allow entry of the gas CO2, a raw material for sugar production. Oxygen leaves the leaf as a product of photosynthesis."
+      },
+      {
+        "id": "BIO01030",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "About how wide is one cell of the leaf tissue shown?",
+        "options": [
+          "40 micrometers",
+          "4 micrometers",
+          "400 micrometers",
+          "40 millimeters"
+        ],
+        "correct": 0,
+        "explain": "One leaf cell is about 40 micrometers across, and about 500 such cells would reach across a small coin. This is a good example of the scale of cells."
+      },
+      {
+        "id": "BIO01031",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which pigment molecule makes a maple leaf green and absorbs sunlight during photosynthesis?",
+        "options": [
+          "Chlorophyll",
+          "Crystallin",
+          "Glycogen",
+          "Insulin"
+        ],
+        "correct": 0,
+        "explain": "Chlorophyll is the pigment molecule that makes a maple leaf green and absorbs sunlight during photosynthesis. Within each chloroplast, millions of chlorophyll molecules are organized into systems that convert light energy."
+      },
+      {
+        "id": "BIO01032",
+        "type": "matching",
+        "cat": "BIO_Ch01",
+        "q": "Match each level of biological organization with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Biosphere"
+          },
+          {
+            "id": "2",
+            "text": "Ecosystem"
+          },
+          {
+            "id": "3",
+            "text": "Community"
+          },
+          {
+            "id": "4",
+            "text": "Population"
+          },
+          {
+            "id": "5",
+            "text": "Organ"
+          },
+          {
+            "id": "6",
+            "text": "Molecule"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "All life on Earth and all the places where life exists"
+          },
+          {
+            "id": "B",
+            "text": "All living things in a particular area plus its nonliving components"
+          },
+          {
+            "id": "C",
+            "text": "The array of organisms inhabiting a particular ecosystem"
+          },
+          {
+            "id": "D",
+            "text": "All individuals of one species living within a specified area"
+          },
+          {
+            "id": "E",
+            "text": "A body part that carries out a particular function"
+          },
+          {
+            "id": "F",
+            "text": "A chemical structure consisting of two or more atoms"
+          },
+          {
+            "id": "G",
+            "text": "A group of cells that work together performing a specialized function"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "The biosphere is all life on Earth and all the places where life exists, while an ecosystem also includes nonliving components. A community is the array of organisms in an ecosystem, a population is all individuals of one species in a specified area, an organ is a body part with a particular function, and a molecule is a chemical structure of two or more atoms. The unused description, a group of cells working together, defines a tissue."
+      },
+      {
+        "id": "BIO01033",
+        "type": "matching",
+        "cat": "BIO_Ch01",
+        "q": "Match each theme of biology with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Organization"
+          },
+          {
+            "id": "2",
+            "text": "Information"
+          },
+          {
+            "id": "3",
+            "text": "Energy and matter"
+          },
+          {
+            "id": "4",
+            "text": "Interactions"
+          },
+          {
+            "id": "5",
+            "text": "Evolution"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "New properties emerge at each level of the biological hierarchy"
+          },
+          {
+            "id": "B",
+            "text": "Expression and transmission of inherited instructions"
+          },
+          {
+            "id": "C",
+            "text": "Transfer and transformation of resources such as sunlight and chemicals"
+          },
+          {
+            "id": "D",
+            "text": "Components influence one another from ecosystem to molecules"
+          },
+          {
+            "id": "E",
+            "text": "The core theme accounting for the unity and diversity of life"
+          },
+          {
+            "id": "F",
+            "text": "Control of blood flow to maintain a constant body temperature"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "Organization studies how new properties emerge at each level of the biological hierarchy. Information covers the expression and transmission of inherited instructions, energy and matter covers the flow of resources such as sunlight and chemicals, interactions covers how components influence one another, and evolution is the core theme accounting for unity and diversity. The unused description, control of blood flow to maintain a constant body temperature, illustrates regulation."
+      },
+      {
+        "id": "BIO01034",
+        "type": "stepped",
+        "cat": "BIO_Ch01",
+        "q": "Trace the levels of biological organization from the most inclusive downward.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which level of biological organization includes all life on Earth and all the places where life exists?",
+            "options": [
+              "Ecosystem",
+              "Community",
+              "Biosphere",
+              "Population"
+            ],
+            "correct": 2
+          },
+          {
+            "id": "2",
+            "prompt": "Which level is directly below the Biosphere?",
+            "options": [
+              "Communities",
+              "Populations",
+              "Ecosystems",
+              "Organisms"
+            ],
+            "correct": 2
+          },
+          {
+            "id": "3",
+            "prompt": "Which level is directly below Ecosystems?",
+            "options": [
+              "Populations",
+              "Communities",
+              "Organisms",
+              "Tissues"
+            ],
+            "correct": 1
+          },
+          {
+            "id": "4",
+            "prompt": "Which level is directly below Communities?",
+            "options": [
+              "Organisms",
+              "Tissues",
+              "Populations",
+              "Organs"
+            ],
+            "correct": 2
+          },
+          {
+            "id": "5",
+            "prompt": "Which level is directly below Populations?",
+            "options": [
+              "Organs",
+              "Tissues",
+              "Organisms",
+              "Organelles"
+            ],
+            "correct": 2
+          }
+        ],
+        "explain": "The levels run from biosphere to ecosystems, communities, populations, organisms, organs and organ systems, tissues, cells, organelles and molecules. Each level sits within the one above it, from all life on Earth down to atoms."
+      },
+      {
+        "id": "BIO01035",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which cell type lacks a membrane-enclosed nucleus and organelles?",
+        "options": [
+          "Prokaryotic cell",
+          "Eukaryotic cell",
+          "Plant cell",
+          "Animal cell"
+        ],
+        "correct": 0,
+        "explain": "A prokaryotic cell lacks a membrane-enclosed nucleus and organelles, although a membrane encloses the cell and regulates passage of materials. A eukaryotic cell has membranes enclosing each organelle and the nucleus."
+      },
+      {
+        "id": "BIO01036",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which feature is shared by prokaryotic and eukaryotic cells?",
+        "options": [
+          "A plasma membrane enclosing the cell",
+          "A membrane-enclosed nucleus",
+          "Organelles enclosed by membranes",
+          "A nucleus containing DNA"
+        ],
+        "correct": 0,
+        "explain": "All cells have a plasma membrane that encloses the cell and regulates passage of materials between the cell and its surroundings. Only eukaryotic cells have a membrane-enclosed nucleus and organelles."
+      },
+      {
+        "id": "BIO01037",
+        "type": "stepped",
+        "cat": "BIO_Ch01",
+        "q": "Compare the two forms of cells.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which cell type lacks a membrane-enclosed nucleus and organelles?",
+            "options": [
+              "Prokaryotic cell",
+              "Eukaryotic cell",
+              "Plant cell",
+              "Animal cell"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Unlike the prokaryotic cell, what does a membrane enclose in a eukaryotic cell?",
+            "options": [
+              "Each organelle and the nucleus",
+              "The organelles but not the nucleus",
+              "The nucleus but not the organelles",
+              "Neither the nucleus nor the organelles"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Besides enclosing each organelle and the nucleus, which structure regulates material passage into the cell?",
+            "options": [
+              "Plasma membrane",
+              "Nuclear envelope",
+              "Cell wall",
+              "Chloroplast"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "A prokaryotic cell lacks a membrane-enclosed nucleus and organelles. In a eukaryotic cell, membranes enclose each organelle and the nucleus, and the plasma membrane regulates passage of materials between the cell and its surroundings."
+      },
+      {
+        "id": "BIO01038",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Chromosomes contain most of a cell's genetic material in the form of which molecule?",
+        "options": [
+          "DNA",
+          "RNA",
+          "Protein",
+          "Glycogen"
+        ],
+        "correct": 0,
+        "explain": "Chromosomes contain most of a cell's genetic material in the form of DNA, or deoxyribonucleic acid. DNA is the substance of genes."
+      },
+      {
+        "id": "BIO01039",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "What are the units of inheritance that transmit information from parents to offspring called?",
+        "options": [
+          "Genes",
+          "Chromosomes",
+          "Nucleotides",
+          "Proteins"
+        ],
+        "correct": 0,
+        "explain": "Genes are the units of inheritance that transmit information from parents to offspring. As cells grow and divide, the genetic information encoded by DNA directs their development."
+      },
+      {
+        "id": "BIO01040",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "DNA provides blueprints for making which molecules?",
+        "options": [
+          "Proteins",
+          "Glycogen",
+          "Chlorophyll",
+          "Sugars"
+        ],
+        "correct": 0,
+        "explain": "DNA provides blueprints for making proteins, the major players in building and maintaining a cell. Genes control protein production indirectly, using RNA as an intermediary."
+      },
+      {
+        "id": "BIO01041",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Genes control protein production indirectly by using which molecule as an intermediary?",
+        "options": [
+          "RNA",
+          "Glycogen",
+          "Chlorophyll",
+          "Cellulose"
+        ],
+        "correct": 0,
+        "explain": "Genes control protein production indirectly, using RNA as an intermediary. The proteins produced have unique shapes and functions."
+      },
+      {
+        "id": "BIO01042",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which process makes an mRNA molecule from the information in a DNA sequence?",
+        "options": [
+          "Transcription",
+          "Translation",
+          "Protein folding",
+          "Feedback"
+        ],
+        "correct": 0,
+        "explain": "During transcription, the cell uses the information in the sequence of DNA nucleotides to make a specific RNA molecule called mRNA. Translation then uses the mRNA sequence to make a protein."
+      },
+      {
+        "id": "BIO01043",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which process reads the mRNA nucleotide sequence to link amino acids into a protein?",
+        "options": [
+          "Translation",
+          "Transcription",
+          "Protein folding",
+          "Feedback"
+        ],
+        "correct": 0,
+        "explain": "During translation, the cell translates the information in the sequence of mRNA nucleotides to make a protein. The protein is a series of linked amino acids."
+      },
+      {
+        "id": "BIO01044",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "What must a chain of amino acids do after translation to become a functional crystallin protein?",
+        "options": [
+          "Fold into a specific shape",
+          "Join another mRNA chain",
+          "Break into separate nucleotides",
+          "Form a double helix"
+        ],
+        "correct": 0,
+        "explain": "During protein folding, the chain of amino acids folds into the specific shape of a crystallin protein. Crystallin proteins can then pack together and focus light."
+      },
+      {
+        "id": "BIO01045",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "What is the function of crystallin proteins in lens cells?",
+        "options": [
+          "They pack together and focus light.",
+          "They absorb sunlight and make leaves green.",
+          "They carry genetic information to offspring.",
+          "They convert glucose to glycogen."
+        ],
+        "correct": 0,
+        "explain": "Crystallin proteins can pack together and focus light, allowing the eye to see. They are made when the chain of amino acids folds into the specific shape of crystallin."
+      },
+      {
+        "id": "BIO01046",
+        "type": "matching",
+        "cat": "BIO_Ch01",
+        "q": "Match each genetic term with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "DNA"
+          },
+          {
+            "id": "2",
+            "text": "Gene"
+          },
+          {
+            "id": "3",
+            "text": "Nucleotide"
+          },
+          {
+            "id": "4",
+            "text": "Chromosome"
+          },
+          {
+            "id": "5",
+            "text": "mRNA"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Two long chains arranged in a double helix"
+          },
+          {
+            "id": "B",
+            "text": "Unit of inheritance transmitted to offspring"
+          },
+          {
+            "id": "C",
+            "text": "Building block abbreviated A, T, C or G"
+          },
+          {
+            "id": "D",
+            "text": "Structure containing most of a cell's genetic material"
+          },
+          {
+            "id": "E",
+            "text": "Intermediary made by transcribing a gene"
+          },
+          {
+            "id": "F",
+            "text": "Pigment that absorbs sunlight in a leaf"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "DNA is a double helix of two long chains, and a gene is a unit of inheritance transmitted to offspring. A nucleotide is a building block abbreviated A, T, C or G, a chromosome is a structure containing most of a cell's genetic material, and mRNA is an intermediary made by transcribing a gene. The unused description, a pigment that absorbs sunlight in a leaf, defines chlorophyll."
+      },
+      {
+        "id": "BIO01047",
+        "type": "stepped",
+        "cat": "BIO_Ch01",
+        "q": "Trace how a lens cell makes its transparent protein.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which molecule carries the genetic information for crystallin in a chromosome?",
+            "options": [
+              "DNA",
+              "Messenger RNA",
+              "Amino acids",
+              "Protein"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "When the DNA is transcribed, which molecule is made?",
+            "options": [
+              "Messenger RNA",
+              "Protein",
+              "Amino acids",
+              "Glycogen"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Which process reads the messenger RNA sequence to link amino acids into a protein?",
+            "options": [
+              "Translation",
+              "Transcription",
+              "Protein folding",
+              "Feedback"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "After translation, what happens to the chain of amino acids?",
+            "options": [
+              "It folds into the specific shape of crystallin.",
+              "It is transcribed back into messenger RNA.",
+              "It is converted into a chain of nucleotides.",
+              "It forms a double helix of two chains."
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The crystallin gene is a section of DNA in a chromosome. Transcription makes mRNA from the DNA, translation makes a chain of amino acids from the mRNA, and protein folding gives the chain the specific shape of crystallin."
+      },
+      {
+        "id": "BIO01048",
+        "type": "saq",
+        "cat": "BIO_Ch01",
+        "q": "Name the process that begins with transcription of DNA and ends with a functional protein.",
+        "answer": "Gene expression",
+        "explain": "Gene expression converts information from a gene to a cellular product, a functional protein. Transcription makes mRNA, translation makes a protein, and protein folding gives the protein its specific shape."
+      },
+      {
+        "id": "BIO01049",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Energy flows through an ecosystem generally entering as what and exiting as what?",
+        "options": [
+          "Light; heat",
+          "Heat; light",
+          "Sugar; light",
+          "Heat; sugar"
+        ],
+        "correct": 0,
+        "explain": "Energy flows through an ecosystem generally entering as light and exiting as heat. Chemical elements, by contrast, are recycled within the ecosystem."
+      },
+      {
+        "id": "BIO01050",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "What do plants and other photosynthetic organisms convert the energy of sunlight into?",
+        "options": [
+          "Chemical energy of sugars",
+          "Heat energy of the environment",
+          "Kinetic energy of water",
+          "Light energy of the sun"
+        ],
+        "correct": 0,
+        "explain": "Plants and other photosynthetic organisms convert the energy of sunlight into the chemical energy of sugars. This chemical energy is then passed to consumers that feed on the producers."
+      },
+      {
+        "id": "BIO01051",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which organisms eventually decompose wastes such as leaf litter and dead bodies?",
+        "options": [
+          "Bacteria and fungi",
+          "Plants and algae",
+          "Beetles and deer",
+          "Fish and turtles"
+        ],
+        "correct": 0,
+        "explain": "Wastes produced by plants and animals, such as leaf litter and dead bodies, are decomposed eventually by bacteria and fungi. The chemicals then become available and are taken up by plants again."
+      },
+      {
+        "id": "BIO01052",
+        "type": "stepped",
+        "cat": "BIO_Ch01",
+        "q": "Trace energy and chemicals through a forest ecosystem.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "In what form does energy generally enter an ecosystem?",
+            "options": [
+              "Light",
+              "Heat",
+              "Sugar",
+              "Chemical bonds"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After entering as light, in what form does energy generally exit the ecosystem?",
+            "options": [
+              "Heat",
+              "Sugar",
+              "Chemical energy",
+              "Oxygen"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "After energy exits as heat, which organisms decompose wastes and return chemicals to the soil?",
+            "options": [
+              "Bacteria and fungi",
+              "Plants and algae",
+              "Deer and beetles",
+              "Fish and turtles"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Energy flows through an ecosystem generally entering as light and exiting as heat. Chemicals are recycled instead: bacteria and fungi decompose wastes and the chemicals become available to plants again."
+      },
+      {
+        "id": "BIO01053",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "A sea turtle is cleaned by a cleaner fish. Which interaction does this illustrate?",
+        "options": [
+          "Both organisms benefit from the relationship.",
+          "One species benefits and the other is harmed by the relationship.",
+          "Both organisms are harmed by the relationship.",
+          "Both organisms are unaffected by the relationship."
+        ],
+        "correct": 0,
+        "explain": "Interactions between organisms include those that benefit both, as in the sea turtle and cleaner fish. Other interactions harm one organism or both."
+      },
+      {
+        "id": "BIO01054",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "A lion kills and eats a zebra. Which interaction does this illustrate?",
+        "options": [
+          "One species benefits and the other is harmed by the relationship.",
+          "Both organisms benefit from the relationship.",
+          "Both organisms are harmed by the relationship.",
+          "Both organisms are unaffected by the relationship."
+        ],
+        "correct": 0,
+        "explain": "Sometimes one species benefits and the other is harmed, as when a lion kills and eats a zebra. Interactions can also benefit both organisms or harm both."
+      },
+      {
+        "id": "BIO01055",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Two plants compete for soil and its resources. Which interaction does this illustrate?",
+        "options": [
+          "Both organisms are harmed by the relationship.",
+          "Both organisms benefit from the relationship.",
+          "One species benefits and the other is harmed by the relationship.",
+          "Both organisms are unaffected by the relationship."
+        ],
+        "correct": 0,
+        "explain": "Interactions include those in which both organisms are harmed, as when two plants compete for soil and its resources. Such interactions affect how populations evolve over time."
+      },
+      {
+        "id": "BIO01056",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "A tree takes up water and minerals from the soil and gives oxygen to the air. This illustrates what?",
+        "options": [
+          "An organism interacting with its physical environment.",
+          "An emergent property of a membrane-bound organelle.",
+          "A feedback loop regulating blood sugar in the body.",
+          "A gene expression pathway producing a protein."
+        ],
+        "correct": 0,
+        "explain": "Every organism interacts with physical factors in its environment, and both the organism and its environment are affected. A tree takes up water and minerals from the soil and carbon dioxide from the air, releases oxygen, and its roots help form soil."
+      },
+      {
+        "id": "BIO01057",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "After a meal, pancreatic insulin converts excess sugar in liver and muscle cells into what?",
+        "options": [
+          "Glycogen",
+          "Chlorophyll",
+          "Crystallin",
+          "Messenger RNA"
+        ],
+        "correct": 0,
+        "explain": "After a meal, blood glucose rises and pancreatic insulin converts excess sugar in liver and muscle cells to glycogen. When blood sugar falls to low levels, insulin secretion decreases."
+      },
+      {
+        "id": "BIO01058",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "In feedback regulation, what controls the very activity that produced it?",
+        "options": [
+          "The output or product of the process.",
+          "An external stimulus from the environment.",
+          "The DNA sequence of a gene.",
+          "The energy of sunlight."
+        ],
+        "correct": 0,
+        "explain": "In feedback regulation, the output or product of a process regulates that very process. Cells use feedback to coordinate various chemical pathways."
+      },
+      {
+        "id": "BIO01059",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which is the most common form of regulation in living organisms?",
+        "options": [
+          "Negative feedback",
+          "Positive feedback",
+          "Gene expression",
+          "Energy processing"
+        ],
+        "correct": 0,
+        "explain": "Negative feedback is the most common form of regulation in living organisms. In negative feedback, the response reduces the initial stimulus."
+      },
+      {
+        "id": "BIO01060",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "During positive feedback in an injured blood vessel, what do chemicals released at the wound attract?",
+        "options": [
+          "More platelets",
+          "More insulin",
+          "More bacteria",
+          "More oxygen"
+        ],
+        "correct": 0,
+        "explain": "In positive feedback regulation, injured blood vessels start to aggregate platelets to the site. Chemicals released at the wound attract more platelets."
+      },
+      {
+        "id": "BIO01061",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "What is the result when platelets pile up at an injured site?",
+        "options": [
+          "The wound is sealed",
+          "The stimulus is reduced",
+          "Insulin secretion decreases",
+          "Platelets are dissolved"
+        ],
+        "correct": 0,
+        "explain": "Platelets pile up until the wound is sealed, an example of positive feedback. Feedback is a regulatory motif common to life at all levels."
+      },
+      {
+        "id": "BIO01062",
+        "type": "stepped",
+        "cat": "BIO_Ch01",
+        "q": "Follow the response that seals an injured blood vessel.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which type of feedback begins when platelets aggregate at an injured site?",
+            "options": [
+              "Positive feedback",
+              "Negative feedback",
+              "Gene expression",
+              "Energy processing"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "In positive feedback, chemicals released at the wound attract what?",
+            "options": [
+              "More platelets",
+              "More insulin",
+              "More bacteria",
+              "More oxygen"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "In positive feedback, what is the result when platelets pile up at a wound?",
+            "options": [
+              "The wound is sealed",
+              "The stimulus is reduced",
+              "Insulin secretion falls",
+              "Platelets are dissolved"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Positive feedback begins when injured blood vessels aggregate platelets to the site. Chemicals released at the wound attract more platelets, which pile up until the wound is sealed."
+      },
+      {
+        "id": "BIO01063",
+        "type": "stepped",
+        "cat": "BIO_Ch01",
+        "q": "Trace the hormonal control of blood sugar after a meal.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "After a meal, which sugar rises in the blood?",
+            "options": [
+              "Glucose",
+              "Glycogen",
+              "Insulin",
+              "Chlorophyll"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "When glucose rises after a meal, which pancreatic hormone is released?",
+            "options": [
+              "Insulin",
+              "Glycogen",
+              "Crystallin",
+              "Chlorophyll"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "What does insulin do to excess glucose in liver and muscle cells?",
+            "options": [
+              "It converts the glucose to glycogen.",
+              "It converts the glucose to messenger RNA.",
+              "It releases the glucose into the blood.",
+              "It breaks the glucose into chlorophyll."
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "When glucose falls to a low level, what happens to insulin secretion?",
+            "options": [
+              "Insulin secretion decreases",
+              "Insulin secretion increases",
+              "Insulin secretion stops completely",
+              "Insulin secretion stays high"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "After a meal, blood glucose rises and pancreatic insulin converts the excess sugar in liver and muscle cells to glycogen. When blood sugar falls to a low level, insulin secretion decreases, helping to keep blood sugar optimized for normal body function."
+      },
+      {
+        "id": "BIO01064",
+        "type": "saq",
+        "cat": "BIO_Ch01",
+        "q": "Which type of regulation reduces the initial stimulus?",
+        "answer": "Negative feedback",
+        "explain": "Negative feedback is the most common form of regulation in living organisms. In negative feedback the response reduces the initial stimulus, whereas positive feedback amplifies it."
+      },
+      {
+        "id": "BIO01065",
+        "type": "saq",
+        "cat": "BIO_Ch01",
+        "q": "What is the transparent protein tightly packed into lens cells?",
+        "answer": "Crystallin",
+        "explain": "Lens cells are tightly packed with transparent proteins called crystallin. They can pack together and focus light, allowing the eye to see."
+      },
+      {
+        "id": "BIO01066",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Which two features of life does evolution account for?",
+        "options": [
+          "Unity and diversity",
+          "Order and regulation",
+          "Energy and matter",
+          "Growth and development"
+        ],
+        "correct": 0,
+        "explain": "Evolution is the one idea that makes logical sense of everything known about living organisms. It accounts for the unity and diversity of life."
+      },
+      {
+        "id": "BIO01067",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "What is the match of organisms to their environment called?",
+        "options": [
+          "Evolutionary adaptation",
+          "Natural regulation",
+          "Energy processing",
+          "Response to the environment"
+        ],
+        "correct": 0,
+        "explain": "Evolution also explains evolutionary adaptation, the match of organisms to their environment. Adaptations evolve over many generations by the reproductive success of individuals with heritable traits best suited to their environment."
+      },
+      {
+        "id": "BIO01068",
+        "type": "stepped",
+        "cat": "BIO_Ch01",
+        "q": "Trace how a population changes over many generations.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which theme is the one idea that makes logical sense of everything known about living organisms?",
+            "options": [
+              "Evolution",
+              "Organization",
+              "Information",
+              "Energy and matter"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Within evolution, what is the match of organisms to their environment called?",
+            "options": [
+              "Evolutionary adaptation",
+              "Energy processing",
+              "Growth and development",
+              "Reproduction"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Evolutionary adaptation results from the reproductive success of individuals with which traits?",
+            "options": [
+              "Heritable traits best suited to their environment.",
+              "Acquired traits gained during a lifetime.",
+              "Traits that reduce survival in that environment.",
+              "Traits copied from unrelated species."
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Evolution is the core theme, the one idea that makes logical sense of everything known about living organisms. Evolutionary adaptation is the match of organisms to their environment, produced by the reproductive success of individuals whose heritable traits are best suited to their environment."
+      },
+      {
+        "id": "BIO01069",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Genomics is the study of what?",
+        "options": [
+          "Genes or other DNA of one or varied species.",
+          "Proteins and their three-dimensional shapes.",
+          "Carbohydrates and their energy storage.",
+          "Lipids and their water solubility."
+        ],
+        "correct": 0,
+        "explain": "Genomics is the study of genes or other DNA of one or varied species. Bioinformatics is the related field that uses computational tools."
+      },
+      {
+        "id": "BIO01070",
+        "type": "mcq",
+        "cat": "BIO_Ch01",
+        "q": "Bioinformatics uses computational tools to deal with what?",
+        "options": [
+          "Huge sequence data",
+          "Blood pressure measurements",
+          "Enzyme reaction rates",
+          "Platelet aggregation"
+        ],
+        "correct": 0,
+        "explain": "Bioinformatics uses computational tools to deal with huge sequence data. Genomics supplies the DNA sequence data that such tools analyze."
+      }
+    ]
+  }
+}

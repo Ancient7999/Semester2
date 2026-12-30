@@ -1,0 +1,738 @@
+{
+  "id": "bio-ch13-meiosis-and-sexual-life-cycles",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 13 – Meiosis and Sexual Life Cycles",
+  "formSize": 39,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO13001",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Heredity is the transmission of what?",
+        "options": [
+          "Traits from one generation to the next",
+          "Chromosomes from parent to offspring in bacteria",
+          "Energy from one generation to the next",
+          "Proteins from the nucleus to the cytoplasm"
+        ],
+        "correct": 0,
+        "explain": "Heredity is the transmission of traits from one generation to the next. Offspring show differences in appearance from parents and siblings, called variation."
+      },
+      {
+        "id": "BIO13002",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Variation is demonstrated by what?",
+        "options": [
+          "Differences in appearance that offspring show from parents and siblings",
+          "The transmission of traits from one generation to the next",
+          "The maintenance of the species chromosome number",
+          "The fusion of a sperm and an egg"
+        ],
+        "correct": 0,
+        "explain": "Variation is demonstrated by the differences in appearance that offspring show from parents and siblings. Genetics is the scientific study of heredity and variation."
+      },
+      {
+        "id": "BIO13003",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "What is genetics?",
+        "options": [
+          "The scientific study of heredity and variation",
+          "The study of cell metabolism",
+          "The study of enzyme kinetics",
+          "The study of membrane transport"
+        ],
+        "correct": 0,
+        "explain": "Genetics is the scientific study of heredity and variation. Chromosomes pass from parents to offspring in sexually reproducing organisms by meiosis."
+      },
+      {
+        "id": "BIO13004",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Chromosomes pass from parents to offspring in sexually reproducing organisms through which process?",
+        "options": [
+          "Meiosis",
+          "Mitosis",
+          "Cytokinesis",
+          "Binary fission"
+        ],
+        "correct": 0,
+        "explain": "Chromosomes pass from parents to offspring in sexually reproducing organisms, and the process is called meiosis. Fertilisation fuses a sperm and an egg and helps maintain the species chromosome count."
+      },
+      {
+        "id": "BIO13005",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Which two processes contribute to genetic variation?",
+        "options": [
+          "Meiosis and fertilisation",
+          "Mitosis and cytokinesis",
+          "Glycolysis and fermentation",
+          "Replication and translation"
+        ],
+        "correct": 0,
+        "explain": "Meiosis and fertilisation, the fusion of a sperm and an egg, both contribute to genetic variation. Fertilisation also helps maintain the species chromosome count."
+      },
+      {
+        "id": "BIO13006",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Meiosis is preceded by what?",
+        "options": [
+          "Replication of the chromosomes",
+          "Fertilisation of the egg",
+          "Cytokinesis of the parent cell",
+          "Breakdown of the nuclear envelope"
+        ],
+        "correct": 0,
+        "explain": "Like mitosis, meiosis is preceded by the replication of chromosomes. Each chromosome then consists of two identical sister chromatids."
+      },
+      {
+        "id": "BIO13007",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Meiosis takes place in how many sets of cell divisions?",
+        "options": [
+          "Two",
+          "One",
+          "Three",
+          "Four"
+        ],
+        "correct": 0,
+        "explain": "Meiosis takes place in two sets of cell divisions called meiosis I and meiosis II. The two cell divisions result in four daughter cells, each with half the chromosomes of the parent cell."
+      },
+      {
+        "id": "BIO13008",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "How many daughter cells result from meiosis?",
+        "options": [
+          "Four",
+          "Two",
+          "One",
+          "Eight"
+        ],
+        "correct": 0,
+        "explain": "Meiosis results in four daughter cells, each with only half the chromosomes of the parent cell. Each daughter cell is genetically distinct from the others and from the parent cell."
+      },
+      {
+        "id": "BIO13009",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Each daughter cell produced by meiosis has how many chromosomes compared with the parent cell?",
+        "options": [
+          "Half",
+          "The same number",
+          "Twice as many",
+          "One quarter"
+        ],
+        "correct": 0,
+        "explain": "Each daughter cell has only half as many chromosomes as the parent cell. Meiosis halves the total chromosome number very specifically."
+      },
+      {
+        "id": "BIO13010",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Homologs may have different versions of genes, each called what?",
+        "options": [
+          "An allele",
+          "A chromatid",
+          "A chiasma",
+          "A tetrad"
+        ],
+        "correct": 0,
+        "explain": "Homologs may have different versions of genes, each called an allele. The DNA molecules of non-sister chromatids are broken and rejoined during crossing over."
+      },
+      {
+        "id": "BIO13011",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "In the first meiotic division, which chromosomes separate?",
+        "options": [
+          "Homologous pairs of chromosomes",
+          "Sister chromatids",
+          "Identical chromatids",
+          "Daughter chromosomes"
+        ],
+        "correct": 0,
+        "explain": "In the first meiotic division, homologous pairs of chromosomes pair and separate. In the second meiotic division, the sister chromatids of each chromosome separate."
+      },
+      {
+        "id": "BIO13012",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "In the second meiotic division, what separates?",
+        "options": [
+          "Sister chromatids",
+          "Homologous chromosomes",
+          "Tetrads",
+          "Non-sister chromatids"
+        ],
+        "correct": 0,
+        "explain": "In meiosis II, sister chromatids of each chromosome separate. This produces four new haploid cells in total."
+      },
+      {
+        "id": "BIO13013",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Meiosis II is very similar to which process?",
+        "options": [
+          "Mitosis",
+          "Fertilisation",
+          "Cytokinesis",
+          "Crossing over"
+        ],
+        "correct": 0,
+        "explain": "Meiosis II is very similar to mitosis: sister chromatids separate during anaphase II. However, the cells are haploid and the sister chromatids are no longer genetically identical."
+      },
+      {
+        "id": "BIO13014",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Prophase I typically occupies what portion of the time required for meiosis?",
+        "options": [
+          "More than 90%",
+          "About 50%",
+          "Less than 10%",
+          "About 25%"
+        ],
+        "correct": 0,
+        "explain": "Prophase I typically occupies more than 90% of the time required for meiosis. During this phase, homologous chromosomes pair gene by gene and crossing over occurs."
+      },
+      {
+        "id": "BIO13015",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Crossing over occurs between which chromatids?",
+        "options": [
+          "Non-sister chromatids of homologous chromosomes",
+          "Identical sister chromatids of one chromosome",
+          "Two daughter chromosomes",
+          "Two unrelated haploid cells"
+        ],
+        "correct": 0,
+        "explain": "Crossing over occurs when the DNA molecules of non-sister chromatids are broken by proteins and rejoined to each other. It occurs during prophase I."
+      },
+      {
+        "id": "BIO13016",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "What are the X-shaped regions where crossing over has occurred called?",
+        "options": [
+          "Chiasmata",
+          "Kinetochores",
+          "Asters",
+          "Nucleoli"
+        ],
+        "correct": 0,
+        "explain": "Each homologous pair has one or more X-shaped regions called chiasmata where crossing over has occurred. They are visible in prophase I."
+      },
+      {
+        "id": "BIO13017",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "During which stage does crossing over occur?",
+        "options": [
+          "Prophase I",
+          "Metaphase I",
+          "Anaphase II",
+          "Telophase II"
+        ],
+        "correct": 0,
+        "explain": "Crossing over occurs during prophase I of meiosis. Homologous chromosomes pair gene by gene, and non-sister chromatids exchange DNA."
+      },
+      {
+        "id": "BIO13018",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "What lines up at the metaphase plate in metaphase I?",
+        "options": [
+          "Tetrads",
+          "Sister chromatids",
+          "A single chromosome from each pair",
+          "Haploid daughter nuclei"
+        ],
+        "correct": 0,
+        "explain": "In metaphase I, tetrads line up at the metaphase plate, with one chromosome facing each pole. Microtubules from one pole attach to the kinetochore of one chromosome of each tetrad, and those from the other pole attach to the other chromosome."
+      },
+      {
+        "id": "BIO13019",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "What happens to sister chromatid cohesion along chromatid arms in anaphase I?",
+        "options": [
+          "It breaks down, allowing homologs to separate",
+          "It holds the homologs together",
+          "It causes sister chromatids to separate",
+          "It rebuilds the nuclear envelope"
+        ],
+        "correct": 0,
+        "explain": "In anaphase I, breakdown of the proteins responsible for sister chromatid cohesion along chromatid arms allows homologs to separate. The homologs move toward opposite poles, guided by the spindle apparatus."
+      },
+      {
+        "id": "BIO13020",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "What happens to sister chromatids during anaphase I?",
+        "options": [
+          "They stay attached at the centromere and move as one unit",
+          "They separate and move to opposite poles",
+          "They are duplicated",
+          "They break down into nucleotides"
+        ],
+        "correct": 0,
+        "explain": "Sister chromatid cohesion remains at the centromere, so the sister chromatids move as one unit toward the same pole during anaphase I. They separate only in anaphase II."
+      },
+      {
+        "id": "BIO13021",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "At the beginning of telophase I, each half of the cell has what?",
+        "options": [
+          "A complete haploid set of chromosomes",
+          "Two complete diploid sets",
+          "No chromosomes at all",
+          "Four haploid nuclei"
+        ],
+        "correct": 0,
+        "explain": "At the beginning of telophase I, each half of the cell has a complete haploid set of chromosomes, and each chromosome still consists of two sister chromatids. Cytokinesis usually occurs simultaneously, forming two haploid daughter cells."
+      },
+      {
+        "id": "BIO13022",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Does chromosome duplication occur between meiosis I and meiosis II?",
+        "options": [
+          "No, there is no duplication",
+          "Yes, chromosomes duplicate once more",
+          "Yes, the DNA is replicated twice",
+          "It depends on the cell type"
+        ],
+        "correct": 0,
+        "explain": "No chromosome duplication occurs between meiosis I and meiosis II. Each chromosome enters meiosis II still composed of two chromatids."
+      },
+      {
+        "id": "BIO13023",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "In animal cells completing telophase I, what structure forms during cytokinesis?",
+        "options": [
+          "A cleavage furrow",
+          "A cell plate",
+          "An aster",
+          "A chiasma"
+        ],
+        "correct": 0,
+        "explain": "In animal cells a cleavage furrow forms during cytokinesis of telophase I. In plant cells, a cell plate forms instead."
+      },
+      {
+        "id": "BIO13024",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "In plant cells completing telophase I, what structure forms during cytokinesis?",
+        "options": [
+          "A cell plate",
+          "A cleavage furrow",
+          "A chiasma",
+          "A spindle pole"
+        ],
+        "correct": 0,
+        "explain": "In plant cells a cell plate forms during cytokinesis of telophase I. In animal cells a cleavage furrow forms."
+      },
+      {
+        "id": "BIO13025",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "What forms during prophase II?",
+        "options": [
+          "A spindle apparatus",
+          "A nuclear envelope",
+          "A chiasma",
+          "A cleavage furrow"
+        ],
+        "correct": 0,
+        "explain": "In prophase II, a spindle apparatus forms. In late prophase II, chromosomes still composed of two chromatids move toward the metaphase II plate."
+      },
+      {
+        "id": "BIO13026",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "In metaphase II, where are the sister chromatids arranged?",
+        "options": [
+          "At the metaphase plate",
+          "At the two opposite poles",
+          "Around the nucleolus",
+          "Along the nuclear envelope"
+        ],
+        "correct": 0,
+        "explain": "In metaphase II, the sister chromatids are arranged at the metaphase plate as in mitosis. Their kinetochores attach to microtubules extending from opposite poles."
+      },
+      {
+        "id": "BIO13027",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Why are the two sister chromatids of each chromosome no longer genetically identical in metaphase II?",
+        "options": [
+          "Because of crossing over in meiosis I",
+          "Because of chromosome duplication in meiosis II",
+          "Because of cytokinesis after meiosis II",
+          "Because of fertilisation"
+        ],
+        "correct": 0,
+        "explain": "Because of crossing over in meiosis I, the two sister chromatids of each chromosome are no longer genetically identical. This is why the products of meiosis are genetically distinct."
+      },
+      {
+        "id": "BIO13028",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "In anaphase II, what separates?",
+        "options": [
+          "Sister chromatids",
+          "Homologous chromosomes",
+          "Tetrads",
+          "Chiasmata"
+        ],
+        "correct": 0,
+        "explain": "In anaphase II, the sister chromatids separate. They now move as two newly individual chromosomes toward opposite poles."
+      },
+      {
+        "id": "BIO13029",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "What is produced at the end of meiosis?",
+        "options": [
+          "Four daughter cells, each with a haploid set of unduplicated chromosomes",
+          "Two daughter cells, each with a diploid set",
+          "Four daughter cells, each with a diploid set",
+          "One daughter cell with half the chromosomes"
+        ],
+        "correct": 0,
+        "explain": "At the end of meiosis, there are four daughter cells, each with a haploid set of unduplicated chromosomes. Each daughter cell is genetically distinct from the others and from the parent cell."
+      },
+      {
+        "id": "BIO13030",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "Each daughter cell at the end of meiosis is what?",
+        "options": [
+          "Genetically distinct from the others and from the parent cell",
+          "Genetically identical to the parent cell",
+          "Identical to its sister cell",
+          "Diploid"
+        ],
+        "correct": 0,
+        "explain": "Each daughter cell is genetically distinct from the others and from the parent cell. Crossing over and the separation of homologs generate this variation."
+      },
+      {
+        "id": "BIO13031",
+        "type": "mcq",
+        "cat": "BIO_Ch13",
+        "q": "What happens during telophase II?",
+        "options": [
+          "Chromosomes arrive at the poles, nuclei form and chromosomes decondense",
+          "Homologs separate and move to opposite poles",
+          "Tetrads line up at the metaphase plate",
+          "Crossing over takes place"
+        ],
+        "correct": 0,
+        "explain": "In telophase II, chromosomes arrive at opposite poles, nuclei form, chromosomes begin decondensing and cytokinesis occurs. This produces four haploid daughter cells."
+      },
+      {
+        "id": "BIO13032",
+        "type": "matching",
+        "cat": "BIO_Ch13",
+        "q": "Match each meiotic stage with its key event.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Prophase I"
+          },
+          {
+            "id": "2",
+            "text": "Metaphase I"
+          },
+          {
+            "id": "3",
+            "text": "Anaphase I"
+          },
+          {
+            "id": "4",
+            "text": "Telophase I"
+          },
+          {
+            "id": "5",
+            "text": "Anaphase II"
+          },
+          {
+            "id": "6",
+            "text": "Telophase II"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Crossing over occurs and chiasmata become visible"
+          },
+          {
+            "id": "B",
+            "text": "Tetrads line up with one chromosome facing each pole"
+          },
+          {
+            "id": "C",
+            "text": "Homologs separate while sister chromatids stay attached"
+          },
+          {
+            "id": "D",
+            "text": "Two haploid daughter cells form with chromosomes still made of two chromatids"
+          },
+          {
+            "id": "E",
+            "text": "Sister chromatids separate and move to opposite poles"
+          },
+          {
+            "id": "F",
+            "text": "Four haploid daughter cells with unduplicated chromosomes form"
+          },
+          {
+            "id": "G",
+            "text": "Chromosomes are duplicated during interphase before meiosis"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "In prophase I crossing over occurs and chiasmata become visible, while in metaphase I tetrads line up with one chromosome facing each pole. In anaphase I homologs separate while sister chromatids stay attached, and in telophase I two haploid daughter cells form with chromosomes still made of two chromatids. In anaphase II sister chromatids separate and move to opposite poles, and in telophase II four haploid daughter cells with unduplicated chromosomes form; the unused description, chromosomes are duplicated during interphase before meiosis, describes S phase."
+      },
+      {
+        "id": "BIO13033",
+        "type": "matching",
+        "cat": "BIO_Ch13",
+        "q": "Match each genetics term with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Heredity"
+          },
+          {
+            "id": "2",
+            "text": "Variation"
+          },
+          {
+            "id": "3",
+            "text": "Genetics"
+          },
+          {
+            "id": "4",
+            "text": "Allele"
+          },
+          {
+            "id": "5",
+            "text": "Tetrad"
+          },
+          {
+            "id": "6",
+            "text": "Crossing over"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Transmission of traits from one generation to the next"
+          },
+          {
+            "id": "B",
+            "text": "Differences in appearance between offspring and their parents"
+          },
+          {
+            "id": "C",
+            "text": "Scientific study of heredity and variation"
+          },
+          {
+            "id": "D",
+            "text": "A version of a gene carried by a homolog"
+          },
+          {
+            "id": "E",
+            "text": "A pair of duplicated homologous chromosomes lined up together"
+          },
+          {
+            "id": "F",
+            "text": "Exchange of DNA between non-sister chromatids"
+          },
+          {
+            "id": "G",
+            "text": "Fusion of a sperm and an egg"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Heredity is the transmission of traits from one generation to the next, and variation is the differences in appearance between offspring and their parents. Genetics is the scientific study of heredity and variation; an allele is a version of a gene carried by a homolog. A tetrad is a pair of duplicated homologous chromosomes lined up together, and crossing over is the exchange of DNA between non-sister chromatids; the unused description, the fusion of a sperm and an egg, describes fertilisation."
+      },
+      {
+        "id": "BIO13034",
+        "type": "stepped",
+        "cat": "BIO_Ch13",
+        "q": "Trace the separation of chromosomes through meiosis.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "In which division do homologous pairs of chromosomes separate?",
+            "options": [
+              "Meiosis I",
+              "Meiosis II",
+              "Mitosis",
+              "Cytokinesis"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After homologs separate in meiosis I, what separates during meiosis II?",
+            "options": [
+              "Sister chromatids",
+              "Homologous chromosomes",
+              "The nuclear envelope",
+              "Centrosomes"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Sister chromatids separate during which division?",
+            "options": [
+              "Meiosis II",
+              "Meiosis I",
+              "Mitosis",
+              "Interphase"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "At the end of meiosis II, how many haploid daughter cells are produced?",
+            "options": [
+              "Four",
+              "Two",
+              "One",
+              "Eight"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "In meiosis I, homologous pairs of chromosomes separate, while sister chromatids stay attached. In meiosis II, the sister chromatids separate, producing four haploid daughter cells."
+      },
+      {
+        "id": "BIO13035",
+        "type": "stepped",
+        "cat": "BIO_Ch13",
+        "q": "Trace the events of prophase I of meiosis.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Crossing over occurs between which chromatids of homologous chromosomes?",
+            "options": [
+              "Non-sister chromatids",
+              "Sister chromatids",
+              "Identical chromatids",
+              "Daughter chromosomes"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After crossing over between non-sister chromatids, what X-shaped regions become visible?",
+            "options": [
+              "Chiasmata",
+              "Kinetochores",
+              "Asters",
+              "Nucleoli"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Chiasmata mark the sites where which process has occurred?",
+            "options": [
+              "Crossing over",
+              "Cytokinesis",
+              "Replication",
+              "Fertilisation"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "Crossing over produces chromosomes that contain DNA from which two sources?",
+            "options": [
+              "Both homologs",
+              "Identical sister chromatids",
+              "Two different species",
+              "The nuclear envelope"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "During prophase I, non-sister chromatids of homologous chromosomes break and rejoin in crossing over. The X-shaped chiasmata mark these sites, leaving chromosomes with DNA from both homologs."
+      },
+      {
+        "id": "BIO13036",
+        "type": "multi",
+        "cat": "BIO_Ch13",
+        "q": "Which events occur during anaphase I?",
+        "options": [
+          "Homologs separate",
+          "Sister chromatids stay attached at the centromere",
+          "Cohesin along chromatid arms breaks down",
+          "Sister chromatids separate"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "In anaphase I, cohesin along the chromatid arms breaks down and homologs separate, while sister chromatids stay attached at the centromere and move as one unit. Sister chromatids separate in anaphase II."
+      },
+      {
+        "id": "BIO13037",
+        "type": "saq",
+        "cat": "BIO_Ch13",
+        "q": "What is the scientific study of heredity and variation called?",
+        "answer": "Genetics",
+        "explain": "Genetics is the scientific study of heredity and variation. Heredity is the transmission of traits from one generation to the next."
+      },
+      {
+        "id": "BIO13038",
+        "type": "saq",
+        "cat": "BIO_Ch13",
+        "q": "What are the X-shaped regions where crossing over has occurred called?",
+        "answer": "Chiasmata",
+        "explain": "The X-shaped regions where crossing over has occurred are called chiasmata. They are visible in prophase I of meiosis."
+      },
+      {
+        "id": "BIO13039",
+        "type": "saq",
+        "cat": "BIO_Ch13",
+        "q": "What is a version of a gene carried by a homolog called?",
+        "answer": "Allele",
+        "explain": "Homologs may have different versions of genes, each called an allele. Alleles are exchanged between non-sister chromatids during crossing over."
+      }
+    ]
+  }
+}

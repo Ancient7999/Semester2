@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semester 2 · Formula Practice</title>
+<style>
+  :root {
+    --bg: #0a1120;
+    --panel: #101a2d;
+    --panel-2: #14213a;
+    --line: rgba(148, 163, 184, .18);
+    --line-strong: rgba(148, 163, 184, .32);
+    --text: #e8eefc;
+    --muted: #94a3b8;
+    --accent: #5eead4;
+    --accent-2: #7dd3fc;
+    --accent-ink: #04231f;
+    --ok: #34d399;
+    --bad: #f87171;
+    --radius: 16px;
+    --mono: ui-monospace, "Cascadia Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: dark; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    color: var(--text);
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(94, 234, 212, .13), transparent 60%),
+      radial-gradient(800px 500px at -10% 20%, rgba(125, 211, 252, .10), transparent 60%),
+      var(--bg);
+    min-height: 100vh;
+    line-height: 1.5;
+  }
+  .wrap { width: min(880px, 100% - 32px); margin-inline: auto; }
+  header.top { padding: 34px 0 10px; }
+  .top-in { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
+  .kicker { margin: 0 0 6px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+  h1 { margin: 0; font-size: clamp(1.9rem, 4vw, 2.6rem); letter-spacing: -.02em; line-height: 1.1; }
+  .sub { margin: 10px 0 0; color: var(--muted); max-width: 58ch; font-size: .95rem; }
+  .session {
+    font: 600 .82rem var(--mono);
+    color: var(--muted);
+    border: 1px solid var(--line);
+    background: rgba(16, 26, 45, .7);
+    padding: 9px 13px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  main { padding-bottom: 40px; }
+  .controls { margin: 24px 0 14px; display: flex; flex-direction: column; gap: 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font: 600 .86rem var(--sans);
+    color: var(--muted);
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 7px 14px;
+    cursor: pointer;
+    transition: border-color .15s, color .15s, background .15s;
+  }
+  .chip:hover { color: var(--text); border-color: var(--line-strong); }
+  .chip.active { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
+  .pickrow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .pickrow label { font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 700; }
+  select {
+    flex: 1 1 260px;
+    min-width: 0;
+    max-width: 430px;
+    font: 500 .9rem var(--sans);
+    color: var(--text);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 9px 11px;
+  }
+  select:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .progress { font-size: .8rem; color: var(--muted); margin-left: auto; }
+  .card {
+    background: linear-gradient(180deg, var(--panel-2), var(--panel));
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 22px 22px 18px;
+    box-shadow: 0 22px 60px rgba(0, 0, 0, .35);
+  }
+  .card-top { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .tag { font: 700 .7rem var(--sans); letter-spacing: .08em; text-transform: uppercase; padding: 4px 9px; border-radius: 6px; background: rgba(94, 234, 212, .14); color: var(--accent); }
+  .tag.light { background: rgba(125, 211, 252, .12); color: var(--accent-2); }
+  .q { font-size: clamp(1.08rem, 2.4vw, 1.3rem); font-weight: 650; line-height: 1.45; margin: 2px 0 18px; }
+  .opts { display: grid; gap: 9px; }
+  .opt {
+    display: flex; align-items: baseline; gap: 11px;
+    width: 100%;
+    text-align: left;
+    font: 500 .98rem var(--sans);
+    color: var(--text);
+    background: rgba(11, 18, 32, .55);
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    padding: 11px 13px;
+    cursor: pointer;
+    transition: border-color .12s, background .12s, transform .12s;
+  }
+  .opt:hover:not(:disabled) { border-color: var(--accent); background: rgba(94, 234, 212, .07); }
+  .opt:active:not(:disabled) { transform: translateY(1px); }
+  .opt:disabled { cursor: default; }
+  .opt .letter {
+    flex: 0 0 auto; font: 700 .75rem var(--mono); color: var(--muted);
+    border: 1px solid var(--line-strong); border-radius: 6px; padding: 1px 6px; margin-top: 1px;
+  }
+  .opt.correct { border-color: var(--ok); background: rgba(52, 211, 153, .13); }
+  .opt.correct .letter { color: var(--ok); border-color: var(--ok); }
+  .opt.wrong { border-color: rgba(248, 113, 113, .45); background: rgba(248, 113, 113, .07); opacity: .55; text-decoration: line-through; text-decoration-color: rgba(248, 113, 113, .7); }
+  .opt.wrong .letter { color: var(--bad); border-color: rgba(248, 113, 113, .45); }
+  .opt.dim { opacity: .45; }
+  .feedback { margin-top: 14px; border-radius: 11px; padding: 10px 13px; font-size: .92rem; border: 1px solid transparent; }
+  .feedback.ok { color: #bbf7e3; background: rgba(52, 211, 153, .10); border-color: rgba(52, 211, 153, .35); }
+  .feedback.no { color: #fecaca; background: rgba(248, 113, 113, .08); border-color: rgba(248, 113, 113, .3); }
+  .working { margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; padding: 14px 15px; background: rgba(7, 12, 23, .6); }
+  .wk-head { font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+  .wk-eq { font: 700 1.12rem var(--mono); color: var(--text); }
+  .wk-hint { margin-top: 5px; font: 600 .9rem var(--mono); color: var(--accent-2); }
+  .wk-givens { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .wk-givens:empty { display: none; }
+  .given { font: 500 .78rem var(--mono); color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 2px 7px; }
+  .wk-steps { margin: 12px 0 8px; padding-left: 24px; font: 500 .9rem/1.7 var(--mono); color: #d5e2f7; }
+  .wk-steps li::marker { color: var(--accent); }
+  .wk-explain { margin: 6px 0 0; font-size: .9rem; color: var(--muted); }
+  .actions { display: flex; gap: 10px; justify-content: space-between; flex-wrap: wrap; margin-top: 16px; }
+  .btn {
+    font: 700 .9rem var(--sans);
+    border-radius: 10px;
+    padding: 10px 16px;
+    cursor: pointer;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: var(--accent-ink);
+    transition: filter .12s, border-color .12s;
+  }
+  .btn:hover { filter: brightness(1.08); }
+  .btn.ghost { background: transparent; color: var(--text); border-color: var(--line-strong); }
+  .btn.ghost:hover { border-color: var(--accent); color: var(--accent); filter: none; }
+  .hintline { color: var(--muted); font-size: .8rem; margin: 12px 4px 0; }
+  kbd { font: 600 .74rem var(--mono); border: 1px solid var(--line-strong); border-bottom-width: 2px; border-radius: 5px; padding: 0 5px; color: var(--text); background: var(--panel); }
+  .index { margin-top: 44px; }
+  .index h2 { font-size: 1.05rem; letter-spacing: -.01em; margin: 0 0 4px; }
+  .index > p { color: var(--muted); font-size: .86rem; margin: 0 0 14px; }
+  details { border: 1px solid var(--line); border-radius: 11px; background: rgba(16, 26, 45, .55); margin-bottom: 8px; }
+  summary { cursor: pointer; padding: 11px 14px; font-weight: 650; font-size: .9rem; }
+  summary::marker { color: var(--accent); }
+  details ul { margin: 0; padding: 2px 18px 14px 34px; display: grid; gap: 5px; }
+  details li { font-size: .85rem; color: var(--muted); }
+  details li strong { color: var(--text); font-weight: 600; }
+  details li code { font: 500 .8rem var(--mono); color: var(--accent-2); }
+  footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .linkbtn { background: none; border: 0; padding: 0; color: var(--muted); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .linkbtn:hover { color: var(--accent); }
+  @media (max-width: 560px) {
+    header.top { padding-top: 24px; }
+    .card { padding: 16px 14px 14px; }
+    .progress { margin-left: 0; width: 100%; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <div>
+      <p class="kicker">Semester 2 · ISNC Foundation Year</p>
+      <h1>Formula Practice</h1>
+      <p class="sub">Unlimited generated calculation questions for Chemistry–General, Chemistry–Practical and English for Medicine. Every attempt gets fresh numbers.</p>
+    </div>
+    <div class="session" id="sessionStats" aria-live="polite">No answers yet this session</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <noscript><p style="color:#f87171">This page needs JavaScript to generate questions.</p></noscript>
+
+  <section class="controls" aria-label="Practice settings">
+    <div class="chips" id="setChips" role="tablist" aria-label="Subject"></div>
+    <div class="pickrow">
+      <label for="formulaSelect">Formula</label>
+      <select id="formulaSelect"></select>
+      <span class="progress" id="progress"></span>
+    </div>
+  </section>
+
+  <section class="card" id="card">
+    <div class="card-top">
+      <span class="tag" id="tagSubject"></span>
+      <span class="tag light" id="tagFormula"></span>
+    </div>
+    <div class="q" id="qText"></div>
+    <div class="opts" id="opts"></div>
+    <div class="feedback" id="feedback" hidden></div>
+    <div class="working" id="working" hidden>
+      <div class="wk-head">Formula &amp; working</div>
+      <div class="wk-eq" id="wkEq"></div>
+      <div class="wk-hint" id="wkHint" hidden></div>
+      <div class="wk-givens" id="wkGivens"></div>
+      <ol class="wk-steps" id="wkSteps"></ol>
+      <p class="wk-explain" id="wkExplain"></p>
+    </div>
+    <div class="actions">
+      <button id="showBtn" class="btn ghost" type="button">Show formula</button>
+      <button id="nextBtn" class="btn" type="button">Next question →</button>
+    </div>
+  </section>
+
+  <p class="hintline">Tip: press <kbd>1</kbd>–<kbd>4</kbd> to pick an answer, <kbd>Enter</kbd> for the next question, <kbd>N</kbd> to skip.</p>
+
+  <section class="index">
+    <h2>Formula index</h2>
+    <p>What each set covers. Full equations live in the Semester 2 Study Notes; every item on this page is generated from them.</p>
+    <div id="indexList"></div>
+  </section>
+
+  <footer>
+    <span>Runs entirely in your browser · counts are stored only in this browser's localStorage.</span>
+    <button id="resetBtn" class="linkbtn" type="button">Reset saved counts</button>
+  </footer>
+</main>
+
+<script src="formula-gen-sem2.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  var G = window.Sem2FormulaGen;
+  if (!G) {
+    document.getElementById('qText').textContent = 'formula-gen-sem2.js could not be loaded. Keep index.html and formula-gen-sem2.js in the same folder.';
+    return;
+  }
+
+  var STORE_KEY = 'sem2_formula_practice_v1';
+  var SET_ORDER = ['all', 'chem-general', 'chem-practical', 'english-for-medicine'];
+  var state = { set: 'all', key: '', q: null, answered: false, wrongTried: [], revealed: false, sessionSeen: 0, sessionOk: 0 };
+
+  function $(id) { return document.getElementById(id); }
+  var els = {
+    chips: $('setChips'), select: $('formulaSelect'), progress: $('progress'), session: $('sessionStats'),
+    tagSubject: $('tagSubject'), tagFormula: $('tagFormula'), qText: $('qText'), opts: $('opts'),
+    feedback: $('feedback'), working: $('working'), wkEq: $('wkEq'), wkHint: $('wkHint'), wkGivens: $('wkGivens'),
+    wkSteps: $('wkSteps'), wkExplain: $('wkExplain'), showBtn: $('showBtn'), nextBtn: $('nextBtn'),
+    indexList: $('indexList'), resetBtn: $('resetBtn')
+  };
+
+  var records = {};
+  try { records = JSON.parse(localStorage.getItem(STORE_KEY) || '{}') || {}; } catch (e) { records = {}; }
+  function saveRecords() { try { localStorage.setItem(STORE_KEY, JSON.stringify(records)); } catch (e) {} }
+  function rec(key) { if (!records[key]) records[key] = { seen: 0, right: 0 }; return records[key]; }
+
+  function keysFor(set) { return set === 'all' ? G.allKeys() : (G.SETS[set] || []).slice(); }
+  function subjectName(q) { return (G.SUBJECT_META[q.subject] && G.SUBJECT_META[q.subject].name) || q.subject; }
+
+  /* ---------- controls ---------- */
+  function renderChips() {
+    els.chips.innerHTML = '';
+    SET_ORDER.forEach(function (s) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip' + (state.set === s ? ' active' : '');
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-selected', state.set === s ? 'true' : 'false');
+      b.textContent = s === 'all' ? 'All subjects' : G.SUBJECT_META[s].short;
+      b.addEventListener('click', function () {
+        if (state.set === s) return;
+        state.set = s; state.key = '';
+        renderChips(); fillSelect(); updateProgress(); newQuestion();
+      });
+      els.chips.appendChild(b);
+    });
+  }
+
+  function fillSelect() {
+    var keys = keysFor(state.set);
+    els.select.innerHTML = '';
+    var all = document.createElement('option');
+    all.value = ''; all.textContent = 'All formulas in this set (' + keys.length + ')';
+    els.select.appendChild(all);
+    keys.forEach(function (k) {
+      var o = document.createElement('option');
+      o.value = k; o.textContent = G.FORMULA_METADATA[k].name;
+      els.select.appendChild(o);
+    });
+    if (keys.indexOf(state.key) < 0) state.key = '';
+    els.select.value = state.key;
+  }
+
+  function updateProgress() {
+    var keys = keysFor(state.set);
+    var seen = keys.filter(function (k) { return records[k] && records[k].seen > 0; }).length;
+    els.progress.textContent = seen + ' of ' + keys.length + ' formula types practised';
+  }
+
+  function updateSession() {
+    if (!state.sessionSeen) { els.session.textContent = 'No answers yet this session'; return; }
+    var pct = Math.round(state.sessionOk / state.sessionSeen * 100);
+    els.session.textContent = state.sessionSeen + ' answered · ' + state.sessionOk + ' correct (' + pct + '%)';
+  }
+
+  /* ---------- question ---------- */
+  /* "All formulas": serve the least-practised formula type in this set first (ties at random),
+     using the counts kept in localStorage, so a session covers the whole set instead of repeating. */
+  function leastPractisedKey(keys) {
+    var min = Infinity, pool = [];
+    keys.forEach(function (k) {
+      var n = records[k] && records[k].seen ? records[k].seen : 0;
+      if (n < min) { min = n; pool = [k]; } else if (n === min) { pool.push(k); }
+    });
+    return pool[Math.floor(Math.random() * pool.length)];
+  }
+
+  function newQuestion() {
+    var keys = state.key ? [state.key] : [leastPractisedKey(keysFor(state.set))];
+    state.q = G.generateQuestion(keys);
+    state.answered = false; state.wrongTried = []; state.revealed = false;
+    renderQuestion();
+  }
+
+  function renderQuestion() {
+    var q = state.q;
+    els.tagSubject.textContent = subjectName(q);
+    els.tagFormula.textContent = q.formulaName;
+    els.qText.textContent = q.q;
+    els.opts.innerHTML = '';
+    q.options.forEach(function (label, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'opt';
+      b.setAttribute('data-index', String(i));
+      var letter = document.createElement('span');
+      letter.className = 'letter'; letter.textContent = 'ABCD'.charAt(i);
+      var txt = document.createElement('span');
+      txt.className = 'txt'; txt.textContent = label;
+      b.appendChild(letter); b.appendChild(txt);
+      b.addEventListener('click', function () { choose(i, b); });
+      els.opts.appendChild(b);
+    });
+    els.feedback.hidden = true; els.feedback.textContent = ''; els.feedback.className = 'feedback';
+    els.working.hidden = true; els.wkSteps.hidden = true; els.wkExplain.hidden = true;
+    els.showBtn.hidden = false; els.showBtn.textContent = 'Show formula';
+    els.nextBtn.hidden = false;
+  }
+
+  function choose(i, btn) {
+    var q = state.q;
+    if (!q || state.answered || btn.disabled) return;
+    var r = rec(q.formulaKey);
+    if (state.wrongTried.length === 0) {
+      state.sessionSeen++; r.seen++; updateProgress(); saveRecords();
+    }
+    if (i === q.correct) {
+      state.answered = true;
+      btn.classList.add('correct');
+      Array.prototype.forEach.call(els.opts.children, function (b) { b.disabled = true; if (b !== btn) b.classList.add('dim'); });
+      state.sessionOk++; r.right++;
+      saveRecords(); updateSession();
+      setFeedback(true);
+      revealWorking(true);
+      els.showBtn.hidden = true;
+      els.nextBtn.focus();
+    } else {
+      state.wrongTried.push(i);
+      btn.classList.add('wrong'); btn.disabled = true;
+      setFeedback(false);
+      revealWorking(state.wrongTried.length >= 2);
+    }
+  }
+
+  function setFeedback(ok) {
+    var q = state.q, r = rec(q.formulaKey);
+    els.feedback.hidden = false;
+    els.feedback.className = 'feedback ' + (ok ? 'ok' : 'no');
+    if (ok) {
+      var tries = state.wrongTried.length;
+      els.feedback.textContent = 'Correct.' + (tries ? ' You got there after ' + tries + ' wrong attempt' + (tries > 1 ? 's' : '') + '.' : '') + ' Record for this formula: ' + r.right + '/' + r.seen + '.';
+    } else {
+      els.feedback.textContent = 'Not quite — that option is greyed out. ' + (state.wrongTried.length >= 2 ? 'The full working is shown below.' : 'Try again, or press “Show formula”.');
+    }
+  }
+
+  function revealWorking(full) {
+    var q = state.q, w = q.formulaWorked || {};
+    els.wkEq.textContent = w.equation || q.formulaEq || '';
+    if (q.formulaHint && q.formulaHint !== w.equation) {
+      els.wkHint.hidden = false; els.wkHint.textContent = 'Rearranged: ' + q.formulaHint;
+    } else { els.wkHint.hidden = true; els.wkHint.textContent = ''; }
+
+    els.wkGivens.innerHTML = '';
+    (w.givens || []).forEach(function (g) {
+      var s = document.createElement('span'); s.className = 'given'; s.textContent = g; els.wkGivens.appendChild(s);
+    });
+
+    els.wkSteps.innerHTML = '';
+    (q.formulaSteps || []).forEach(function (line) {
+      var li = document.createElement('li'); li.textContent = line; els.wkSteps.appendChild(li);
+    });
+    els.wkExplain.textContent = q.explain || '';
+    els.wkSteps.hidden = !full; els.wkExplain.hidden = !full;
+    els.working.hidden = false;
+    if (full) { state.revealed = true; els.showBtn.textContent = 'Hide formula'; }
+  }
+
+  /* ---------- events ---------- */
+  els.select.addEventListener('change', function () {
+    state.key = els.select.value;
+    newQuestion();
+  });
+  els.showBtn.addEventListener('click', function () {
+    if (state.revealed && !els.working.hidden) {
+      state.revealed = false; els.working.hidden = true; els.showBtn.textContent = 'Show formula';
+    } else {
+      revealWorking(true);
+    }
+  });
+  els.nextBtn.addEventListener('click', function () { newQuestion(); });
+
+  document.addEventListener('keydown', function (ev) {
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    var tag = ev.target && ev.target.tagName ? ev.target.tagName : '';
+    if (tag === 'SELECT' || tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (/^[1-4]$/.test(ev.key)) {
+      var b = els.opts.children[parseInt(ev.key, 10) - 1];
+      if (b && !b.disabled) { b.click(); ev.preventDefault(); }
+    } else if (ev.key === 'Enter' && state.answered) {
+      ev.preventDefault(); newQuestion();
+    } else if ((ev.key === 'n' || ev.key === 'N') && !state.answered) {
+      ev.preventDefault(); newQuestion();
+    }
+  });
+
+  els.resetBtn.addEventListener('click', function () {
+    if (!window.confirm('Clear all saved formula counts in this browser?')) return;
+    records = {}; saveRecords(); updateProgress();
+    els.session.textContent = 'No answers yet this session';
+    state.sessionSeen = 0; state.sessionOk = 0;
+    newQuestion();
+  });
+
+  /* ---------- formula index ---------- */
+  function renderIndex() {
+    els.indexList.innerHTML = '';
+    Object.keys(G.SETS).forEach(function (s) {
+      var d = document.createElement('details');
+      var sum = document.createElement('summary');
+      sum.textContent = (G.SUBJECT_META[s] ? G.SUBJECT_META[s].name : s) + ' — ' + G.SETS[s].length + ' formula ' + (G.SETS[s].length === 1 ? 'type' : 'types');
+      d.appendChild(sum);
+      var ul = document.createElement('ul');
+      G.SETS[s].forEach(function (k) {
+        var md = G.FORMULA_METADATA[k];
+        var li = document.createElement('li');
+        var strong = document.createElement('strong'); strong.textContent = md.name;
+        li.appendChild(strong);
+        var code = document.createElement('code'); code.textContent = '  ' + md.description;
+        li.appendChild(code);
+        ul.appendChild(li);
+      });
+      d.appendChild(ul);
+      els.indexList.appendChild(d);
+    });
+  }
+
+  /* ---------- start ---------- */
+  renderChips();
+  fillSelect();
+  updateProgress();
+  updateSession();
+  renderIndex();
+  newQuestion();
+})();
+</script>
+</body>
+</html>

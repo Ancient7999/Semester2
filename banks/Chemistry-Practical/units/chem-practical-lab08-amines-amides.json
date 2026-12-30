@@ -1,0 +1,343 @@
+{
+  "id": "chem-practical-lab08-amines-amides",
+  "subject": "Chemistry – Practical",
+  "subjectId": "chemistry_practical",
+  "title": "Lab 8 – Identification of Amines and Amides",
+  "formSize": 21,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHP08001",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "Which functional group is present in an amine?",
+        "options": [
+          "–NH₂",
+          "–CHO",
+          "–COOH",
+          "–OH"
+        ],
+        "correct": 0,
+        "explain": "Amines are organic bases with the functional group –NH₂, and their suffix is 'amine'. They are alkyl or aryl derivatives of ammonia in which hydrogen is replaced by an alkyl or aryl group."
+      },
+      {
+        "id": "CHP08002",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "How many hydrogen atoms of ammonia are replaced in a primary amine?",
+        "options": [
+          "One hydrogen atom",
+          "Two hydrogen atoms",
+          "Three hydrogen atoms",
+          "Four hydrogen atoms"
+        ],
+        "correct": 0,
+        "explain": "Replacing one hydrogen atom of ammonia gives a primary amine, RNH₂. Replacing two gives a secondary amine and replacing all three gives a tertiary amine."
+      },
+      {
+        "id": "CHP08003",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "An amine formed by replacing two hydrogen atoms of ammonia is called which of the following?",
+        "options": [
+          "A secondary amine",
+          "A primary amine",
+          "A tertiary amine",
+          "A quaternary amine"
+        ],
+        "correct": 0,
+        "explain": "Replacing two hydrogen atoms of ammonia gives a secondary amine, R₂NH. One replacement gives a primary amine and three replacements give a tertiary amine."
+      },
+      {
+        "id": "CHP08004",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "Which compound is a primary aromatic amine?",
+        "options": [
+          "Aniline",
+          "Diphenylamine",
+          "Dimethylaniline",
+          "Urea"
+        ],
+        "correct": 0,
+        "explain": "Aniline (C₆H₅NH₂) has one aryl group replacing one hydrogen of ammonia, so it is a primary aromatic amine. Diphenylamine is secondary and dimethylaniline is tertiary, while urea is an amide."
+      },
+      {
+        "id": "CHP08005",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "Aniline reacts with HCl to form which product?",
+        "options": [
+          "Aniline hydrochloride",
+          "Aniline sulphate",
+          "Aniline nitrate",
+          "Aniline acetate"
+        ],
+        "correct": 0,
+        "explain": "Aniline reacts with acids to form aniline salts. With HCl it gives aniline hydrochloride, and with H₂SO₄ it gives aniline sulphate."
+      },
+      {
+        "id": "CHP08006",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "Which colour is observed when aniline is tested with FeCl₃?",
+        "options": [
+          "Green",
+          "Violet",
+          "Buff",
+          "Orange"
+        ],
+        "correct": 0,
+        "explain": "In the FeCl₃ test, the salt solution is mixed with dilute HCl and FeCl₃ solution. A green colour shows that an aromatic amine or its salt is present."
+      },
+      {
+        "id": "CHP08007",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "What is formed in the diazotization test for a primary aromatic amine?",
+        "options": [
+          "Orange coloured dye",
+          "Buff coloured precipitate",
+          "Silver mirror",
+          "Violet colour"
+        ],
+        "correct": 0,
+        "explain": "In the diazotization test, the diazotized solution is added to an ice-cold solution of β-naphthol in NaOH. An orange coloured dye with a phenolic smell confirms a primary aromatic amine or its salt."
+      },
+      {
+        "id": "CHP08008",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "Which colour sequence is observed in the Biuret test for urea?",
+        "options": [
+          "Pink, then violet, finally deep blue",
+          "Yellow, then orange, then red",
+          "Green, then blue, then colourless",
+          "Colourless, then pink, then yellow"
+        ],
+        "correct": 0,
+        "explain": "In the Biuret test, the heated residue is dissolved in water, 10% NaOH and dilute CuSO₄ solution are added. The solution becomes pink, then violet and finally deep blue, which confirms urea."
+      },
+      {
+        "id": "CHP08009",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "Urea is boiled with NaOH solution for 5–10 minutes. What is observed?",
+        "options": [
+          "Smell of ammonia",
+          "Silver mirror",
+          "Orange dye",
+          "Violet colour"
+        ],
+        "correct": 0,
+        "explain": "Boiling an amide such as urea with NaOH solution for 5–10 minutes releases ammonia, noted as a smell of ammonia. This shows that an amide is present."
+      },
+      {
+        "id": "CHP08010",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "Aniline is a key intermediate in the preparation of which drugs?",
+        "options": [
+          "Acetanilide and paracetamol",
+          "Paraldehyde and urotropine",
+          "Aspirin and salol",
+          "Ephedrine and epinephrine"
+        ],
+        "correct": 0,
+        "explain": "Aniline is used as a key intermediate in the large-scale preparation of certain drugs such as acetanilide and paracetamol. These drugs are used as antipyretics to reduce fever."
+      },
+      {
+        "id": "CHP08011",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "Urea is the normal end product of the metabolism of which dietary component?",
+        "options": [
+          "Proteins",
+          "Starch",
+          "Triglycerides",
+          "Calcium salts"
+        ],
+        "correct": 0,
+        "explain": "Urea is the normal end product of human metabolism of nitrogen-containing foods such as proteins. Most of the ammonia produced in the body is used by the liver to produce urea."
+      },
+      {
+        "id": "CHP08012",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "Urea skin preparations soften which protein?",
+        "options": [
+          "Keratin",
+          "Collagen",
+          "Elastin",
+          "Fibrin"
+        ],
+        "correct": 0,
+        "explain": "Urea is used in skin preparation to soften keratin. It is used to treat psoriasis, eczema, corns and calluses."
+      },
+      {
+        "id": "CHP08013",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "What concentration of urea effectively debrides a diseased toenail?",
+        "options": [
+          "40%",
+          "10%",
+          "20%",
+          "60%"
+        ],
+        "correct": 0,
+        "explain": "Urea is used to treat fungal infection of the toenail. A concentration of 40% urea effectively debrides the diseased nail while leaving healthy nail intact and unaffected."
+      },
+      {
+        "id": "CHP08014",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "Which functional group is present in an amide?",
+        "options": [
+          "R–CO–NH₂",
+          "R–NH₂",
+          "R–CHO",
+          "R–COOH"
+        ],
+        "correct": 0,
+        "explain": "Amides are derivatives of carboxylic acids in which the –OH group of –COOH is replaced by an amino group –NH₂. Their functional group is R–CO–NH₂ and their suffix is 'amide'."
+      },
+      {
+        "id": "CHP08015",
+        "type": "mcq",
+        "cat": "CHP_Lab08",
+        "q": "Ephedrine and epinephrine are used as which type of medicine in cough syrup and nasal spray?",
+        "options": [
+          "Decongestants",
+          "Antibiotics",
+          "Anticoagulants",
+          "Diuretics"
+        ],
+        "correct": 0,
+        "explain": "Many medicinal amines are analgesics, anesthetics or antihistamines. Ephedrine and epinephrine are used as decongestants in cough syrup and nasal spray."
+      },
+      {
+        "id": "CHP08016",
+        "type": "matching",
+        "cat": "CHP_Lab08",
+        "q": "Link each compound to its class.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Aniline"
+          },
+          {
+            "id": "2",
+            "text": "Diphenylamine"
+          },
+          {
+            "id": "3",
+            "text": "Dimethylaniline"
+          },
+          {
+            "id": "4",
+            "text": "Urea"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Primary aromatic amine"
+          },
+          {
+            "id": "B",
+            "text": "Secondary aromatic amine"
+          },
+          {
+            "id": "C",
+            "text": "Tertiary aromatic amine"
+          },
+          {
+            "id": "D",
+            "text": "Amide"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D"
+        },
+        "explain": "Aniline is a primary aromatic amine, diphenylamine is a secondary aromatic amine and dimethylaniline is a tertiary aromatic amine. Urea is an amide."
+      },
+      {
+        "id": "CHP08017",
+        "type": "stepped",
+        "cat": "CHP_Lab08",
+        "q": "A student tests a sample of aniline.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which colour appears in the FeCl₃ test?",
+            "options": [
+              "Green",
+              "Violet",
+              "Buff",
+              "Orange"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After the green colour appears in the FeCl₃ test, the diazotization test is performed. What is formed?",
+            "options": [
+              "Orange coloured dye",
+              "Silver mirror",
+              "Violet precipitate",
+              "Buff coloured precipitate"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The FeCl₃ test gives a green colour with an aromatic amine or its salt. The diazotization test then forms an orange coloured dye with β-naphthol in NaOH, confirming a primary aromatic amine."
+      },
+      {
+        "id": "CHP08018",
+        "type": "saq",
+        "cat": "CHP_Lab08",
+        "q": "Name the amide that is the normal end product of protein metabolism in humans.",
+        "answer": "Urea",
+        "accept": [
+          "Urea",
+          "Carbamide"
+        ],
+        "explain": "Urea is the normal end product of human metabolism of nitrogen-containing foods such as proteins. Most ammonia produced in the body is converted to urea by the liver."
+      },
+    {
+      "id": "CHP08019",
+      "type": "mcq",
+      "cat": "CHP_Lab08",
+      "q": "3-Trifluoromethylaniline is used as which type of agent?",
+      "options": ["A herbicide and fungicide", "An antipyretic and analgesic", "A decongestant in nasal spray", "An antiseptic and disinfectant"],
+      "correct": 0,
+      "explain": "3-Trifluoromethylaniline is used as a herbicide and fungicide. Aniline itself is a key intermediate in the preparation of acetanilide and paracetamol."
+    },
+    {
+      "id": "CHP08020",
+      "type": "mcq",
+      "cat": "CHP_Lab08",
+      "q": "The amine group plays an important role in which building blocks of proteins?",
+      "options": ["Amino acids", "Fatty acids", "Nucleic acids", "Simple sugars"],
+      "correct": 0,
+      "explain": "The amine group plays a very important role in amino acids, which are the building blocks of proteins. Many medicinal amines are also analgesics, anaesthetics or antihistamines."
+    },
+    {
+      "id": "CHP08021",
+      "type": "mcq",
+      "cat": "CHP_Lab08",
+      "q": "Urea is used in skin preparations to treat which conditions?",
+      "options": ["Psoriasis, eczema and calluses", "Acne, cold sores and skin ulcers", "Dandruff and patchy hair loss", "Sunburn and fluid-filled blisters"],
+      "correct": 0,
+      "explain": "Urea is used in skin preparations to soften keratin and to treat psoriasis, eczema, corns and calluses. A 40% urea preparation also debrides a diseased toenail."
+    }
+    ]
+  }
+}

@@ -1,0 +1,736 @@
+{
+  "id": "bio-ch04-carbon-molecular-diversity",
+  "subject": "Biology",
+  "subjectId": "biology",
+  "title": "Chapter 4 – Carbon and the Molecular Diversity of Life",
+  "formSize": 42,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "BIO04001",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Why is carbon called the backbone of life?",
+        "options": [
+          "It can bond to four other atoms or groups.",
+          "It dissolves readily in water.",
+          "It forms bonds with hydrogen in straight chains.",
+          "It is the most abundant gas in air."
+        ],
+        "correct": 0,
+        "explain": "Carbon can bond to four other atoms or groups of atoms, making a large variety of molecules possible. Living organisms consist mostly of carbon-based compounds."
+      },
+      {
+        "id": "BIO04002",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which elements are common ingredients of the organic compounds of life?",
+        "options": [
+          "C, H, O, N, S and P.",
+          "C, H, O, Na, Cl and K.",
+          "C, H, O, Fe, Cu and Zn.",
+          "C, H, O, I, Ca and Mg."
+        ],
+        "correct": 0,
+        "explain": "The carbon compounds that distinguish living matter commonly contain C, H, O, N, S and P. These elements make up proteins, DNA, carbohydrates and other molecules of life."
+      },
+      {
+        "id": "BIO04003",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Hydrocarbons are organic molecules consisting of only which atoms?",
+        "options": [
+          "Carbon and hydrogen",
+          "Carbon and oxygen",
+          "Carbon and nitrogen",
+          "Hydrogen and oxygen"
+        ],
+        "correct": 0,
+        "explain": "Hydrocarbons are organic molecules consisting of only carbon and hydrogen. Many organic molecules, such as fats, have long hydrocarbon tails attached to a non-hydrocarbon component."
+      },
+      {
+        "id": "BIO04004",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which long components are attached to a non-hydrocarbon part in many fats?",
+        "options": [
+          "Hydrocarbon tails",
+          "Amino groups",
+          "Phosphate groups",
+          "Carboxyl groups"
+        ],
+        "correct": 0,
+        "explain": "Many organic molecules, such as fats, have long hydrocarbon tails attached to a non-hydrocarbon component. These tails make fats hydrophobic."
+      },
+      {
+        "id": "BIO04005",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Why do petroleum and fats not dissolve in water?",
+        "options": [
+          "They are hydrophobic",
+          "They are hydrophilic",
+          "They carry a positive charge",
+          "They are small polar molecules"
+        ],
+        "correct": 0,
+        "explain": "Neither petroleum nor fats dissolves in water because both are hydrophobic. Their long hydrocarbon parts are nonpolar."
+      },
+      {
+        "id": "BIO04006",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Gasoline and fats can undergo reactions that release what?",
+        "options": [
+          "A large amount of energy",
+          "Water and oxygen",
+          "Carbon dioxide and light",
+          "Small amounts of salt"
+        ],
+        "correct": 0,
+        "explain": "Hydrocarbons of gasoline and fats can undergo reactions that release a large amount of energy for automobiles, plant embryos and animals. This energy comes from their carbon-hydrogen bonds."
+      },
+      {
+        "id": "BIO04007",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Distinctive properties of organic molecules depend on what?",
+        "options": [
+          "The carbon skeleton and its attached chemical groups.",
+          "The colour and smell of the compound.",
+          "The size of the container holding it.",
+          "The temperature of the room where it is kept."
+        ],
+        "correct": 0,
+        "explain": "The distinctive properties of organic molecules depend on the carbon skeleton and on the chemical groups attached to it. More chemical groups can replace the hydrogens attached to the skeleton."
+      },
+      {
+        "id": "BIO04008",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Chemical groups attached to a carbon skeleton affect what?",
+        "options": [
+          "Molecular shape, which contributes to function.",
+          "The number of protons in the atom's nucleus.",
+          "The speed of light in a vacuum.",
+          "The bond energy of a water molecule."
+        ],
+        "correct": 0,
+        "explain": "Chemical groups affect the molecular shape of a compound, contributing to its function. Their number and arrangement give each molecule its unique properties."
+      },
+      {
+        "id": "BIO04009",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Estradiol and testosterone share which carbon skeleton?",
+        "options": [
+          "Four fused rings",
+          "A single six-carbon ring",
+          "Two separate rings",
+          "A straight hydrocarbon chain"
+        ],
+        "correct": 0,
+        "explain": "Estradiol and testosterone are both steroids with a common carbon skeleton in the form of four fused rings. They are sex hormones that differ only slightly."
+      },
+      {
+        "id": "BIO04010",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "How do estradiol and testosterone differ from each other?",
+        "options": [
+          "In the chemical groups attached to the rings.",
+          "In the total number of fused rings present.",
+          "In the length of a long hydrocarbon tail.",
+          "In the identity of the element carbon itself."
+        ],
+        "correct": 0,
+        "explain": "The two sex hormones differ only in the chemical groups attached to the rings of the carbon skeleton. Those small differences produce different effects in the body."
+      },
+      {
+        "id": "BIO04011",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "How many functional groups are most important in the chemistry of life?",
+        "options": [
+          "Seven",
+          "Three",
+          "Five",
+          "Twelve"
+        ],
+        "correct": 0,
+        "explain": "There are seven functional groups most important in the chemistry of life. They are hydroxyl, carbonyl, carboxyl, amino, sulfhydryl, phosphate and methyl."
+      },
+      {
+        "id": "BIO04012",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which functional group has the formula –OH?",
+        "options": [
+          "Hydroxyl",
+          "Carbonyl",
+          "Carboxyl",
+          "Amino"
+        ],
+        "correct": 0,
+        "explain": "The hydroxyl group is written –OH and is found in alcohols such as ethanol. It is polar and can form hydrogen bonds."
+      },
+      {
+        "id": "BIO04013",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which functional group has the formula –COOH?",
+        "options": [
+          "Carboxyl",
+          "Hydroxyl",
+          "Amino",
+          "Methyl"
+        ],
+        "correct": 0,
+        "explain": "The carboxyl group is written –COOH and is found in carboxylic acids such as acetic acid. It can donate a proton and act as an acid."
+      },
+      {
+        "id": "BIO04014",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which functional group has the formula –NH2?",
+        "options": [
+          "Amino",
+          "Carboxyl",
+          "Sulfhydryl",
+          "Phosphate"
+        ],
+        "correct": 0,
+        "explain": "The amino group is written –NH2 and is found in amines such as glycine. It is polar and can act as a base."
+      },
+      {
+        "id": "BIO04015",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which functional group has the formula –SH?",
+        "options": [
+          "Sulfhydryl",
+          "Hydroxyl",
+          "Methyl",
+          "Carbonyl"
+        ],
+        "correct": 0,
+        "explain": "The sulfhydryl group is written –SH and is found in thiols such as the amino acid cysteine. Two sulfhydryl groups can form a disulfide bridge."
+      },
+      {
+        "id": "BIO04016",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which functional group has the formula –CH3?",
+        "options": [
+          "Methyl",
+          "Amino",
+          "Carboxyl",
+          "Phosphate"
+        ],
+        "correct": 0,
+        "explain": "The methyl group is written –CH3 and occurs in many organic molecules. It is nonpolar and hydrophobic."
+      },
+      {
+        "id": "BIO04017",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which functional group has the formula –C=O?",
+        "options": [
+          "Carbonyl",
+          "Hydroxyl",
+          "Sulfhydryl",
+          "Methyl"
+        ],
+        "correct": 0,
+        "explain": "The carbonyl group is a carbon double-bonded to oxygen, written –C=O. It occurs in ketones such as acetone and aldehydes such as propanal."
+      },
+      {
+        "id": "BIO04018",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which functional group is found in organic phosphates such as ATP?",
+        "options": [
+          "Phosphate",
+          "Hydroxyl",
+          "Carbonyl",
+          "Methyl"
+        ],
+        "correct": 0,
+        "explain": "Phosphate groups are written –OPO3^2– and occur in organic phosphates such as ATP. They are polar and carry a negative charge."
+      },
+      {
+        "id": "BIO04019",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Acetic acid contains which acidic functional group?",
+        "options": [
+          "Carboxyl",
+          "Hydroxyl",
+          "Amino",
+          "Sulfhydryl"
+        ],
+        "correct": 0,
+        "explain": "Acetic acid is a carboxylic acid and contains a carboxyl group. Carboxyl groups can donate a proton, giving the molecule acidic properties."
+      },
+      {
+        "id": "BIO04020",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Ethanol contains which functional group?",
+        "options": [
+          "Hydroxyl",
+          "Carboxyl",
+          "Amino",
+          "Phosphate"
+        ],
+        "correct": 0,
+        "explain": "Ethanol is an alcohol and contains a hydroxyl group. The –OH group is polar and forms hydrogen bonds with water."
+      },
+      {
+        "id": "BIO04021",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Glycine is classified as an amine. Which functional group does it contain?",
+        "options": [
+          "Amino",
+          "Phosphate",
+          "Methyl",
+          "Carbonyl"
+        ],
+        "correct": 0,
+        "explain": "Glycine is an amine and contains an amino group, written –NH2. Amino acids also contain a carboxyl group."
+      },
+      {
+        "id": "BIO04022",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which functional group can form a disulfide bridge between cysteine residues?",
+        "options": [
+          "Sulfhydryl",
+          "Amino",
+          "Methyl",
+          "Carbonyl"
+        ],
+        "correct": 0,
+        "explain": "The sulfhydryl group, –SH, is found in cysteine. Two sulfhydryl groups can react to form a covalent disulfide bridge that helps stabilise a protein."
+      },
+      {
+        "id": "BIO04023",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which functional group is nonpolar and hydrophobic?",
+        "options": [
+          "Methyl",
+          "Hydroxyl",
+          "Carboxyl",
+          "Amino"
+        ],
+        "correct": 0,
+        "explain": "The methyl group, –CH3, is nonpolar and hydrophobic. Hydroxyl, carboxyl and amino groups are polar and interact with water."
+      },
+      {
+        "id": "BIO04024",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "What are functional groups?",
+        "options": [
+          "Components of organic molecules most often active in chemical reactions.",
+          "The long hydrocarbon tails attached to a non-hydrocarbon part.",
+          "The sugar monomer units joined into long polysaccharide chains.",
+          "The nucleotide building blocks linked into a DNA double helix."
+        ],
+        "correct": 0,
+        "explain": "Functional groups are the components of organic molecules that are most commonly involved in the chemical reactions of life. The number and arrangement of functional groups give each molecule its unique properties."
+      },
+      {
+        "id": "BIO04025",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "What are isomers?",
+        "options": [
+          "Molecules with the same molecular formula but different structures.",
+          "Molecules with different molecular formulas but the same shape.",
+          "Atoms of the same element with different masses.",
+          "Chains of amino acids joined by peptide bonds."
+        ],
+        "correct": 0,
+        "explain": "Isomers are molecules with the same molecular formula but different structures and therefore different properties. Structural isomers, cis-trans isomers and enantiomers are the three types."
+      },
+      {
+        "id": "BIO04026",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which list gives the three types of isomers?",
+        "options": [
+          "Structural isomers; Cis-trans isomers; Enantiomers",
+          "Isomers; Cis-trans isomers; Enantiomers",
+          "Structural isomers; Cis-trans isomers; Isotopes",
+          "Structural isomers; Polymers; Enantiomers"
+        ],
+        "correct": 0,
+        "explain": "The three types of isomers are structural isomers, cis-trans isomers and enantiomers. They differ in how atoms are joined or arranged in space."
+      },
+      {
+        "id": "BIO04027",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Structural isomers differ in what?",
+        "options": [
+          "The covalent arrangement of their atoms.",
+          "Their spatial arrangement around a double bond.",
+          "Their mirror-image orientation in space.",
+          "Their molecular formula and element content."
+        ],
+        "correct": 0,
+        "explain": "Structural isomers differ in the covalent arrangement of their atoms. For example, butane and isobutane have the same formula but differently arranged carbon skeletons."
+      },
+      {
+        "id": "BIO04028",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Cis-trans isomers differ in what?",
+        "options": [
+          "Their spatial arrangement around a carbon-carbon double bond.",
+          "Their molecular formula and number of carbon atoms.",
+          "Their number of fused rings in the skeleton.",
+          "Their ability to dissolve in water and other solvents."
+        ],
+        "correct": 0,
+        "explain": "Cis-trans isomers have the same covalent bonds but differ in their spatial arrangement around a carbon-carbon double bond. In the cis form, similar groups are on the same side, and in the trans form they are on opposite sides."
+      },
+      {
+        "id": "BIO04029",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Enantiomers are what?",
+        "options": [
+          "Mirror images of each other",
+          "Identical molecules",
+          "Chains of nucleotides",
+          "Isotopes of carbon"
+        ],
+        "correct": 0,
+        "explain": "Enantiomers are molecules that are mirror images of each other and are not superimposable. Their different shapes can give them different biological effects."
+      },
+      {
+        "id": "BIO04030",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Butane and isobutane are examples of which isomer type?",
+        "options": [
+          "Structural isomers",
+          "Cis-trans isomers",
+          "Enantiomers",
+          "Isotopes"
+        ],
+        "correct": 0,
+        "explain": "Butane and isobutane have the same molecular formula but different covalent arrangements of their carbon skeletons. They are structural isomers."
+      },
+      {
+        "id": "BIO04031",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Why are enantiomers important in the pharmaceutical industry?",
+        "options": [
+          "One enantiomer can be active while its mirror image is harmful.",
+          "Both enantiomers have exactly the same biological effects.",
+          "Enantiomers cannot bind to biological receptors in the body.",
+          "Enantiomers differ in their molecular formula and size."
+        ],
+        "correct": 0,
+        "explain": "Enantiomers can have different biological effects because biological molecules are themselves chiral. One enantiomer can be an effective drug while its mirror image is inactive or harmful."
+      },
+      {
+        "id": "BIO04032",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which drug is the classic example of two enantiomers having different biological effects?",
+        "options": [
+          "Thalidomide",
+          "Ethanol",
+          "Acetone",
+          "Glycine"
+        ],
+        "correct": 0,
+        "explain": "Thalidomide is the classic example: one enantiomer was prescribed as a sedative, while the other caused birth defects. This is why the pharmaceutical industry must consider the three-dimensional shape of drug molecules."
+      },
+      {
+        "id": "BIO04033",
+        "type": "mcq",
+        "cat": "BIO_Ch04",
+        "q": "Which hydrocarbon contains a carbon-carbon double bond?",
+        "options": [
+          "Ethene",
+          "Ethane",
+          "Methane",
+          "Ethanol"
+        ],
+        "correct": 0,
+        "explain": "Ethene has a carbon-carbon double bond, which is why ethene can exist in cis-trans forms. Ethane and methane contain only single carbon-carbon bonds."
+      },
+      {
+        "id": "BIO04034",
+        "type": "matching",
+        "cat": "BIO_Ch04",
+        "q": "Match each functional group with its chemical formula.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Hydroxyl"
+          },
+          {
+            "id": "2",
+            "text": "Carboxyl"
+          },
+          {
+            "id": "3",
+            "text": "Amino"
+          },
+          {
+            "id": "4",
+            "text": "Sulfhydryl"
+          },
+          {
+            "id": "5",
+            "text": "Phosphate"
+          },
+          {
+            "id": "6",
+            "text": "Methyl"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "–OH"
+          },
+          {
+            "id": "B",
+            "text": "–COOH"
+          },
+          {
+            "id": "C",
+            "text": "–NH2"
+          },
+          {
+            "id": "D",
+            "text": "–SH"
+          },
+          {
+            "id": "E",
+            "text": "–OPO3^2–"
+          },
+          {
+            "id": "F",
+            "text": "–CH3"
+          },
+          {
+            "id": "G",
+            "text": "–C=O"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "The hydroxyl group is –OH, the carboxyl group is –COOH, the amino group is –NH2, the sulfhydryl group is –SH, the phosphate group is –OPO3^2– and the methyl group is –CH3. The unused formula, –C=O, is the carbonyl group."
+      },
+      {
+        "id": "BIO04035",
+        "type": "matching",
+        "cat": "BIO_Ch04",
+        "q": "Match each isomer type with its description.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Structural isomers"
+          },
+          {
+            "id": "2",
+            "text": "Cis-trans isomers"
+          },
+          {
+            "id": "3",
+            "text": "Enantiomers"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "A difference in the covalent arrangement of atoms"
+          },
+          {
+            "id": "B",
+            "text": "A difference in spatial arrangement around a carbon-carbon double bond"
+          },
+          {
+            "id": "C",
+            "text": "Mirror images that are not superimposable"
+          },
+          {
+            "id": "D",
+            "text": "Long chains containing only carbon and hydrogen"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C"
+        },
+        "explain": "Structural isomers differ in the covalent arrangement of their atoms, while cis-trans isomers differ in spatial arrangement around a carbon-carbon double bond. Enantiomers are mirror images that are not superimposable. The unused description, long chains of carbon and hydrogen, defines a hydrocarbon."
+      },
+      {
+        "id": "BIO04036",
+        "type": "stepped",
+        "cat": "BIO_Ch04",
+        "q": "Identify three functional groups from their chemical formulas.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which functional group has the formula –OH?",
+            "options": [
+              "Hydroxyl",
+              "Carbonyl",
+              "Carboxyl",
+              "Amino"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Which functional group contains the hydroxyl group within the formula –COOH?",
+            "options": [
+              "Carboxyl",
+              "Amino",
+              "Sulfhydryl",
+              "Methyl"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Unlike the carboxyl group, which functional group has the formula –NH2?",
+            "options": [
+              "Amino",
+              "Hydroxyl",
+              "Phosphate",
+              "Methyl"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The hydroxyl group is –OH, the carboxyl group is –COOH and the amino group is –NH2. These groups are polar and take part in many chemical reactions of life."
+      },
+      {
+        "id": "BIO04037",
+        "type": "stepped",
+        "cat": "BIO_Ch04",
+        "q": "Compare three ways molecules with the same formula can be arranged.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which type of isomer differs in the covalent arrangement of its atoms?",
+            "options": [
+              "Structural isomers",
+              "Cis-trans isomers",
+              "Enantiomers",
+              "Isotopes"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Unlike structural isomers, which type differs in spatial arrangement around a carbon-carbon double bond?",
+            "options": [
+              "Cis-trans isomers",
+              "Enantiomers",
+              "Isotopes",
+              "Hydrocarbons"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Unlike cis-trans isomers, which type consists of mirror images that are not superimposable?",
+            "options": [
+              "Enantiomers",
+              "Structural isomers",
+              "Isotopes",
+              "Hydrocarbons"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Structural isomers differ in the covalent arrangement of their atoms. Cis-trans isomers differ in spatial arrangement around a carbon-carbon double bond, while enantiomers are mirror images that are not superimposable."
+      },
+      {
+        "id": "BIO04038",
+        "type": "multi",
+        "cat": "BIO_Ch04",
+        "q": "Which of the following are among the seven functional groups most important in the chemistry of life?",
+        "options": [
+          "Hydroxyl",
+          "Carboxyl",
+          "Amino",
+          "Peptide",
+          "Glycosidic"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Hydroxyl, carboxyl and amino groups are three of the seven most important functional groups. Peptide bonds and glycosidic linkages are bonds, not functional groups."
+      },
+      {
+        "id": "BIO04039",
+        "type": "multi",
+        "cat": "BIO_Ch04",
+        "q": "Which statements about hydrocarbons are correct?",
+        "options": [
+          "They contain only carbon and hydrogen.",
+          "Many fats contain long hydrocarbon tails.",
+          "They are hydrophobic.",
+          "They dissolve readily in water."
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "explain": "Hydrocarbons contain only carbon and hydrogen, and many fats have long hydrocarbon tails attached to a non-hydrocarbon component. Because they are nonpolar, hydrocarbons are hydrophobic and do not dissolve in water."
+      },
+      {
+        "id": "BIO04040",
+        "type": "saq",
+        "cat": "BIO_Ch04",
+        "q": "Which atom can bond to four other atoms or groups and forms the backbone of life?",
+        "answer": "Carbon",
+        "explain": "Carbon can bond to four other atoms or groups of atoms, making a large variety of molecules possible. Living organisms consist mostly of carbon-based compounds."
+      },
+      {
+        "id": "BIO04041",
+        "type": "saq",
+        "cat": "BIO_Ch04",
+        "q": "What are molecules with the same molecular formula but different structures called?",
+        "answer": "Isomers",
+        "explain": "Isomers have the same molecular formula but different structures. Structural isomers, cis-trans isomers and enantiomers are the three types."
+      },
+      {
+        "id": "BIO04042",
+        "type": "saq",
+        "cat": "BIO_Ch04",
+        "q": "What are mirror-image isomers that are not superimposable called?",
+        "answer": "Enantiomers",
+        "explain": "Enantiomers are mirror images of each other and are not superimposable. Their different shapes can give them different biological effects, as with thalidomide."
+      }
+    ]
+  }
+}

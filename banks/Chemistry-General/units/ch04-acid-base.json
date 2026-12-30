@@ -1,0 +1,853 @@
+{
+  "id": "ch04-acid-base",
+  "subject": "Chemistry – General",
+  "subjectId": "chemistry_general",
+  "title": "Chapter 4 – Acid & Base",
+  "formSize": 53,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "CHG04001",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "According to the Arrhenius definition, an acid produces which ion in water?",
+        "options": [
+          "Hydronium ion",
+          "Hydroxide ion",
+          "Oxide ion",
+          "Chloride ion"
+        ],
+        "correct": 0,
+        "explain": "An Arrhenius acid is a substance that produces hydronium ions when dissolved in water. HCl, for example, reacts with water to give H₃O⁺ and Cl⁻."
+      },
+      {
+        "id": "CHG04002",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which statement describes a strong acid?",
+        "options": [
+          "It is 100% dissociated in water",
+          "It is slightly dissociated in water",
+          "It dissolves as molecules",
+          "It produces hydroxide ions in water"
+        ],
+        "correct": 0,
+        "explain": "Strong acids are 100% dissociated in water, shown by a single forward arrow. Weak acids dissolve mainly in the molecular form with only a small percentage dissociated."
+      },
+      {
+        "id": "CHG04003",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which statement describes a weak acid?",
+        "options": [
+          "It dissociates only slightly in water",
+          "It is completely dissociated in water",
+          "It produces no hydronium ions",
+          "It is always a strong electrolyte"
+        ],
+        "correct": 0,
+        "explain": "A weak acid dissolves principally in the molecular form, and only a small percentage of its molecules form hydronium ions. All organic acids are weak acids."
+      },
+      {
+        "id": "CHG04004",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which pair lists a binary acid and an oxoacid, respectively?",
+        "options": [
+          "HCl and H₂SO₄",
+          "H₂SO₄ and HCl",
+          "NaOH and HCl",
+          "HNO₃ and H₂SO₄"
+        ],
+        "correct": 0,
+        "explain": "Binary acids have acidic hydrogen attached to a nonmetal atom, such as HCl. Oxoacids have acidic hydrogen attached to an oxygen atom, such as H₂SO₄ and HNO₃."
+      },
+      {
+        "id": "CHG04005",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "H₃PO₄ is classified as which type of acid?",
+        "options": [
+          "Triprotic weak acid",
+          "Diprotic strong acid",
+          "Monoprotic weak acid",
+          "Triprotic strong acid"
+        ],
+        "correct": 0,
+        "explain": "H₃PO₄ has three replaceable hydrogen ions and is a weak acid. H₂SO₄ is diprotic, while HCl and CH₃COOH are monoprotic."
+      },
+      {
+        "id": "CHG04006",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "CO₂ and SO₂ solutions are acidic because they form which acids in water?",
+        "options": [
+          "H₂CO₃ and H₂SO₃",
+          "H₂CO₃ and H₂SO₄",
+          "HNO₃ and H₂SO₃",
+          "CH₃COOH and H₂CO₃"
+        ],
+        "correct": 0,
+        "explain": "CO₂ reacts with water to form carbonic acid, H₂CO₃, and SO₂ reacts with water to form sulfurous acid, H₂SO₃. This is why their solutions are acidic."
+      },
+      {
+        "id": "CHG04007",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "According to the Arrhenius definition, a base produces which ion in water?",
+        "options": [
+          "Hydroxide ion",
+          "Hydronium ion",
+          "Hydrogen ion",
+          "Sulfate ion"
+        ],
+        "correct": 0,
+        "explain": "An Arrhenius base is a substance that dissociates in water to form hydroxide ions, OH⁻. NaOH, for example, gives Na⁺ and OH⁻ in water."
+      },
+      {
+        "id": "CHG04008",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which statement describes a strong base?",
+        "options": [
+          "It dissociates completely to metal ions and OH⁻.",
+          "It partially dissociates into ions in water.",
+          "It produces hydronium ions when dissolved.",
+          "It dissolves as molecules without forming ions."
+        ],
+        "correct": 0,
+        "explain": "A strong base completely dissociates in aqueous solution to give metal cations and hydroxide ions. A weak base dissolves mainly as molecules and produces only a small percentage of hydroxide ion."
+      },
+      {
+        "id": "CHG04009",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which equation shows ammonia acting as a weak base in water?",
+        "options": [
+          "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻.",
+          "NH₃ + H₂O → NH₄⁺ + OH⁻.",
+          "NH₃ + H₂O → NH₄⁺ + H₃O⁺.",
+          "NH₃ + H₂O → NH₂⁻ + OH⁻."
+        ],
+        "correct": 0,
+        "explain": "Ammonia is a weak base and a weak electrolyte, so its reaction with water is reversible and produces NH₄⁺ and OH⁻. Only a small percentage of the ammonia molecules react."
+      },
+      {
+        "id": "CHG04010",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What products form when Na₂O reacts with water?",
+        "options": [
+          "2Na⁺ + 2OH⁻",
+          "Na⁺ + OH⁻",
+          "2Na⁺ + O²⁻",
+          "Na₂O + H₂ + O₂"
+        ],
+        "correct": 0,
+        "explain": "Metal oxides are bases; Na₂O reacts with water to produce 2Na⁺ and 2OH⁻ in solution. This is one way a basic solution is formed without a metal hydroxide dissolving directly."
+      },
+      {
+        "id": "CHG04011",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "A neutralization reaction between an acid and a base produces what?",
+        "options": [
+          "Salt and water",
+          "Salt and hydrogen gas",
+          "Two new acids",
+          "A metal oxide and water"
+        ],
+        "correct": 0,
+        "explain": "Neutralization is the reaction between an acid and a base, which produces a salt and water. For example, HCl + NaOH → NaCl + H₂O."
+      },
+      {
+        "id": "CHG04012",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is the net ionic equation for a strong acid reacting with a strong base?",
+        "options": [
+          "H⁺ + OH⁻ → H₂O",
+          "H⁺ + Cl⁻ → HCl",
+          "Na⁺ + Cl⁻ → NaCl",
+          "H₂O → H⁺ + OH⁻"
+        ],
+        "correct": 0,
+        "explain": "The net ionic equation for an acid-base neutralization is H⁺ + OH⁻ → H₂O. The spectator ions, such as Na⁺ and Cl⁻, do not appear in the net ionic equation."
+      },
+      {
+        "id": "CHG04013",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "How is equivalent weight defined?",
+        "options": [
+          "Molar mass divided by n.",
+          "Molar mass multiplied by n.",
+          "Mass of one mole of any compound.",
+          "Moles of solute per liter of solution."
+        ],
+        "correct": 0,
+        "explain": "Equivalent weight equals the mass of one mole divided by n, where n is the number of replaceable H⁺ for an acid or OH⁻ for a base. For H₂SO₄, n = 2 and equivalent weight = 98.0 ÷ 2 = 49.0."
+      },
+      {
+        "id": "CHG04014",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Using MM = 98.0 g/mol, what is the equivalent weight of H₂SO₄?",
+        "options": [
+          "49.0 g/eq",
+          "98.0 g/eq",
+          "196 g/eq",
+          "32.7 g/eq"
+        ],
+        "correct": 0,
+        "explain": "H₂SO₄ supplies two replaceable H⁺ ions, so n = 2. Equivalent weight = 98.0 ÷ 2 = 49.0 g/eq."
+      },
+      {
+        "id": "CHG04015",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Using MM = 36.5 g/mol, what is the equivalent weight of HCl?",
+        "options": [
+          "36.5 g/eq",
+          "18.25 g/eq",
+          "73.0 g/eq",
+          "1.0 g/eq"
+        ],
+        "correct": 0,
+        "explain": "HCl is monoprotic, so n = 1 and its equivalent weight equals its molar mass, 36.5 g per equivalent. For NaOH, n = 1 and equivalent weight is 40 g per equivalent, while H₂SO₄ has n = 2."
+      },
+      {
+        "id": "CHG04016",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "1 mole of H₂SO₄ is equal to how many equivalents?",
+        "options": [
+          "2 eq",
+          "1 eq",
+          "0.5 eq",
+          "98 eq"
+        ],
+        "correct": 0,
+        "explain": "One mole of H₂SO₄ furnishes two moles of H⁺, so one mole equals two equivalents. The number of equivalents is moles multiplied by n, and n = 2 for H₂SO₄."
+      },
+      {
+        "id": "CHG04017",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "How is normality (N) defined?",
+        "options": [
+          "Equivalents of solute per liter of solution.",
+          "Moles of solute per kilogram of solvent.",
+          "Moles of solute per liter of solution.",
+          "Grams of solute per liter of solvent."
+        ],
+        "correct": 0,
+        "explain": "Normality is the number of gram equivalents of solute per liter of solution. It is related to molarity by N = n × M."
+      },
+      {
+        "id": "CHG04018",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is the normality of a solution containing 10 g NaOH (eq wt 40) in 500 mL solution?",
+        "options": [
+          "0.5 N",
+          "0.25 N",
+          "1.0 N",
+          "0.05 N"
+        ],
+        "correct": 0,
+        "explain": "10 g NaOH is 10 ÷ 40 = 0.25 eq in 500 mL. Since 500 mL is 0.500 L, N = 0.25 ÷ 0.500 = 0.5 N."
+      },
+      {
+        "id": "CHG04019",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is the normality of a 0.004 M Ca(OH)₂ solution?",
+        "options": [
+          "0.008 N",
+          "0.004 N",
+          "0.002 N",
+          "0.040 N"
+        ],
+        "correct": 0,
+        "explain": "Ca(OH)₂ supplies two OH⁻ ions, so n = 2. By N = n × M, normality = 2 × 0.004 = 0.008 N."
+      },
+      {
+        "id": "CHG04020",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "How many mL of 0.1 N NaOH are required to react with 30 mL of 0.5 N H₂SO₄?",
+        "options": [
+          "150 mL",
+          "6 mL",
+          "30 mL",
+          "300 mL"
+        ],
+        "correct": 0,
+        "explain": "At equivalence, N₁V₁ = N₂V₂. Here V₁ = (30 mL × 0.5 N) ÷ 0.1 N = 150 mL of 0.1 N NaOH."
+      },
+      {
+        "id": "CHG04021",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is the value of Kw for water at 25°C?",
+        "options": [
+          "1.0 × 10⁻¹⁴",
+          "1.0 × 10⁻⁷",
+          "1.0 × 10¹⁴",
+          "1.0 × 10⁻¹²"
+        ],
+        "correct": 0,
+        "explain": "The ion product of water is Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ at 25°C. Pure water therefore has [H⁺] = [OH⁻] = 1.0 × 10⁻⁷."
+      },
+      {
+        "id": "CHG04022",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "In pure water at 25°C, what is the concentration of H⁺ and OH⁻?",
+        "options": [
+          "1.0 × 10⁻⁷ M each",
+          "1.0 × 10⁻¹⁴ M each",
+          "1.0 M each",
+          "1.0 × 10⁻³ M each"
+        ],
+        "correct": 0,
+        "explain": "Pure water is neutral, with [H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M at 25°C. Their product equals Kw, 1.0 × 10⁻¹⁴."
+      },
+      {
+        "id": "CHG04023",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is the H⁺ concentration in a 0.0010 M HCl solution?",
+        "options": [
+          "1.0 × 10⁻³ M",
+          "1.0 × 10⁻¹¹ M",
+          "1.0 × 10⁻⁷ M",
+          "3.0 × 10⁻³ M"
+        ],
+        "correct": 0,
+        "explain": "HCl is a strong acid and dissociates completely, one H⁺ per HCl. Therefore a 0.0010 M HCl solution has [H⁺] = 1.0 × 10⁻³ M."
+      },
+      {
+        "id": "CHG04024",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is the pH of a solution with [H⁺] = 1.0 × 10⁻³ M?",
+        "options": [
+          "3",
+          "11",
+          "1.0 × 10⁻³",
+          "7"
+        ],
+        "correct": 0,
+        "explain": "pH = −log[H⁺] = −log(10⁻³) = 3. The solution is acidic because its pH is below 7."
+      },
+      {
+        "id": "CHG04025",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which relationship between pH and pOH is correct at 25°C?",
+        "options": [
+          "Relation: pH + pOH = 14.",
+          "Relation: pH + pOH = 7.",
+          "Relation: pH − pOH = 14.",
+          "Relation: pH × pOH = 14."
+        ],
+        "correct": 0,
+        "explain": "Since pKw = 14, pH + pOH = 14. For example, if pOH is 2.10, then pH = 14 − 2.10 = 11.90."
+      },
+      {
+        "id": "CHG04026",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is the pH of a 0.004 M Ca(OH)₂ solution?",
+        "options": [
+          "11.90",
+          "2.10",
+          "12.60",
+          "10.00"
+        ],
+        "correct": 0,
+        "explain": "Ca(OH)₂ gives 0.008 M OH⁻, so pOH = −log(0.008) = 2.10. Then pH = 14 − 2.10 = 11.90, and [H⁺] = 1.25 × 10⁻¹² M."
+      },
+      {
+        "id": "CHG04027",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is the pH of a 1.0 × 10⁻⁴ M HNO₃ solution?",
+        "options": [
+          "4",
+          "10",
+          "3",
+          "1.0 × 10⁻⁴"
+        ],
+        "correct": 0,
+        "explain": "HNO₃ is a strong acid, so [H⁺] = 1.0 × 10⁻⁴ M and pH = −log(10⁻⁴) = 4. This is an acidic solution."
+      },
+      {
+        "id": "CHG04028",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is the [H₃O⁺] of a solution with pH = 4.00?",
+        "options": [
+          "1.0 × 10⁻⁴ M",
+          "4.0 M",
+          "1.0 × 10⁻¹⁰ M",
+          "1.0 × 10⁻⁷ M"
+        ],
+        "correct": 0,
+        "explain": "From pH = −log[H₃O⁺], the concentration is 10^(−pH) = 1.0 × 10⁻⁴ M. A pH of 4 therefore corresponds to an acidic solution."
+      },
+      {
+        "id": "CHG04029",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is the pH of a 1.0 × 10⁻⁵ M NaOH solution?",
+        "options": [
+          "9",
+          "5",
+          "7",
+          "10"
+        ],
+        "correct": 0,
+        "explain": "NaOH is a strong base, so [OH⁻] = 1.0 × 10⁻⁵ M and [H⁺] = 1.0 × 10⁻¹⁴ ÷ 1.0 × 10⁻⁵ = 1.0 × 10⁻⁹ M. The pH is then 9."
+      },
+      {
+        "id": "CHG04030",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "A solution has pH 10.00. What is its [OH⁻]?",
+        "options": [
+          "1.0 × 10⁻⁴ M",
+          "1.0 × 10⁻¹⁰ M",
+          "1.0 × 10⁻⁷ M",
+          "4.0 M"
+        ],
+        "correct": 0,
+        "explain": "From pH 10.00, [H₃O⁺] = 1.0 × 10⁻¹⁰ M. Then [OH⁻] = 1.0 × 10⁻¹⁴ ÷ 1.0 × 10⁻¹⁰ = 1.0 × 10⁻⁴ M."
+      },
+      {
+        "id": "CHG04031",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which pH range is acidic?",
+        "options": [
+          "The pH is less than 7.",
+          "The pH is equal to 7.",
+          "The pH is greater than 7.",
+          "The pH is greater than 14."
+        ],
+        "correct": 0,
+        "explain": "A pH less than 7 is acidic, pH equal to 7 is neutral, and pH greater than 7 is basic. In acid solution the hydrogen ion concentration is greater than 10⁻⁷ M."
+      },
+      {
+        "id": "CHG04032",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which is the correct Ka expression for a weak acid HA?",
+        "options": [
+          "[H₃O⁺][A⁻] ÷ [HA]",
+          "[H₃O⁺][HA] ÷ [A⁻]",
+          "[HA] ÷ [H₃O⁺][A⁻]",
+          "[H₃O⁺] + [A⁻] ÷ [HA]"
+        ],
+        "correct": 0,
+        "explain": "For HA + H₂O ⇌ H₃O⁺ + A⁻, the acid dissociation constant is Ka = [H₃O⁺][A⁻] ÷ [HA]. The concentration of water is essentially constant and is omitted."
+      },
+      {
+        "id": "CHG04033",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "How is pKa related to Ka?",
+        "options": [
+          "Formula: pKa = −log Ka.",
+          "Formula: pKa = log Ka.",
+          "Formula: pKa = Ka × 100.",
+          "Formula: pKa = 14 − Ka."
+        ],
+        "correct": 0,
+        "explain": "pKa is the negative logarithm of Ka: pKa = −log[Ka]. Similarly, pKb = −log[Kb] for a base."
+      },
+      {
+        "id": "CHG04034",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "When the value of Ka becomes larger, what happens to acid strength and pKa?",
+        "options": [
+          "Acid strength increases and pKa decreases",
+          "Acid strength increases and pKa increases",
+          "Acid strength decreases and pKa decreases",
+          "Acid strength decreases and pKa increases"
+        ],
+        "correct": 0,
+        "explain": "A larger Ka means a stronger acid, and pKa is the negative logarithm of Ka, so pKa decreases. For bases, a larger Kb and a lower pKb mean a stronger base."
+      },
+      {
+        "id": "CHG04035",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which statement about Kb is correct?",
+        "options": [
+          "Kb increases as base strength increases.",
+          "Kb decreases as base strength increases.",
+          "Kb is used for strong acids.",
+          "A higher pKb means a stronger base."
+        ],
+        "correct": 0,
+        "explain": "For a weak base B, Kb = [HB⁺][OH⁻] ÷ [B], and a larger Kb means a stronger base. Because pKb = −log Kb, pKb decreases as base strength increases."
+      },
+      {
+        "id": "CHG04036",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is a buffer?",
+        "options": [
+          "A solution that resists pH change when acid or base is added.",
+          "A solution that neutralises all added acid completely.",
+          "A solution with a neutral pH of exactly 7.",
+          "A solution containing a strong acid."
+        ],
+        "correct": 0,
+        "explain": "A buffer contains a weak acid and its conjugate base, or a weak base and its conjugate acid, so it can absorb small additions of strong acid or base with little pH change. The added strong acid is neutralised by the weak base, and added strong base by the weak acid."
+      },
+      {
+        "id": "CHG04037",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which mixture forms an acidic buffer?",
+        "options": [
+          "CH₃COOH + CH₃COONa",
+          "NH₄OH + NH₄Cl",
+          "HCl + NaOH",
+          "NaOH + NaCl"
+        ],
+        "correct": 0,
+        "explain": "An acidic buffer is a mixture of a weak acid and its conjugate base, such as CH₃COOH with CH₃COONa. A basic buffer is a weak base with its conjugate acid, such as NH₄OH with NH₄Cl."
+      },
+      {
+        "id": "CHG04038",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which mixture forms a basic buffer?",
+        "options": [
+          "NH₄OH + NH₄Cl",
+          "CH₃COOH + CH₃COONa",
+          "HCl + NaCl",
+          "NaOH + HCl"
+        ],
+        "correct": 0,
+        "explain": "A basic buffer consists of a weak base and its conjugate acid, such as NH₄OH with NH₄Cl. CH₃COOH with CH₃COONa is an acidic buffer."
+      },
+      {
+        "id": "CHG04039",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which equation gives the pH of an acidic buffer?",
+        "options": [
+          "Equation: pH = pKa + log([salt] ÷ [acid]).",
+          "Equation: pH = pKa − log([salt] ÷ [acid]).",
+          "Equation: pH = pKa × log([salt] ÷ [acid]).",
+          "Equation: pH = 14 − pKa + log([acid] ÷ [salt])."
+        ],
+        "correct": 0,
+        "explain": "For a weak acid and its salt, pH = pKa + log([salt] ÷ [acid]). A basic buffer follows the analogous pOH = pKb + log([cation] ÷ [base])."
+      },
+      {
+        "id": "CHG04040",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "At half neutralization of a weak acid buffer, when [acid] = [salt], what is the pH?",
+        "options": [
+          "Relation: pH = pKa.",
+          "Relation: pH = 7.",
+          "Relation: pH = pKa + 1.",
+          "Relation: pH = 14 − pKa."
+        ],
+        "correct": 0,
+        "explain": "When [acid] = [salt], the ratio [salt] ÷ [acid] is 1 and log 1 = 0. The buffer equation therefore reduces to pH = pKa."
+      },
+      {
+        "id": "CHG04041",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "A buffer contains 0.10 mol sodium acetate and 0.20 mol acetic acid in 1.00 L. Using pKa = 4.74, what is its pH?",
+        "options": [
+          "4.44",
+          "4.74",
+          "5.04",
+          "4.21"
+        ],
+        "correct": 0,
+        "explain": "Using pH = pKa + log([salt] ÷ [acid]) gives 4.74 + log(0.10 ÷ 0.20) = 4.74 − 0.30 = 4.44. The acid is present at twice the salt concentration."
+      },
+      {
+        "id": "CHG04042",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "A buffer has 1.00 M acetic acid and 1.00 M acetate, pH 4.74. After adding 0.20 mol HCl per liter, what is the new pH?",
+        "options": [
+          "4.56",
+          "4.74",
+          "4.44",
+          "4.94"
+        ],
+        "correct": 0,
+        "explain": "Added H⁺ reacts with acetate: acetate falls to 0.80 M and acetic acid rises to 1.20 M. Then pH = 4.74 + log(0.80 ÷ 1.20) = 4.74 − 0.18 = 4.56."
+      },
+      {
+        "id": "CHG04043",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "A buffer changes from pH 4.74 to pH 4.56 after adding HCl. What is the pH change?",
+        "options": [
+          "0.18",
+          "1.8",
+          "0.00",
+          "0.30"
+        ],
+        "correct": 0,
+        "explain": "The difference is 4.74 − 4.56 = 0.18 pH units. This small change shows that the buffer is holding the pH nearly constant."
+      },
+      {
+        "id": "CHG04044",
+        "type": "multi",
+        "cat": "CHG_Ch04",
+        "q": "Which of the following are strong acids?",
+        "options": [
+          "HCl",
+          "HNO₃",
+          "CH₃COOH",
+          "H₃PO₄"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explain": "HCl and HNO₃ are common strong acids that dissociate completely in water. CH₃COOH is an organic weak acid, and H₃PO₄ is a weak triprotic acid."
+      },
+      {
+        "id": "CHG04045",
+        "type": "multi",
+        "cat": "CHG_Ch04",
+        "q": "Which of the following are components of a buffer?",
+        "options": [
+          "CH₃COOH",
+          "CH₃COONa",
+          "HCl",
+          "NaOH"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "explain": "A buffer contains a weak acid and its conjugate base (or a weak base and its conjugate acid). CH₃COOH with CH₃COONa is an acidic buffer, whereas HCl and NaOH are strong electrolytes."
+      },
+      {
+        "id": "CHG04046",
+        "type": "matching",
+        "cat": "CHG_Ch04",
+        "q": "Match each acid-base term to its meaning.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Equivalent weight"
+          },
+          {
+            "id": "2",
+            "text": "Normality"
+          },
+          {
+            "id": "3",
+            "text": "Buffer"
+          },
+          {
+            "id": "4",
+            "text": "Neutralization"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Weak acid with its conjugate base, resisting pH change"
+          },
+          {
+            "id": "B",
+            "text": "Acid and base forming salt and water"
+          },
+          {
+            "id": "C",
+            "text": "Molar mass divided by replaceable H⁺ or OH⁻ count"
+          },
+          {
+            "id": "D",
+            "text": "Equivalents of solute per liter of solution"
+          }
+        ],
+        "correct_pairs": {
+          "1": "C",
+          "2": "D",
+          "3": "A",
+          "4": "B"
+        },
+        "explain": "Equivalent weight is molar mass divided by n, and normality is equivalents per liter of solution. A buffer combines a weak acid with its conjugate base, while neutralization produces a salt and water."
+      },
+      {
+        "id": "CHG04047",
+        "type": "saq",
+        "cat": "CHG_Ch04",
+        "q": "What is the pH of a 0.0010 M HCl solution?",
+        "answer": "3",
+        "accept": [
+          "3",
+          "pH 3",
+          "pH = 3",
+          "3.0"
+        ],
+        "explain": "HCl is a strong acid, so [H⁺] = 0.0010 M = 1.0 × 10⁻³ M. Then pH = −log(10⁻³) = 3."
+      },
+      {
+        "id": "CHG04048",
+        "type": "stepped",
+        "cat": "CHG_Ch04",
+        "q": "Find the pH of a 0.004 M Ca(OH)₂ solution.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Ca(OH)₂ gives two OH⁻ per formula unit. What is [OH⁻] in 0.004 M Ca(OH)₂?",
+            "options": [
+              "0.008 M",
+              "0.004 M",
+              "0.002 M",
+              "0.040 M"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The solution has [OH⁻] = 0.008 M, so what is pOH?",
+            "options": [
+              "2.10",
+              "11.90",
+              "0.008",
+              "4.00"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Using pOH = 2.10, what is the pH?",
+            "options": [
+              "11.90",
+              "2.10",
+              "14.00",
+              "12.00"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Each Ca(OH)₂ gives 2 OH⁻, so 0.004 M Ca(OH)₂ gives [OH⁻] = 0.008 M. Then pOH = −log(0.008) = 2.10 and pH = 14 − 2.10 = 11.90."
+      },
+      {
+        "id": "CHG04049",
+        "type": "stepped",
+        "cat": "CHG_Ch04",
+        "q": "Calculate the pH of a buffer containing 0.10 mol sodium acetate and 0.20 mol acetic acid in 1.00 L (pKa = 4.74).",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "What is the ratio [salt] ÷ [acid] for 0.10 mol salt and 0.20 mol acid?",
+            "options": [
+              "0.50",
+              "2.0",
+              "0.10",
+              "0.30"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "For the ratio 0.50, what is log([salt] ÷ [acid])?",
+            "options": [
+              "−0.30",
+              "0.30",
+              "0.50",
+              "−0.50"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Using pH = pKa + log([salt] ÷ [acid]) with pKa 4.74 and log value −0.30, what is the pH?",
+            "options": [
+              "4.44",
+              "4.74",
+              "5.04",
+              "4.20"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The ratio is 0.10 ÷ 0.20 = 0.50, and log(0.50) = −0.30. Then pH = 4.74 + (−0.30) = 4.44."
+      },
+      {
+        "id": "CHG04050",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which instrument measures how acidic or basic a solution is?",
+        "options": [
+          "The pH meter",
+          "The analytical balance",
+          "The burette",
+          "The calorimeter"
+        ],
+        "correct": 0,
+        "explain": "A pH meter measures the pH of a solution with an electrode. Indicators change colour and give only an approximate pH."
+      },
+      {
+        "id": "CHG04051",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "What is the [OH⁻] of a 0.0010 M HCl solution?",
+        "options": [
+          "1.0 × 10⁻¹¹ M",
+          "1.0 × 10⁻³ M",
+          "1.0 × 10⁻⁷ M",
+          "1.0 × 10⁻¹⁴ M"
+        ],
+        "correct": 0,
+        "explain": "HCl gives [H₃O⁺] = 1.0 × 10⁻³ M. Using Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴ gives [OH⁻] = 1.0 × 10⁻¹¹ M."
+      },
+      {
+        "id": "CHG04052",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which is the pOH formula for a basic buffer?",
+        "options": [
+          "Formula: pOH = pKb + log([salt] ÷ [base]).",
+          "Formula: pOH = pKb − log([salt] ÷ [base]).",
+          "Formula: pOH = pKa + log([salt] ÷ [acid]).",
+          "Formula: pOH = 14 + pKb."
+        ],
+        "correct": 0,
+        "explain": "For a buffer made from a weak base and its salt, pOH = pKb + log([salt] ÷ [base]). Substituting pH = 14 − pOH then gives the pH of the buffer."
+      },
+      {
+        "id": "CHG04053",
+        "type": "mcq",
+        "cat": "CHG_Ch04",
+        "q": "Which pair lists two weak acids?",
+        "options": [
+          "CH₃COOH and H₃PO₄",
+          "HCl and HNO₃",
+          "H₂SO₄ and HCl",
+          "NaOH and KOH"
+        ],
+        "correct": 0,
+        "explain": "Acetic acid, CH₃COOH, and phosphoric acid, H₃PO₄, are weak acids that dissociate only partially. HCl, HNO₃ and H₂SO₄ are strong acids, while NaOH and KOH are bases."
+      }
+    ]
+  }
+}

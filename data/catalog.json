@@ -1,0 +1,1527 @@
+{
+  "title": "Semester 2",
+  "version": 2,
+  "subjects": [
+    {
+      "id": "semester2",
+      "name": "Semester 2",
+      "locked": false,
+      "subtitle": "8 subjects · Weeks 16–18",
+      "materials": [
+        {
+          "id": "arabic_language-finals",
+          "title": "Arabic Language",
+          "subtitle": "10 question sets · 353 questions",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "week": "Weeks 16–18",
+          "lectures": [
+            {
+              "id": "u01-language-origin",
+              "title": "نبذة تاريخية عن اللغة العربية وأصول علم اللغة",
+              "bank": "banks/Arabic-Language/units/arb-u01-language-origin.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "u02-dictionaries-grammar-spelling",
+              "title": "الملزمة: المعاجم وعلم النحو وعلم الإملاء وعلامات الترقيم",
+              "bank": "banks/Arabic-Language/units/arb-u02-dictionaries-grammar-spelling.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "u03-hamza-wasl-qat",
+              "title": "همزتا القطع والوصل",
+              "bank": "banks/Arabic-Language/units/arb-u03-hamza-wasl-qat.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "u04-hamza-middle",
+              "title": "الهمزة المتوسطة",
+              "bank": "banks/Arabic-Language/units/arb-u04-hamza-middle.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "u05-hamza-final",
+              "title": "الهمزة المتطرفة",
+              "bank": "banks/Arabic-Language/units/arb-u05-hamza-final.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "u06-word-classes",
+              "title": "أقسام الكلمة: الاسم والفعل والحرف",
+              "bank": "banks/Arabic-Language/units/arb-u06-word-classes.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "u07-imperative",
+              "title": "بناء فعل الأمر",
+              "bank": "banks/Arabic-Language/units/arb-u07-imperative.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "u08-present-tense",
+              "title": "الفعل المضارع: إعرابه وبناؤه",
+              "bank": "banks/Arabic-Language/units/arb-u08-present-tense.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "u09-subject",
+              "title": "الفاعل",
+              "bank": "banks/Arabic-Language/units/arb-u09-subject.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "u10-object",
+              "title": "المفعول به",
+              "bank": "banks/Arabic-Language/units/arb-u10-object.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            }
+          ],
+          "study": {
+            "title": "Study notes · Arabic Language",
+            "chapters": [
+              {
+                "id": "01-language-origin",
+                "src": "content/Arabic-Language/01-language-origin.md",
+                "title": "01 — نبذة تاريخية عن اللغة العربية وأصول علم اللغة",
+                "meta": "",
+                "lecture": "u01-language-origin"
+              },
+              {
+                "id": "02-dictionaries-grammar-spelling",
+                "src": "content/Arabic-Language/02-dictionaries-grammar-spelling.md",
+                "title": "02 — المعاجم وعلم النحو وعلم الإملاء وعلامات الترقيم",
+                "meta": "",
+                "lecture": "u02-dictionaries-grammar-spelling"
+              },
+              {
+                "id": "03-hamza-wasl-qat",
+                "src": "content/Arabic-Language/03-hamza-wasl-qat.md",
+                "title": "03 — همزتا القطع والوصل",
+                "meta": "",
+                "lecture": "u03-hamza-wasl-qat"
+              },
+              {
+                "id": "04-hamza-middle",
+                "src": "content/Arabic-Language/04-hamza-middle.md",
+                "title": "04 — الهمزة المتوسطة",
+                "meta": "",
+                "lecture": "u04-hamza-middle"
+              },
+              {
+                "id": "05-hamza-final",
+                "src": "content/Arabic-Language/05-hamza-final.md",
+                "title": "05 — الهمزة المتطرفة",
+                "meta": "",
+                "lecture": "u05-hamza-final"
+              },
+              {
+                "id": "06-word-classes",
+                "src": "content/Arabic-Language/06-word-classes.md",
+                "title": "06 — أقسام الكلمة: الاسم والفعل والحرف",
+                "meta": "",
+                "lecture": "u06-word-classes"
+              },
+              {
+                "id": "07-imperative",
+                "src": "content/Arabic-Language/07-imperative.md",
+                "title": "07 — بناء فعل الأمر",
+                "meta": "",
+                "lecture": "u07-imperative"
+              },
+              {
+                "id": "08-present-tense",
+                "src": "content/Arabic-Language/08-present-tense.md",
+                "title": "08 — الفعل المضارع: إعرابه وبناؤه",
+                "meta": "",
+                "lecture": "u08-present-tense"
+              },
+              {
+                "id": "09-subject",
+                "src": "content/Arabic-Language/09-subject.md",
+                "title": "09 — الفاعل",
+                "meta": "",
+                "lecture": "u09-subject"
+              },
+              {
+                "id": "10-object",
+                "src": "content/Arabic-Language/10-object.md",
+                "title": "10 — المفعول به",
+                "meta": "",
+                "lecture": "u10-object"
+              },
+              {
+                "id": "cheat-sheet",
+                "src": "content/Arabic-Language/Cheat Sheet.md",
+                "title": "اللغة العربية — Cheat Sheet (ملخص سريع)",
+                "meta": ""
+              }
+            ]
+          }
+        },
+        {
+          "id": "biology-finals",
+          "title": "Biology",
+          "subtitle": "12 question sets · 623 questions",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "week": "Weeks 16–18",
+          "lectures": [
+            {
+              "id": "ch01",
+              "title": "Chapter 1 – Themes of Life",
+              "bank": "banks/Biology/units/bio-ch01-themes-of-life.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "ch04",
+              "title": "Chapter 4 – Carbon and the Molecular Diversity of Life",
+              "bank": "banks/Biology/units/bio-ch04-carbon-molecular-diversity.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "ch05",
+              "title": "Chapter 5 – The Structure and Function of Large Biological Molecules",
+              "bank": "banks/Biology/units/bio-ch05-large-biological-molecules.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "ch06",
+              "title": "Chapter 6 – A Tour of the Cell",
+              "bank": "banks/Biology/units/bio-ch06-a-tour-of-the-cell.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "ch07",
+              "title": "Chapter 7 – Membrane Structure and Function",
+              "bank": "banks/Biology/units/bio-ch07-membrane-structure-and-function.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "ch08",
+              "title": "Chapter 8 – An Introduction to Metabolism",
+              "bank": "banks/Biology/units/bio-ch08-an-introduction-to-metabolism.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "ch09",
+              "title": "Chapter 9 – Cellular Respiration and Fermentation",
+              "bank": "banks/Biology/units/bio-ch09-cellular-respiration-and-fermentation.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT3"
+            },
+            {
+              "id": "ch12",
+              "title": "Chapter 12 – The Cell Cycle",
+              "bank": "banks/Biology/units/bio-ch12-the-cell-cycle.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT3"
+            },
+            {
+              "id": "ch13",
+              "title": "Chapter 13 – Meiosis and Sexual Life Cycles",
+              "bank": "banks/Biology/units/bio-ch13-meiosis-and-sexual-life-cycles.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT3"
+            },
+            {
+              "id": "ch14",
+              "title": "Chapter 14 – Mendel and the Gene Idea",
+              "bank": "banks/Biology/units/bio-ch14-mendel-and-the-gene-idea.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "ch15",
+              "title": "Chapter 15 – The Chromosomal Basis of Inheritance",
+              "bank": "banks/Biology/units/bio-ch15-chromosomal-basis-of-inheritance.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "ch16",
+              "title": "Chapter 16 – Chromosomal and Genetic Disorders, Gene to Protein and Genetic Counselling",
+              "bank": "banks/Biology/units/bio-ch16-gene-to-protein-and-genetic-disorders.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            }
+          ],
+          "study": {
+            "title": "Study notes · Biology",
+            "chapters": [
+              {
+                "id": "01-chapter-1-themes-of-life",
+                "src": "content/Biology/01-chapter-1-themes-of-life.md",
+                "title": "Chapter 1 — Themes of Life",
+                "meta": "",
+                "lecture": "ch01"
+              },
+              {
+                "id": "04-chapter-4-carbon-molecular-diversity",
+                "src": "content/Biology/04-chapter-4-carbon-molecular-diversity.md",
+                "title": "Chapter 4 — Carbon and the Molecular Diversity of Life",
+                "meta": "",
+                "lecture": "ch04"
+              },
+              {
+                "id": "05-chapter-5-large-biological-molecules",
+                "src": "content/Biology/05-chapter-5-large-biological-molecules.md",
+                "title": "Chapter 5 — The Structure and Function of Large Biological Molecules",
+                "meta": "",
+                "lecture": "ch05"
+              },
+              {
+                "id": "06-chapter-6-a-tour-of-the-cell",
+                "src": "content/Biology/06-chapter-6-a-tour-of-the-cell.md",
+                "title": "Chapter 6 — A Tour of the Cell",
+                "meta": "",
+                "lecture": "ch06"
+              },
+              {
+                "id": "07-chapter-7-membrane-structure-function",
+                "src": "content/Biology/07-chapter-7-membrane-structure-function.md",
+                "title": "Chapter 7 — Membrane Structure & Function",
+                "meta": "",
+                "lecture": "ch07"
+              },
+              {
+                "id": "08-chapter-8-introduction-to-metabolism",
+                "src": "content/Biology/08-chapter-8-introduction-to-metabolism.md",
+                "title": "Chapter 8 — An Introduction to Metabolism",
+                "meta": "",
+                "lecture": "ch08"
+              },
+              {
+                "id": "09-chapter-9-cellular-respiration-fermentation",
+                "src": "content/Biology/09-chapter-9-cellular-respiration-fermentation.md",
+                "title": "Chapter 9 — Cellular Respiration & Fermentation",
+                "meta": "",
+                "lecture": "ch09"
+              },
+              {
+                "id": "12-chapter-12-the-cell-cycle",
+                "src": "content/Biology/12-chapter-12-the-cell-cycle.md",
+                "title": "Chapter 12 — The Cell Cycle",
+                "meta": "",
+                "lecture": "ch12"
+              },
+              {
+                "id": "13-chapter-13-meiosis-sexual-life-cycles",
+                "src": "content/Biology/13-chapter-13-meiosis-sexual-life-cycles.md",
+                "title": "Chapter 13 — Meiosis & Sexual Life Cycles",
+                "meta": "",
+                "lecture": "ch13"
+              },
+              {
+                "id": "14-chapter-14-mendel-and-the-gene-idea",
+                "src": "content/Biology/14-chapter-14-mendel-and-the-gene-idea.md",
+                "title": "Chapter 14 — Mendel & the Gene Idea",
+                "meta": "",
+                "lecture": "ch14"
+              },
+              {
+                "id": "15-chapter-15-chromosomal-basis-of-inheritance",
+                "src": "content/Biology/15-chapter-15-chromosomal-basis-of-inheritance.md",
+                "title": "Chapter 15 — The Chromosomal Basis of Inheritance",
+                "meta": "",
+                "lecture": "ch15"
+              },
+              {
+                "id": "16-chapter-16-chromosomal-genetic-disorders",
+                "src": "content/Biology/16-chapter-16-chromosomal-genetic-disorders.md",
+                "title": "Chapter 16 — Chromosomal & Genetic Disorders; Gene to Protein; Genetic Diagnosis & Counselling",
+                "meta": "",
+                "lecture": "ch16"
+              },
+              {
+                "id": "cheat-sheet",
+                "src": "content/Biology/Cheat Sheet.md",
+                "title": "Biology — Cheat Sheet (one-page rapid revision)",
+                "meta": ""
+              }
+            ]
+          }
+        },
+        {
+          "id": "biology-pictures",
+          "title": "Picture Study",
+          "subtitle": "Label the diagrams · Biology",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "hidden": true,
+          "study": {
+            "title": "Picture Study · Biology",
+            "images": "banks/Biology/study/study-images.json"
+          },
+          "lectures": [
+            {
+              "id": "ch01",
+              "title": "ch01",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch06",
+              "title": "ch06",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch07",
+              "title": "ch07",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch08",
+              "title": "ch08",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch09",
+              "title": "ch09",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch12",
+              "title": "ch12",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch13",
+              "title": "ch13",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch05",
+              "title": "ch05",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch14",
+              "title": "ch14",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "id": "chemistry_general-finals",
+          "title": "Chemistry General",
+          "subtitle": "5 question sets · 299 questions",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "week": "Weeks 16–18",
+          "lectures": [
+            {
+              "id": "ch01",
+              "title": "Chapter 1 – Introduction & Periodic Table",
+              "bank": "banks/Chemistry-General/units/ch01-introduction-periodic-table.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "ch02",
+              "title": "Chapter 2 – Calculation, Chemical Change & Chemical Equation",
+              "bank": "banks/Chemistry-General/units/ch02-calculation-chemical-change.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "ch03",
+              "title": "Chapter 3 – Solution & Concentration of Solution",
+              "bank": "banks/Chemistry-General/units/ch03-solution-concentration.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "ch04",
+              "title": "Chapter 4 – Acid & Base",
+              "bank": "banks/Chemistry-General/units/ch04-acid-base.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "ch05",
+              "title": "Chapter 5 – The Structure and Properties of Ionic and Covalent Compounds",
+              "bank": "banks/Chemistry-General/units/ch05-ionic-covalent-compounds.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            }
+          ],
+          "study": {
+            "title": "Study notes · Chemistry General",
+            "chapters": [
+              {
+                "id": "01-introduction-periodic-table",
+                "src": "content/Chemistry-General/01-introduction-periodic-table.md",
+                "title": "Chapter 1 — Introduction & Periodic Table",
+                "meta": "",
+                "lecture": "ch01"
+              },
+              {
+                "id": "02-calculation-chemical-change",
+                "src": "content/Chemistry-General/02-calculation-chemical-change.md",
+                "title": "Chapter 2 — Calculation, Chemical Change & Chemical Equation",
+                "meta": "",
+                "lecture": "ch02"
+              },
+              {
+                "id": "03-solution-concentration",
+                "src": "content/Chemistry-General/03-solution-concentration.md",
+                "title": "Chapter 3 — Solution & Concentration of Solution",
+                "meta": "",
+                "lecture": "ch03"
+              },
+              {
+                "id": "04-acid-base",
+                "src": "content/Chemistry-General/04-acid-base.md",
+                "title": "Chapter 4 — Acid & Base",
+                "meta": "",
+                "lecture": "ch04"
+              },
+              {
+                "id": "05-ionic-covalent-compounds",
+                "src": "content/Chemistry-General/05-ionic-covalent-compounds.md",
+                "title": "Chapter 5 — The Structure and Properties of Ionic and Covalent Compounds",
+                "meta": "",
+                "lecture": "ch05"
+              },
+              {
+                "id": "cheat-sheet",
+                "src": "content/Chemistry-General/Cheat Sheet.md",
+                "title": "Chemistry – General — Cheat Sheet (one-page rapid revision)",
+                "meta": ""
+              }
+            ]
+          },
+          "formulas": {
+            "gen": "FinalsFormulaGen",
+            "key": "chem-general",
+            "title": "Formulas · Chemistry – General",
+            "scope": "Ch 1–5",
+            "draft": true
+          }
+        },
+        {
+          "id": "chemistry_general-pictures",
+          "title": "Picture Study",
+          "subtitle": "Label the diagrams · Chemistry General",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "hidden": true,
+          "study": {
+            "title": "Picture Study · Chemistry General",
+            "images": "banks/Chemistry-General/study/study-images.json"
+          },
+          "lectures": [
+            {
+              "id": "ch01",
+              "title": "ch01",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch02",
+              "title": "ch02",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch03",
+              "title": "ch03",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch04",
+              "title": "ch04",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch05",
+              "title": "ch05",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "id": "chemistry_organic-finals",
+          "title": "Chemistry Organic",
+          "subtitle": "7 question sets · 407 questions",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "week": "Weeks 16–18",
+          "lectures": [
+            {
+              "id": "ch01",
+              "title": "Chapter 1 – Orientation to Chemistry",
+              "bank": "banks/Chemistry-Organic/units/chem-org-ch01-orientation-to-chemistry.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "ch02",
+              "title": "Chapter 2 – The Unsaturated Hydrocarbons: Alkenes, Alkynes and Benzene",
+              "bank": "banks/Chemistry-Organic/units/chem-org-ch02-unsaturated-hydrocarbons.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "ch03",
+              "title": "Chapter 3 – Alcohols and Phenols",
+              "bank": "banks/Chemistry-Organic/units/chem-org-ch03-alcohols-and-phenols.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "ch04",
+              "title": "Chapter 4 – Aldehydes and Ketones",
+              "bank": "banks/Chemistry-Organic/units/chem-org-ch04-aldehydes-and-ketones.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "ch05",
+              "title": "Chapter 5 – Carboxylic Acids",
+              "bank": "banks/Chemistry-Organic/units/chem-org-ch05-carboxylic-acids.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "ch06",
+              "title": "Chapter 6 – Amines",
+              "bank": "banks/Chemistry-Organic/units/chem-org-ch06-amines.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "ch07",
+              "title": "Chapter 7 – Isomerism",
+              "bank": "banks/Chemistry-Organic/units/chem-org-ch07-isomerism.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            }
+          ],
+          "study": {
+            "title": "Study notes · Chemistry Organic",
+            "chapters": [
+              {
+                "id": "01-orientation-to-chemistry",
+                "src": "content/Chemistry-Organic/01-orientation-to-chemistry.md",
+                "title": "Chapter 1 — Orientation to Chemistry",
+                "meta": "",
+                "lecture": "ch01"
+              },
+              {
+                "id": "02-unsaturated-hydrocarbons",
+                "src": "content/Chemistry-Organic/02-unsaturated-hydrocarbons.md",
+                "title": "Chapter 2 — The Unsaturated Hydrocarbons: Alkenes, Alkynes and Benzene",
+                "meta": "",
+                "lecture": "ch02"
+              },
+              {
+                "id": "03-alcohols-and-phenols",
+                "src": "content/Chemistry-Organic/03-alcohols-and-phenols.md",
+                "title": "Chapter 3 — Alcohols and Phenols",
+                "meta": "",
+                "lecture": "ch03"
+              },
+              {
+                "id": "04-aldehydes-and-ketones",
+                "src": "content/Chemistry-Organic/04-aldehydes-and-ketones.md",
+                "title": "Chapter 4 — Aldehydes and Ketones",
+                "meta": "",
+                "lecture": "ch04"
+              },
+              {
+                "id": "05-carboxylic-acids",
+                "src": "content/Chemistry-Organic/05-carboxylic-acids.md",
+                "title": "Chapter 5 — Carboxylic Acids",
+                "meta": "",
+                "lecture": "ch05"
+              },
+              {
+                "id": "06-amines",
+                "src": "content/Chemistry-Organic/06-amines.md",
+                "title": "Chapter 6 — Amines",
+                "meta": "",
+                "lecture": "ch06"
+              },
+              {
+                "id": "07-isomerism",
+                "src": "content/Chemistry-Organic/07-isomerism.md",
+                "title": "Chapter 7 — Isomerism",
+                "meta": "",
+                "lecture": "ch07"
+              },
+              {
+                "id": "cheat-sheet",
+                "src": "content/Chemistry-Organic/Cheat Sheet.md",
+                "title": "Chemistry – Organic — Cheat Sheet (one-page rapid revision)",
+                "meta": ""
+              }
+            ]
+          }
+        },
+        {
+          "id": "chemistry_organic-pictures",
+          "title": "Picture Study",
+          "subtitle": "Label the diagrams · Chemistry Organic",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "hidden": true,
+          "study": {
+            "title": "Picture Study · Chemistry Organic",
+            "images": "banks/Chemistry-Organic/study/study-images.json"
+          },
+          "lectures": [
+            {
+              "id": "ch01",
+              "title": "ch01",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch02",
+              "title": "ch02",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch03",
+              "title": "ch03",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch06",
+              "title": "ch06",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "ch07",
+              "title": "ch07",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "id": "chemistry_practical-finals",
+          "title": "Chemistry Practical",
+          "subtitle": "14 question sets · 302 questions",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "week": "Weeks 16–18",
+          "lectures": [
+            {
+              "id": "lab01",
+              "title": "Lab 1 – Orientation, Safety and Laboratory Equipment",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab01-orientation-safety.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab02",
+              "title": "Lab 2 – Calculation of BMI",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab02-bmi.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab03",
+              "title": "Lab 3 – pH Determination",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab03-ph.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab04",
+              "title": "Lab 4 – Identification of Alcohols and Phenols",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab04-alcohols-phenols.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab05",
+              "title": "Lab 5 – Identification of Aldehydes and Ketones",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab05-aldehydes-ketones.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab06",
+              "title": "Lab 6 – Identification of Carboxylic Acids",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab06-carboxylic-acids.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab07",
+              "title": "Lab 7 – Identification of Salts of Carboxylic Acids",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab07-carboxylate-salts.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab08",
+              "title": "Lab 8 – Identification of Amines and Amides",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab08-amines-amides.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab09",
+              "title": "Lab 9 – Identification of Acid Radicals: Carbonate, Thiosulphate and Chloride",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab09-acid-radicals-group1.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab10",
+              "title": "Lab 10 – Identification of Acid Radicals: Sulphate and Phosphate",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab10-sulphate-phosphate.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab11",
+              "title": "Lab 11 – Identification of Basic Radicals: Lead, Ferric and Barium",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab11-basic-radicals-lead-ferric-barium.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab12",
+              "title": "Lab 12 – Identification of Basic Radicals: Calcium, Sodium and Ammonium",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab12-basic-radicals-calcium-sodium-ammonium.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab13",
+              "title": "Lab 13 – Identification of an Unknown Organic Compound",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab13-unknown-organic.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lab14",
+              "title": "Lab 14 – Identification of an Unknown Inorganic Salt",
+              "bank": "banks/Chemistry-Practical/units/chem-practical-lab14-unknown-inorganic-salt.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            }
+          ],
+          "study": {
+            "title": "Study notes · Chemistry Practical",
+            "chapters": [
+              {
+                "id": "01-orientation-safety-equipment",
+                "src": "content/Chemistry-Practical/01-orientation-safety-equipment.md",
+                "title": "Lab 1 — Orientation, Safety and Laboratory Equipment",
+                "meta": "",
+                "lecture": "lab01"
+              },
+              {
+                "id": "02-bmi-calculation",
+                "src": "content/Chemistry-Practical/02-bmi-calculation.md",
+                "title": "Lab 2 — Calculation of BMI",
+                "meta": "",
+                "lecture": "lab02"
+              },
+              {
+                "id": "03-ph-determination",
+                "src": "content/Chemistry-Practical/03-ph-determination.md",
+                "title": "Lab 3 — pH Determination",
+                "meta": "",
+                "lecture": "lab03"
+              },
+              {
+                "id": "04-alcohols-phenols",
+                "src": "content/Chemistry-Practical/04-alcohols-phenols.md",
+                "title": "Lab 4 — Identification of Alcohols and Phenols",
+                "meta": "",
+                "lecture": "lab04"
+              },
+              {
+                "id": "05-aldehydes-ketones",
+                "src": "content/Chemistry-Practical/05-aldehydes-ketones.md",
+                "title": "Lab 5 — Identification of Aldehydes and Ketones",
+                "meta": "",
+                "lecture": "lab05"
+              },
+              {
+                "id": "06-carboxylic-acids",
+                "src": "content/Chemistry-Practical/06-carboxylic-acids.md",
+                "title": "Lab 6 — Identification of Carboxylic Acids",
+                "meta": "",
+                "lecture": "lab06"
+              },
+              {
+                "id": "07-carboxylate-salts",
+                "src": "content/Chemistry-Practical/07-carboxylate-salts.md",
+                "title": "Lab 7 — Identification of Salts of Carboxylic Acids",
+                "meta": "",
+                "lecture": "lab07"
+              },
+              {
+                "id": "08-amines-amides",
+                "src": "content/Chemistry-Practical/08-amines-amides.md",
+                "title": "Lab 8 — Identification of Amines and Amides",
+                "meta": "",
+                "lecture": "lab08"
+              },
+              {
+                "id": "09-acid-radicals-group1",
+                "src": "content/Chemistry-Practical/09-acid-radicals-group1.md",
+                "title": "Lab 9 — Identification of Acid Radicals: Carbonate, Thiosulphate and Chloride",
+                "meta": "",
+                "lecture": "lab09"
+              },
+              {
+                "id": "10-sulphate-phosphate",
+                "src": "content/Chemistry-Practical/10-sulphate-phosphate.md",
+                "title": "Lab 10 — Identification of Acid Radicals: Sulphate and Phosphate",
+                "meta": "",
+                "lecture": "lab10"
+              },
+              {
+                "id": "11-cations-lead-ferric-barium",
+                "src": "content/Chemistry-Practical/11-cations-lead-ferric-barium.md",
+                "title": "Lab 11 — Identification of Basic Radicals: Lead, Ferric and Barium",
+                "meta": "",
+                "lecture": "lab11"
+              },
+              {
+                "id": "12-cations-calcium-sodium-ammonium",
+                "src": "content/Chemistry-Practical/12-cations-calcium-sodium-ammonium.md",
+                "title": "Lab 12 — Identification of Basic Radicals: Calcium, Sodium and Ammonium",
+                "meta": "",
+                "lecture": "lab12"
+              },
+              {
+                "id": "13-unknown-organic-compound",
+                "src": "content/Chemistry-Practical/13-unknown-organic-compound.md",
+                "title": "Lab 13 — Identification of an Unknown Organic Compound",
+                "meta": "",
+                "lecture": "lab13"
+              },
+              {
+                "id": "14-unknown-inorganic-salt",
+                "src": "content/Chemistry-Practical/14-unknown-inorganic-salt.md",
+                "title": "Lab 14 — Identification of an Unknown Inorganic Salt",
+                "meta": "",
+                "lecture": "lab14"
+              },
+              {
+                "id": "cheat-sheet",
+                "src": "content/Chemistry-Practical/Cheat Sheet.md",
+                "title": "Chemistry – Practical — Cheat Sheet",
+                "meta": ""
+              }
+            ]
+          },
+          "formulas": {
+            "gen": "FinalsFormulaGen",
+            "key": "chem-practical",
+            "title": "Formulas · Chemistry – Practical",
+            "scope": "Lab 2 (BMI)",
+            "draft": true
+          }
+        },
+        {
+          "id": "chemistry_practical-pictures",
+          "title": "Picture Study",
+          "subtitle": "Label the diagrams · Chemistry Practical",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "hidden": true,
+          "study": {
+            "title": "Picture Study · Chemistry Practical",
+            "images": "banks/Chemistry-Practical/study/study-images.json"
+          },
+          "lectures": [
+            {
+              "id": "lab03",
+              "title": "lab03",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lab13",
+              "title": "lab13",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lab01",
+              "title": "lab01",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lab14",
+              "title": "lab14",
+              "bank": null,
+              "status": "ready",
+              "draft": true
+            }
+          ]
+        },
+        {
+          "id": "communication_skills-finals",
+          "title": "Communication Skills",
+          "subtitle": "11 question sets · 327 questions",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "week": "Weeks 16–18",
+          "lectures": [
+            {
+              "id": "lec01-02",
+              "title": "Lectures 1–2 – مقدمة في الاتصال",
+              "bank": "banks/Communication-Skills/units/com-lec01-02-intro-to-communication.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "lec03",
+              "title": "Lecture 3 – الاتصال مع الذات",
+              "bank": "banks/Communication-Skills/units/com-lec03-self-communication.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "lec04",
+              "title": "Lecture 4 – مهارات الاستقبال: الإنصات",
+              "bank": "banks/Communication-Skills/units/com-lec04-listening.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "lec05",
+              "title": "Lecture 5 – مهارات الاستقبال: القراءة",
+              "bank": "banks/Communication-Skills/units/com-lec05-reading.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "lec06",
+              "title": "Lecture 6 – مهارات الإرسال: التحدث والإلقاء",
+              "bank": "banks/Communication-Skills/units/com-lec06-speaking-delivery.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "lec07",
+              "title": "Lecture 7 – مهارات الإرسال: إعداد العروض التقديمية",
+              "bank": "banks/Communication-Skills/units/com-lec07-presentation-prep.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "lec08",
+              "title": "Lecture 8 – مهارات الإرسال: الكتابة",
+              "bank": "banks/Communication-Skills/units/com-lec08-writing.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "lec09",
+              "title": "Lecture 9 – الاتصال غير الكلامي",
+              "bank": "banks/Communication-Skills/units/com-lec09-nonverbal-communication.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "lec10",
+              "title": "Lecture 10 – مهارة الحوار",
+              "bank": "banks/Communication-Skills/units/com-lec10-dialogue.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "lec11",
+              "title": "Lecture 11 – مهارة الإقناع",
+              "bank": "banks/Communication-Skills/units/com-lec11-persuasion.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "lec12",
+              "title": "Lecture 12 – مهارات الاتصال في بيئة العمل",
+              "bank": "banks/Communication-Skills/units/com-lec12-workplace-communication.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            }
+          ],
+          "study": {
+            "title": "Study notes · Communication Skills",
+            "chapters": [
+              {
+                "id": "01-intro-to-communication",
+                "src": "content/Communication-Skills/01-intro-to-communication.md",
+                "title": "المحاضرتان 1–2 — مقدمة في الاتصال",
+                "meta": "",
+                "lecture": "lec01-02"
+              },
+              {
+                "id": "03-self-communication",
+                "src": "content/Communication-Skills/03-self-communication.md",
+                "title": "المحاضرة 3 — الاتصال مع الذات",
+                "meta": "",
+                "lecture": "lec03"
+              },
+              {
+                "id": "04-listening",
+                "src": "content/Communication-Skills/04-listening.md",
+                "title": "المحاضرة 4 — مهارات الاستقبال: الإنصات",
+                "meta": "",
+                "lecture": "lec04"
+              },
+              {
+                "id": "05-reading",
+                "src": "content/Communication-Skills/05-reading.md",
+                "title": "المحاضرة 5 — مهارات الاستقبال: القراءة",
+                "meta": "",
+                "lecture": "lec05"
+              },
+              {
+                "id": "06-speaking-delivery",
+                "src": "content/Communication-Skills/06-speaking-delivery.md",
+                "title": "المحاضرة 6 — مهارات الإرسال: التحدث والإلقاء",
+                "meta": "",
+                "lecture": "lec06"
+              },
+              {
+                "id": "07-presentation-prep",
+                "src": "content/Communication-Skills/07-presentation-prep.md",
+                "title": "المحاضرة 7 — مهارات الإرسال: إعداد العروض التقديمية (العرض / البريزنتيشن)",
+                "meta": "",
+                "lecture": "lec07"
+              },
+              {
+                "id": "08-writing",
+                "src": "content/Communication-Skills/08-writing.md",
+                "title": "المحاضرة 8 — مهارات الإرسال: الكتابة",
+                "meta": "",
+                "lecture": "lec08"
+              },
+              {
+                "id": "09-nonverbal-communication",
+                "src": "content/Communication-Skills/09-nonverbal-communication.md",
+                "title": "المحاضرة 9 — مهارة الاتصال غير الكلامي",
+                "meta": "",
+                "lecture": "lec09"
+              },
+              {
+                "id": "10-dialogue",
+                "src": "content/Communication-Skills/10-dialogue.md",
+                "title": "المحاضرة 10 — مهارة الحوار",
+                "meta": "",
+                "lecture": "lec10"
+              },
+              {
+                "id": "11-persuasion",
+                "src": "content/Communication-Skills/11-persuasion.md",
+                "title": "المحاضرة 11 — مهارة الإقناع",
+                "meta": "",
+                "lecture": "lec11"
+              },
+              {
+                "id": "12-workplace-communication",
+                "src": "content/Communication-Skills/12-workplace-communication.md",
+                "title": "المحاضرة 12 — مهارات الاتصال في بيئة العمل",
+                "meta": "",
+                "lecture": "lec12"
+              },
+              {
+                "id": "cheat-sheet",
+                "src": "content/Communication-Skills/Cheat Sheet.md",
+                "title": "مهارات الاتصال — Cheat Sheet (مراجعة سريعة)",
+                "meta": ""
+              }
+            ]
+          }
+        },
+        {
+          "id": "english_for_medicine-finals",
+          "title": "English for Medicine",
+          "subtitle": "10 question sets · 527 questions",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "week": "Weeks 16–18",
+          "lectures": [
+            {
+              "id": "unit07",
+              "title": "Unit 7 – Clinical Setting: Acute Care",
+              "bank": "banks/English-for-Medicine/units/eng-unit07-acute-care.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "unit08",
+              "title": "Unit 8 – Clinical Setting: Primary Care",
+              "bank": "banks/English-for-Medicine/units/eng-unit08-primary-care.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "grammar-07-08",
+              "title": "Grammar in Context – Units 7–8",
+              "bank": "banks/English-for-Medicine/units/egr-units-07-08.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "unit09",
+              "title": "Unit 9 – Non-Clinical Setting: Public Health",
+              "bank": "banks/English-for-Medicine/units/eng-unit09-public-health.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "unit10",
+              "title": "Unit 10 – Evidence-Based Medicine",
+              "bank": "banks/English-for-Medicine/units/eng-unit10-evidence-based-medicine.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "grammar-09-10",
+              "title": "Grammar in Context – Units 9–10",
+              "bank": "banks/English-for-Medicine/units/egr-units-09-10.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT2"
+            },
+            {
+              "id": "unit11",
+              "title": "Unit 11 – Current Issues in Medicine",
+              "bank": "banks/English-for-Medicine/units/eng-unit11-current-issues-in-medicine.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "unit12",
+              "title": "Unit 12 – The Future of Medicine",
+              "bank": "banks/English-for-Medicine/units/eng-unit12-the-future-of-medicine.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "grammar-11-12",
+              "title": "Grammar in Context – Units 11–12",
+              "bank": "banks/English-for-Medicine/units/egr-units-11-12.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            },
+            {
+              "id": "reading",
+              "title": "Reading Comprehension – Final Reading Passages",
+              "bank": "banks/English-for-Medicine/units/erd-reading-comprehension.json",
+              "status": "ready",
+              "draft": true,
+              "group": "FINALS_ONLY"
+            }
+          ],
+          "study": {
+            "title": "Study notes · English for Medicine",
+            "chapters": [
+              {
+                "id": "07-acute-care",
+                "src": "content/English-for-Medicine/07-acute-care.md",
+                "title": "Unit 7 — Clinical Setting: Acute Care",
+                "meta": "",
+                "lecture": "unit07"
+              },
+              {
+                "id": "08-primary-care",
+                "src": "content/English-for-Medicine/08-primary-care.md",
+                "title": "Unit 8 — Clinical Setting: Primary Care",
+                "meta": "",
+                "lecture": "unit08"
+              },
+              {
+                "id": "09-grammar-units-7-8",
+                "src": "content/English-for-Medicine/09-grammar-units-7-8.md",
+                "title": "Grammar in Context — Units 7–8",
+                "meta": "",
+                "lecture": "grammar-07-08"
+              },
+              {
+                "id": "10-public-health",
+                "src": "content/English-for-Medicine/10-public-health.md",
+                "title": "Unit 9 — Non-Clinical Setting: Public Health",
+                "meta": "",
+                "lecture": "unit09"
+              },
+              {
+                "id": "11-evidence-based-medicine",
+                "src": "content/English-for-Medicine/11-evidence-based-medicine.md",
+                "title": "Unit 10 — Evidence-Based Medicine",
+                "meta": "",
+                "lecture": "unit10"
+              },
+              {
+                "id": "12-grammar-units-9-10",
+                "src": "content/English-for-Medicine/12-grammar-units-9-10.md",
+                "title": "Grammar in Context — Units 9–10",
+                "meta": "",
+                "lecture": "grammar-09-10"
+              },
+              {
+                "id": "13-current-issues-in-medicine",
+                "src": "content/English-for-Medicine/13-current-issues-in-medicine.md",
+                "title": "Unit 11 — Current Issues in Medicine (Medical Ethics)",
+                "meta": "",
+                "lecture": "unit11"
+              },
+              {
+                "id": "14-future-of-medicine",
+                "src": "content/English-for-Medicine/14-future-of-medicine.md",
+                "title": "Unit 12 — The Future of Medicine",
+                "meta": "",
+                "lecture": "unit12"
+              },
+              {
+                "id": "15-grammar-units-11-12",
+                "src": "content/English-for-Medicine/15-grammar-units-11-12.md",
+                "title": "Grammar in Context — Units 11–12",
+                "meta": "",
+                "lecture": "grammar-11-12"
+              },
+              {
+                "id": "16-reading-comprehension",
+                "src": "content/English-for-Medicine/16-reading-comprehension.md",
+                "title": "Reading Comprehension — Final Reading Passages",
+                "meta": "",
+                "lecture": "reading"
+              },
+              {
+                "id": "cheat-sheet",
+                "src": "content/English-for-Medicine/Cheat Sheet.md",
+                "title": "English for Medicine — One-Page Cheat Sheet",
+                "meta": ""
+              }
+            ]
+          },
+          "formulas": {
+            "gen": "FinalsFormulaGen",
+            "key": "english-for-medicine",
+            "title": "Formulas · English for Medicine",
+            "scope": "Unit 9–10 (BMI)",
+            "draft": true
+          }
+        },
+        {
+          "id": "islamic_ethics-finals",
+          "title": "Islamic Ethics",
+          "subtitle": "4 question sets · 220 questions",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "week": "Weeks 16–18",
+          "lectures": [
+            {
+              "id": "topic01",
+              "title": "تعريف عام بالخلق ومكانته في الإسلام",
+              "bank": "banks/Islamic-Ethics/units/eth-topic01-definition-place-of-character.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "topic02",
+              "title": "خصائص الأخلاق",
+              "bank": "banks/Islamic-Ethics/units/eth-topic02-characteristics-of-islamic-morals.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "topic03",
+              "title": "أسس النظام الأخلاقي في الإسلام",
+              "bank": "banks/Islamic-Ethics/units/eth-topic03-foundations-of-the-moral-system.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            },
+            {
+              "id": "topic04",
+              "title": "وسائل اكتساب الأخلاق",
+              "bank": "banks/Islamic-Ethics/units/eth-topic04-means-of-acquiring-morals.json",
+              "status": "ready",
+              "draft": true,
+              "group": "PT1"
+            }
+          ],
+          "study": {
+            "title": "Study notes · Islamic Ethics",
+            "chapters": [
+              {
+                "id": "01-definition-place-of-character",
+                "src": "content/Islamic-Ethics/01-definition-place-of-character.md",
+                "title": "وحدة 1 — تعريف عام بالخلق ومكانته في الإسلام",
+                "meta": "",
+                "lecture": "topic01"
+              },
+              {
+                "id": "02-characteristics-of-islamic-morals",
+                "src": "content/Islamic-Ethics/02-characteristics-of-islamic-morals.md",
+                "title": "وحدة 2 — خصائص الأخلاق (الإسلامية)",
+                "meta": "",
+                "lecture": "topic02"
+              },
+              {
+                "id": "03-foundations-of-the-moral-system",
+                "src": "content/Islamic-Ethics/03-foundations-of-the-moral-system.md",
+                "title": "وحدة 3 — أسس النظام الأخلاقي في الإسلام",
+                "meta": "",
+                "lecture": "topic03"
+              },
+              {
+                "id": "04-means-of-acquiring-morals",
+                "src": "content/Islamic-Ethics/04-means-of-acquiring-morals.md",
+                "title": "وحدة 4 — وسائل اكتساب الأخلاق",
+                "meta": "",
+                "lecture": "topic04"
+              },
+              {
+                "id": "cheat-sheet",
+                "src": "content/Islamic-Ethics/Cheat Sheet.md",
+                "title": "Cheat Sheet — الأخلاق الإسلامية وآداب المهنة",
+                "meta": ""
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
