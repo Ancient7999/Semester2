@@ -1,6 +1,6 @@
 This README is AI-generated.
 
-Live site: https://Ancient7999.github.io/Semeseter2/
+Live site: https://Ancient7999.github.io/Semester2/
 
 # Semester 2 — Question Banks · Final Exam
 
