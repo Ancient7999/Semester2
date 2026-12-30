@@ -1,3 +1,7 @@
+This README is AI-generated.
+
+Live site: https://Ancient7999.github.io/Semeseter2/
+
 # Semester 2 — Question Banks · Final Exam
 
 GitHub Pages study app for **Semester 2** (Weeks 16–18). Same engine as the Finals site
