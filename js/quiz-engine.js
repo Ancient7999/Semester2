@@ -94,6 +94,51 @@ function underlineHTML(raw){
 }
 function isSaq(q){ return !!(q && !isMatching(q) && !isStepped(q) && !isLabel(q) && !isOrder(q) && !isMulti(q) && (q.type==='saq' || Array.isArray(q.answers) || (q.answer!=null && !Array.isArray(q.options)))); }
 function isSaqMulti(q){ return isSaq(q) && Array.isArray(q.answers) && q.answers.length>1; }
+/* ARABIC: a comma-style answer ("اذكر ثلاثاً…": "سأل، ومسألة، ورأس") is typed as one box per part.
+   Runs only in Arabic materials (ArabicUi.active). The main answer (q.answer) defines the boxes:
+   it must split into N>1 parts. Every accepted alternative either splits into exactly those N
+   parts — the blanks then behave like the anatomy engine's set answers (any order) — or is one
+   whole string typed into a single box. Alternatives that split into a different number of parts
+   cannot be typed into fixed boxes and are left out. The typed "،" is graded as "," (saqKey). */
+function saqSplitComma(main, list){
+  // Arabic list items keep their "و" ("والترادف"); a student typing the bare word ("الترادف") must still
+  // match, so every part is stored both ways and graded through saqKey's normalizer below.
+  const stripWaw=s=>String(s).replace(/^و(?=[اأإئي])/, '').trim();
+  const splitParts=s=>String(s).replace(/،/g,',').split(/\s*,\s*/).map(s=>s.trim()).filter(Boolean);
+  const n=splitParts(main).length;
+  if(n<2) return null;
+  const rows=[];
+  for(const raw of (list||[])){
+    const p=splitParts(raw);
+    if(p.length===n) rows.push(p); // splits into exactly the boxes of the main answer; a whole-answer
+    // paraphrase without a comma (1 part) cannot be typed into fixed boxes and is left out
+  }
+  if(!rows.length) return null;
+  const cols=[];
+  for(let k=0;k<n;k++){
+    const set=[];
+    for(const p of rows){
+      const bare=stripWaw(p[k]);
+      for(const v of [p[k], bare]) if(v && !set.includes(v)) set.push(v);
+    }
+    cols.push(set);
+  }
+  return {cols, anyOrder: rows.length>1 && rows.every(p=>p.length===n)};
+}
+function saqArabicFields(data){
+  if(!window.ArabicUi || !ArabicUi.active || !data || !data.bank) return;
+  Object.keys(data.bank).forEach(f=>(data.bank[f]||[]).forEach(q=>{
+    if(Array.isArray(q.answers) && q.answers.length>1) return; // already several boxes
+    if(q.type!=='saq' && q.answer==null) return;
+    const main=Array.isArray(q.answer)?q.answer[0]:q.answer;
+    const list=(Array.isArray(q.answer)?q.answer:[q.answer]).concat(Array.isArray(q.accept)?q.accept:[]).filter(x=>x!=null && String(x).trim());
+    const r=saqSplitComma(main, list);
+    if(!r) return;
+    q.answers=r.cols;
+    if(r.anyOrder) q.anyOrder=true;
+    delete q.answer; delete q.accept;
+  }));
+}
 const SAQ_BLANK_RE=/_{3,}/g;
 function saqBlankAlts(q,k){ const a=q.answers[k]; return (Array.isArray(a)?a:[a]).filter(x=>x!=null&&String(x).trim()!==''); }
 function saqNorm(s){ return String(s==null?'':s).trim().replace(/\s+/g,' '); }
@@ -104,7 +149,7 @@ function saqPlainSubs(s){ return String(s==null?'':s).replace(/[₀-₉ₐ-ₜ�
   .replace(/([A-Za-zͰ-Ͽ])_\{([^{}]*)\}/g,'$1$2').replace(/([A-Za-zͰ-Ͽ\d])_(?=[A-Za-z0-9])/g,'$1'); }
 function saqKey(s, cs){ const t=saqNorm(saqPlainSubs(s)).replace(/[\u2018\u2019\u02BC\u0060\u00B4']/g,'')
   // word parts: spaces around a slash or a hyphen never matter ("pneum / o" = "Pneum/o", "- algia" = "-algia", "dia -" = "Dia-"); look-alike slashes count as "/"
-  .replace(/[\uFF0F\u2215\u2044]/g,'/').replace(/\s*\/\s*/g,'/').replace(/^[-\u2010\u2011\u2013\u2212]\s+/,'-').replace(/\s+[-\u2010\u2011\u2013\u2212]$/,'-')
+  .replace(/[\uFF0F\u2215\u2044]/g,'/').replace(/\s*\/\s*/g,'/').replace(/^[-\u2010\u2011\u2013\u2212]\s+/,'-').replace(/\s+[-\u2010\u2011\u2013\u2212]$/,'-').replace(/،/g,',')
   .replace(/\s+/g,' ').trim(); return cs?t:t.toLowerCase(); }  /* apostrophes ignored: ' ’ or none all match. Spelling itself is always exact. */
 function saqAccepts(q){
   if(q && Array.isArray(q.answers)) return [q.answers.map((a,k)=>saqBlankAlts(q,k)[0]||'').join(', ')];
@@ -193,13 +238,13 @@ function saqMatches(q, typed){ return !!saqResult(q, typed); }
 function saqHint(q, typed){
   const t=saqNorm(typed), lc=x=>x.toLowerCase(), cs=!!(q&&q.caseSensitive);
   const acc=saqAccepts(q).map(saqNorm);
-  if(cs && acc.some(a=>lc(a)===lc(t))) return 'wrong capitalization · try again';
+  if(cs && acc.some(a=>lc(a)===lc(t))) return at('wrong capitalization · try again');
   const noSlash=acc.filter(a=>a.includes('/')).map(a=>a.replace(/\//g,''));
-  if(noSlash.some(a=>saqKey(a,cs)===saqKey(t,cs))) return 'missing slash · try again';
-  if(cs && noSlash.some(a=>lc(a)===lc(t))) return 'missing slash and wrong capitalization · try again';
+  if(noSlash.some(a=>saqKey(a,cs)===saqKey(t,cs))) return at('missing slash · try again');
+  if(cs && noSlash.some(a=>lc(a)===lc(t))) return at('missing slash and wrong capitalization · try again');
   // prefixes and suffixes are typed with their hyphen ("Dia-", "-algia")
-  if(acc.some(a=>/^-|-$/.test(a) && saqKey(a.replace(/^-|-$/g,''),cs)===saqKey(t,cs))) return 'missing hyphen · try again';
-  return 'not that one · try again';
+  if(acc.some(a=>/^-|-$/.test(a) && saqKey(a.replace(/^-|-$/g,''),cs)===saqKey(t,cs))) return at('missing hyphen · try again');
+  return at('not that one · try again');
 }
 function isSingleStep(q){ return isStep(q) && q.__stepCount===1; }
 function qType(q){ return isMatching(q)?'matching':(isStepped(q)?'stepped':(isSaq(q)?'saq':(isLabel(q)?'label':(isOrder(q)?'order':(isMulti(q)?'multi':'mcq'))))); }
@@ -318,13 +363,13 @@ function syncResetSolvedBtn(){
   btn.hidden = true; /* permanently hidden — use per-card reset */
 }
 function updateCounters(){
-  if(BANK) document.getElementById('bankMeta').textContent=(allQuestions().length)+' questions · '+(LECTURE_SET?lectureSolvedTotal():loadSolved().size)+' solved';
+  if(BANK) document.getElementById('bankMeta').textContent=(allQuestions().length)+' '+at('questions')+' · '+(LECTURE_SET?lectureSolvedTotal():loadSolved().size)+' '+at('solved');
   try{ if(BANK && Array.isArray(BANK.lessons) && window.PracticalLessons && PracticalLessons.refreshHeader) PracticalLessons.refreshHeader(); }catch(e){}
   syncResetSolvedBtn();
   if(quizActive){
     const answeredCount=answers.filter((a,i)=>isAnswered(a,questions[i])).length;
     const left=isSimpleRun()?wholeGroups().length-wholeSolved():questions.length-answeredCount;
-    document.getElementById('quizSub').textContent=(BANK.title||'')+' · '+left+' remaining this run';
+    document.getElementById('quizSub').textContent=(BANK.title||'')+' · '+arNum(left)+' '+at('remaining this run');
   }
 }
 function markSolved(q){
@@ -371,7 +416,23 @@ function remainingOf(pool){
      (a stepped question counts as one question);
    - one category with ≤100 questions → one card. */
 const CARD_SPLIT_OVER=100, CARD_CHUNK_TARGET=40;
-function catLabelOf(c){ return String(c).replace(/_/g,' '); }
+/* ARABIC category names: the bank cats are stable ids (ARB_Topic01 …); in Arabic mode the
+   question header shows a readable Arabic label instead of the prettified id. */
+const AR_CAT_LABELS={
+  ARB_Topic01:'أصول علم اللغة', ARB_Topic02:'المعاجم والنحو والإملاء', ARB_Topic03:'همزتا القطع والوصل',
+  ARB_Topic04:'الهمزة المتوسطة', ARB_Topic05:'الهمزة المتطرفة', ARB_Topic06:'أقسام الكلمة',
+  ARB_Topic07:'بناء فعل الأمر', ARB_Topic08:'الفعل المضارع', ARB_Topic09:'الفاعل', ARB_Topic10:'المفعول به',
+  ETH_Topic01:'تعريف الخلق ومكانته', ETH_Topic02:'خصائص الأخلاق', ETH_Topic03:'أسس النظام الأخلاقي', ETH_Topic04:'وسائل اكتساب الأخلاق',
+  COM_Lecture01:'المحاضرتان 1–2', COM_Lecture03:'المحاضرة 3', COM_Lecture04:'المحاضرة 4',
+  COM_Lecture05:'المحاضرة 5', COM_Lecture06:'المحاضرة 6', COM_Lecture07:'المحاضرة 7',
+  COM_Lecture08:'المحاضرة 8', COM_Lecture09:'المحاضرة 9', COM_Lecture10:'المحاضرة 10',
+  COM_Lecture11:'المحاضرة 11', COM_Lecture12:'المحاضرة 12'
+};
+function catLabelOf(c){
+  // ARABIC subjects carry Arabic cat ids; in Arabic mode they map to readable Arabic labels
+  if(window.ArabicUi && ArabicUi.active && AR_CAT_LABELS[c]) return AR_CAT_LABELS[c];
+  return String(c).replace(/_/g,' ');
+}
 /* Optional card grouping (Finals QUIZ_FORMS "category mode"):
    catalog material `cards` or bank `cards` = [{id?, title, cats:[...]}].
    Each entry is one card holding every question whose cat is listed (Finals
@@ -622,6 +683,10 @@ function showView(id){
   document.getElementById(id).classList.add('active');
   window.scrollTo(0,0);
   placeSettingsGear();
+  // ARABIC: opening any other view while a quiz/set screen is RTL turns the layer off,
+  // so an English material's screen never inherits Arabic chrome (portal cards stay RTL
+  // through their own per-card flag, so portalView is not touched here)
+  if(window.ArabicUi && ArabicUi.active && id!=='setsView' && id!=='quizView' && id!=='studyView') ArabicUi.apply(false);
 }
 
 /* —— Finals 2668–2742 gear auto-placement, applied to the portal's corner buttons ——
@@ -840,7 +905,7 @@ function completeRun(){
   stopElapsedClock();
   const simple=isSimpleRun();
   const s=simple?wholeScore():score(), n=simple?wholeGroups().length:questions.length;
-  const sb=document.getElementById('scoreBig'); if(sb) sb.textContent=s+' / '+n;
+  const sb=document.getElementById('scoreBig'); if(sb) sb.textContent=arNum(s)+' / '+arNum(n);
   if(runCard && window.StudyStore){
     saveRunState({finished:true});
     const st=StudyStore.load(bankId());
@@ -1020,8 +1085,8 @@ function renderSetsBadges(){
 window.StudyBadges={html:noteBadgeHTML, forMaterial:materialBadges, EXAM_DIFFERS:EXAM_DIFFERS_BADGE};
 function cardBadgesHTML(card){
   let h='';
-  if(card && card.draft) h+='<span class="card-badge draft" title="Unfinished · still being written">Draft</span>';
-  if(card && card.soon) h+='<span class="card-badge soon">Coming Soon</span>';
+  if(card && card.draft) h+='<span class="card-badge draft" title="'+escapeHtml(at('Unfinished · still being written'))+'">'+escapeHtml(at('Draft'))+'</span>';
+  if(card && card.soon) h+='<span class="card-badge soon">'+escapeHtml(at('Coming Soon'))+'</span>';
   // material badges (every card inside it), then this card's own badges
   materialBadges(window.__activeMaterial,'forms').forEach(b=>{ h+=noteBadgeHTML(b); });
   if(card && Array.isArray(card.badges)) card.badges.forEach(b=>{ h+=noteBadgeHTML(b); });
@@ -1035,15 +1100,15 @@ function appendSoonCard(grid, card){
 }
 /* PORTAL: each set card shows the run's timer and progress bar (the run screen's timer line):
    the time of the run in progress, else of the last finished run; the bar is solved / total. */
-function cardClock(sec){ sec=Math.max(0,sec|0); return String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0'); }
+function cardClock(sec){ sec=Math.max(0,sec|0); return arNum(String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')); }
 function cardProgressHTML(pool, left, meta, run, simple){
   const n=pool.length; if(!n) return '';
   let done=n-left;
   if(simple){ done=run&&run.ans?Object.keys(run.ans).filter(k=>run.ans[k]!=null).length:(meta.done?n:0); done=Math.min(n,done); }
   const sec=run?(run.el|0):(meta.el|0);
-  const tip=run?'Time in this run so far':(meta.done&&meta.el!=null?'Time of the last finished run':'Not started');
+  const tip=at(run?'Time in this run so far':(meta.done&&meta.el!=null?'Time of the last finished run':'Not started'));
   const pct=Math.round(done/n*100);
-  return `<div class="card-progress" aria-label="${escapeHtml(tip+' · '+done+' of '+n+' solved')}"><span class="card-timer${run?' live':''}" title="${escapeHtml(tip)}">${cardClock(sec)}</span><span class="track" title="${done} / ${n} solved"><span class="track-fill" style="width:${pct}%"></span></span></div>`;
+  return `<div class="card-progress" aria-label="${escapeHtml(tip+' · '+done+' / '+n+' '+at('solved'))}"><span class="card-timer${run?' live':''}" title="${escapeHtml(tip)}">${cardClock(sec)}</span><span class="track" title="${done} / ${n} ${at('solved')}"><span class="track-fill" style="width:${pct}%"></span></span></div>`;
 }
 function appendPoolCard(grid, label, pool, card){
   cardCtx(card);
@@ -1057,11 +1122,11 @@ function appendPoolCard(grid, label, pool, card){
   const btn=document.createElement('button'); btn.type='button'; btn.className='card';
   btn.dataset.card=card.id;
   // Finals line "N linking · M choice" + STEPPED count when the card has any
-  const sub=(BANK && BANK.compactCounts)?[[c.linking,'linking'],[c.choice,'choice'],[c.stepped,'stepped'],[c.multi,'select-all'],[c.saq,'short answer'],[c.label,'labeling'],[c.order,'ordering']].filter(x=>x[0]).map(x=>x[0]+' '+x[1]).join(' · '):(BANK && BANK.showCardCounts?pool.length+' questions · ':'')+c.linking+' linking · '+c.choice+' choice'+(c.stepped?(' · '+c.stepped+' stepped'):'')+(c.multi?(' · '+c.multi+' select-all'):'')+(c.saq?(' · '+c.saq+' short answer'):'')+(c.label?(' · '+c.label+' labeling'):'')+(c.order?(' · '+c.order+' ordering'):'');
+  const sub=(BANK && BANK.compactCounts)?[[c.linking,'linking'],[c.choice,'choice'],[c.stepped,'stepped'],[c.multi,'select-all'],[c.saq,'short answer'],[c.label,'labeling'],[c.order,'ordering']].filter(x=>x[0]).map(x=>arNum(x[0])+' '+at(x[1])).join(' · '):(BANK && BANK.showCardCounts?arNum(pool.length)+at('questions · '):'')+arNum(c.linking)+' '+at('linking')+' · '+arNum(c.choice)+' '+at('choice')+(c.stepped?(' · '+arNum(c.stepped)+' '+at('stepped')):'')+(c.multi?(' · '+arNum(c.multi)+' '+at('select-all')):'')+(c.saq?(' · '+arNum(c.saq)+' '+at('short answer')):'')+(c.label?(' · '+arNum(c.label)+' '+at('labeling')):'')+(c.order?(' · '+arNum(c.order)+' '+at('ordering')):'');
   const bones=simple?new Set(pool.filter(q=>q.unit!==false).map(q=>q[BANK.spreadBy||'__id'])).size:0; // "unit": false = a question that is not one more bone (a girdle region)
-  const sub2=simple?((bones?bones+' '+(bones===1?(BANK.unitOne||'item'):(BANK.unitMany||'items'))+' · ':'')+pool.length+' question'+(pool.length===1?'':'s')):sub; // a card of unit:false questions only (Relative Positions) shows just its question count
-  const stats=simple?(meta.done?`<div class="card-pct">${escapeHtml(meta.score+' / '+meta.total)}</div><div class="card-meta">last score</div>`:'')
-    :`<div class="card-pct">${left} left</div><div class="card-meta">${pool.length-left} solved / ${pool.length}</div>`;
+  const sub2=simple?((bones?arNum(bones)+' '+(bones===1?(BANK.unitOne||'item'):(BANK.unitMany||'items'))+' · ':'')+arNum(pool.length)+' question'+(pool.length===1?'':'s')):sub; // a card of unit:false questions only (Relative Positions) shows just its question count
+  const stats=simple?(meta.done?`<div class="card-pct">${escapeHtml(arNum(meta.score)+' / '+arNum(meta.total))}</div><div class="card-meta">${escapeHtml(at('last score'))}</div>`:'')
+    :`<div class="card-pct">${arNum(left)} ${escapeHtml(at('left'))}</div><div class="card-meta">${arNum(pool.length-left)} ${escapeHtml(at('solved'))} / ${arNum(pool.length)}</div>`;
   btn.innerHTML=`<div class="card-top"><span class="form-letter">${escapeHtml(label)}</span><span class="mood-stamp">${escapeHtml(meta.mood||'')}</span></div>${cardBadgesHTML(card)}
     <div class="card-sub">${sub2}</div>
     ${cardProgressHTML(pool, left, meta, inProgress?run:null, simple)}
@@ -1082,7 +1147,7 @@ function appendPoolCard(grid, label, pool, card){
     const wrap=document.createElement('div'); wrap.className='card-study-wrap';
     wrap.appendChild(btn);
     const sb=document.createElement('button'); sb.type='button'; sb.className='card-study-chip'; sb.dataset.lecture=card.id.slice(4);
-    sb.textContent='📖 Study'; sb.title='Picture study · '+label;
+    sb.textContent=at('📖 Study'); sb.title=at('Picture study · ')+label;
     sb.addEventListener('click',e=>{ e.stopPropagation(); StudyNotes.open(mat, { from:'setsView', openQuiz:()=>showView('setsView'), focus:card.id.slice(4) }); });
     wrap.appendChild(sb);
     grid.appendChild(wrap);
@@ -1095,7 +1160,7 @@ function renderSets(){
   host.innerHTML='';
   renderSetsBadges();
   if(!BANK){
-    host.innerHTML='<div class="empty-note">Bank not loaded yet.</div>';
+    host.innerHTML='<div class="empty-note">'+escapeHtml(at('Bank not loaded yet.'))+'</div>';
     return;
   }
   // PRACTICAL LESSONS: a bank with "lessons" shows one tile per device/practical (js/practical-lessons.js)
@@ -1104,7 +1169,7 @@ function renderSets(){
   const groups=[]; CARDS.forEach(card=>{ const g=card.group||''; let e=groups.find(x=>x.g===g); if(!e){ e={g,cards:[]}; groups.push(e); } e.cards.push(card); });
   const named=groups.some(x=>x.g);
   groups.forEach(({g,cards})=>{
-    const h=document.createElement('div'); h.className='section-h'; h.textContent=named?(g||'Sets'):(LECTURE_SET?'Lectures':(CARDS.length>1?'Sets':'Set')); host.appendChild(h);
+    const h=document.createElement('div'); h.className='section-h'; h.textContent=named?(g||at('Sets')):(LECTURE_SET?at('Lectures'):(CARDS.length>1?at('Sets'):at('Set'))); host.appendChild(h);
     const grid=document.createElement('div'); grid.className='grid';
     cards.forEach(card=>{
       if(card.soon){ appendSoonCard(grid, card); return; }
@@ -1123,6 +1188,7 @@ function refreshSetsCards(){ if(BANK){ updateCounters(); renderSets(); placeSett
 function ingestBank(data, path){
   if(!data || !data.bank){ finalsToast('JSON needs a bank object'); return; }
   normalizeBankMatching(data);
+  saqArabicFields(data);
   LECTURE_SET=null;
   BANK=data;
   BANK_PATH=path||BANK_PATH;
@@ -1143,15 +1209,15 @@ function ingestBank(data, path){
   }
   // PORTAL: legacy globals other scripts read
   window.FORM_BANK=data.bank; window.FORMS=data.forms||Object.keys(data.bank||{}); window.__bankMeta=data;
-  const subj=data.subject || (window.__activeMaterial && __activeMaterial.subjectName) || '';
+  const subj=at(data.subject || (window.__activeMaterial && __activeMaterial.subjectName) || '');
   const title=data.title || (window.__activeMaterial && __activeMaterial.title) || 'Practice';
 // a material that shares a bank with another names its own screen with "setsTitle"
   if(window.__activeMaterial && __activeMaterial.setsTitle) setTitleText('setsTitle', __activeMaterial.setsTitle);
   else setTitleText('setsTitle', (subj?subj+' · ':'')+title);
   const kick=document.getElementById('setsKicker');
-  if(kick) kick.textContent='Practice · '+CARDS.length+' set'+(CARDS.length===1?'':'s');
+  if(kick) kick.textContent=ArabicUi.active?(at('Practice · ')+CARDS.length+' '+(CARDS.length===1?at('set'):at('sets'))):(at('Practice · ')+CARDS.length+' set'+(CARDS.length===1?'':'s'));
   { const _ss=document.getElementById('setsSub'); _ss.textContent=''; _ss.hidden=true; }
-  document.getElementById('bankMeta').textContent=(allQuestions().length)+' questions · '+loadSolved().size+' solved';
+  document.getElementById('bankMeta').textContent=ArabicUi.active?((allQuestions().length)+' '+at('questions')+' · '+loadSolved().size+' '+at('solved')):((allQuestions().length)+' questions · '+loadSolved().size+' solved');
   renderSets();
   placeSettingsGear();
 }
@@ -1175,6 +1241,7 @@ function ingestLectureSet(material, entries, datas){
     const data=datas[i];
     if(!data || base.status!=='ready'){ cards.push(Object.assign(base,{soon:true, pool:[]})); return; }
     normalizeBankMatching(data);
+    saqArabicFields(data);
     const bk=bankKeyOfPath(e.bank);
     BANK=data; BANK_KEY=bk; BANK_PATH=e.bank;
     try{ if(window.FinalsUnlocks && FinalsUnlocks.registerBank) FinalsUnlocks.registerBank(bk, data); }catch(err){}
@@ -1197,13 +1264,14 @@ function ingestLectureSet(material, entries, datas){
   if(dups.length) console.warn('[quiz] duplicate question ids across '+(material.title||'lecture set')+':', dups);
   const first=cards.find(c=>c.bankKey);
   if(first) cardCtx(first);
-  const subj=(material && material.subjectName) || (BANK && BANK.subject) || '';
+  const subj=at((material && material.subjectName) || (BANK && BANK.subject) || '');
   window.FORM_BANK=BANK?BANK.bank:{}; window.FORMS=BANK?(BANK.forms||Object.keys(BANK.bank||{})):[];
   window.__bankMeta={title:material.title, subject:subj, lectureSet:true};
   setTitleText('setsTitle', (subj?subj+' · ':'')+(material.title||'Practice'));
   const soon=cards.filter(c=>c.soon).length;
   const kick=document.getElementById('setsKicker');
-  const ready=cards.length-soon; if(kick) kick.textContent='Lectures · '+ready+' lecture set'+(ready===1?'':'s')+(soon?(' · '+soon+' coming soon'):'');
+  const ready=cards.length-soon;
+  if(kick) kick.textContent=ArabicUi.active?(at('Lectures')+' · '+ready+' '+(ready===1?at('Lecture set '):at('Lecture sets '))+(soon?(' · '+soon+' '+at('Coming soon')):'')):('Lectures · '+ready+' lecture set'+(ready===1?'':'s')+(soon?(' · '+soon+' coming soon'):''));
   { const _ss=document.getElementById('setsSub'); _ss.textContent=''; _ss.hidden=true; }
   updateCounters();
   renderSets();
@@ -1305,7 +1373,7 @@ function runElapsedSec(){
 }
 function paintElapsed(){
   const e=runElapsedSec(), el=document.getElementById('elapsed');
-  if(el) el.textContent=String(Math.floor(e/60)).padStart(2,'0')+':'+String(e%60).padStart(2,'0');
+  if(el) el.textContent=arNum(String(Math.floor(e/60)).padStart(2,'0')+':'+String(e%60).padStart(2,'0'));
 }
 let pageHiddenByNav=false, windowOffscreen=false, screenAreas=null;
 function pageIsAway(){ return document.visibilityState==='hidden' || document.hidden || pageHiddenByNav || windowOffscreen; }
@@ -1371,9 +1439,9 @@ function stopElapsedClock(){
 function enterRunChrome(label){
   setTitleText('quizTitle', label);
   document.body.classList.toggle('simple-run', isSimpleRun());
-  document.getElementById('quizSub').textContent=(BANK.title||'')+' · '+(isSimpleRun()?wholeGroups().length:questions.length)+' remaining this run';
+  document.getElementById('quizSub').textContent=(BANK.title||'')+' · '+arNum(isSimpleRun()?wholeGroups().length:questions.length)+' '+at('remaining this run');
   document.getElementById('statusText').textContent=label;
-  document.getElementById('qTotal').textContent=isSimpleRun()?wholeGroups().length:questions.length;
+  document.getElementById('qTotal').textContent=arNum(isSimpleRun()?wholeGroups().length:questions.length);
   document.getElementById('quizScreen').style.display='block';
   document.getElementById('finalScreen').style.display='none';
   if(window.StudyChat && StudyChat.setLocalRoom) StudyChat.setLocalRoom('card_'+String(runCard?runCard.id:'run').replace(/[^a-z0-9_-]+/gi,'_'));
@@ -1384,7 +1452,7 @@ function startRun(pool, label, opts){
   cardCtx(opts.card);
   if(isSimpleRun()) opts=Object.assign({noSolvedFilter:true}, opts);
   const deck=prepareDeck(pool, opts);
-  if(!deck.length){ finalsToast('Nothing left in this set · reset solved to replay'); return; }
+  if(!deck.length){ finalsToast(at('Nothing left in this set · reset solved to replay')); return; }
   runCard=opts.card||{id:'adhoc', label, pool};
   currentForm=runCard.id;
   runDeck=deck;
@@ -1426,7 +1494,7 @@ function resumeRun(card){
   enterRunChrome(card.label);
   if(allQuestionsAnswered()){ completeRun(); renderQuestion(); updateNextActionButton(); return true; }
   renderQuestion();
-  finalsToast('Resumed · '+(isSimpleRun()?wholeGroups().length-wholeSolved():questions.filter((q,i)=>!isAnswered(answers[i],q)).length)+' left in this run');
+  finalsToast(at('Resumed · ')+arNum(isSimpleRun()?wholeGroups().length-wholeSolved():questions.filter((q,i)=>!isAnswered(answers[i],q)).length)+' '+at('left in this run'));
   return true;
 }
 
@@ -1458,7 +1526,7 @@ function hideNextBtn(){
   // Never show Finish — reset label so a stale caption cannot flash.
   btn.hidden=true;
   btn.disabled=true;
-  btn.textContent='Next →';
+  btn.textContent=at('Next →');
   btn.dataset.action='next';
   delete btn.dataset.target;
 }
@@ -1469,8 +1537,8 @@ function updateSolvedProgress(){
   const solved=simple?wholeSolved():answers.filter((a,i)=>isAnswered(a,questions[i])).length;
   const total=simple?wholeGroups().length:questions.length;
   const num=document.getElementById('qNum'), tot=document.getElementById('qTotal');
-  if(num) num.textContent=solved;
-  if(tot) tot.textContent=total;
+  if(num) num.textContent=arNum(solved);
+  if(tot) tot.textContent=arNum(total);
   { const bar=document.getElementById('progressBar');
     if(bar) bar.style.width=Math.round(solved/total*100)+'%'; }
 }
@@ -1498,7 +1566,7 @@ function updateNextActionButton(){
   if(runComplete || allQuestionsAnswered() || (atLast && answeredHere && firstOpen<0)){
     delete btn.dataset.target;
     btn.hidden=false; btn.disabled=false;
-    btn.textContent=atLast?'Finish':'Next →';
+    btn.textContent=atLast?at('Finish'):at('Next →');
     btn.dataset.action=atLast?'finish':'next';
     return;
   }
@@ -1506,7 +1574,7 @@ function updateNextActionButton(){
   delete btn.dataset.target;
   if(!atLast){
     btn.hidden=false;
-    btn.textContent='Next →';
+    btn.textContent=at('Next →');
     btn.disabled=!answeredHere;
     return;
   }
@@ -1517,7 +1585,7 @@ function updateNextActionButton(){
   }
   // Last Q solved with earlier gaps: jump back to the first unanswered item.
   btn.hidden=false;
-  btn.textContent='Return to first unanswered';
+  btn.textContent=at('Return to first unanswered');
   btn.dataset.action='return-unanswered';
   btn.dataset.target=String(firstOpen);
   btn.disabled=false;
@@ -1562,15 +1630,16 @@ function renderNav(){
     b.classList.toggle('label', isLabel(q));
     b.classList.toggle('order', isOrder(q));
     b.classList.toggle('multi', isMulti(q));
+    const qNo=arNum(i+1);
     b.innerHTML=isMatching(q)
-      ? '<span class=\"q-nav-icon\" aria-hidden=\"true\">🔗</span><span class=\"q-nav-number\">'+(i+1)+'</span>'
-      : (isSaq(q) ? '<span class=\"q-nav-icon\" aria-hidden=\"true\">✎</span><span class=\"q-nav-number\">'+(i+1)+'</span>'
-      : isLabel(q) ? '<span class=\"q-nav-icon\" aria-hidden=\"true\">🏷</span><span class=\"q-nav-number\">'+(i+1)+'</span>'
-      : isOrder(q) ? '<span class=\"q-nav-icon\" aria-hidden=\"true\">⇅</span><span class=\"q-nav-number\">'+(i+1)+'</span>'
-      : isMulti(q) ? '<span class=\"q-nav-icon\" aria-hidden=\"true\">☑</span><span class=\"q-nav-number\">'+(i+1)+'</span>'
-      : '<span class=\"q-nav-number\">'+(i+1)+'</span>');
-    b.title=isMatching(q)?'Linking question'+(skipped?' — skipped — unanswered':(done?' — answered':''))
-      :((isSaq(q)?'Short answer':(isMulti(q)?'Select all that apply':''))+(skipped?(((isSaq(q)||isMulti(q))?' — ':'')+'Skipped — unanswered'):(done?(((isSaq(q)||isMulti(q))?' — ':'')+'Answered'):'')));
+      ? '<span class=\"q-nav-icon\" aria-hidden=\"true\">🔗</span><span class=\"q-nav-number\">'+qNo+'</span>'
+      : (isSaq(q) ? '<span class=\"q-nav-icon\" aria-hidden=\"true\">✎</span><span class=\"q-nav-number\">'+qNo+'</span>'
+      : isLabel(q) ? '<span class=\"q-nav-icon\" aria-hidden=\"true\">🏷</span><span class=\"q-nav-number\">'+qNo+'</span>'
+      : isOrder(q) ? '<span class=\"q-nav-icon\" aria-hidden=\"true\">⇅</span><span class=\"q-nav-number\">'+qNo+'</span>'
+      : isMulti(q) ? '<span class=\"q-nav-icon\" aria-hidden=\"true\">☑</span><span class=\"q-nav-number\">'+qNo+'</span>'
+      : '<span class=\"q-nav-number\">'+qNo+'</span>');
+    b.title=isMatching(q)?at('Linking question')+(skipped?' — '+at('Skipped — unanswered'):(done?' — '+at('Answered'):''))
+      :((isSaq(q)?at('Short answer'):(isMulti(q)?at('Select all that apply'):''))+(skipped?(((isSaq(q)||isMulti(q))?' — ':'')+at('Skipped — unanswered')):(done?(((isSaq(q)||isMulti(q))?' — ':'')+at('Answered')):'')));
     const idx=i;
     b.addEventListener('click',()=>{ current=idx; locked=isAnswered(answers[idx],q); renderQuestion(); });
     nav.appendChild(b);
@@ -1597,8 +1666,8 @@ function renderBonePill(start, markUnanswered){
     +(allDone?' done':'')
     +(markedUnanswered?' unanswered':'')
     +((skipped && !markedUnanswered)?' skipped':'');
-  lab.innerHTML='<span class="q-nav-icon" aria-hidden="true">🦴</span><span class="q-nav-number">'+(start+1)+'–'+(end+1)+'</span>';
-  lab.title='Stepped question · '+(end-start+1)+' steps'+(skipped?' — skipped — unanswered':(allDone?' — answered':''));
+  lab.innerHTML='<span class="q-nav-icon" aria-hidden="true">🦴</span><span class="q-nav-number">'+arNum(start+1)+'–'+arNum(end+1)+'</span>';
+  lab.title=at('Stepped question · ')+arNum(end-start+1)+at(' steps')+(skipped?' — '+at('Skipped — unanswered'):(allDone?' — '+at('Answered'):''));
   lab.addEventListener('click',()=>{ jumpToQuestion(here?current:firstOpenStep(start)); });
   wrap.appendChild(lab);
   const steps=document.createElement('div'); steps.className='q-nav-steps';
@@ -1610,11 +1679,11 @@ function renderBonePill(start, markUnanswered){
     const b=document.createElement('button');
     b.type='button';
     b.className='q-nav-btn q-nav-step'+(j===current?' current':'')+(done?' done':'')+(!open?' locked':'')+((skipped && !done && open)?' skipped':'');
-    b.innerHTML='<span class="q-nav-number">'+(j+1)+'</span>';
+    b.innerHTML='<span class="q-nav-number">'+arNum(j+1)+'</span>';
     b.dataset.qi=String(j);
     // STEPPED: a locked step stays clickable and sends you to the last unlocked step of this question
     if(!open) b.setAttribute('aria-disabled','true');
-    b.title=!open?'Locked — opens step '+(lastOpen+1)+', the last unlocked step':(done?'Step answered':'Step '+(j-start+1));
+    b.title=!open?at('Locked — opens step ')+arNum(lastOpen+1)+at(', the last unlocked step'):(done?at('Step answered'):at('Step ')+arNum(j-start+1));
     const idx=j;
     b.addEventListener('click',e=>{
       e.stopPropagation();
@@ -1735,14 +1804,14 @@ function saqDoneHTML(ans){
   const f=ans.fill, t=String(ans.text||'');
   if(!f||!f.text) return escapeHtml(t);
   const typed=f.at==='start'?t.slice(f.text.length):t.slice(0,t.length-f.text.length);
-  const mark='<mark class="saq-fill" title="Completed for you">'+escapeHtml(f.text)+'</mark>';
+  const mark='<mark class="saq-fill" title="'+escapeHtml(at('Completed for you'))+'">'+escapeHtml(f.text)+'</mark>';
   return f.at==='start'?mark+escapeHtml(typed):escapeHtml(typed)+mark;
 }
 function saqShowCompleted(input, ans){
   if(!ans||!ans.fill||!input) return;
   const d=document.createElement('div');
   d.className='saq-input correct saq-done'; d.id='saqInput'; d.setAttribute('role','textbox'); d.setAttribute('aria-readonly','true');
-  d.setAttribute('aria-label','Your answer: '+ans.text);
+  d.setAttribute('aria-label',at('Your answer')+': '+ans.text);
   d.innerHTML=saqDoneHTML(ans);
   input.replaceWith(d);
 }
@@ -1750,7 +1819,7 @@ function saqInputEl(id, name, label){
   const input=document.createElement('input');
   input.type='text'; input.className='saq-input'; if(id) input.id=id;
   input.name=name; input.autocomplete='off'; input.setAttribute('autocomplete','off'); input.setAttribute('data-form-type','other'); input.setAttribute('data-lpignore','true'); input.setAttribute('data-1p-ignore',''); input.spellcheck=false; input.setAttribute('autocapitalize','sentences'); input.setAttribute('autocorrect','off');
-  input.placeholder='Type your answer'; input.setAttribute('aria-label',label||'Your answer');
+  input.placeholder=at('Type your answer'); input.setAttribute('aria-label',label||at('Your answer'));
   return input;
 }
 /* Typing hints switch: one saved preference for every short answer (on by default). */
@@ -1760,6 +1829,7 @@ function applySaqHints(){ document.documentElement.classList.toggle('finals-no-s
 function saqHintToggle(){
   const lb=document.createElement('label'); lb.className='saq-hint-toggle';
   lb.innerHTML='<input type="checkbox"><span>Disable typing hints</span>';
+  const hs=lb.querySelector('span'); if(hs) hs.textContent=at('Disable typing hints');
   const cb=lb.querySelector('input'); cb.checked=saqHintsOff();
   // keep the focus in the answer box, so the switch never grades a half-typed answer
   lb.addEventListener('pointerdown', e=>e.preventDefault());
@@ -1778,11 +1848,11 @@ function saqAttachEcho(host, input, cands, id){
 /* Symbol buttons above a formula answer box (bank "symbols": [...], shown in a shuffled order).
    A tap inserts the symbol at the caret; the box keeps the focus (no blur grade, phone keyboard stays up). */
 function saqSymbolBar(symbols, input){
-  const bar=document.createElement('div'); bar.className='saq-symbols'; bar.setAttribute('role','toolbar'); bar.setAttribute('aria-label','Insert a symbol');
+  const bar=document.createElement('div'); bar.className='saq-symbols'; bar.setAttribute('role','toolbar'); bar.setAttribute('aria-label',at('Insert a symbol'));
   const list=symbols.map(String).filter(Boolean);
   for(let i=list.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); const t=list[i]; list[i]=list[j]; list[j]=t; }
   list.forEach(sym=>{
-    const b=document.createElement('button'); b.type='button'; b.className='saq-sym'; b.textContent=sym; b.title='Insert '+sym; b.tabIndex=-1;
+    const b=document.createElement('button'); b.type='button'; b.className='saq-sym'; b.textContent=sym; b.title=at('Insert ')+sym; b.tabIndex=-1;
     const keep=e=>e.preventDefault();
     b.addEventListener('pointerdown', keep); b.addEventListener('mousedown', keep); // (no touchstart preventDefault: it would cancel the tap's click)
     b.addEventListener('click', e=>{
@@ -1891,24 +1961,27 @@ function saqBlankResult(q, k, typed, parts){
   return saqBlankAlts(q,k).some(a=>saqKey(a,cs)===saqKey(t,cs)) ? t : null;
 }
 /* "anyOrder": true — the blanks are a set (e.g. the three muscle forms): any blank takes any
-   answer group, but each group only once. Returns the group the text fills, or -1. */
+   accepted form, but each form only once. The accepted forms are the UNION of every box's
+   alternatives (the columns of a comma-split are position-based and mix concepts), so a
+   student may fill the boxes in any order with any accepted, not-yet-used form.
+   saqAnyOrderUsed returns the set of already-filled values (saqKey-normalized). */
 function saqAnyOrderUsed(q, k, parts){
   const used=new Set(), cs=!!q.caseSensitive;
   (parts||[]).forEach((p,j)=>{
     if(j===k || p==null) return;
-    const g=q.answers.findIndex((_,gi)=>!used.has(gi) && saqBlankAlts(q,gi).some(a=>saqKey(a,cs)===saqKey(p,cs)));
-    if(g>=0) used.add(g);
+    used.add(saqKey(p,cs));
   });
   return used;
 }
 function saqAnyOrderGroup(q, k, t, parts){
   const used=saqAnyOrderUsed(q,k,parts), cs=!!q.caseSensitive;
-  return q.answers.findIndex((_,g)=>!used.has(g) && saqBlankAlts(q,g).some(a=>saqKey(a,cs)===saqKey(t,cs)));
+  const tk=saqKey(t,cs);
+  return q.answers.some((_,g)=>saqBlankAlts(q,g).some(a=>!used.has(saqKey(a,cs)) && saqKey(a,cs)===tk)) ? 0 : -1;
 }
 function saqBlankHintAlts(q, j, parts){
   if(!q.anyOrder) return saqBlankAlts(q,j);
-  const used=saqAnyOrderUsed(q,j,parts);
-  return q.answers.map((_,g)=>g).filter(g=>!used.has(g)).reduce((acc,g)=>acc.concat(saqBlankAlts(q,g)),[]);
+  const used=saqAnyOrderUsed(q,j,parts), cs=!!q.caseSensitive;
+  return q.answers.reduce((acc,_,g)=>acc.concat(saqBlankAlts(q,g).filter(a=>!used.has(saqKey(a,cs)))),[]);
 }
 function saqBlankContext(q, k){
   // the words just before the blank name it ("combining form", "meaning")
@@ -1917,7 +1990,7 @@ function saqBlankContext(q, k){
   const stop=new Set(['the','a','an','of','is','are','and','its','from','to','in']);
   while(before.length && stop.has(before[before.length-1].toLowerCase())) before.pop();
   const w=before.slice(-2).join(' ');
-  return w || ('blank '+(k+1));
+  return w || (at('blank ')+(k+1));
 }
 function saqMultiState(i){
   const q=questions[i]; let a=answers[i];
@@ -1957,7 +2030,7 @@ function renderSaqMulti(q, ans){
     // "fieldLabel": one name for every box of a set answer ("combining form"), else the words before the blank
     const bctx=q.fieldLabel?String(q.fieldLabel):saqBlankContext(q,k);
     const ctx=document.createElement('span'); ctx.className='saq-blank-ctx'; ctx.textContent=bctx;
-    const input=saqInputEl('saqInput'+k,'saqAnswer'+k,'Box '+(k+1)+' · '+bctx);
+    const input=saqInputEl('saqInput'+k,'saqAnswer'+k,at('Box ')+(k+1)+' · '+bctx);
     input.dataset.k=String(k);
     const done=a.parts[k]!=null;
     if(done){ input.value=a.parts[k]; input.disabled=true; input.classList.add('correct'); }
@@ -1987,7 +2060,7 @@ function submitSaqBlank(k, o){
     if(!q.anyOrder && j+1<q.answers.length && a.parts[j+1]==null){
       const t=saqNorm(typed);
       for(const x of saqBlankAlts(q,j)) for(const y of saqBlankAlts(q,j+1)){
-        for(const sep of [' ',', ',',',' meaning ',' - ',' – ']){ if(saqKey(x+sep+y,q.caseSensitive)===saqKey(t,q.caseSensitive)){ lockPart(j,saqNorm(x)); lockPart(j+1,saqNorm(y)); return 'ok'; } }
+        for(const sep of [' ',', ',',','، ',' meaning ',' - ',' – ']){ if(saqKey(x+sep+y,q.caseSensitive)===saqKey(t,q.caseSensitive)){ lockPart(j,saqNorm(x)); lockPart(j+1,saqNorm(y)); return 'ok'; } }
       }
     }
     return 'wrong';
@@ -2007,13 +2080,13 @@ function submitSaqBlank(k, o){
   if(firstWrong){
     const j=firstWrong[0];
     const dup=q.anyOrder && q.answers.some((_,g)=>saqBlankAlts(q,g).some(x=>saqKey(x,q.caseSensitive)===saqKey(inputs[j].value,q.caseSensitive)));
-    saqSoftWrong(inputs[j], (q.answers.length>1?'blank '+(j+1)+' · ':'')+(dup?'already entered · type another form':saqHint({answer:saqBlankHintAlts(q,j,a.parts), caseSensitive:q.caseSensitive}, inputs[j].value)), o);
+    saqSoftWrong(inputs[j], (q.answers.length>1?at('blank ')+(j+1)+' · ':'')+(dup?at('already entered · type another form'):saqHint({answer:saqBlankHintAlts(q,j,a.parts), caseSensitive:q.caseSensitive}, inputs[j].value)), o);
     return;
   }
   if(res.some(r=>r[1]==='ok')){
     const fb=document.getElementById('feedback');
     const left=a.parts.filter(x=>x==null).length;
-    fb.className='feedback good'; fb.textContent='✓ blank right · '+left+' to go';
+    fb.className='feedback good'; fb.textContent='✓ '+at('right')+' · '+left+' '+at(' to go');
     const from=k!=null?k:0;
     const order=inputs.map((_,j)=>(from+1+j)%inputs.length);
     // a right blank moves on to the next open one, unless the blur already took the focus
@@ -2563,7 +2636,7 @@ function labelWrong(el, ghost, msg){
   if(window.StudyAchievements && typeof StudyAchievements.recordWrong==='function') StudyAchievements.recordWrong();
   if(el){ el.classList.remove('soft-wrong'); void el.offsetWidth; el.classList.add('soft-wrong'); setTimeout(()=>el.classList.remove('soft-wrong'),480); }
   const fb=document.getElementById('feedback');
-  fb.className='feedback soft'; fb.textContent=msg||'not that one · try again';
+  fb.className='feedback soft'; fb.textContent=msg||at('not that one · try again');
   clearTimeout(selectAnswer._t); selectAnswer._t=setTimeout(()=>{ if(!locked){ fb.className='feedback idle'; fb.textContent=''; } },1400);
 }
 function labelTryPlace(chip, slot, ghost){
@@ -2893,7 +2966,7 @@ function checkOrder(){
   }
   if(wrong){
     if(window.StudyAchievements && typeof StudyAchievements.recordWrong==='function') StudyAchievements.recordWrong();
-    fb.className='feedback soft'; fb.textContent='not that one · try again';
+    fb.className='feedback soft'; fb.textContent=at('not that one · try again');
     clearTimeout(selectAnswer._t); selectAnswer._t=setTimeout(()=>{ if(!locked){ fb.className='feedback idle'; fb.textContent=''; } },1400);
   }
   orderUpdateButtons();
@@ -2903,7 +2976,7 @@ function renderMcq(q, answered){
   const opts=document.getElementById('options');
   (q.options||[]).forEach((opt,i)=>{
     const btn=document.createElement('button');
-    btn.className='opt'; btn.type='button'; btn.dataset.key=String.fromCharCode(65+i);
+    btn.className='opt'; btn.type='button'; btn.dataset.key=(window.ArabicUi && ArabicUi.active)?ArabicUi.optKey(i):String.fromCharCode(65+i);
     btn.innerHTML=opt; btn.onclick=()=>selectAnswer(i);
     if(answered){ btn.disabled=true; if(i===q.correct) btn.classList.add('correct'); }
     opts.appendChild(btn);
@@ -2946,11 +3019,11 @@ function renderMulti(q, ans){
   const sel=new Set(ans && Array.isArray(ans.sel)?ans.sel:[]);
   const wrongMarks=new Set(ans && Array.isArray(ans.wrong)?ans.wrong:[]);
   const hint=document.createElement('div'); hint.className='multi-hint'; hint.id='multiHint';
-  hint.innerHTML='<span class="multi-hint-icon" aria-hidden="true">☑</span><span class="multi-hint-text">Select all that apply</span>';
+  hint.innerHTML='<span class="multi-hint-icon" aria-hidden="true">☑</span><span class="multi-hint-text">'+escapeHtml(at('Select all that apply'))+'</span>';
   opts.appendChild(hint);
   (q.options||[]).forEach((opt,i)=>{
     const btn=document.createElement('button');
-    btn.className='opt multi-opt'; btn.type='button'; btn.dataset.key=String.fromCharCode(65+i); btn.dataset.idx=String(i);
+    btn.className='opt multi-opt'; btn.type='button'; btn.dataset.key=(window.ArabicUi && ArabicUi.active)?ArabicUi.optKey(i):String.fromCharCode(65+i); btn.dataset.idx=String(i);
     btn.setAttribute('role','checkbox'); btn.setAttribute('aria-checked', sel.has(i)?'true':'false');
     btn.textContent=opt;
     if(sel.has(i)) btn.classList.add('selected');
@@ -2986,7 +3059,7 @@ function toggleMulti(idx, fromKb){
         setTimeout(()=>btn.classList.remove('soft-wrong'), 480);
       }
       const fb=document.getElementById('feedback');
-      fb.className='feedback soft'; fb.textContent='not that one · try again';
+      fb.className='feedback soft'; fb.textContent=at('not that one · try again');
       clearTimeout(selectAnswer._t); selectAnswer._t=setTimeout(()=>{ if(!locked){ fb.className='feedback idle'; fb.textContent=''; } },900);
       return;
     }
@@ -3007,17 +3080,17 @@ function toggleMulti(idx, fromKb){
 }
 function multiFeedbackText(right, wrong, missed){
   const parts=[];
-  if(right) parts.push(right+' right');
-  if(wrong) parts.push(wrong+' wrong');
-  if(missed) parts.push(missed+' missed');
-  return parts.join(' · ')+' · try again';
+  if(right) parts.push(right+' '+at('right'));
+  if(wrong) parts.push(wrong+' '+at('wrong'));
+  if(missed) parts.push(missed+' '+at('missed'));
+  return parts.join(' · ')+at(' · try again');
 }
 function submitMulti(){
   if(!quizActive||locked) return;
   const q=questions[current]; if(!isMulti(q)) return;
   const a=multiState(current);
   const fb=document.getElementById('feedback');
-  if(!a.sel.length){ fb.className='feedback soft'; fb.textContent='select at least one option'; clearTimeout(selectAnswer._t); selectAnswer._t=setTimeout(()=>{ if(!locked){ fb.className='feedback idle'; fb.textContent=''; } },1400); return; }
+  if(!a.sel.length){ fb.className='feedback soft'; fb.textContent=at('select at least one option'); clearTimeout(selectAnswer._t); selectAnswer._t=setTimeout(()=>{ if(!locked){ fb.className='feedback idle'; fb.textContent=''; } },1400); return; }
   const right=a.sel.filter(k=>q.correct.includes(k)), wrong=a.sel.filter(k=>!q.correct.includes(k)), missed=q.correct.filter(k=>!a.sel.includes(k));
   if(wrong.length || missed.length){
     if(window.StudyAchievements && typeof StudyAchievements.recordWrong==='function') StudyAchievements.recordWrong();
@@ -3312,7 +3385,7 @@ function mountLinePalette(icon){
 function renderMatching(q, ans){
   const opts=document.getElementById('options');
   const hint=document.createElement('p'); hint.className='match-hint';
-  hint.textContent='Hold on a term or a meaning, drag the thread, release on the other side.';
+  hint.textContent=at('Hold on a term or a meaning, drag the thread, release on the other side.');
   opts.appendChild(hint);
   const stage=document.createElement('div'); stage.className='match-stage';
   const board=document.createElement('div'); board.className='match-board';
@@ -3320,8 +3393,8 @@ function renderMatching(q, ans){
   const defs=document.createElementNS('http://www.w3.org/2000/svg','defs');
   defs.innerHTML='<linearGradient id="wireGrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="var(--cyan-bright)"/><stop offset="100%" stop-color="var(--gold)"/></linearGradient>';
   svg.appendChild(defs);
-  const leftCol=document.createElement('div'); leftCol.className='match-col match-col-left'; leftCol.innerHTML='<h4>Terms</h4>';
-  const rightCol=document.createElement('div'); rightCol.className='match-col match-col-right'; rightCol.innerHTML='<h4>Meanings</h4>';
+  const leftCol=document.createElement('div'); leftCol.className='match-col match-col-left'; leftCol.innerHTML='<h4>'+escapeHtml(at('Terms'))+'</h4>';
+  const rightCol=document.createElement('div'); rightCol.className='match-col match-col-right'; rightCol.innerHTML='<h4>'+escapeHtml(at('Meanings'))+'</h4>';
   const leftList=document.createElement('div'); leftList.className='match-list';
   const rightList=document.createElement('div'); rightList.className='match-list';
   function makeItem(item,side){
@@ -3347,8 +3420,8 @@ function renderMatching(q, ans){
   const actions=document.createElement('div'); actions.className='match-actions';
   const clear=document.createElement('button');
   clear.type='button'; clear.id='clearDrawingsBtn'; clear.className='nav-btn';
-  clear.textContent='Clear drawings';
-  clear.title='Remove random incorrect or incomplete drawings; correct links stay locked';
+  clear.textContent=at('Clear drawings');
+  clear.title=at('Remove random incorrect or incomplete drawings; correct links stay locked');
   clear.addEventListener('click',()=>clearRandomMatchDrawings(q));
   actions.appendChild(clear); opts.appendChild(actions);
   updateClearDrawingsButton(q,ans);
@@ -3434,6 +3507,15 @@ function followDrawPointer(ev, layer){
    endpoint centers are closer than this. */
 const WIRE_STROKE=2.2;
 const WIRE_END_GAP=WIRE_STROKE+1.5;
+function matchBoardRtl(){
+  const b=document.querySelector('.match-board');
+  return !!(b && getComputedStyle(b).direction==='rtl');
+}
+/* Visual side ('L' = left column on screen, 'R' = right column on screen): flips in RTL boards. */
+function matchVisSide(side){
+  if(side!=='L' && side!=='R') return side;
+  return matchBoardRtl() ? (side==='L'?'R':'L') : side;
+}
 function matchEdgeFrame(el){
   if(!el||!el.getBoundingClientRect) return null;
   const r=el.getBoundingClientRect();
@@ -3441,7 +3523,8 @@ function matchEdgeFrame(el){
   const stage=document.querySelector('.match-stage');
   const sr=stage&&stage.getBoundingClientRect?stage.getBoundingClientRect():{left:0,top:0};
   const side=el.dataset?el.dataset.side:'';
-  const edge=side==='L'?r.right:side==='R'?r.left:(r.left+r.right)/2;
+  const vside=matchVisSide(side);
+  const edge=vside==='L'?r.right:vside==='R'?r.left:(r.left+r.right)/2;
   let radius=0;
   try{ radius=parseFloat(getComputedStyle(el).borderTopLeftRadius)||0; }catch(e){ radius=0; }
   return {
@@ -3495,24 +3578,24 @@ function spreadSlotYs(frame, n){
    the edge into a neighbor. */
 function snapWireEnd(points, anchor){
   if(!points||!anchor) return;
-  const side=anchor.side||'';
+  const vside=matchVisSide(anchor.side||'');
   const edgeX=anchor.x;
-  const past=side==='R'
+  const past=vside==='R'
     ?(p)=>p.x>edgeX
-    :side==='L'
+    :vside==='L'
     ?(p)=>p.x<edgeX
     :()=>false;
   let keep=points.length;
   while(keep>0 && past(points[keep-1])) keep--;
   points.length=keep;
   const lead=Math.max(8, WIRE_STROKE*3);
-  const inMargin=side==='R'
+  const inMargin=vside==='R'
     ?(p)=>p.x>edgeX-lead
-    :side==='L'
+    :vside==='L'
     ?(p)=>p.x<edgeX+lead
     :()=>false;
   while(points.length && inMargin(points[points.length-1])) points.pop();
-  const stubX=side==='R'?edgeX-lead:side==='L'?edgeX+lead:anchor.x;
+  const stubX=vside==='R'?edgeX-lead:vside==='L'?edgeX+lead:anchor.x;
   if(!points.length) points.push({x:stubX,y:anchor.y});
   const prev=points[points.length-1];
   if(Math.abs(prev.x-stubX)>0.4 || Math.abs(prev.y-anchor.y)>0.4){
@@ -3547,9 +3630,10 @@ function spreadSnapAnchors(el, points, wires, replaceLeftId){
     const lead=Math.max(8, WIRE_STROKE*3);
     if(pts.length>=2){
       const prev=pts[pts.length-2];
-      const near=frame.side==='R'
+      const vside=matchVisSide(frame.side);
+      const near=vside==='R'
         ? prev.x>=anchor.x-lead-0.5 && prev.x<=anchor.x+0.5
-        : frame.side==='L'
+        : vside==='L'
         ? prev.x<=anchor.x+lead+0.5 && prev.x>=anchor.x-0.5
         : false;
       if(near) prev.y=anchor.y;
@@ -3600,7 +3684,8 @@ function reachPillEdge(points, el, ev){
   if(ev.clientX>=r.left && ev.clientX<=r.right && ev.clientY>=r.top && ev.clientY<=r.bottom) return; // already on the pill
   const stage=document.querySelector('.match-stage'), sr=stage?stage.getBoundingClientRect():{left:0,top:0};
   const inset=Math.min(10, r.height/2);
-  const ex=el.dataset.side==='R'?r.left:el.dataset.side==='L'?r.right:Math.max(r.left,Math.min(r.right,ev.clientX));
+  const vside=matchVisSide(el.dataset.side);
+  const ex=vside==='R'?r.left:vside==='L'?r.right:Math.max(r.left,Math.min(r.right,ev.clientX));
   const ey=Math.max(r.top+inset, Math.min(r.bottom-inset, ev.clientY));
   putWireTip(points, {x:ex-sr.left, y:ey-sr.top});
 }
@@ -3918,7 +4003,7 @@ function onMatchPairTap(ev){
 /* —— Finals 3161–3221 renderQuestion (+ STEPPED stem / step prompt) —— */
 function correctFeedbackText(q){
   if(isStep(q) && q.__stepIdx<q.__stepCount-1){
-    return '✓ step '+(q.__stepIdx+1)+' of '+q.__stepCount+' · next step unlocked';
+    return '✓ '+at('step ')+(q.__stepIdx+1)+at(' of ')+q.__stepCount+at(' · next step unlocked');
   }
   return '✓ '+(q.explain||'');
 }
@@ -3929,10 +4014,10 @@ function stepRecapHTML(i, inReview){
   const q=questions[i];
   if(!isStep(q) || isSingleStep(q) || !boneDone(i)) return '';
   const a=boneStart(i), b=boneEnd(i);
-  let h='<div class="step-recap'+(inReview?' in-review':'')+'"'+(inReview?'':' id="stepRecap"')+' role="group" aria-label="Series recap"><div class="step-recap-title">Series recap</div><ol class="step-recap-list">';
+  let h='<div class="step-recap'+(inReview?' in-review':'')+'"'+(inReview?'':' id="stepRecap"')+' role="group" aria-label="'+escapeHtml(at('Series recap'))+'"><div class="step-recap-title">'+escapeHtml(at('Series recap'))+'</div><ol class="step-recap-list">';
   for(let j=a;j<=b;j++){
     const s=questions[j], ans=s.__name?saqAccepts(s.__name)[0]:(isTypedStep(s)?saqShownAnswer(s):(s.options||[])[s.correct]);
-    h+='<li class="step-recap-item'+(j===i?' is-current':'')+'"><div class="step-recap-label"><span class="step-recap-num">Step '+(s.__stepIdx+1)+'</span><span class="step-recap-prompt">'+underlineHTML(s.__name?s.__name.prompt:(s.prompt||''))+'</span></div>'
+    h+='<li class="step-recap-item'+(j===i?' is-current':'')+'"><div class="step-recap-label"><span class="step-recap-num">'+escapeHtml(at('Step '))+(s.__stepIdx+1)+'</span><span class="step-recap-prompt">'+underlineHTML(s.__name?s.__name.prompt:(s.prompt||''))+'</span></div>'
       +'<div class="step-recap-answer"><span class="step-recap-check" aria-hidden="true">✓</span><span class="step-recap-text">'+escapeHtml(ans==null?'':String(ans))+'</span></div></li>';
     if(j<b) h+='<li class="step-recap-arrow" aria-hidden="true"><svg viewBox="0 0 16 22" width="16" height="22"><path d="M8 1v17M3 13l5 6 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></li>';
   }
@@ -4089,7 +4174,7 @@ function renderQuestion(){
     const pr=document.createElement('div'); pr.className='step-prompt';
     const txt=document.createElement('span'); applyUnderline(txt, q.prompt||'');
     // a one-step question reads like a normal question: no "Step 1 / 1" badge
-    if(!isSingleStep(q)){ const badge=document.createElement('span'); badge.className='step-badge'; badge.textContent='Step '+(q.__stepIdx+1)+' / '+q.__stepCount; pr.append(badge); }
+    if(!isSingleStep(q)){ const badge=document.createElement('span'); badge.className='step-badge'; badge.textContent=at('Step ')+(q.__stepIdx+1)+' / '+q.__stepCount; pr.append(badge); }
     pr.append(txt);
     qText.append(stem,pr);
   }else{
@@ -4109,7 +4194,7 @@ function renderQuestion(){
   }
   renderNav();
   updateCounters();
-  document.getElementById('catTag').textContent=(isMatching(q)?'linking · ':((isStep(q)&&!isSingleStep(q))?'stepped · ':(isSaq(q)?'short answer · ':(isLabel(q)?'labeling · ':(isOrder(q)?'ordering · ':(isMulti(q)?'select all · ':''))))))+(()=>{ const c=(q.cat||q.__form||'').toString().replace(/_/g,' '); return (q.__name && !isAnswered(answers[current], q)) ? c.split(':')[0] : c; })();
+  document.getElementById('catTag').textContent=(isMatching(q)?at('linking')+' · ':((isStep(q)&&!isSingleStep(q))?at('stepped')+' · ':(isSaq(q)?at('short answer')+' · ':(isLabel(q)?at('labeling')+' · ':(isOrder(q)?at('ordering')+' · ':(isMulti(q)?at('select all')+' · ':''))))))+(()=>{ const c=catLabelOf((q.cat||q.__form||'').toString()); return (q.__name && !isAnswered(answers[current], q)) ? c.split(':')[0] : c; })();
   const opts=document.getElementById('options'); opts.innerHTML='';
   const answered=isAnswered(answers[current], q);
   locked=answered;
@@ -4158,7 +4243,7 @@ function selectAnswer(idx){
       btn.classList.add('soft-wrong');
       setTimeout(()=>btn.classList.remove('soft-wrong'), 480);
     }
-    fb.className='feedback soft'; fb.textContent='not that one · try again';
+    fb.className='feedback soft'; fb.textContent=at('not that one · try again');
     clearTimeout(selectAnswer._t); selectAnswer._t=setTimeout(()=>{ if(!locked){ fb.className='feedback idle'; fb.textContent=''; } },900);
     return;
   }
@@ -4242,35 +4327,35 @@ function wholeScore(){ return wholeGroups().filter(g=>g.every(entryCorrect)).len
 function resultItemHTML(q,i){
   if(isMatching(q)){
     const ok=answers[i]&&answers[i].correct;
-    return '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div><div class="rline '+(ok?'rok':'rbad')+'">'+(ok?'All links locked':'Incomplete')+'</div><div class="rex">'+escapeHtml(q.explain||'')+'</div>';
+    return '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div><div class="rline '+(ok?'rok':'rbad')+'">'+escapeHtml(at(ok?'All links locked':'Incomplete'))+'</div><div class="rex">'+escapeHtml(q.explain||'')+'</div>';
   }
   if(isOrder(q)){
     const a=answers[i], ok=!!(a&&a.correct);
-    return '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div><div class="rline '+(ok?'rok':'rbad')+'">'+(ok?'Put in order':'Not finished')+'</div><div class="rline rok">Correct order:</div><ol class="order-review">'+(q.stages||[]).map(s=>'<li>'+escapeHtml(s.text)+'</li>').join('')+'</ol><div class="rex">'+escapeHtml(q.explain||'')+'</div>';
+    return '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div><div class="rline '+(ok?'rok':'rbad')+'">'+escapeHtml(at(ok?'Put in order':'Not finished'))+'</div><div class="rline rok">'+escapeHtml(at('Correct order:'))+'</div><ol class="order-review">'+(q.stages||[]).map(s=>'<li>'+escapeHtml(s.text)+'</li>').join('')+'</ol><div class="rex">'+escapeHtml(q.explain||'')+'</div>';
   }
   if(isLabel(q)){
     const a=answers[i], n=(q.labels||[]).length, k=labelDoneCount(q,a);
-    return '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div><div class="rline '+(k===n?'rok':'rbad')+'">Labels placed: '+k+' / '+n+'</div><div class="label-review">'+labelFigureHTML(q,a,true)+'</div>'+(q.__name?'<div class="rstep">'+escapeHtml(q.__name.prompt)+'</div><div class="rline '+(a&&a.name?'rok':'rbad')+'">Your answer: '+(a&&a.name?saqDoneHTML(a.name):'—')+'</div><div class="rline rok">Answer: '+escapeHtml(saqAccepts(q.__name)[0]||'')+'</div>':'')+'<div class="rex">'+escapeHtml(q.explain||'')+'</div>';
+    return '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div><div class="rline '+(k===n?'rok':'rbad')+'">'+escapeHtml(at('Labels placed: '))+k+' / '+n+'</div><div class="label-review">'+labelFigureHTML(q,a,true)+'</div>'+(q.__name?'<div class="rstep">'+escapeHtml(q.__name.prompt)+'</div><div class="rline '+(a&&a.name?'rok':'rbad')+'">'+escapeHtml(at('Your answer'))+': '+(a&&a.name?saqDoneHTML(a.name):'—')+'</div><div class="rline rok">'+escapeHtml(at('Answer'))+': '+escapeHtml(saqAccepts(q.__name)[0]||'')+'</div>':'')+'<div class="rex">'+escapeHtml(q.explain||'')+'</div>';
   }
   if(isMulti(q)){
     const a=answers[i], ok=!!(a&&a.correct), opts=q.options||[];
     const picks=(a&&Array.isArray(a.sel))?a.sel:[];
     const list=(ks)=>ks.length?ks.map(k=>escapeHtml(opts[k]==null?'':opts[k])).join(' · '):'—';
-    return '<div class="rq">'+(i+1)+'. '+underlineHTML(multiStem(q.q))+'</div><div class="rline rmulti-tag">Select all that apply</div><div class="rline '+(ok?'rok':'rbad')+'">Your picks: '+list(ok?picks:[])+'</div><div class="rline rok">Correct: '+list(q.correct)+'</div><div class="rex">'+escapeHtml(q.explain||'')+'</div>';
+    return '<div class="rq">'+(i+1)+'. '+underlineHTML(multiStem(q.q))+'</div><div class="rline rmulti-tag">'+escapeHtml(at('Select all that apply'))+'</div><div class="rline '+(ok?'rok':'rbad')+'">'+escapeHtml(at('Your picks'))+': '+list(ok?picks:[])+'</div><div class="rline rok">'+escapeHtml(at('Correct'))+': '+list(q.correct)+'</div><div class="rex">'+escapeHtml(q.explain||'')+'</div>';
   }
   if(isSaq(q)){
     const a=answers[i], ok=!!(a&&a.correct);
-    const sh=isTypedStep(q)?'<div class="rstep">Step '+(q.__stepIdx+1)+' / '+q.__stepCount+' · '+underlineHTML(q.prompt||'')+'</div>':'';
+    const sh=isTypedStep(q)?'<div class="rstep">'+escapeHtml(at('Step '))+(q.__stepIdx+1)+' / '+q.__stepCount+' · '+underlineHTML(q.prompt||'')+'</div>':'';
     const ex=(!isTypedStep(q) || q.__stepIdx===q.__stepCount-1)?'<div class="rex">'+escapeHtml(q.explain||'')+'</div>':'';
-    return '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div>'+sh+(isTypedStep(q)&&q.__stepIdx===0?stepFigureHTML(q,true):'')+'<div class="rline '+(ok?'rok':'rbad')+'">Your answer: '+(ok?(isSaqMulti(q)?a.parts.map(escapeHtml).join(' · '):saqDoneHTML(a)):'—')+'</div><div class="rline rok">Answer: '+escapeHtml(saqShownAnswer(q))+'</div>'+ex;
+    return '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div>'+sh+(isTypedStep(q)&&q.__stepIdx===0?stepFigureHTML(q,true):'')+'<div class="rline '+(ok?'rok':'rbad')+'">'+escapeHtml(at('Your answer'))+': '+(ok?(isSaqMulti(q)?a.parts.map(escapeHtml).join(' · '):saqDoneHTML(a)):'—')+'</div><div class="rline rok">'+escapeHtml(at('Answer'))+': '+escapeHtml(saqShownAnswer(q))+'</div>'+ex;
   }
   const pick=answers[i], ok=pick===q.correct;
   const opts=q.options||[];
   const head=(isStep(q) && !isSingleStep(q))
-    ? '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div><div class="rstep">Step '+(q.__stepIdx+1)+' / '+q.__stepCount+' · '+underlineHTML(q.prompt||'')+'</div>'
+    ? '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div><div class="rstep">'+escapeHtml(at('Step '))+(q.__stepIdx+1)+' / '+q.__stepCount+' · '+underlineHTML(q.prompt||'')+'</div>'
     : '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div>';
   const showEx=!isStep(q) || q.__stepIdx===q.__stepCount-1;
-  return head+'<div class="rline '+(ok?'rok':'rbad')+'">Your pick: '+(pick==null?'—':escapeHtml(opts[pick]))+'</div><div class="rline rok">Correct: '+escapeHtml(opts[q.correct]==null?'':opts[q.correct])+'</div>'+(showEx?'<div class="rex">'+escapeHtml(q.explain||'')+'</div>':'')+((isStep(q) && q.__stepIdx===q.__stepCount-1)?stepRecapHTML(i,true):'');
+  return head+'<div class="rline '+(ok?'rok':'rbad')+'">'+escapeHtml(at('Your pick'))+': '+(pick==null?'—':escapeHtml(opts[pick]))+'</div><div class="rline rok">'+escapeHtml(at('Correct'))+': '+escapeHtml(opts[q.correct]==null?'':opts[q.correct])+'</div>'+(showEx?'<div class="rex">'+escapeHtml(q.explain||'')+'</div>':'')+((isStep(q) && q.__stepIdx===q.__stepCount-1)?stepRecapHTML(i,true):'');
 }
 function fillResults(list){
   list.innerHTML='';
@@ -4283,7 +4368,7 @@ function fillResults(list){
 }
 function elapsedLabel(){
   const e=runElapsedSec();
-  return String(Math.floor(e/60)).padStart(2,'0')+':'+String(e%60).padStart(2,'0');
+  return arNum(String(Math.floor(e/60)).padStart(2,'0')+':'+String(e%60).padStart(2,'0'));
 }
 function finishQuiz(){
   hideMatchPairTip();
@@ -4299,9 +4384,9 @@ function finishQuiz(){
   const simple=isSimpleRun();
   const s=simple?wholeScore():score(), n=simple?wholeGroups().length:questions.length;
   if($('finalScreen')) $('finalScreen').classList.toggle('simple-final', simple);
-  if($('scoreBig')) $('scoreBig').textContent=s+' / '+n;
-  if($('finalStats')) $('finalStats').textContent=Math.round(s/n*100)+'% · '+runLabel+' · elapsed '+el;
-  if($('statusText')) $('statusText').textContent='results';
+  if($('scoreBig')) $('scoreBig').textContent=arNum(s)+' / '+arNum(n);
+  if($('finalStats')) $('finalStats').textContent=arNum(Math.round(s/n*100))+'% · '+runLabel+at(' · elapsed ')+el;
+  if($('statusText')) $('statusText').textContent=at('results');
   if($('progressBar')) $('progressBar').style.width='100%';
   const list=$('resultsScroll'); if(list) fillResults(list);
   // PORTAL: remember score + mark the run finished
@@ -4340,10 +4425,11 @@ function goSets(){
 }
 function goPortal(){
   leaveRun();
+  if(window.ArabicUi) ArabicUi.apply(false);
   if(window.StudyChat && StudyChat.setLocalRoom) StudyChat.setLocalRoom('lobby');
   if(window.StudyChat && StudyChat.setActivity) StudyChat.setActivity({ activity:'sets', quiz:null, force:true });
   showView('portalView');
-  document.title='Semester 2 · Quiz Interface';
+  document.title=at('Semester 2 · Quiz Interface');
 }
 /* PORTAL Restart: a new run of what is left in this set; when nothing is
    left, Finals's reset dialog opens and the run starts after confirming. */
@@ -4512,7 +4598,7 @@ function kbLinkKey(e){
     if(!kbLink){ kbLink={qid:q, side:'L', idx:kbLinkNextLeft(-1), pick:null}; kbLinkPaint(); return true; }
     if(k==='ArrowUp') kbLink.idx=Math.max(0,kbLink.idx-1);
     else if(k==='ArrowDown') kbLink.idx=Math.min(kbLinkItems(kbLink.side).length-1,kbLink.idx+1);
-    else { const side=k==='ArrowLeft'?'L':'R'; if(side!==kbLink.side){ kbLink.side=side; } }
+    else { const side=matchVisSide(k==='ArrowLeft'?'L':'R'); if(side!==kbLink.side){ kbLink.side=side; } }
     kbLinkPaint(); return true;
   }
   if(k==='Enter' && kbLink){
@@ -4534,8 +4620,8 @@ function kbLinkKey(e){
     const leftEl=pick.side==='L'?src:dst;
     const leftIdx=kbLinkItems('L').indexOf(leftEl);
     const sr=src.getBoundingClientRect(), dr=dst.getBoundingClientRect();
-    const fromLeft=pick.side==='L';
-    const ax=fromLeft?sr.right-10:sr.left+10, ay=sr.top+sr.height/2, zx=fromLeft?dr.left+10:dr.right-10, zy=dr.top+dr.height/2;
+    const fromVisLeft=matchVisSide(pick.side)==='L';
+    const ax=fromVisLeft?sr.right-10:sr.left+10, ay=sr.top+sr.height/2, zx=fromVisLeft?dr.left+10:dr.right-10, zy=dr.top+dr.height/2;
     // re-linking a term replaces whatever line it had before
     const cur=ensureMatchAns();
     cur.wires=(cur.wires||[]).filter(w=>String(w.leftId)!==String(leftEl.dataset.id));
@@ -4597,7 +4683,7 @@ function askLeaveRun(){
   if(leaveAsking) return;
   clearKbAdvance(); kbLinkClear();
   leaveAsking=true;
-  StudyConfirm.ask({ title:'Leave this set?', text:'This takes you back to the previous menu.', confirm:'Leave', cancel:'Stay', icon:'leave', enterConfirms:true })
+  StudyConfirm.ask({ title:at('Leave this set?'), text:at('This takes you back to the previous menu.'), confirm:at('Leave'), cancel:at('Stay'), icon:'leave', enterConfirms:true })
     .then(ok=>{ leaveAsking=false; if(ok && document.getElementById('quizView').classList.contains('active')) goSets(); });
 }
 function kbOptions(){ const o=document.getElementById('options'); return o ? [...o.querySelectorAll('.opt')].filter(b=>!b.disabled && b.offsetParent!==null) : []; }
@@ -4646,13 +4732,16 @@ document.addEventListener('keydown', e=>{
       const n=i<0 ? (e.key==='ArrowDown'?0:opts.length-1) : (i+(e.key==='ArrowDown'?1:-1)+opts.length)%opts.length;
       kbHighlight(opts[n]); return;
     }
-    if(e.key==='Enter' || e.key==='ArrowRight'){ if(kbAdv){ e.preventDefault(); clearKbAdvance(); goNext(); return; } }
+    const nextArrow=(window.ArabicUi && ArabicUi.active)?'ArrowLeft':'ArrowRight';
+    if(e.key==='Enter' || e.key===nextArrow){ if(kbAdv){ e.preventDefault(); clearKbAdvance(); goNext(); return; } }
     if(e.key==='Enter'){
       const hl=opts.find(b=>b.classList.contains('kb-hl'));
       if(hl){ e.preventDefault(); kbHighlight(null); selectAnswer._kb=true; try{ hl.click(); } finally { selectAnswer._kb=false; } return; }
     }
-    if(/^[1-9]$/.test(e.key)){
-      const k=+e.key-1; if(k>=opts.length) return;
+    const arDigitIdx='١٢٣٤٥٦٧٨٩'.indexOf(e.key);
+    const digitVal=/^[1-9]$/.test(e.key)?+e.key:(arDigitIdx>=0?arDigitIdx+1:0);
+    if(digitVal){
+      const k=digitVal-1; if(k>=opts.length) return;
       e.preventDefault();
       if(opts[k].classList.contains('kb-hl')){ kbHighlight(null); selectAnswer._kb=true; try{ opts[k].click(); } finally { selectAnswer._kb=false; } }
       else kbHighlight(opts[k]);
@@ -4667,7 +4756,8 @@ document.addEventListener('keydown', e=>{
   }
   if(runKeysActive() && !typing && (e.key==='ArrowLeft'||e.key==='ArrowRight')){
     e.preventDefault();
-    const dir=e.key==='ArrowRight'?1:-1;
+    const rtlNav=!!(window.ArabicUi && ArabicUi.active);
+    const dir=(e.key==='ArrowRight')?(rtlNav?-1:1):(rtlNav?1:-1);
     jumpToQuestion(current+dir, dir);
     return;
   }
@@ -4756,8 +4846,8 @@ function updatePhoneCounter(){
   if(!questions.length){ el.textContent=''; return; }
   let pos=current+1, total=questions.length;
   if(isSimpleRun()){ const g=wholeGroups(); total=g.length; const k=g.findIndex(x=>x.indexOf(current)>=0); pos=k<0?1:k+1; }
-  el.textContent=pos+' / '+total;
-  el.setAttribute('aria-label','Question '+pos+' of '+total);
+  el.textContent=arNum(pos)+' / '+arNum(total);
+  el.setAttribute('aria-label',(window.ArabicUi && ArabicUi.active)?('السؤال '+arNum(pos)+' من '+arNum(total)):('Question '+pos+' of '+total));
 }
 (function wireQuestionSwipe(){
   const host=document.getElementById('quizScreen'); if(!host) return;

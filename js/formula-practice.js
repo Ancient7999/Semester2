@@ -106,7 +106,8 @@ function appendSetsSection(host) {
     btn.innerHTML = '<div class="card-top"><span class="form-letter">Formulas</span></div><div class="card-desc-formula">Generator failed to load</div>';
     grid.appendChild(btn);
   } else {
-    FINALS_CHAPTERS.forEach(ch => {
+    const chapters = c.key ? FINALS_CHAPTERS.filter(ch => ch.id === c.key) : FINALS_CHAPTERS;
+    chapters.forEach(ch => {
       const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'card formula-card';
       btn.dataset.card = 'formulas-' + ch.id;
       const isDraft = !!(c.draft || ch.draft);

@@ -153,9 +153,11 @@ function storeKey(key, img) {
     const el = document.getElementById('studySummary');
     if (el) { el.hidden = false; el.innerHTML = '<span class="ss-label">Progress</span><span class="ss-track"><span class="ss-fill" style="width:' + (n ? Math.round(k / n * 100) : 0) + '%"></span></span><span class="ss-count">' + k + ' / ' + n + ' labels solved</span>'; }
     document.querySelectorAll('#chapterList .chapter-card').forEach(card => {
-      const ch = DATA.chapters.find(c => c.lecture === card.dataset.id); if (!ch) return;
+      const lecKey = card.dataset.lecture || card.dataset.id;
+      const ch = DATA.chapters.find(c => c.lecture === lecKey); if (!ch) return;
       const t = chapterTotals(ch);
-      const m = card.querySelector('.chapter-toggle .meta'); if (m) m.textContent = chapterMeta(ch);
+      const m = card.querySelector('.chapter-toggle .meta');
+      if (m) m.textContent = card.classList.contains('simg-notes-card') ? (t.pics + ' diagram' + (t.pics === 1 ? '' : 's') + ' · ' + t.k + ' / ' + t.n + ' solved') : chapterMeta(ch);
       const bar = card.querySelector('.chapter-progress .cp-fill'); if (bar) bar.style.width = (t.n ? Math.round(t.k / t.n * 100) : 0) + '%';
       card.querySelectorAll('.simg-index-chip').forEach(chip => {
         let kk = 0, nn = 0;
@@ -857,19 +859,88 @@ function storeKey(key, img) {
     updateSummary();
   }
 
+  let loadPromise = null;
+  async function ensureData(material) {
+    MAT = material;
+    const src = material && material.study && material.study.images;
+    if (!src) return null;
+    if (DATA && dataSrc === src) return DATA;
+    if (loadPromise && dataSrc === src) return loadPromise;
+    dataSrc = src;
+    loadPromise = (async () => {
+      const res = await fetch(src, { cache: 'no-store' });
+      if (!res.ok) throw new Error(src + ' → ' + res.status);
+      const d = await res.json();
+      HITS = {};
+      try { const hr = await fetch(src.replace(/[^/]*$/, 'hit-regions.json'), { cache: 'no-store' }); if (hr.ok) HITS = await hr.json(); } catch (e) { HITS = {}; }
+      d.chapters.forEach(c => (c.images || []).forEach(i => { if (!isSingle(i) || !i.answer) return; const tc = t => /\s/.test(String(t).trim()) ? titleCase(t) : t; i.answer = tc(i.answer); const acc = (Array.isArray(i.accept) ? i.accept : []).map(tc); [i.answer].concat(acc.slice()).forEach(t => caseVariants(t).forEach(v => { if (v !== i.answer && !acc.includes(v)) acc.push(v); })); i.accept = acc; }));
+      DATA = d;
+      return DATA;
+    })();
+    try { return await loadPromise; } finally { loadPromise = null; }
+  }
+
+  /* Preload embedded picture metadata for study-notes chapters so badges & summary populate immediately */
+  async function preload(material) {
+    const d = await ensureData(material);
+    if (!d) return;
+    document.querySelectorAll('#chapterList .chapter-card').forEach(card => {
+      const lecKey = card.dataset.lecture || '';
+      if (!lecKey) return;
+      const ch = d.chapters.find(c => !c.hidden && c.lecture === lecKey);
+      if (ch && ch.images && ch.images.length) {
+        card.classList.add('simg-chapter-card', 'simg-notes-card');
+        if (!card.querySelector('.chapter-progress')) {
+          const prog = document.createElement('div');
+          prog.className = 'chapter-progress';
+          prog.innerHTML = '<span class="cp-fill"></span>';
+          const body = card.querySelector('.chapter-body');
+          if (body) card.insertBefore(prog, body);
+        }
+      }
+    });
+    updateSummary();
+  }
+
+  /* Embed a chapter's interactive diagrams directly inside its study-notes chapter body */
+  async function mountChapter(bodyEl, material, lectureId) {
+    if (!bodyEl || !lectureId) return;
+    const d = await ensureData(material);
+    if (!d) return;
+    const ch = d.chapters.find(c => !c.hidden && c.lecture === lectureId);
+    if (!ch || !ch.images || !ch.images.length) return;
+    if (bodyEl.querySelector('.simg-embedded')) return;
+    const card = bodyEl.closest('.chapter-card');
+    if (card) card.classList.add('simg-chapter-card', 'simg-notes-card');
+    const wrap = document.createElement('section');
+    wrap.className = 'simg-embedded simg-chapter';
+    wrap.setAttribute('aria-label', 'Interactive diagrams');
+    const normal = ch.images.filter(i => !isSingle(i));
+    const ordered = normal.filter(i => counted(ch, i)).concat(normal.filter(i => !counted(ch, i)));
+    wrap.innerHTML =
+      '<div class="simg-embedded-header">'
+      + '<h2 class="simg-embedded-title">Interactive Diagrams</h2>'
+      + '<p class="simg-embedded-hint">Drag words onto the diagram (or tap a word, then its box), type labels, or switch to Labels to review.</p>'
+      + '</div>'
+      + '<div class="simg-list"></div>';
+    const list = wrap.querySelector('.simg-list');
+    ordered.forEach(img => {
+      const sec = document.createElement('section');
+      sec.className = 'simg-card' + (img.extra ? ' extra' : '');
+      list.appendChild(sec);
+      renderSection(sec, ch, img, null);
+    });
+    bodyEl.appendChild(wrap);
+    updateSummary();
+  }
+
   /* build the chapter list (same chapter cards as the notes) */
   async function build(listEl, material, opts) {
     MAT = material; opts = opts || {};
     const src = material.study.images;
     if (!DATA || dataSrc !== src) {
       listEl.innerHTML = '<p class="simg-loading">Loading pictures…</p>';
-      const res = await fetch(src, { cache: 'no-store' });
-      if (!res.ok) throw new Error(src + ' → ' + res.status);
-      DATA = await res.json(); dataSrc = src;
-      /* drop-on-the-object outlines: optional hit-regions.json beside a picture, keyed by src */
-      HITS = {};
-      try { const hr = await fetch(src.replace(/[^/]*$/, 'hit-regions.json'), { cache: 'no-store' }); if (hr.ok) HITS = await hr.json(); } catch (e) { HITS = {}; }
-      DATA.chapters.forEach(c => (c.images || []).forEach(i => { if (!isSingle(i) || !i.answer) return; const tc = t => /\s/.test(String(t).trim()) ? titleCase(t) : t; i.answer = tc(i.answer); const acc = (Array.isArray(i.accept) ? i.accept : []).map(tc); [i.answer].concat(acc.slice()).forEach(t => caseVariants(t).forEach(v => { if (v !== i.answer && !acc.includes(v)) acc.push(v); })); i.accept = acc; }));
+      await ensureData(material);
     }
     listEl.innerHTML = '';
     DATA.chapters.filter(ch => !ch.hidden).forEach(ch => {
@@ -909,7 +980,7 @@ function storeKey(key, img) {
     return c;
   }
   function chapterIds(material) { return (DATA && material && material.study && dataSrc === material.study.images) ? DATA.chapters.map(c => c.lecture) : null; }
-  window.StudyImages = { build, storeKey: STORE, chapterIds, _data: () => DATA, _matchName: (img, t) => matches(labelsOf(img)[0], t) };
+  window.StudyImages = { build, preload, mountChapter, storeKey: STORE, chapterIds, _data: () => DATA, _matchName: (img, t) => matches(labelsOf(img)[0], t) };
   addEventListener('study-prefs-changed', () => {
     document.querySelectorAll('#chapterList .simg-chyme [data-base]').forEach(el => { el.setAttribute('dur', (parseFloat(el.dataset.base) * (isBasic() ? 3 : 1)) + 's'); });
     document.querySelectorAll('#chapterList .simg-card img.simg-img').forEach(el => {

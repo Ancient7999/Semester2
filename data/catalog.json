@@ -9,178 +9,6 @@
       "subtitle": "8 subjects · Weeks 16–18",
       "materials": [
         {
-          "id": "arabic_language-finals",
-          "title": "Arabic Language",
-          "subtitle": "10 question sets · 353 questions",
-          "locked": false,
-          "draft": true,
-          "comingSoon": false,
-          "week": "Weeks 16–18",
-          "lectures": [
-            {
-              "id": "u01-language-origin",
-              "title": "نبذة تاريخية عن اللغة العربية وأصول علم اللغة",
-              "bank": "banks/Arabic-Language/units/arb-u01-language-origin.json",
-              "status": "ready",
-              "draft": true,
-              "group": "PT1"
-            },
-            {
-              "id": "u02-dictionaries-grammar-spelling",
-              "title": "الملزمة: المعاجم وعلم النحو وعلم الإملاء وعلامات الترقيم",
-              "bank": "banks/Arabic-Language/units/arb-u02-dictionaries-grammar-spelling.json",
-              "status": "ready",
-              "draft": true,
-              "group": "PT1"
-            },
-            {
-              "id": "u03-hamza-wasl-qat",
-              "title": "همزتا القطع والوصل",
-              "bank": "banks/Arabic-Language/units/arb-u03-hamza-wasl-qat.json",
-              "status": "ready",
-              "draft": true,
-              "group": "PT1"
-            },
-            {
-              "id": "u04-hamza-middle",
-              "title": "الهمزة المتوسطة",
-              "bank": "banks/Arabic-Language/units/arb-u04-hamza-middle.json",
-              "status": "ready",
-              "draft": true,
-              "group": "PT1"
-            },
-            {
-              "id": "u05-hamza-final",
-              "title": "الهمزة المتطرفة",
-              "bank": "banks/Arabic-Language/units/arb-u05-hamza-final.json",
-              "status": "ready",
-              "draft": true,
-              "group": "PT1"
-            },
-            {
-              "id": "u06-word-classes",
-              "title": "أقسام الكلمة: الاسم والفعل والحرف",
-              "bank": "banks/Arabic-Language/units/arb-u06-word-classes.json",
-              "status": "ready",
-              "draft": true,
-              "group": "PT2"
-            },
-            {
-              "id": "u07-imperative",
-              "title": "بناء فعل الأمر",
-              "bank": "banks/Arabic-Language/units/arb-u07-imperative.json",
-              "status": "ready",
-              "draft": true,
-              "group": "PT2"
-            },
-            {
-              "id": "u08-present-tense",
-              "title": "الفعل المضارع: إعرابه وبناؤه",
-              "bank": "banks/Arabic-Language/units/arb-u08-present-tense.json",
-              "status": "ready",
-              "draft": true,
-              "group": "PT2"
-            },
-            {
-              "id": "u09-subject",
-              "title": "الفاعل",
-              "bank": "banks/Arabic-Language/units/arb-u09-subject.json",
-              "status": "ready",
-              "draft": true,
-              "group": "PT2"
-            },
-            {
-              "id": "u10-object",
-              "title": "المفعول به",
-              "bank": "banks/Arabic-Language/units/arb-u10-object.json",
-              "status": "ready",
-              "draft": true,
-              "group": "PT2"
-            }
-          ],
-          "study": {
-            "title": "Study notes · Arabic Language",
-            "chapters": [
-              {
-                "id": "01-language-origin",
-                "src": "content/Arabic-Language/01-language-origin.md",
-                "title": "01 — نبذة تاريخية عن اللغة العربية وأصول علم اللغة",
-                "meta": "",
-                "lecture": "u01-language-origin"
-              },
-              {
-                "id": "02-dictionaries-grammar-spelling",
-                "src": "content/Arabic-Language/02-dictionaries-grammar-spelling.md",
-                "title": "02 — المعاجم وعلم النحو وعلم الإملاء وعلامات الترقيم",
-                "meta": "",
-                "lecture": "u02-dictionaries-grammar-spelling"
-              },
-              {
-                "id": "03-hamza-wasl-qat",
-                "src": "content/Arabic-Language/03-hamza-wasl-qat.md",
-                "title": "03 — همزتا القطع والوصل",
-                "meta": "",
-                "lecture": "u03-hamza-wasl-qat"
-              },
-              {
-                "id": "04-hamza-middle",
-                "src": "content/Arabic-Language/04-hamza-middle.md",
-                "title": "04 — الهمزة المتوسطة",
-                "meta": "",
-                "lecture": "u04-hamza-middle"
-              },
-              {
-                "id": "05-hamza-final",
-                "src": "content/Arabic-Language/05-hamza-final.md",
-                "title": "05 — الهمزة المتطرفة",
-                "meta": "",
-                "lecture": "u05-hamza-final"
-              },
-              {
-                "id": "06-word-classes",
-                "src": "content/Arabic-Language/06-word-classes.md",
-                "title": "06 — أقسام الكلمة: الاسم والفعل والحرف",
-                "meta": "",
-                "lecture": "u06-word-classes"
-              },
-              {
-                "id": "07-imperative",
-                "src": "content/Arabic-Language/07-imperative.md",
-                "title": "07 — بناء فعل الأمر",
-                "meta": "",
-                "lecture": "u07-imperative"
-              },
-              {
-                "id": "08-present-tense",
-                "src": "content/Arabic-Language/08-present-tense.md",
-                "title": "08 — الفعل المضارع: إعرابه وبناؤه",
-                "meta": "",
-                "lecture": "u08-present-tense"
-              },
-              {
-                "id": "09-subject",
-                "src": "content/Arabic-Language/09-subject.md",
-                "title": "09 — الفاعل",
-                "meta": "",
-                "lecture": "u09-subject"
-              },
-              {
-                "id": "10-object",
-                "src": "content/Arabic-Language/10-object.md",
-                "title": "10 — المفعول به",
-                "meta": "",
-                "lecture": "u10-object"
-              },
-              {
-                "id": "cheat-sheet",
-                "src": "content/Arabic-Language/Cheat Sheet.md",
-                "title": "اللغة العربية — Cheat Sheet (ملخص سريع)",
-                "meta": ""
-              }
-            ]
-          }
-        },
-        {
           "id": "biology-finals",
           "title": "Biology",
           "subtitle": "12 question sets · 623 questions",
@@ -286,8 +114,10 @@
               "group": "FINALS_ONLY"
             }
           ],
+          "studyKey": "medterm/biology-pictures",
           "study": {
             "title": "Study notes · Biology",
+            "images": "banks/Biology/study/study-images.json",
             "chapters": [
               {
                 "id": "01-chapter-1-themes-of-life",
@@ -383,82 +213,177 @@
           }
         },
         {
-          "id": "biology-pictures",
-          "title": "Picture Study",
-          "subtitle": "Label the diagrams · Biology",
+          "id": "arabic_language-finals",
+          "title": "اللغة العربية",
+          "subtitle": "10 مجموعات أسئلة · 353 سؤالاً",
           "locked": false,
           "draft": true,
           "comingSoon": false,
-          "hidden": true,
-          "study": {
-            "title": "Picture Study · Biology",
-            "images": "banks/Biology/study/study-images.json"
-          },
+          "week": "الأسبوع 16–18",
           "lectures": [
             {
-              "id": "ch01",
-              "title": "ch01",
-              "bank": null,
+              "id": "u01-language-origin",
+              "title": "نبذة تاريخية عن اللغة العربية وأصول علم اللغة",
+              "bank": "banks/Arabic-Language/units/arb-u01-language-origin.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "الاختبار الدوري الأول"
             },
             {
-              "id": "ch06",
-              "title": "ch06",
-              "bank": null,
+              "id": "u02-dictionaries-grammar-spelling",
+              "title": "الملزمة: المعاجم وعلم النحو وعلم الإملاء وعلامات الترقيم",
+              "bank": "banks/Arabic-Language/units/arb-u02-dictionaries-grammar-spelling.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "الاختبار الدوري الأول"
             },
             {
-              "id": "ch07",
-              "title": "ch07",
-              "bank": null,
+              "id": "u03-hamza-wasl-qat",
+              "title": "همزتا القطع والوصل",
+              "bank": "banks/Arabic-Language/units/arb-u03-hamza-wasl-qat.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "الاختبار الدوري الأول"
             },
             {
-              "id": "ch08",
-              "title": "ch08",
-              "bank": null,
+              "id": "u04-hamza-middle",
+              "title": "الهمزة المتوسطة",
+              "bank": "banks/Arabic-Language/units/arb-u04-hamza-middle.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "الاختبار الدوري الأول"
             },
             {
-              "id": "ch09",
-              "title": "ch09",
-              "bank": null,
+              "id": "u05-hamza-final",
+              "title": "الهمزة المتطرفة",
+              "bank": "banks/Arabic-Language/units/arb-u05-hamza-final.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "الاختبار الدوري الأول"
             },
             {
-              "id": "ch12",
-              "title": "ch12",
-              "bank": null,
+              "id": "u06-word-classes",
+              "title": "أقسام الكلمة: الاسم والفعل والحرف",
+              "bank": "banks/Arabic-Language/units/arb-u06-word-classes.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "الاختبار الدوري الثاني"
             },
             {
-              "id": "ch13",
-              "title": "ch13",
-              "bank": null,
+              "id": "u07-imperative",
+              "title": "بناء فعل الأمر",
+              "bank": "banks/Arabic-Language/units/arb-u07-imperative.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "الاختبار الدوري الثاني"
             },
             {
-              "id": "ch05",
-              "title": "ch05",
-              "bank": null,
+              "id": "u08-present-tense",
+              "title": "الفعل المضارع: إعرابه وبناؤه",
+              "bank": "banks/Arabic-Language/units/arb-u08-present-tense.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "الاختبار الدوري الثاني"
             },
             {
-              "id": "ch14",
-              "title": "ch14",
-              "bank": null,
+              "id": "u09-subject",
+              "title": "الفاعل",
+              "bank": "banks/Arabic-Language/units/arb-u09-subject.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "الاختبار الدوري الثاني"
+            },
+            {
+              "id": "u10-object",
+              "title": "المفعول به",
+              "bank": "banks/Arabic-Language/units/arb-u10-object.json",
+              "status": "ready",
+              "draft": true,
+              "group": "الاختبار الدوري الثاني"
             }
-          ]
+          ],
+          "study": {
+            "title": "ملاحظات الدراسة · اللغة العربية",
+            "chapters": [
+              {
+                "id": "01-language-origin",
+                "src": "content/Arabic-Language/01-language-origin.md",
+                "title": "01 — نبذة تاريخية عن اللغة العربية وأصول علم اللغة",
+                "meta": "",
+                "lecture": "u01-language-origin"
+              },
+              {
+                "id": "02-dictionaries-grammar-spelling",
+                "src": "content/Arabic-Language/02-dictionaries-grammar-spelling.md",
+                "title": "02 — المعاجم وعلم النحو وعلم الإملاء وعلامات الترقيم",
+                "meta": "",
+                "lecture": "u02-dictionaries-grammar-spelling"
+              },
+              {
+                "id": "03-hamza-wasl-qat",
+                "src": "content/Arabic-Language/03-hamza-wasl-qat.md",
+                "title": "03 — همزتا القطع والوصل",
+                "meta": "",
+                "lecture": "u03-hamza-wasl-qat"
+              },
+              {
+                "id": "04-hamza-middle",
+                "src": "content/Arabic-Language/04-hamza-middle.md",
+                "title": "04 — الهمزة المتوسطة",
+                "meta": "",
+                "lecture": "u04-hamza-middle"
+              },
+              {
+                "id": "05-hamza-final",
+                "src": "content/Arabic-Language/05-hamza-final.md",
+                "title": "05 — الهمزة المتطرفة",
+                "meta": "",
+                "lecture": "u05-hamza-final"
+              },
+              {
+                "id": "06-word-classes",
+                "src": "content/Arabic-Language/06-word-classes.md",
+                "title": "06 — أقسام الكلمة: الاسم والفعل والحرف",
+                "meta": "",
+                "lecture": "u06-word-classes"
+              },
+              {
+                "id": "07-imperative",
+                "src": "content/Arabic-Language/07-imperative.md",
+                "title": "07 — بناء فعل الأمر",
+                "meta": "",
+                "lecture": "u07-imperative"
+              },
+              {
+                "id": "08-present-tense",
+                "src": "content/Arabic-Language/08-present-tense.md",
+                "title": "08 — الفعل المضارع: إعرابه وبناؤه",
+                "meta": "",
+                "lecture": "u08-present-tense"
+              },
+              {
+                "id": "09-subject",
+                "src": "content/Arabic-Language/09-subject.md",
+                "title": "09 — الفاعل",
+                "meta": "",
+                "lecture": "u09-subject"
+              },
+              {
+                "id": "10-object",
+                "src": "content/Arabic-Language/10-object.md",
+                "title": "10 — المفعول به",
+                "meta": "",
+                "lecture": "u10-object"
+              },
+              {
+                "id": "cheat-sheet",
+                "src": "content/Arabic-Language/Cheat Sheet.md",
+                "title": "اللغة العربية — Cheat Sheet (ملخص سريع)",
+                "meta": ""
+              }
+            ]
+          },
+          "lang": "ar"
         },
         {
           "id": "chemistry_general-finals",
@@ -1075,104 +1000,104 @@
         },
         {
           "id": "communication_skills-finals",
-          "title": "Communication Skills",
-          "subtitle": "11 question sets · 327 questions",
+          "title": "مهارات الاتصال",
+          "subtitle": "11 مجموعة أسئلة · 327 سؤالاً",
           "locked": false,
           "draft": true,
           "comingSoon": false,
-          "week": "Weeks 16–18",
+          "week": "الأسبوع 16–18",
           "lectures": [
             {
               "id": "lec01-02",
-              "title": "Lectures 1–2 – مقدمة في الاتصال",
+              "title": "المحاضرتان 1–2 —مقدمة في الاتصال",
               "bank": "banks/Communication-Skills/units/com-lec01-02-intro-to-communication.json",
               "status": "ready",
               "draft": true,
-              "group": "PT1"
+              "group": "الاختبار الدوري الأول"
             },
             {
               "id": "lec03",
-              "title": "Lecture 3 – الاتصال مع الذات",
+              "title": "المحاضرة 3 —الاتصال مع الذات",
               "bank": "banks/Communication-Skills/units/com-lec03-self-communication.json",
               "status": "ready",
               "draft": true,
-              "group": "PT1"
+              "group": "الاختبار الدوري الأول"
             },
             {
               "id": "lec04",
-              "title": "Lecture 4 – مهارات الاستقبال: الإنصات",
+              "title": "المحاضرة 4 —مهارات الاستقبال: الإنصات",
               "bank": "banks/Communication-Skills/units/com-lec04-listening.json",
               "status": "ready",
               "draft": true,
-              "group": "PT1"
+              "group": "الاختبار الدوري الأول"
             },
             {
               "id": "lec05",
-              "title": "Lecture 5 – مهارات الاستقبال: القراءة",
+              "title": "المحاضرة 5 —مهارات الاستقبال: القراءة",
               "bank": "banks/Communication-Skills/units/com-lec05-reading.json",
               "status": "ready",
               "draft": true,
-              "group": "PT1"
+              "group": "الاختبار الدوري الأول"
             },
             {
               "id": "lec06",
-              "title": "Lecture 6 – مهارات الإرسال: التحدث والإلقاء",
+              "title": "المحاضرة 6 —مهارات الإرسال: التحدث والإلقاء",
               "bank": "banks/Communication-Skills/units/com-lec06-speaking-delivery.json",
               "status": "ready",
               "draft": true,
-              "group": "PT1"
+              "group": "الاختبار الدوري الأول"
             },
             {
               "id": "lec07",
-              "title": "Lecture 7 – مهارات الإرسال: إعداد العروض التقديمية",
+              "title": "المحاضرة 7 —مهارات الإرسال: إعداد العروض التقديمية",
               "bank": "banks/Communication-Skills/units/com-lec07-presentation-prep.json",
               "status": "ready",
               "draft": true,
-              "group": "PT1"
+              "group": "الاختبار الدوري الأول"
             },
             {
               "id": "lec08",
-              "title": "Lecture 8 – مهارات الإرسال: الكتابة",
+              "title": "المحاضرة 8 —مهارات الإرسال: الكتابة",
               "bank": "banks/Communication-Skills/units/com-lec08-writing.json",
               "status": "ready",
               "draft": true,
-              "group": "PT2"
+              "group": "الاختبار الدوري الثاني"
             },
             {
               "id": "lec09",
-              "title": "Lecture 9 – الاتصال غير الكلامي",
+              "title": "المحاضرة 9 —الاتصال غير الكلامي",
               "bank": "banks/Communication-Skills/units/com-lec09-nonverbal-communication.json",
               "status": "ready",
               "draft": true,
-              "group": "PT2"
+              "group": "الاختبار الدوري الثاني"
             },
             {
               "id": "lec10",
-              "title": "Lecture 10 – مهارة الحوار",
+              "title": "المحاضرة 10 —مهارة الحوار",
               "bank": "banks/Communication-Skills/units/com-lec10-dialogue.json",
               "status": "ready",
               "draft": true,
-              "group": "PT2"
+              "group": "الاختبار الدوري الثاني"
             },
             {
               "id": "lec11",
-              "title": "Lecture 11 – مهارة الإقناع",
+              "title": "المحاضرة 11 —مهارة الإقناع",
               "bank": "banks/Communication-Skills/units/com-lec11-persuasion.json",
               "status": "ready",
               "draft": true,
-              "group": "FINALS_ONLY"
+              "group": "النهائي"
             },
             {
               "id": "lec12",
-              "title": "Lecture 12 – مهارات الاتصال في بيئة العمل",
+              "title": "المحاضرة 12 —مهارات الاتصال في بيئة العمل",
               "bank": "banks/Communication-Skills/units/com-lec12-workplace-communication.json",
               "status": "ready",
               "draft": true,
-              "group": "FINALS_ONLY"
+              "group": "النهائي"
             }
           ],
           "study": {
-            "title": "Study notes · Communication Skills",
+            "title": "ملاحظات الدراسة · مهارات الاتصال",
             "chapters": [
               {
                 "id": "01-intro-to-communication",
@@ -1258,7 +1183,8 @@
                 "meta": ""
               }
             ]
-          }
+          },
+          "lang": "ar"
         },
         {
           "id": "english_for_medicine-finals",
@@ -1441,12 +1367,12 @@
         },
         {
           "id": "islamic_ethics-finals",
-          "title": "Islamic Ethics",
-          "subtitle": "4 question sets · 220 questions",
+          "title": "الأخلاق الإسلامية وآداب المهنة",
+          "subtitle": "4 مجموعات أسئلة · 220 سؤالاً",
           "locked": false,
           "draft": true,
           "comingSoon": false,
-          "week": "Weeks 16–18",
+          "week": "الأسبوع 16–18",
           "lectures": [
             {
               "id": "topic01",
@@ -1454,7 +1380,7 @@
               "bank": "banks/Islamic-Ethics/units/eth-topic01-definition-place-of-character.json",
               "status": "ready",
               "draft": true,
-              "group": "PT1"
+              "group": "الاختبار الدوري الأول"
             },
             {
               "id": "topic02",
@@ -1462,7 +1388,7 @@
               "bank": "banks/Islamic-Ethics/units/eth-topic02-characteristics-of-islamic-morals.json",
               "status": "ready",
               "draft": true,
-              "group": "PT1"
+              "group": "الاختبار الدوري الأول"
             },
             {
               "id": "topic03",
@@ -1470,7 +1396,7 @@
               "bank": "banks/Islamic-Ethics/units/eth-topic03-foundations-of-the-moral-system.json",
               "status": "ready",
               "draft": true,
-              "group": "PT1"
+              "group": "الاختبار الدوري الأول"
             },
             {
               "id": "topic04",
@@ -1478,11 +1404,11 @@
               "bank": "banks/Islamic-Ethics/units/eth-topic04-means-of-acquiring-morals.json",
               "status": "ready",
               "draft": true,
-              "group": "PT1"
+              "group": "الاختبار الدوري الأول"
             }
           ],
           "study": {
-            "title": "Study notes · Islamic Ethics",
+            "title": "ملاحظات الدراسة · الأخلاق الإسلامية وآداب المهنة",
             "chapters": [
               {
                 "id": "01-definition-place-of-character",
@@ -1519,7 +1445,8 @@
                 "meta": ""
               }
             ]
-          }
+          },
+          "lang": "ar"
         }
       ]
     }

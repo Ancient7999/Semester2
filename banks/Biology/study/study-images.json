@@ -6,204 +6,306 @@
    "images": [
     {
      "id": "levels-of-organisation",
-     "title": "The ten levels of biological organisation",
-     "alt": "The ten levels of biological organisation",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/levels-of-organisation-labeled.svg",
-     "blank": "banks/Biology/study/blank/levels-of-organisation-blank.svg",
+     "title": "Levels of biological organisation",
+     "caption": "Life is organized in a hierarchy from atoms and molecules up through organelles, cells, tissues, organs, organ systems, organisms, populations, communities, ecosystems, and the biosphere. New emergent properties arise at each level.",
+     "alt": "Circular hierarchy diagram showing the levels of biological organisation from atoms and molecules through cells, tissues, organs, organisms, populations, communities, ecosystems, and the biosphere.",
+     "kind": "labeled-diagram",
+     "width": 1200,
+     "height": 800,
+     "credit": "explorebiology (XBio), via Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Hierarchical_Structure.png",
+     "labeled": "banks/Biology/study/img/levels-of-organisation-labeled.png",
+     "blank": "banks/Biology/study/img/levels-of-organisation-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "biosphere",
+       "id": "L1",
+       "answer": "Atoms",
        "accept": [
-        "biosphere (all life + all places where life exists)"
+        "atom"
        ],
-       "x": 9.22,
-       "y": 16.43,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 10.94,
-        "y": 19.05
-       }
+       "x": 1.17,
+       "y": 11.0,
+       "w": 16.33,
+       "h": 6.5
       },
       {
-       "id": "B",
-       "answer": "community",
+       "id": "L2",
+       "answer": "Molecules",
        "accept": [
-        "community (all populations in an ecosystem)"
+        "molecule"
        ],
-       "x": 9.22,
-       "y": 28.81,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 10.94,
-        "y": 31.43
-       }
+       "x": 1.17,
+       "y": 26.5,
+       "w": 16.33,
+       "h": 6.5
       },
       {
-       "id": "C",
-       "answer": "organism",
+       "id": "L3",
+       "answer": "Organelles",
        "accept": [
-        "organism (an individual living thing)"
+        "organelle"
        ],
-       "x": 9.22,
-       "y": 41.19,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 10.94,
-        "y": 43.81
-       }
+       "x": 1.17,
+       "y": 42.0,
+       "w": 16.33,
+       "h": 6.5
       },
       {
-       "id": "D",
-       "answer": "cells",
+       "id": "L4",
+       "answer": "Cells",
        "accept": [
-        "cells (fundamental unit of structure & function)"
+        "cell"
        ],
-       "x": 85.78,
-       "y": 68.81,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 87.5,
-        "y": 71.43
-       }
+       "x": 1.17,
+       "y": 57.5,
+       "w": 16.33,
+       "h": 6.5
       },
       {
-       "id": "E",
-       "answer": "organelles",
+       "id": "L5",
+       "answer": "Tissues",
        "accept": [
-        "organelles (functional components of cells)"
+        "tissue"
        ],
-       "x": 85.78,
-       "y": 62.14,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 87.5,
-        "y": 64.76
-       }
+       "x": 1.17,
+       "y": 73.0,
+       "w": 16.33,
+       "h": 6.5
       },
       {
-       "id": "F",
-       "answer": "molecules",
+       "id": "L6",
+       "answer": "Organs",
        "accept": [
-        "molecules (e.g. chlorophyll)"
+        "organ"
        ],
-       "x": 85.78,
-       "y": 55.48,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 87.5,
-        "y": 58.1
-       }
+       "x": 1.17,
+       "y": 88.75,
+       "w": 16.33,
+       "h": 6.5
+      },
+      {
+       "id": "L7",
+       "answer": "Biosphere",
+       "accept": [
+        "the biosphere"
+       ],
+       "x": 82.5,
+       "y": 11.0,
+       "w": 16.33,
+       "h": 6.5
+      },
+      {
+       "id": "L8",
+       "answer": "Ecosystems",
+       "accept": [
+        "ecosystem"
+       ],
+       "x": 82.5,
+       "y": 26.5,
+       "w": 16.33,
+       "h": 6.5
+      },
+      {
+       "id": "L9",
+       "answer": "Communities",
+       "accept": [
+        "community"
+       ],
+       "x": 82.5,
+       "y": 42.0,
+       "w": 16.33,
+       "h": 6.5
+      },
+      {
+       "id": "L10",
+       "answer": "Populations",
+       "accept": [
+        "population"
+       ],
+       "x": 82.5,
+       "y": 57.5,
+       "w": 16.33,
+       "h": 6.5
+      },
+      {
+       "id": "L11",
+       "answer": "Organisms",
+       "accept": [
+        "organism"
+       ],
+       "x": 82.5,
+       "y": 73.0,
+       "w": 16.33,
+       "h": 6.5
+      },
+      {
+       "id": "L12",
+       "answer": "Organ systems",
+       "accept": [
+        "organ system",
+        "organs and organ systems"
+       ],
+       "x": 82.5,
+       "y": 88.75,
+       "w": 16.33,
+       "h": 6.5
       }
      ]
     },
     {
      "id": "gene-to-protein",
      "title": "Gene expression: DNA → protein",
-     "alt": "Gene expression: DNA → protein",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/gene-to-protein-labeled.svg",
-     "blank": "banks/Biology/study/blank/gene-to-protein-blank.svg",
+     "caption": "Inside the nucleus, a gene on DNA is transcribed into messenger RNA (mRNA). The mRNA exits to the cytoplasm, where ribosomes (made of rRNA and protein) translate its codons into a polypeptide using amino-acid-carrying tRNA molecules.",
+     "alt": "Diagram of eukaryotic gene expression showing transcription of DNA into mRNA inside the nucleus and translation of mRNA into a protein by a ribosome and tRNA in the cytoplasm.",
+     "kind": "labeled-diagram",
+     "width": 1200,
+     "height": 840,
+     "credit": "NHS National Genetics and Genomics Education Centre, via Wikimedia Commons",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basic_diagram_of_locations_of_gene_expression.jpg",
+     "labeled": "banks/Biology/study/img/gene-to-protein-labeled.png",
+     "blank": "banks/Biology/study/img/gene-to-protein-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "DNA (the gene",
+       "id": "L1",
+       "answer": "DNA",
        "accept": [
-        "DNA (the gene — information source)"
+        "DNA (the gene)",
+        "gene"
        ],
-       "x": 16.25,
-       "y": 14.05,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 1.5,
+       "y": 5.0,
+       "w": 15.42,
+       "h": 5.71,
        "anchor": {
-        "x": 17.97,
-        "y": 16.67
+        "x": 40.0,
+        "y": 23.21
        }
       },
       {
-       "id": "B",
-       "answer": "transcription",
+       "id": "L2",
+       "answer": "Transcription",
        "accept": [
-        "transcription (DNA sequence → a specific mRNA)"
+        "RNA synthesis"
        ],
-       "x": 29.53,
-       "y": 14.05,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 1.5,
+       "y": 30.48,
+       "w": 16.25,
+       "h": 5.71,
        "anchor": {
-        "x": 31.25,
-        "y": 16.67
+        "x": 37.58,
+        "y": 39.76
        }
       },
       {
-       "id": "C",
-       "answer": "translation",
-       "accept": [
-        "translation (mRNA → a protein; linked amino acids, on ribosomes)"
-       ],
-       "x": 57.66,
-       "y": 14.05,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 59.38,
-        "y": 16.67
-       }
-      },
-      {
-       "id": "D",
+       "id": "L3",
        "answer": "mRNA",
        "accept": [
-        "mRNA (carries instructions to the ribosome)"
+        "messenger RNA"
        ],
-       "x": 44.38,
-       "y": 39.05,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 1.5,
+       "y": 57.38,
+       "w": 15.42,
+       "h": 5.71,
        "anchor": {
-        "x": 46.09,
-        "y": 41.67
+        "x": 40.0,
+        "y": 62.62
        }
       },
       {
-       "id": "E",
+       "id": "L4",
+       "answer": "Translation",
+       "accept": [
+        "protein synthesis"
+       ],
+       "x": 1.5,
+       "y": 72.38,
+       "w": 16.25,
+       "h": 5.71,
+       "anchor": {
+        "x": 47.75,
+        "y": 79.52
+       }
+      },
+      {
+       "id": "L5",
+       "answer": "Protein",
+       "accept": [
+        "polypeptide",
+        "polypeptide chain",
+        "amino acid chain"
+       ],
+       "x": 1.5,
+       "y": 82.62,
+       "w": 15.42,
+       "h": 5.71,
+       "anchor": {
+        "x": 39.17,
+        "y": 72.26
+       }
+      },
+      {
+       "id": "L6",
+       "answer": "Ribosome",
+       "accept": [
+        "rRNA",
+        "ribosome (rRNA)"
+       ],
+       "x": 1.5,
+       "y": 92.14,
+       "w": 16.25,
+       "h": 5.71,
+       "anchor": {
+        "x": 47.75,
+        "y": 82.5
+       }
+      },
+      {
+       "id": "L7",
+       "answer": "Nucleus",
+       "accept": [
+        "nuclear envelope"
+       ],
+       "x": 80.67,
+       "y": 5.0,
+       "w": 16.5,
+       "h": 5.71,
+       "anchor": {
+        "x": 62.67,
+        "y": 22.74
+       }
+      },
+      {
+       "id": "L8",
+       "answer": "Cytoplasm",
+       "accept": [
+        "cytosol"
+       ],
+       "x": 81.67,
+       "y": 17.62,
+       "w": 16.5,
+       "h": 5.71,
+       "anchor": {
+        "x": 73.58,
+        "y": 34.64
+       }
+      },
+      {
+       "id": "L9",
        "answer": "tRNA",
        "accept": [
-        "tRNA (carries amino acids; ~80 nucleotides)"
+        "transfer RNA"
        ],
-       "x": 45.94,
-       "y": 54.52,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 81.67,
+       "y": 74.05,
+       "w": 15.42,
+       "h": 5.71,
        "anchor": {
-        "x": 47.66,
-        "y": 57.14
-       }
-      },
-      {
-       "id": "F",
-       "answer": "rRNA",
-       "accept": [
-        "rRNA (part of the ribosome structure)"
-       ],
-       "x": 67.81,
-       "y": 54.52,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 69.53,
-        "y": 57.14
+        "x": 70.08,
+        "y": 72.74
        }
       }
      ]
@@ -216,133 +318,166 @@
     {
      "id": "animal-cell",
      "title": "The eukaryotic animal cell",
-     "alt": "The eukaryotic animal cell",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/animal-cell-labeled.svg",
-     "blank": "banks/Biology/study/blank/animal-cell-blank.svg",
+     "caption": "Eukaryotic animal cells enclose their DNA in a double-membraned nucleus containing the nucleolus. Secretory proteins are synthesized on rough ER and sorted by the Golgi apparatus; smooth ER makes lipids and detoxifies; mitochondria generate ATP; lysosomes digest macromolecules; peroxisomes break down H₂O₂; and centrioles organize the mitotic spindle.",
+     "alt": "Cutaway diagram of a eukaryotic animal cell showing the nucleus, nucleolus, rough and smooth endoplasmic reticulum, Golgi apparatus, mitochondrion, lysosome, peroxisome, centrioles, and plasma membrane.",
+     "kind": "labeled-diagram",
+     "width": 1280,
+     "height": 860,
+     "credit": "LadyofHats (Mariana Ruiz Villarreal), via Wikimedia Commons",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Animal_cell_structure_en.svg",
+     "labeled": "banks/Biology/study/img/animal-cell-labeled.png",
+     "blank": "banks/Biology/study/img/animal-cell-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "nucleus",
+       "id": "L1",
+       "answer": "Nucleus",
        "accept": [
-        "nucleus (double membrane + nucleolus)"
+        "nuclear envelope"
        ],
-       "x": 9.69,
-       "y": 20.48,
-       "w": 3.12,
-       "h": 4.76,
+       "x": 1.25,
+       "y": 8.14,
+       "w": 16.41,
+       "h": 5.81,
        "anchor": {
-        "x": 11.25,
-        "y": 22.86
+        "x": 47.66,
+        "y": 36.98
        }
       },
       {
-       "id": "B",
-       "answer": "rough ER",
-       "accept": [
-        "rough ER (ribosomes on the surface; secretory proteins)"
-       ],
-       "x": 9.69,
-       "y": 35.71,
-       "w": 3.12,
-       "h": 4.76,
+       "id": "L2",
+       "answer": "Nucleolus",
+       "accept": [],
+       "x": 1.25,
+       "y": 20.35,
+       "w": 16.41,
+       "h": 5.81,
        "anchor": {
-        "x": 11.25,
-        "y": 38.1
+        "x": 47.27,
+        "y": 40.35
        }
       },
       {
-       "id": "C",
-       "answer": "lysosome",
-       "accept": [
-        "lysosome (digestion / breakdown)"
-       ],
-       "x": 9.69,
-       "y": 52.38,
-       "w": 3.12,
-       "h": 4.76,
-       "anchor": {
-        "x": 11.25,
-        "y": 54.76
-       }
-      },
-      {
-       "id": "D",
-       "answer": "centriole",
-       "accept": [
-        "centriole (nine triplet microtubules in a ring)"
-       ],
-       "x": 9.69,
-       "y": 67.14,
-       "w": 3.12,
-       "h": 4.76,
-       "anchor": {
-        "x": 11.25,
-        "y": 69.52
-       }
-      },
-      {
-       "id": "E",
-       "answer": "mitochondrion",
-       "accept": [
-        "mitochondrion (ATP factory)"
-       ],
-       "x": 87.19,
-       "y": 20.48,
-       "w": 3.12,
-       "h": 4.76,
-       "anchor": {
-        "x": 88.75,
-        "y": 22.86
-       }
-      },
-      {
-       "id": "F",
+       "id": "L3",
        "answer": "Golgi apparatus",
        "accept": [
-        "Golgi apparatus (cis face in, trans face out; sorts & secretes)"
+        "Golgi body",
+        "Golgi complex",
+        "Golgi"
        ],
-       "x": 87.19,
-       "y": 35.71,
-       "w": 3.12,
-       "h": 4.76,
+       "x": 1.25,
+       "y": 34.88,
+       "w": 16.41,
+       "h": 5.81,
        "anchor": {
-        "x": 88.75,
-        "y": 38.1
+        "x": 38.2,
+        "y": 38.84
        }
       },
       {
-       "id": "G",
-       "answer": "smooth ER",
+       "id": "L4",
+       "answer": "Rough ER",
        "accept": [
-        "smooth ER (lipids, Ca²⁺ storage, detox)",
-        "smooth ER (lipids, Ca²+ storage, detox)"
+        "rough endoplasmic reticulum",
+        "RER"
        ],
-       "x": 87.19,
-       "y": 52.38,
-       "w": 3.12,
-       "h": 4.76,
+       "x": 1.25,
+       "y": 50.0,
+       "w": 16.41,
+       "h": 5.81,
        "anchor": {
-        "x": 88.75,
-        "y": 54.76
+        "x": 41.95,
+        "y": 42.56
        }
       },
       {
-       "id": "H",
-       "answer": "peroxisome",
+       "id": "L5",
+       "answer": "Smooth ER",
        "accept": [
-        "peroxisome (H₂O₂ → H₂O + O₂)",
-        "peroxisome (H2O2 → H2O + O2)"
+        "smooth endoplasmic reticulum",
+        "SER"
        ],
-       "x": 87.19,
-       "y": 67.14,
-       "w": 3.12,
-       "h": 4.76,
+       "x": 1.25,
+       "y": 65.12,
+       "w": 16.41,
+       "h": 5.81,
        "anchor": {
-        "x": 88.75,
-        "y": 69.52
+        "x": 43.52,
+        "y": 49.3
+       }
+      },
+      {
+       "id": "L6",
+       "answer": "Plasma membrane",
+       "accept": [
+        "cell membrane"
+       ],
+       "x": 82.34,
+       "y": 8.14,
+       "w": 16.41,
+       "h": 5.81,
+       "anchor": {
+        "x": 64.61,
+        "y": 25.7
+       }
+      },
+      {
+       "id": "L7",
+       "answer": "Peroxisome",
+       "accept": [],
+       "x": 82.34,
+       "y": 21.51,
+       "w": 16.41,
+       "h": 5.81,
+       "anchor": {
+        "x": 56.48,
+        "y": 34.88
+       }
+      },
+      {
+       "id": "L8",
+       "answer": "Lysosome",
+       "accept": [],
+       "x": 82.34,
+       "y": 34.88,
+       "w": 16.41,
+       "h": 5.81,
+       "anchor": {
+        "x": 62.58,
+        "y": 36.05
+       }
+      },
+      {
+       "id": "L9",
+       "answer": "Mitochondrion",
+       "accept": [
+        "mitochondria"
+       ],
+       "x": 82.34,
+       "y": 48.84,
+       "w": 16.41,
+       "h": 5.81,
+       "anchor": {
+        "x": 63.83,
+        "y": 40.0
+       }
+      },
+      {
+       "id": "L10",
+       "answer": "Centrioles",
+       "accept": [
+        "centriole",
+        "centrosome",
+        "centrosome (centrioles)"
+       ],
+       "x": 82.34,
+       "y": 64.53,
+       "w": 16.41,
+       "h": 5.81,
+       "anchor": {
+        "x": 55.55,
+        "y": 48.26
        }
       }
      ]
@@ -355,131 +490,141 @@
     {
      "id": "plasma-membrane",
      "title": "The plasma membrane (fluid mosaic model)",
-     "alt": "The plasma membrane (fluid mosaic model)",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/plasma-membrane-labeled.svg",
-     "blank": "banks/Biology/study/blank/plasma-membrane-blank.svg",
+     "caption": "The fluid mosaic model describes a phospholipid bilayer (hydrophilic heads outward, hydrophobic tails inward) embedded with integral and channel proteins, peripheral proteins on the surface, cholesterol to buffer fluidity, and glycolipids/glycoproteins for cell–cell recognition.",
+     "alt": "Fluid mosaic model of the plasma membrane showing the phospholipid bilayer, channel protein, integral protein, peripheral protein, cholesterol, glycolipid, and glycoprotein.",
+     "kind": "labeled-diagram",
+     "width": 1280,
+     "height": 760,
+     "credit": "LadyofHats (Mariana Ruiz Villarreal), blank adaptation by Masur, via Wikimedia Commons",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cell_membrane_detailed_diagram_blank.svg",
+     "labeled": "banks/Biology/study/img/plasma-membrane-labeled.png",
+     "blank": "banks/Biology/study/img/plasma-membrane-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "channel protein",
+       "id": "L1",
+       "answer": "Channel protein",
        "accept": [
-        "channel protein (transmembrane pore)"
+        "transport protein",
+        "protein channel"
        ],
-       "x": 7.66,
-       "y": 9.76,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 1.72,
+       "y": 2.89,
+       "w": 18.36,
+       "h": 6.58,
        "anchor": {
-        "x": 9.38,
-        "y": 12.38
+        "x": 10.47,
+        "y": 45.92
        }
       },
       {
-       "id": "B",
-       "answer": "phospholipid head",
+       "id": "L2",
+       "answer": "Glycolipid",
        "accept": [
-        "phospholipid head (hydrophilic)"
+        "carbohydrate chain",
+        "carbohydrate chain (glycolipid)",
+        "oligosaccharide"
        ],
-       "x": 7.66,
-       "y": 33.1,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 22.27,
+       "y": 2.89,
+       "w": 18.36,
+       "h": 6.58,
        "anchor": {
-        "x": 9.38,
-        "y": 35.71
+        "x": 24.06,
+        "y": 35.26
        }
       },
       {
-       "id": "C",
-       "answer": "phospholipid tail",
+       "id": "L3",
+       "answer": "Glycoprotein",
        "accept": [
-        "phospholipid tail (hydrophobic)"
+        "carbohydrate chain on protein"
        ],
-       "x": 7.66,
-       "y": 45.0,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 43.36,
+       "y": 2.89,
+       "w": 18.36,
+       "h": 6.58,
        "anchor": {
-        "x": 9.38,
-        "y": 47.62
+        "x": 35.86,
+        "y": 27.63
        }
       },
       {
-       "id": "D",
-       "answer": "peripheral protein",
+       "id": "L4",
+       "answer": "Integral protein",
        "accept": [
-        "peripheral protein (surface only)"
+        "transmembrane protein",
+        "globular protein"
        ],
-       "x": 7.66,
-       "y": 66.9,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 64.45,
+       "y": 2.89,
+       "w": 18.36,
+       "h": 6.58,
        "anchor": {
-        "x": 9.38,
-        "y": 69.52
+        "x": 51.25,
+        "y": 44.08
        }
       },
       {
-       "id": "E",
-       "answer": "integral protein",
+       "id": "L5",
+       "answer": "Phospholipid head",
        "accept": [
-        "integral protein (spans the bilayer)"
+        "hydrophilic head",
+        "polar head"
        ],
-       "x": 88.91,
-       "y": 9.76,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 1.72,
+       "y": 90.26,
+       "w": 19.53,
+       "h": 6.58,
        "anchor": {
-        "x": 90.62,
-        "y": 12.38
+        "x": 16.8,
+        "y": 58.55
        }
       },
       {
-       "id": "F",
-       "answer": "carbohydrate chain (glycolipid label",
+       "id": "L6",
+       "answer": "Peripheral protein",
        "accept": [
-        "carbohydrate chain (glycolipid label — cell-cell recognition)"
+        "surface protein"
        ],
-       "x": 88.91,
-       "y": 52.14,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 23.83,
+       "y": 90.26,
+       "w": 19.53,
+       "h": 6.58,
        "anchor": {
-        "x": 90.62,
-        "y": 54.76
+        "x": 32.27,
+        "y": 56.05
        }
       },
       {
-       "id": "G",
-       "answer": "cholesterol",
+       "id": "L7",
+       "answer": "Phospholipid tail",
        "accept": [
-        "cholesterol (regulates fluidity)"
+        "hydrophobic tail",
+        "hydrophobic tails",
+        "fatty acid tail"
        ],
-       "x": 88.91,
-       "y": 75.95,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 46.09,
+       "y": 90.26,
+       "w": 19.53,
+       "h": 6.58,
        "anchor": {
-        "x": 90.62,
-        "y": 78.57
+        "x": 44.06,
+        "y": 51.58
        }
       },
       {
-       "id": "H",
-       "answer": "phospholipid head",
-       "accept": [
-        "phospholipid head (bottom surface)"
-       ],
-       "x": 48.28,
-       "y": 87.38,
-       "w": 3.44,
-       "h": 5.24,
+       "id": "L8",
+       "answer": "Cholesterol",
+       "accept": [],
+       "x": 68.36,
+       "y": 90.26,
+       "w": 18.36,
+       "h": 6.58,
        "anchor": {
-        "x": 50.0,
-        "y": 90.0
+        "x": 62.19,
+        "y": 49.08
        }
       }
      ]
@@ -487,102 +632,125 @@
     {
      "id": "membrane-transport",
      "title": "Transport across the membrane",
-     "alt": "Transport across the membrane",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/membrane-transport-labeled.svg",
-     "blank": "banks/Biology/study/blank/membrane-transport-blank.svg",
+     "caption": "Small nonpolar solutes cross by simple diffusion and polar ions/molecules via channels or carriers in facilitated diffusion (both passive, down the gradient). Active transport uses ATP to pump solutes against their gradient. Large cargoes move in bulk by endocytosis (phagocytosis, pinocytosis, receptor-mediated endocytosis) or exit by exocytosis.",
+     "alt": "Comparison of passive diffusion, facilitated diffusion, ATP-driven active transport, the three forms of endocytosis (phagocytosis, pinocytosis, receptor-mediated endocytosis), and exocytosis.",
+     "kind": "labeled-diagram",
+     "width": 1280,
+     "height": 910,
+     "credit": "LSumi & OpenStax, via Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passive_vs_Active_Membrane_Transport.svg",
+     "labeled": "banks/Biology/study/img/membrane-transport-labeled.png",
+     "blank": "banks/Biology/study/img/membrane-transport-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "simple diffusion",
+       "id": "L1",
+       "answer": "Simple diffusion",
        "accept": [
-        "simple diffusion (small non-polar, e.g. O₂, no protein)",
-        "simple diffusion (small non-polar, e.g. O2, no protein)"
+        "diffusion"
        ],
-       "x": 17.03,
-       "y": 42.62,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 3.28,
+       "y": 6.15,
+       "w": 23.44,
+       "h": 5.27,
        "anchor": {
-        "x": 18.75,
-        "y": 45.24
+        "x": 15.0,
+        "y": 21.43
        }
       },
       {
-       "id": "B",
-       "answer": "facilitated diffusion",
+       "id": "L2",
+       "answer": "Facilitated diffusion",
        "accept": [
-        "facilitated diffusion (channel/carrier, no ATP)"
+        "passive transport (facilitated)"
        ],
-       "x": 34.22,
-       "y": 42.62,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 32.42,
+       "y": 6.15,
+       "w": 28.12,
+       "h": 5.27,
        "anchor": {
-        "x": 35.94,
-        "y": 45.24
+        "x": 46.48,
+        "y": 24.73
        }
       },
       {
-       "id": "C",
-       "answer": "active transport",
+       "id": "L3",
+       "answer": "Active transport",
        "accept": [
-        "active transport (against gradient, needs ATP)"
+        "ATP pump",
+        "active pump"
        ],
-       "x": 51.41,
-       "y": 42.62,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 67.97,
+       "y": 6.15,
+       "w": 26.56,
+       "h": 5.27,
        "anchor": {
-        "x": 53.12,
-        "y": 45.24
+        "x": 80.47,
+        "y": 24.73
        }
       },
       {
-       "id": "D",
-       "answer": "phagocytosis (\"cell eating\"",
+       "id": "L4",
+       "answer": "Phagocytosis",
        "accept": [
-        "phagocytosis (\"cell eating\" — engulf a particle)"
+        "cell eating",
+        "phagocytosis (cell eating)"
        ],
-       "x": 68.59,
-       "y": 42.62,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 2.97,
+       "y": 54.95,
+       "w": 18.75,
+       "h": 5.49,
        "anchor": {
-        "x": 70.31,
-        "y": 45.24
+        "x": 12.34,
+        "y": 74.73
        }
       },
       {
-       "id": "E",
-       "answer": "pinocytosis (\"cell drinking\"",
+       "id": "L5",
+       "answer": "Pinocytosis",
        "accept": [
-        "pinocytosis (\"cell drinking\" — droplet of fluid)"
+        "cell drinking",
+        "pinocytosis (cell drinking)"
        ],
-       "x": 79.53,
-       "y": 42.62,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 26.09,
+       "y": 54.95,
+       "w": 18.75,
+       "h": 5.49,
        "anchor": {
-        "x": 81.25,
-        "y": 45.24
+        "x": 35.47,
+        "y": 74.73
        }
       },
       {
-       "id": "F",
-       "answer": "exocytosis",
+       "id": "L6",
+       "answer": "Receptor-mediated endocytosis",
        "accept": [
-        "exocytosis (vesicle fuses, releases contents)"
+        "RME",
+        "receptor mediated endocytosis"
        ],
-       "x": 92.03,
-       "y": 42.62,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 47.97,
+       "y": 54.95,
+       "w": 23.59,
+       "h": 5.49,
        "anchor": {
-        "x": 93.75,
-        "y": 45.24
+        "x": 59.77,
+        "y": 74.73
+       }
+      },
+      {
+       "id": "L7",
+       "answer": "Exocytosis",
+       "accept": [
+        "secretion"
+       ],
+       "x": 74.53,
+       "y": 54.95,
+       "w": 22.34,
+       "h": 5.49,
+       "anchor": {
+        "x": 85.7,
+        "y": 74.73
        }
       }
      ]
@@ -590,102 +758,125 @@
     {
      "id": "tonicity",
      "title": "Osmosis & tonicity",
-     "alt": "Osmosis & tonicity",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/tonicity-labeled.svg",
-     "blank": "banks/Biology/study/blank/tonicity-blank.svg",
+     "caption": "In a hypertonic solution, water leaves cells (animal cells shrivel/crenate; plant cells undergo plasmolysis as the membrane pulls away from the cell wall). Isotonic solutions keep animal cells normal and plant cells flaccid. In a hypotonic solution, water enters — animal cells swell and lyse, while plant cells become turgid (normal) thanks to their rigid cell wall.",
+     "alt": "Comparison of animal red blood cells and plant cells in hypertonic, isotonic, and hypotonic solutions showing crenation, normal, lysis, plasmolysis, flaccidity, and turgidity.",
+     "kind": "labeled-diagram",
+     "width": 1200,
+     "height": 960,
+     "credit": "LadyofHats (Mariana Ruiz Villarreal), via Wikimedia Commons",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osmotic_pressure_on_blood_cells_diagram.svg",
+     "labeled": "banks/Biology/study/img/tonicity-labeled.png",
+     "blank": "banks/Biology/study/img/tonicity-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "hypotonic solution",
+       "id": "L1",
+       "answer": "Hypertonic solution",
        "accept": [
-        "hypotonic solution (less solute outside)"
+        "hypertonic"
        ],
-       "x": 24.06,
-       "y": 11.67,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 25.78,
-        "y": 14.29
-       }
+       "x": 13.75,
+       "y": 6.04,
+       "w": 22.5,
+       "h": 5.0
       },
       {
-       "id": "B",
-       "answer": "isotonic solution",
+       "id": "L2",
+       "answer": "Isotonic solution",
        "accept": [
-        "isotonic solution (equal solute inside and outside)"
+        "isotonic"
        ],
-       "x": 24.06,
-       "y": 30.71,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 25.78,
-        "y": 33.33
-       }
+       "x": 42.5,
+       "y": 6.04,
+       "w": 22.5,
+       "h": 5.0
       },
       {
-       "id": "C",
-       "answer": "hypertonic solution",
+       "id": "L3",
+       "answer": "Hypotonic solution",
        "accept": [
-        "hypertonic solution (more solute outside)"
+        "hypotonic"
        ],
-       "x": 24.06,
-       "y": 49.76,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 25.78,
-        "y": 52.38
-       }
+       "x": 71.25,
+       "y": 6.04,
+       "w": 22.5,
+       "h": 5.0
       },
       {
-       "id": "D",
-       "answer": "animal cell in hypotonic solution",
+       "id": "L4",
+       "answer": "Shriveled (crenated)",
        "accept": [
-        "animal cell in hypotonic solution — swells and may lyse (burst)"
+        "crenated",
+        "shriveled",
+        "shrunken",
+        "crenation"
        ],
-       "x": 48.28,
-       "y": 13.57,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 50.0,
-        "y": 16.19
-       }
+       "x": 13.75,
+       "y": 55.21,
+       "w": 22.5,
+       "h": 5.0
       },
       {
-       "id": "E",
-       "answer": "plant cell in hypertonic solution",
+       "id": "L5",
+       "answer": "Normal",
        "accept": [
-        "plant cell in hypertonic solution — plasmolysis (membrane pulls away from the wall)"
+        "normal animal cell",
+        "normal RBC"
        ],
-       "x": 48.28,
-       "y": 68.81,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 50.0,
-        "y": 71.43
-       }
+       "x": 42.5,
+       "y": 55.21,
+       "w": 22.5,
+       "h": 5.0
       },
       {
-       "id": "F",
-       "answer": "cell wall",
+       "id": "L6",
+       "answer": "Lysed (burst)",
        "accept": [
-        "cell wall (stays in place while the membrane shrinks)"
+        "lysed",
+        "lysis",
+        "swells and lyses",
+        "burst"
        ],
-       "x": 88.12,
-       "y": 68.81,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 89.84,
-        "y": 71.43
-       }
+       "x": 71.25,
+       "y": 55.21,
+       "w": 22.5,
+       "h": 5.0
+      },
+      {
+       "id": "L7",
+       "answer": "Plasmolyzed",
+       "accept": [
+        "plasmolysis",
+        "plasmolysed"
+       ],
+       "x": 13.75,
+       "y": 93.33,
+       "w": 22.5,
+       "h": 5.0
+      },
+      {
+       "id": "L8",
+       "answer": "Flaccid",
+       "accept": [
+        "flaccid plant cell"
+       ],
+       "x": 42.5,
+       "y": 93.33,
+       "w": 22.5,
+       "h": 5.0
+      },
+      {
+       "id": "L9",
+       "answer": "Turgid",
+       "accept": [
+        "turgid (normal)",
+        "turgor"
+       ],
+       "x": 71.25,
+       "y": 93.33,
+       "w": 22.5,
+       "h": 5.0
       }
      ]
     }
@@ -696,98 +887,114 @@
    "images": [
     {
      "id": "enzyme-action",
-     "title": "Enzyme action",
-     "alt": "Enzyme action",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/enzyme-action-labeled.svg",
-     "blank": "banks/Biology/study/blank/enzyme-action-blank.svg",
+     "title": "Enzyme action (induced-fit catalysis)",
+     "caption": "The substrate enters the enzyme's active site and induces a slight conformational fit, forming the enzyme–substrate complex and lowering activation energy (Eₐ). After catalysis converts substrate to products, the products leave and the free enzyme is unchanged and reusable.",
+     "alt": "Induced-fit model of enzyme catalysis showing substrate entering the active site, enzyme–substrate complex, enzyme–products complex, release of products, and the reusable free enzyme.",
+     "kind": "labeled-diagram",
+     "width": 1280,
+     "height": 680,
+     "credit": "TimVickers & Fvasconcellos, via Wikimedia Commons",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Induced_fit_diagram.svg",
+     "labeled": "banks/Biology/study/img/enzyme-action-labeled.png",
+     "blank": "banks/Biology/study/img/enzyme-action-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "active site",
+       "id": "L1",
+       "answer": "Substrate",
        "accept": [
-        "active site (pocket/groove on the enzyme)"
+        "reactant"
        ],
-       "x": 10.78,
-       "y": 18.81,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 21.88,
+       "y": 3.53,
+       "w": 16.41,
+       "h": 7.06,
        "anchor": {
-        "x": 12.5,
-        "y": 21.43
+        "x": 15.62,
+        "y": 23.53
        }
       },
       {
-       "id": "B",
-       "answer": "substrate",
+       "id": "L2",
+       "answer": "Active site",
        "accept": [
-        "substrate (the molecule the enzyme acts on)"
+        "binding site"
        ],
-       "x": 26.41,
-       "y": 18.81,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 2.97,
+       "y": 82.35,
+       "w": 17.97,
+       "h": 7.94,
        "anchor": {
-        "x": 28.12,
-        "y": 21.43
+        "x": 13.28,
+        "y": 46.03
        }
       },
       {
-       "id": "C",
-       "answer": "enzyme–substrate complex",
-       "accept": [],
-       "x": 42.03,
-       "y": 18.81,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 43.75,
-        "y": 21.43
-       }
-      },
-      {
-       "id": "D",
-       "answer": "product(s) leaving",
-       "accept": [],
-       "x": 57.66,
-       "y": 18.81,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 59.38,
-        "y": 21.43
-       }
-      },
-      {
-       "id": "E",
-       "answer": "free enzyme",
+       "id": "L3",
+       "answer": "Products",
        "accept": [
-        "free enzyme (reusable)"
+        "product",
+        "products leaving"
        ],
-       "x": 73.28,
-       "y": 18.81,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 56.25,
+       "y": 3.53,
+       "w": 16.41,
+       "h": 7.06,
        "anchor": {
-        "x": 75.0,
-        "y": 21.43
+        "x": 79.53,
+        "y": 27.06
        }
       },
       {
-       "id": "F",
-       "answer": "transition state",
+       "id": "L4",
+       "answer": "Enzyme–substrate complex",
        "accept": [
-        "transition state (unstable shape, Eₐ lowered)"
+        "enzyme-substrate complex",
+        "ES complex",
+        "enzyme/substrate complex"
        ],
-       "x": 88.91,
-       "y": 18.81,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 26.17,
+       "y": 82.35,
+       "w": 21.48,
+       "h": 7.94,
        "anchor": {
-        "x": 90.62,
-        "y": 21.43
+        "x": 36.64,
+        "y": 55.88
+       }
+      },
+      {
+       "id": "L5",
+       "answer": "Enzyme–products complex",
+       "accept": [
+        "enzyme-products complex",
+        "EP complex",
+        "enzyme/products complex",
+        "transition state"
+       ],
+       "x": 50.78,
+       "y": 82.35,
+       "w": 21.48,
+       "h": 7.94,
+       "anchor": {
+        "x": 60.47,
+        "y": 55.88
+       }
+      },
+      {
+       "id": "L6",
+       "answer": "Free enzyme",
+       "accept": [
+        "reusable enzyme",
+        "enzyme"
+       ],
+       "x": 75.39,
+       "y": 82.35,
+       "w": 18.75,
+       "h": 7.94,
+       "anchor": {
+        "x": 85.23,
+        "y": 55.88
        }
       }
      ]
@@ -799,107 +1006,119 @@
    "images": [
     {
      "id": "cellular-respiration",
-     "title": "Cellular respiration: the 3 stages",
-     "alt": "Cellular respiration: the 3 stages",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/cellular-respiration-labeled.svg",
-     "blank": "banks/Biology/study/blank/cellular-respiration-blank.svg",
+     "title": "Cellular respiration: the stages",
+     "caption": "Glycolysis splits glucose into 2 pyruvate in the cytoplasm (2 ATP). Inside the mitochondrion, pyruvate oxidation forms acetyl CoA (releasing CO₂), the citric acid (Krebs) cycle harvests NADH and FADH₂ (2 ATP), and oxidative phosphorylation drives the electron transport chain and ATP synthase (chemiosmosis) to yield ~32 ATP using O₂ as final electron acceptor.",
+     "alt": "Overview of cellular respiration showing glycolysis in the cytoplasm, pyruvate oxidation, the citric acid cycle, the electron transport chain, and ATP synthase inside a mitochondrion.",
+     "kind": "labeled-diagram",
+     "width": 1280,
+     "height": 1002,
+     "credit": "Zlir'a, via Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cellular_respiration_EN.svg",
+     "labeled": "banks/Biology/study/img/cellular-respiration-labeled.png",
+     "blank": "banks/Biology/study/img/cellular-respiration-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "glycolysis",
+       "id": "L1",
+       "answer": "Glycolysis",
        "accept": [
-        "glycolysis (cytoplasm; net 2 ATP + 2 NADH; no CO₂)",
-        "glycolysis (cytoplasm; net 2 ATP + 2 NADH; no CO2)"
+        "glycolysis (cytoplasm)"
        ],
-       "x": 17.03,
-       "y": 9.76,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 5.62,
+       "y": 37.52,
+       "w": 22.97,
+       "h": 6.59
+      },
+      {
+       "id": "L2",
+       "answer": "Mitochondrion",
+       "accept": [
+        "mitochondria"
+       ],
+       "x": 38.28,
+       "y": 9.38,
+       "w": 22.66,
+       "h": 5.59
+      },
+      {
+       "id": "L3",
+       "answer": "Pyruvate",
+       "accept": [
+        "pyruvic acid",
+        "2 pyruvic acid",
+        "2 pyruvate"
+       ],
+       "x": 9.22,
+       "y": 51.7,
+       "w": 14.53,
+       "h": 5.19
+      },
+      {
+       "id": "L4",
+       "answer": "Pyruvate oxidation",
+       "accept": [
+        "acetyl CoA",
+        "acetic acid",
+        "link reaction"
+       ],
+       "x": 34.84,
+       "y": 51.9,
+       "w": 14.22,
+       "h": 6.59
+      },
+      {
+       "id": "L5",
+       "answer": "Citric acid cycle",
+       "accept": [
+        "Krebs cycle",
+        "TCA cycle"
+       ],
+       "x": 51.41,
+       "y": 34.33,
+       "w": 12.97,
+       "h": 7.19
+      },
+      {
+       "id": "L6",
+       "answer": "Electron transport chain",
+       "accept": [
+        "ETC",
+        "oxidative phosphorylation"
+       ],
+       "x": 74.69,
+       "y": 2.2,
+       "w": 23.75,
+       "h": 5.39,
        "anchor": {
-        "x": 18.75,
-        "y": 12.38
+        "x": 89.22,
+        "y": 35.43,
+        "via": [
+         {
+          "x": 96.56,
+          "y": 7.58
+         },
+         {
+          "x": 96.56,
+          "y": 35.43
+         }
+        ]
        }
       },
       {
-       "id": "B",
-       "answer": "pyruvate oxidation",
+       "id": "L7",
+       "answer": "ATP synthase",
        "accept": [
-        "pyruvate oxidation (first CO₂ released; → acetyl CoA)",
-        "pyruvate oxidation (first CO2 released; → acetyl CoA)"
+        "chemiosmosis",
+        "ATP synthase (chemiosmosis)"
        ],
-       "x": 40.47,
-       "y": 9.76,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 66.88,
+       "y": 56.49,
+       "w": 13.75,
+       "h": 6.19,
        "anchor": {
-        "x": 42.19,
-        "y": 12.38
-       }
-      },
-      {
-       "id": "C",
-       "answer": "citric acid cycle",
-       "accept": [
-        "citric acid cycle (matrix; 1 ATP + 3 NADH + 1 FADH₂ per turn)",
-        "citric acid cycle (matrix; 1 ATP + 3 NADH + 1 FADH2 per turn)"
-       ],
-       "x": 63.91,
-       "y": 9.76,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 65.62,
-        "y": 12.38
-       }
-      },
-      {
-       "id": "D",
-       "answer": "electron transport chain",
-       "accept": [
-        "electron transport chain (cristae of inner membrane)"
-       ],
-       "x": 85.0,
-       "y": 9.76,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 86.72,
-        "y": 12.38
-       }
-      },
-      {
-       "id": "E",
-       "answer": "chemiosmosis",
-       "accept": [
-        "chemiosmosis (H⁺ gradient → ATP synthase; PMF)",
-        "chemiosmosis (H+ gradient → ATP synthase; PMF)"
-       ],
-       "x": 74.84,
-       "y": 9.76,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 76.56,
-        "y": 12.38
-       }
-      },
-      {
-       "id": "F",
-       "answer": "fermentation",
-       "accept": [
-        "fermentation (no O₂; lactate or ethanol + CO₂)",
-        "fermentation (no O2; lactate or ethanol + CO2)"
-       ],
-       "x": 31.09,
-       "y": 35.48,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 32.81,
-        "y": 38.1
+        "x": 84.77,
+        "y": 60.68
        }
       }
      ]
@@ -911,87 +1130,99 @@
    "images": [
     {
      "id": "mitosis",
-     "title": "Mitosis: the 5 phases",
-     "alt": "Mitosis: the 5 phases",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/mitosis-labeled.svg",
-     "blank": "banks/Biology/study/blank/mitosis-blank.svg",
+     "title": "Mitosis & cytokinesis: the phases",
+     "caption": "In prophase, chromatin condenses and the mitotic spindle forms; in prometaphase, the nuclear envelope breaks down and spindle fibers attach to kinetochores; in metaphase, chromosomes align at the metaphase plate; in anaphase, sister chromatids separate to opposite poles; in telophase, two daughter nuclei reform; and cytokinesis divides the cytoplasm.",
+     "alt": "The stages of mitosis and cytokinesis — prophase, prometaphase, metaphase, anaphase, telophase, and cytokinesis — shown as cell diagrams above fluorescence micrographs.",
+     "kind": "labeled-diagram",
+     "width": 1260,
+     "height": 541,
+     "credit": "OpenStax, via Wikimedia Commons",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:0331_Stages_of_Mitosis_and_Cytokinesis.jpg",
+     "labeled": "banks/Biology/study/img/mitosis-labeled.png",
+     "blank": "banks/Biology/study/img/mitosis-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "prophase",
-       "accept": [
-        "prophase (chromosomes condense; spindle forms)"
-       ],
-       "x": 10.78,
-       "y": 11.67,
-       "w": 3.44,
-       "h": 5.24,
+       "id": "L1",
+       "answer": "Prophase",
+       "accept": [],
+       "x": 1.9,
+       "y": 10.72,
+       "w": 15.24,
+       "h": 9.24,
        "anchor": {
-        "x": 12.5,
-        "y": 14.29
+        "x": 9.52,
+        "y": 27.36
        }
       },
       {
-       "id": "B",
-       "answer": "pro-metaphase",
+       "id": "L2",
+       "answer": "Prometaphase",
        "accept": [
-        "pro-metaphase (spindle fibres attach to kinetochores)"
+        "pro-metaphase"
        ],
-       "x": 27.97,
-       "y": 11.67,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 18.1,
+       "y": 10.72,
+       "w": 15.24,
+       "h": 9.24,
        "anchor": {
-        "x": 29.69,
-        "y": 14.29
+        "x": 25.71,
+        "y": 27.36
        }
       },
       {
-       "id": "C",
-       "answer": "metaphase",
-       "accept": [
-        "metaphase (chromosomes line up at the metaphase plate)"
-       ],
-       "x": 45.16,
-       "y": 11.67,
-       "w": 3.44,
-       "h": 5.24,
+       "id": "L3",
+       "answer": "Metaphase",
+       "accept": [],
+       "x": 34.29,
+       "y": 10.72,
+       "w": 15.24,
+       "h": 9.24,
        "anchor": {
-        "x": 46.88,
-        "y": 14.29
+        "x": 41.9,
+        "y": 27.36
        }
       },
       {
-       "id": "D",
-       "answer": "anaphase",
-       "accept": [
-        "anaphase (sister chromatids pull apart to opposite poles)"
-       ],
-       "x": 62.34,
-       "y": 11.67,
-       "w": 3.44,
-       "h": 5.24,
+       "id": "L4",
+       "answer": "Anaphase",
+       "accept": [],
+       "x": 50.48,
+       "y": 10.72,
+       "w": 15.24,
+       "h": 9.24,
        "anchor": {
-        "x": 64.06,
-        "y": 14.29
+        "x": 58.1,
+        "y": 27.36
        }
       },
       {
-       "id": "E",
-       "answer": "telophase",
-       "accept": [
-        "telophase (two daughter nuclei form; chromosomes decondense)"
-       ],
-       "x": 79.53,
-       "y": 11.67,
-       "w": 3.44,
-       "h": 5.24,
+       "id": "L5",
+       "answer": "Telophase",
+       "accept": [],
+       "x": 66.67,
+       "y": 10.72,
+       "w": 15.24,
+       "h": 9.24,
        "anchor": {
-        "x": 81.25,
-        "y": 14.29
+        "x": 74.29,
+        "y": 27.36
+       }
+      },
+      {
+       "id": "L6",
+       "answer": "Cytokinesis",
+       "accept": [
+        "telophase and cytokinesis"
+       ],
+       "x": 82.86,
+       "y": 10.72,
+       "w": 15.24,
+       "h": 9.24,
+       "anchor": {
+        "x": 90.48,
+        "y": 27.36
        }
       }
      ]
@@ -1004,85 +1235,110 @@
     {
      "id": "meiosis",
      "title": "Meiosis: the reduction division",
-     "alt": "Meiosis: the reduction division",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/meiosis-labeled.svg",
-     "blank": "banks/Biology/study/blank/meiosis-blank.svg",
+     "caption": "Meiosis halves the chromosome number in two consecutive divisions. In Meiosis I, homologous chromosomes pair and cross over (Prophase I), align as tetrads (Metaphase I), and separate (Anaphase I). Meiosis II separates sister chromatids like mitosis, producing 4 genetically distinct haploid (n) daughter cells.",
+     "alt": "Stages of Meiosis I (Prophase I, Metaphase I, Anaphase I, Telophase I) and Meiosis II (Prophase II, Metaphase II, Anaphase II, Telophase II) resulting in four haploid daughter cells.",
+     "kind": "labeled-diagram",
+     "width": 1320,
+     "height": 1144,
+     "credit": "Ali Zifan, via Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meiosis_Stages.svg",
+     "labeled": "banks/Biology/study/img/meiosis-labeled.png",
+     "blank": "banks/Biology/study/img/meiosis-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "prophase I",
+       "id": "L1",
+       "answer": "Prophase I",
        "accept": [
-        "prophase I (homologues pair; crossing-over at chiasmata)"
+        "prophase 1"
        ],
-       "x": 17.03,
-       "y": 14.05,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 18.75,
-        "y": 16.67
-       }
+       "x": 6.06,
+       "y": 4.9,
+       "w": 18.94,
+       "h": 4.2
       },
       {
-       "id": "B",
-       "answer": "metaphase I",
+       "id": "L2",
+       "answer": "Metaphase I",
        "accept": [
-        "metaphase I (tetrads line up at the plate)"
+        "metaphase 1"
        ],
-       "x": 35.78,
-       "y": 14.05,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 37.5,
-        "y": 16.67
-       }
+       "x": 29.85,
+       "y": 4.9,
+       "w": 18.94,
+       "h": 4.2
       },
       {
-       "id": "C",
-       "answer": "anaphase I",
+       "id": "L3",
+       "answer": "Anaphase I",
        "accept": [
-        "anaphase I (homologues separate)"
+        "anaphase 1"
        ],
-       "x": 54.53,
-       "y": 14.05,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 56.25,
-        "y": 16.67
-       }
+       "x": 53.56,
+       "y": 4.9,
+       "w": 18.94,
+       "h": 4.2
       },
       {
-       "id": "D",
-       "answer": "meiosis II (like mitosis",
+       "id": "L4",
+       "answer": "Telophase I",
        "accept": [
-        "meiosis II (like mitosis — sister chromatids separate)"
+        "telophase 1",
+        "telophase I and cytokinesis",
+        "telophase I & cytokinesis"
        ],
-       "x": 76.41,
-       "y": 14.05,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 78.12,
-        "y": 16.67
-       }
+       "x": 76.89,
+       "y": 4.9,
+       "w": 18.94,
+       "h": 4.2
       },
       {
-       "id": "E",
-       "answer": "4 haploid daughter cells (n), each genetically distinct",
-       "accept": [],
-       "x": 77.97,
-       "y": 41.43,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 79.69,
-        "y": 44.05
-       }
+       "id": "L5",
+       "answer": "Prophase II",
+       "accept": [
+        "prophase 2"
+       ],
+       "x": 5.08,
+       "y": 50.7,
+       "w": 18.94,
+       "h": 4.2
+      },
+      {
+       "id": "L6",
+       "answer": "Metaphase II",
+       "accept": [
+        "metaphase 2"
+       ],
+       "x": 29.32,
+       "y": 50.7,
+       "w": 18.94,
+       "h": 4.2
+      },
+      {
+       "id": "L7",
+       "answer": "Anaphase II",
+       "accept": [
+        "anaphase 2"
+       ],
+       "x": 53.56,
+       "y": 50.7,
+       "w": 18.94,
+       "h": 4.2
+      },
+      {
+       "id": "L8",
+       "answer": "Telophase II",
+       "accept": [
+        "telophase 2",
+        "telophase II and cytokinesis",
+        "telophase II & cytokinesis",
+        "4 haploid daughter cells"
+       ],
+       "x": 77.8,
+       "y": 50.7,
+       "w": 18.94,
+       "h": 4.2
       }
      ]
     }
@@ -1094,99 +1350,165 @@
     {
      "id": "dna-helix",
      "title": "DNA double helix structure",
-     "alt": "DNA double helix structure",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/dna-helix-labeled.svg",
-     "blank": "banks/Biology/study/blank/dna-helix-blank.svg",
+     "caption": "DNA consists of two antiparallel polynucleotide strands (5′→3′ and 3′→5′) with alternating deoxyribose sugars and phosphate groups on the outside. Complementary nitrogenous bases pair inward via hydrogen bonds: adenine pairs with thymine (A–T, 2 H-bonds) and guanine pairs with cytosine (G–C, 3 H-bonds).",
+     "alt": "Chemical structure of DNA showing the antiparallel sugar–phosphate backbones, deoxyribose sugars, phosphate groups, and hydrogen-bonded A–T and G–C base pairs.",
+     "kind": "labeled-diagram",
+     "width": 1280,
+     "height": 1020,
+     "credit": "Madprime (Madeleine Price Ball), via Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DNA_chemical_structure.svg",
+     "labeled": "banks/Biology/study/img/dna-helix-labeled.png",
+     "blank": "banks/Biology/study/img/dna-helix-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "sugar–phosphate (phosphodiester) backbone",
-       "accept": [],
-       "x": 12.34,
-       "y": 8.1,
-       "w": 3.44,
-       "h": 5.24,
+       "id": "L1",
+       "answer": "5′ end",
+       "accept": [
+        "5' end",
+        "5 prime end"
+       ],
+       "x": 1.72,
+       "y": 12.75,
+       "w": 16.41,
+       "h": 4.9,
        "anchor": {
-        "x": 14.06,
-        "y": 10.71
+        "x": 28.83,
+        "y": 19.41
        }
       },
       {
-       "id": "B",
-       "answer": "base pair",
+       "id": "L2",
+       "answer": "Deoxyribose sugar",
        "accept": [
-        "base pair (complementary rungs held by H-bonds)"
+        "deoxyribose",
+        "pentose sugar"
        ],
-       "x": 31.09,
-       "y": 4.52,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 1.72,
+       "y": 25.98,
+       "w": 17.58,
+       "h": 4.9,
        "anchor": {
-        "x": 32.81,
-        "y": 7.14
+        "x": 35.23,
+        "y": 28.33
        }
       },
       {
-       "id": "C",
-       "answer": "A–T pair",
+       "id": "L3",
+       "answer": "Phosphate group",
        "accept": [
-        "A–T pair (2 H-bonds)"
+        "phosphate",
+        "phosphodiester bond"
        ],
-       "x": 45.16,
-       "y": 51.67,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 1.72,
+       "y": 38.73,
+       "w": 17.58,
+       "h": 4.9,
        "anchor": {
-        "x": 46.88,
-        "y": 54.29
+        "x": 32.66,
+        "y": 37.25
        }
       },
       {
-       "id": "D",
-       "answer": "G–C pair",
+       "id": "L4",
+       "answer": "Sugar–phosphate backbone",
        "accept": [
-        "G–C pair (3 H-bonds)"
+        "sugar-phosphate backbone",
+        "phosphate-deoxyribose backbone"
        ],
-       "x": 63.91,
-       "y": 51.67,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 1.72,
+       "y": 52.94,
+       "w": 18.59,
+       "h": 5.49,
        "anchor": {
-        "x": 65.62,
-        "y": 54.29
+        "x": 27.58,
+        "y": 54.61
        }
       },
       {
-       "id": "E",
-       "answer": "anti-parallel strands",
+       "id": "L5",
+       "answer": "3′ end",
        "accept": [
-        "anti-parallel strands (3′→5′ & 5′→3′)"
+        "3' end",
+        "3 prime end"
        ],
-       "x": 85.78,
-       "y": 23.57,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 1.72,
+       "y": 83.82,
+       "w": 16.41,
+       "h": 4.9,
        "anchor": {
-        "x": 87.5,
-        "y": 26.19
+        "x": 44.84,
+        "y": 86.47
        }
       },
       {
-       "id": "F",
-       "answer": "deoxyribose sugar",
+       "id": "L6",
+       "answer": "A–T base pair",
        "accept": [
-        "deoxyribose sugar (2′ C lacks an O)"
+        "A-T pair",
+        "A-T base pair",
+        "adenine-thymine",
+        "adenine–thymine"
        ],
-       "x": 17.03,
-       "y": 51.67,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 79.38,
+       "y": 15.2,
+       "w": 18.75,
+       "h": 5.1,
        "anchor": {
-        "x": 18.75,
-        "y": 54.29
+        "x": 51.88,
+        "y": 21.76
+       }
+      },
+      {
+       "id": "L7",
+       "answer": "Hydrogen bonds",
+       "accept": [
+        "H-bonds",
+        "hydrogen bond"
+       ],
+       "x": 79.38,
+       "y": 34.8,
+       "w": 18.75,
+       "h": 5.1,
+       "anchor": {
+        "x": 48.67,
+        "y": 39.61
+       }
+      },
+      {
+       "id": "L8",
+       "answer": "Antiparallel strand",
+       "accept": [
+        "anti-parallel strands",
+        "antiparallel strands",
+        "3' to 5' strand"
+       ],
+       "x": 79.38,
+       "y": 53.43,
+       "w": 18.75,
+       "h": 5.1,
+       "anchor": {
+        "x": 69.22,
+        "y": 51.76
+       }
+      },
+      {
+       "id": "L9",
+       "answer": "G–C base pair",
+       "accept": [
+        "G-C pair",
+        "G-C base pair",
+        "guanine-cytosine",
+        "guanine–cytosine"
+       ],
+       "x": 79.38,
+       "y": 74.02,
+       "w": 18.75,
+       "h": 5.1,
+       "anchor": {
+        "x": 58.28,
+        "y": 74.31
        }
       }
      ]
@@ -1199,72 +1521,115 @@
     {
      "id": "punnett-square",
      "title": "Punnett square: monohybrid cross",
-     "alt": "Punnett square: monohybrid cross",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Biology/study/punnett-square-labeled.svg",
-     "blank": "banks/Biology/study/blank/punnett-square-blank.svg",
+     "caption": "Crossing two heterozygous purple pea flowers (Bb × Bb) segregates the dominant (B) and recessive (b) alleles equally into gametes, giving a 1 : 2 : 1 genotypic ratio (1 BB : 2 Bb : 1 bb) and a 3 : 1 phenotypic ratio (3 purple : 1 white).",
+     "alt": "Punnett square for a Mendelian monohybrid cross between two heterozygous purple pea flowers (Bb × Bb), showing parental pollen and pistil gametes and the four offspring genotypes BB, Bb, Bb, and bb.",
+     "kind": "labeled-diagram",
+     "width": 960,
+     "height": 960,
+     "credit": "Madprime (Madeleine Price Ball), via Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Punnett_square_mendel_flowers.svg",
+     "labeled": "banks/Biology/study/img/punnett-square-labeled.png",
+     "blank": "banks/Biology/study/img/punnett-square-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "father's genotype",
+       "id": "L1",
+       "answer": "Pollen (male parent)",
        "accept": [
-        "father's genotype (heterozygous Aa)"
+        "pollen",
+        "male parent",
+        "father",
+        "father's genotype",
+        "male gametes"
        ],
-       "x": 35.78,
-       "y": 12.62,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 37.5,
-        "y": 15.24
-       }
+       "x": 62.4,
+       "y": 6.88,
+       "w": 28.75,
+       "h": 10.52
       },
       {
-       "id": "B",
-       "answer": "mother's genotype",
+       "id": "L2",
+       "answer": "Pistil (female parent)",
        "accept": [
-        "mother's genotype (heterozygous Aa)"
+        "pistil",
+        "female parent",
+        "mother",
+        "mother's genotype",
+        "female gametes"
        ],
-       "x": 67.03,
-       "y": 12.62,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 68.75,
-        "y": 15.24
-       }
+       "x": 5.42,
+       "y": 64.38,
+       "w": 15.31,
+       "h": 14.37
       },
       {
-       "id": "E",
-       "answer": "a homozygous-dominant offspring",
+       "id": "L3",
+       "answer": "Dominant allele (B)",
        "accept": [
-        "a homozygous-dominant offspring (AA)"
+        "B",
+        "dominant allele",
+        "A"
        ],
-       "x": 47.5,
-       "y": 41.67,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 49.22,
-        "y": 44.29
-       }
+       "x": 35.62,
+       "y": 24.58,
+       "w": 26.77,
+       "h": 8.12
       },
       {
-       "id": "F",
-       "answer": "the recessive offspring",
+       "id": "L4",
+       "answer": "Recessive allele (b)",
        "accept": [
-        "the recessive offspring (aa)"
+        "b",
+        "recessive allele",
+        "a"
        ],
-       "x": 62.34,
-       "y": 70.24,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 64.06,
-        "y": 72.86
-       }
+       "x": 67.19,
+       "y": 24.58,
+       "w": 26.77,
+       "h": 8.12
+      },
+      {
+       "id": "L5",
+       "answer": "BB (homozygous dominant)",
+       "accept": [
+        "BB",
+        "homozygous dominant",
+        "AA",
+        "a homozygous-dominant offspring"
+       ],
+       "x": 35.62,
+       "y": 54.79,
+       "w": 26.77,
+       "h": 8.12
+      },
+      {
+       "id": "L6",
+       "answer": "Bb (heterozygous)",
+       "accept": [
+        "Bb",
+        "heterozygous",
+        "Aa"
+       ],
+       "x": 67.19,
+       "y": 54.79,
+       "w": 26.77,
+       "h": 8.12
+      },
+      {
+       "id": "L7",
+       "answer": "bb (homozygous recessive)",
+       "accept": [
+        "bb",
+        "homozygous recessive",
+        "recessive",
+        "aa",
+        "the recessive offspring"
+       ],
+       "x": 67.19,
+       "y": 85.42,
+       "w": 26.77,
+       "h": 8.12
       }
      ]
     }

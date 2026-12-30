@@ -179,7 +179,7 @@
     return getJSON('data/catalog.json').then(function (cat) {
       var weeks = { week16_18: [] }, jobs = [], banks = readJSON(QIDS, {}), pics = [];
       (cat.subjects || []).forEach(function (sub) { (sub.materials || []).forEach(function (m) {
-        var tag = String(m.week || ''), wk = /16\s*[-–—]\s*18|\b16\b|\b17\b|\b18\b/.test(tag) ? 'week16_18' : null;
+        var tag = String(m.week || ''), wk = /16\s*[-–—]\s*18|\b16\b|\b17\b|\b18\b/.test(tag) ? 'week16_18' : null; // "16–18" anywhere, incl. Arabic "الأسبوع 16–18"
         if (m.study && m.study.images) pics.push({ set: m.studyKey || ('medterm/' + m.id), src: m.study.images });
         if (!wk) return;
         var paths = (m.lectures || []).map(function (l) { return l.bank; }).concat(m.bank ? [m.bank] : []).concat(m.extraBanks || []);

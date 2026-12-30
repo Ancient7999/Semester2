@@ -323,6 +323,7 @@
       const card = document.createElement('article');
       card.className = 'chapter-card';
       card.dataset.id = ch.id;
+      if (ch.lecture) card.dataset.lecture = ch.lecture;
 
       const btn = document.createElement('button');
       btn.type = 'button';
@@ -339,14 +340,14 @@
 
       const body = document.createElement('div');
       body.className = 'chapter-body';
-      body.innerHTML = '<article class="md"><p style="color:var(--col-text-muted)">Closed — click to load.</p></article>';
+      body.innerHTML = '<article class="md"><p style="color:var(--col-text-muted)">' + (window.ArabicUi && ArabicUi.active ? 'مغلقة — انقر للتحميل.' : 'Closed — click to load.') + '</p></article>';
 
       btn.addEventListener('click', async function () {
         const open = card.classList.toggle('open');
         btn.setAttribute('aria-expanded', open ? 'true' : 'false');
         if (!open) return;
         if (body.dataset.loaded === '1') return;
-        body.querySelector('.md').innerHTML = '<p style="color:var(--col-text-muted)">Loading…</p>';
+        body.querySelector('.md').innerHTML = '<p style="color:var(--col-text-muted)">' + (window.ArabicUi && ArabicUi.active ? 'جارٍ التحميل…' : 'Loading…') + '</p>';
         try {
           const md = await loadMd(ch.src);
           var mdEl = body.querySelector('.md');
@@ -361,6 +362,9 @@
           }
           if (window.StudyFlowDiagram) {
             try { window.StudyFlowDiagram.init(mdEl); } catch (e) { /* optional */ }
+          }
+          if (currentMaterial && currentMaterial.study && currentMaterial.study.images && ch.lecture && window.StudyImages && typeof StudyImages.mountChapter === 'function') {
+            try { await window.StudyImages.mountChapter(body, currentMaterial, ch.lecture); } catch (e) { /* notes still readable */ }
           }
           body.dataset.loaded = '1';
         } catch (err) {
@@ -385,12 +389,16 @@
     const v = document.getElementById('studyView');
     return !!(v && v.classList.contains('active'));
   }
+  function applyRtl(material){
+    if(window.ArabicUi) ArabicUi.forMaterial(material);
+  }
   function goBack() {
     if (typeof showView === 'function') showView(backTo);
   }
   /** open(material, { from: viewId, openQuiz: fn }) */
   function open(material, opts) {
     opts = opts || {};
+    applyRtl(material);
     const study = (material && material.study) || {};
     CHAPTERS = (study.chapters || []).slice();
     SYMBOLS = study.symbols || null;
@@ -399,29 +407,35 @@
     quizOpener = typeof opts.openQuiz === 'function' ? opts.openQuiz : null;
     currentMaterial = material; // remember for the Open Quiz button
     const h = document.getElementById('studyTitle');
-    if (h) h.textContent = study.title || 'Study Interface';
+    if (h) h.textContent = (window.ArabicUi && ArabicUi.active) ? (study.title || at('Study Interface')) : (study.title || 'Study Interface');
     const sub = document.getElementById('studySub');
     if (sub) {
       sub.textContent = [material && material.subjectName, material && material.title].filter(Boolean).join(' · ');
       // Finals is draft-marked: the same Draft badge as on its portal card
-      if (material && material.draft) sub.insertAdjacentHTML('beforeend', '<span class="draft-badge study-draft" title="Unfinished · still being written">Draft</span>');
+      if (material && material.draft) sub.insertAdjacentHTML('beforeend', '<span class="draft-badge study-draft" title="'+escapeHtml(at('Unfinished · still being written'))+'">'+escapeHtml(at('Draft'))+'</span>');
     }
     if (window.FinalsIntro) FinalsIntro(sub, 'finalsStudyIntro', material && material.intro);
     const summary = document.getElementById('studySummary');
     if (summary) { summary.hidden = true; summary.innerHTML = ''; }
     const back = document.getElementById('studyBackBtn');
-    if (back) back.textContent = backTo === 'setsView' ? '← Practice sets' : '← All subjects';
+    if (back) back.textContent = backTo === 'setsView' ? at('← Practice sets') : at('← All subjects');
     const q = document.getElementById('studyQuizBtn');
     if (q) {
       q.hidden = !quizOpener;
       q.classList.toggle('finals-dim', !!(material && material.comingSoon));
     }
-    // picture study (catalog "study.images"): same chapter cards, pictures instead of Markdown
-    if (study.images && window.StudyImages) {
+    // picture-only study (catalog "study.images" without markdown chapters): picture cards only.
+    // combined study (both markdown "study.chapters" and "study.images", e.g. Biology): notes + embedded interactive diagrams per chapter.
+    if (study.images && !(Array.isArray(study.chapters) && study.chapters.length) && window.StudyImages) {
       StudyImages.build(listEl, material, { focus: opts.focus }).catch(function (err) {
         listEl.innerHTML = '<p><strong>Could not load the pictures.</strong> Serve over http(s).</p><pre><code>' + escapeHtml(String(err)) + '</code></pre>';
       });
-    } else buildCards();
+    } else {
+      buildCards();
+      if (study.images && window.StudyImages && typeof StudyImages.preload === 'function') {
+        StudyImages.preload(material).catch(function () {});
+      }
+    }
     document.title = (study.title || 'Study') + ' · ' + ((material && material.title) || 'Finals');
     if (typeof showView === 'function') showView('studyView');
   }

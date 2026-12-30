@@ -175,7 +175,7 @@
 .portal-card-wrap { position: relative; display: flex; }
 .portal-card-wrap > .portal-card { flex: 1; padding-bottom: 58px; }
 .portal-card-wrap .study-chip {
-  position: absolute; right: 18px; bottom: 18px; z-index: 2;
+  position: absolute; left: 18px; right: auto; bottom: 18px; z-index: 2;
   font-family: var(--mono); font-size: 0.8rem; color: var(--cyan-bright);
   border: 1px solid var(--border); border-radius: 999px;
   padding: 7px 14px; background: rgba(255,255,255,0.04);
@@ -183,11 +183,15 @@
 }
 .portal-card-wrap .study-chip:hover { border-color: var(--cyan-bright); box-shadow: 0 0 18px var(--mood-glow); transform: translateY(-2px); }
 .portal-card-wrap .study-chip:focus-visible { outline: 2px solid var(--cyan-bright); outline-offset: 3px; }
-/* two chips (Study + Picture study) sit side by side in the card's bottom-right corner */
+/* two chips (Study + Picture study) sit side by side in the card's bottom-left corner (LTR) */
 .portal-card-wrap.has-picture > .portal-card { padding-bottom: 64px; }
-.portal-card-chips { position: absolute; right: 18px; bottom: 16px; z-index: 2; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; max-width: calc(100% - 36px); }
-.portal-card-wrap .portal-card-chips .study-chip { position: static; right: auto; bottom: auto; }
+.portal-card-chips { position: absolute; left: 18px; right: auto; bottom: 16px; z-index: 2; display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px; max-width: calc(100% - 36px); }
+.portal-card-wrap .portal-card-chips .study-chip { position: static; left: auto; right: auto; bottom: auto; }
 .portal-card-chips .study-chip { font-size: 0.74rem; padding: 6px 11px; white-space: nowrap; }
+/* ADAPT (v0.02 Arabic): right-to-left portal cards — the study chip sits bottom-RIGHT
+   (matching the RTL reading edge), while English LTR cards sit bottom-LEFT. */
+.portal-card-wrap[dir="rtl"] > .study-chip { left: auto; right: 18px; }
+.portal-card-wrap[dir="rtl"] .portal-card-chips { left: auto; right: 18px; justify-content: flex-start; }
 .finals-q .sets-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .finals-q .sets-tools .quiz-settings-wrap { margin: 0; }
 .finals-q .sets-tools { margin: 0 0 18px; }
@@ -204,6 +208,11 @@
 #studyView .simg-chapter-card .chapter-toggle .title{min-width:0}
 #studyView .simg-loading{color:var(--col-text-muted);font-family:var(--mono)}
 #studyView .simg-chapter{padding-top:14px}
+/* Embedded interactive diagrams inside Study Notes chapters (e.g. Biology) */
+#studyView .simg-embedded{margin-top:28px;padding-top:22px;border-top:1.5px solid var(--border)}
+#studyView .simg-embedded-header{margin-bottom:16px}
+#studyView .simg-embedded-title{margin:0 0 4px;font-size:1.12rem;font-weight:800;color:var(--accent-0,var(--cyan-bright))}
+#studyView .simg-embedded-hint{margin:0;font-size:.82rem;color:var(--col-text-muted);line-height:1.45}
 #studyView .simg-index{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
 #studyView .simg-index-chip{display:inline-flex;gap:6px;align-items:center;font-family:var(--mono);font-size:.72rem;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(var(--accent-0-rgb),.06);color:var(--col-text-main);cursor:pointer}
 #studyView .simg-index-chip:hover{border-color:var(--accent-0)}
@@ -214,12 +223,18 @@
 #studyView .simg-card{border:1px solid var(--border);border-radius:14px;padding:14px;background:rgba(var(--accent-0-rgb),.03);scroll-margin-top:16px;min-width:0}
 #studyView .simg-card.correct-pulse{box-shadow:0 0 0 2px var(--success),0 0 26px color-mix(in srgb,var(--success) 45%,transparent)}
 #studyView .simg-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
-#studyView .simg-title{margin:0;font-family:var(--head);font-size:1.15rem;font-weight:600;flex:1;min-width:0;color:var(--col-text-main)}
+#studyView .simg-title{margin:0;font-family:var(--head);font-size:1.15rem;font-weight:600;flex:1 1 220px;min-width:min(220px,100%);color:var(--col-text-main)}
 #studyView .simg-count{font-family:var(--mono);font-size:.78rem;color:var(--col-text-muted);padding:3px 8px;border-radius:999px;border:1px solid var(--border)}
 #studyView .simg-frame{position:relative}
 #studyView .simg-figure.single{min-width:0;max-width:calc(440px * var(--lz,1));margin:0 auto;flex:0 0 auto}
 #studyView .simg-stage.single{display:flex;justify-content:safe center}
-#studyView .simg-img{background:#fff}
+#studyView .simg-figure{isolation:isolate;border-radius:10px;overflow:hidden;background:color-mix(in srgb,var(--accent-0) 28%,#606d7d);box-shadow:inset 0 0 0 1px rgba(var(--accent-0-rgb),.32)}
+#studyView .simg-img{background:transparent;mix-blend-mode:multiply}
+#studyView .simg-figure .label-slot.typing{background:color-mix(in srgb,var(--bg2,#0a0f1c) 86%,var(--accent-0) 14%);border:2px solid color-mix(in srgb,var(--accent-0) 82%,#ffffff 18%);color:#f1f5f9;box-shadow:0 2px 6px rgba(0,0,0,.55)}
+#studyView .simg-figure .label-slot.typing:focus-within{background:color-mix(in srgb,var(--bg2,#0a0f1c) 76%,var(--accent-0) 24%);outline:3px solid var(--accent-0);outline-offset:1px}
+#studyView .simg-figure .label-slot.typing .label-input{color:#f1f5f9;caret-color:var(--accent-0)}
+#studyView .simg-figure .label-slot.locked{background:color-mix(in srgb,#071e18 84%,var(--success,#34d399) 16%);color:#6ee7b7;text-shadow:none;border-color:var(--success,#34d399);box-shadow:0 2px 6px rgba(0,0,0,.5)}
+#studyView .simg-figure .label-slot.locked.missed{background:color-mix(in srgb,#23090c 84%,var(--error,#fb7185) 16%);border-color:var(--error,#fb7185);color:#fda4af}
 #studyView .simg-restart{position:static;display:inline-flex;align-self:flex-end;margin:10px 8px 0 auto;z-index:auto;font-family:var(--mono);font-size:.75rem;padding:6px 12px;border-radius:999px;border:1px solid var(--accent-0);background:color-mix(in srgb,var(--col-bg-card,#111827) 88%,transparent);color:var(--accent-0);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 #studyView .simg-restart[hidden]{display:none}
 #studyView .simg-restart:hover{background:rgba(var(--accent-0-rgb),.2)}
@@ -259,8 +274,8 @@
 #studyView .label-slot.hl,#studyView .simg-hot.hl{outline:3px solid var(--accent-0);outline-offset:1px}
 #studyView .simg-hot{position:absolute;z-index:2;border-radius:6px;cursor:help}
 #studyView .label-slot.slot-picked{outline:3px dashed var(--accent-0);outline-offset:1px}
-#studyView .simg-slot-hint{font-size:clamp(8px,1.05cqw,12px);font-style:italic;color:#475569;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding:0 2px}
-#studyView .label-slot.typing .label-input::placeholder{font-style:italic;color:#64748b;opacity:1}
+#studyView .simg-slot-hint{font-size:clamp(8px,1.05cqw,12px);font-style:italic;color:#cbd5e1;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;padding:0 2px}
+#studyView .label-slot.typing .label-input::placeholder{font-style:italic;color:#94a3b8;opacity:1}
 #studyView .simg-bank{margin-top:10px}
 #studyView .simg-name-slot{position:relative;left:auto;top:auto;min-height:44px;width:100%;max-width:440px;margin:0 auto;font-size:.9rem;color:var(--col-text-muted)}
 #studyView .simg-name .simg-name-label{text-align:center}
@@ -313,12 +328,12 @@
 }
 #studyView .sym-tip[hidden] { display: none; }
 
-/* label-hint categories: readable hint text in the empty box + matching chip tint (light & dark) */
-#studyView .label-slot[data-cat],#studyView .label-chip[data-cat]{--cat:#475569;--cat-bg:rgba(71,85,105,.12)}
-#studyView .label-slot[data-cat="dir"],#studyView .label-chip[data-cat="dir"]{--cat:#1d4ed8;--cat-bg:rgba(37,99,235,.14)}
-#studyView .label-slot[data-cat="muscle"],#studyView .label-chip[data-cat="muscle"]{--cat:#b91c1c;--cat-bg:rgba(220,38,38,.13)}
-#studyView .label-slot[data-cat="bone"],#studyView .label-chip[data-cat="bone"]{--cat:#047857;--cat-bg:rgba(5,150,105,.14)}
-#studyView .label-slot[data-cat="division"],#studyView .label-chip[data-cat="division"]{--cat:#7e22ce;--cat-bg:rgba(147,51,234,.13)}
+/* label-hint categories: readable hint text in the dark empty box + matching chip tint */
+#studyView .label-slot[data-cat],#studyView .label-chip[data-cat]{--cat:#94a3b8;--cat-bg:rgba(148,163,184,.14)}
+#studyView .label-slot[data-cat="dir"],#studyView .label-chip[data-cat="dir"]{--cat:#60a5fa;--cat-bg:rgba(59,130,246,.16)}
+#studyView .label-slot[data-cat="muscle"],#studyView .label-chip[data-cat="muscle"]{--cat:#f87171;--cat-bg:rgba(248,113,113,.16)}
+#studyView .label-slot[data-cat="bone"],#studyView .label-chip[data-cat="bone"]{--cat:#34d399;--cat-bg:rgba(52,211,153,.16)}
+#studyView .label-slot[data-cat="division"],#studyView .label-chip[data-cat="division"]{--cat:#c084fc;--cat-bg:rgba(192,132,252,.16)}
 #studyView .label-slot.open[data-cat] .simg-slot-hint{color:var(--cat);font-weight:600;opacity:1}
 #studyView .label-slot.open[data-cat],#studyView .label-slot.typing[data-cat]{border-color:var(--cat)}
 #studyView .label-slot.typing[data-cat] .label-input::placeholder{color:var(--cat);font-weight:600}
@@ -419,7 +434,7 @@
 #studyView .simg-restart{font-weight:700;letter-spacing:.02em;transition:background .15s,box-shadow .15s,transform .15s}
 #studyView .simg-restart:active{transform:scale(.97)}
 #studyView .simg-restart:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(var(--accent-0-rgb),.45),0 0 16px rgba(var(--accent-0-rgb),.55)}
-#studyView .label-figure .label-slot.locked.given{border:1px solid #9ca3af;background:#f3f4f6;color:#374151;-webkit-text-fill-color:#374151;font-weight:600;cursor:default}
+#studyView .label-figure .label-slot.locked.given{border:1px solid rgba(148,163,184,.5);background:color-mix(in srgb,var(--bg2,#0a0f1c) 88%,#94a3b8 12%);color:#cbd5e1;-webkit-text-fill-color:#cbd5e1;font-weight:600;cursor:default}
 
 /* Drop on the object: the structure under a dragged word glows in the accent / mood colour */
 #studyView .simg-objglow{position:absolute;left:0;top:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:visible;opacity:0;transition:opacity .14s ease}
@@ -427,11 +442,11 @@
 #studyView .simg-objglow polygon{fill:rgba(var(--accent-0-rgb),.30);stroke:var(--accent-0);stroke-width:2.5px;stroke-linejoin:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 4px var(--accent-0)) drop-shadow(0 0 10px rgba(var(--accent-0-rgb),.75))}
 @media (prefers-reduced-motion:reduce){#studyView .simg-objglow{transition:none}}
 
-/* Empty label boxes stand out on light and dark parts of a picture: a mostly opaque light fill tinted
-   by the accent / mood colour, a clear dashed accent border and a soft shadow */
-#studyView .simg-figure .label-slot.open{background:color-mix(in srgb,color-mix(in srgb,#fff 84%,var(--accent-0)) 88%,transparent);border:2px dashed var(--accent-0);box-shadow:0 1px 3px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.45)}
-#studyView .simg-figure.picking .label-slot.open{background:color-mix(in srgb,color-mix(in srgb,#fff 74%,var(--accent-0)) 90%,transparent)}
-#studyView .simg-figure .label-slot.open.drop-over{border-style:solid;border-color:var(--accent-0);box-shadow:0 0 0 4px rgba(var(--accent-0-rgb),.35),0 0 16px 4px rgba(var(--accent-0-rgb),.55)}
+/* Empty label boxes: sleek dark accent-tinted fill, clear dashed accent border and soft shadow */
+@keyframes simgSlotPulse{0%,100%{box-shadow:0 2px 6px rgba(0,0,0,.55),0 0 0 0 rgba(var(--accent-0-rgb),.18)}50%{box-shadow:0 2px 8px rgba(0,0,0,.55),0 0 0 4px rgba(var(--accent-0-rgb),.42)}}
+#studyView .simg-figure .label-slot.open{background:color-mix(in srgb,var(--bg2,#0a0f1c) 82%,var(--accent-0) 18%);border:2px dashed color-mix(in srgb,var(--accent-0) 86%,#ffffff 14%);color:#e2e8f0;box-shadow:0 2px 6px rgba(0,0,0,.55),inset 0 0 0 1px rgba(var(--accent-0-rgb),.22)}
+#studyView .simg-figure.picking .label-slot.open{background:color-mix(in srgb,var(--bg2,#0a0f1c) 68%,var(--accent-0) 32%);animation:simgSlotPulse 1.2s ease-in-out infinite}
+#studyView .simg-figure .label-slot.open.drop-over,#studyView .simg-figure .label-slot.open:focus-visible{background:color-mix(in srgb,var(--bg2,#0a0f1c) 58%,var(--accent-0) 42%);border-style:solid;border-color:var(--accent-0);box-shadow:0 0 0 4px rgba(var(--accent-0-rgb),.35),0 0 16px 4px rgba(var(--accent-0-rgb),.55)}
 
 /* ↺ Reset in the picture header, next to Word bank / Type / Labels, in the same segmented style */
 #studyView .simg-head .simg-head-reset{align-self:center;margin:0;font-family:var(--mono);font-size:.74rem;font-weight:400;letter-spacing:0;padding:6px 12px;border-radius:999px;border:1px solid var(--border-strong,var(--border));background:rgba(var(--accent-0-rgb),.05);color:var(--col-text-main);cursor:pointer;white-space:nowrap;box-shadow:none}
@@ -441,11 +456,11 @@
 @media (max-width:480px){#studyView .simg-head .simg-head-reset{padding:6px 10px;font-size:.7rem}}
 
 /* Boxes placed over names printed on the picture hide that text completely, in every state */
-#studyView .simg-figure .label-slot.open.covers{background:color-mix(in srgb,#fff 86%,var(--accent-0))}
-#studyView .simg-figure.picking .label-slot.open.covers{background:color-mix(in srgb,#fff 76%,var(--accent-0))}
-#studyView .simg-figure .label-slot.covers.given{background:#fff;color:#1b2233}
+#studyView .simg-figure .label-slot.open.covers{background:color-mix(in srgb,var(--bg2,#0a0f1c) 84%,var(--accent-0) 16%)}
+#studyView .simg-figure.picking .label-slot.open.covers{background:color-mix(in srgb,var(--bg2,#0a0f1c) 70%,var(--accent-0) 30%)}
+#studyView .simg-figure .label-slot.covers.given{background:color-mix(in srgb,var(--bg2,#0a0f1c) 88%,#94a3b8 12%);color:#cbd5e1}
 /* Labels mode: names that are not printed on the labelled picture are shown in their boxes */
-#studyView .simg-hot.simg-hot-drawn{background:#fff;border:1.5px solid #334155;color:#111827;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 2px;overflow:hidden;border-radius:4px}
+#studyView .simg-hot.simg-hot-drawn{background:color-mix(in srgb,var(--bg2,#0a0f1c) 88%,var(--accent-0) 12%);border:1.5px solid color-mix(in srgb,var(--accent-0) 65%,#64748b);color:#f1f5f9;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 2px;overflow:hidden;border-radius:4px}
 
 /* word bank: a word that comes into the 7-word window fades in */
 #studyView .simg-bank .label-chip.simg-chip-in{animation:simgChipIn .35s ease-out both}
@@ -755,7 +770,7 @@
 #studyView .simg-restart{font-weight:700;letter-spacing:.02em;transition:background .15s,box-shadow .15s,transform .15s}
 #studyView .simg-restart:active{transform:scale(.97)}
 #studyView .simg-restart:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(var(--accent-0-rgb),.45),0 0 16px rgba(var(--accent-0-rgb),.55)}
-#studyView .label-figure .label-slot.locked.given{border:1px solid #9ca3af;background:#f3f4f6;color:#374151;-webkit-text-fill-color:#374151;font-weight:600;cursor:default}
+#studyView .label-figure .label-slot.locked.given{border:1px solid rgba(148,163,184,.5);background:color-mix(in srgb,var(--bg2,#0a0f1c) 88%,#94a3b8 12%);color:#cbd5e1;-webkit-text-fill-color:#cbd5e1;font-weight:600;cursor:default}
 
 /* Drop on the object: the structure under a dragged word glows in the accent / mood colour */
 #studyView .simg-objglow{position:absolute;left:0;top:0;width:100%;height:100%;z-index:1;pointer-events:none;overflow:visible;opacity:0;transition:opacity .14s ease}
@@ -763,11 +778,11 @@
 #studyView .simg-objglow polygon{fill:rgba(var(--accent-0-rgb),.30);stroke:var(--accent-0);stroke-width:2.5px;stroke-linejoin:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 0 4px var(--accent-0)) drop-shadow(0 0 10px rgba(var(--accent-0-rgb),.75))}
 @media (prefers-reduced-motion:reduce){#studyView .simg-objglow{transition:none}}
 
-/* Empty label boxes stand out on light and dark parts of a picture: a mostly opaque light fill tinted
-   by the accent / mood colour, a clear dashed accent border and a soft shadow */
-#studyView .simg-figure .label-slot.open{background:color-mix(in srgb,color-mix(in srgb,#fff 84%,var(--accent-0)) 88%,transparent);border:2px dashed var(--accent-0);box-shadow:0 1px 3px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.45)}
-#studyView .simg-figure.picking .label-slot.open{background:color-mix(in srgb,color-mix(in srgb,#fff 74%,var(--accent-0)) 90%,transparent)}
-#studyView .simg-figure .label-slot.open.drop-over{border-style:solid;border-color:var(--accent-0);box-shadow:0 0 0 4px rgba(var(--accent-0-rgb),.35),0 0 16px 4px rgba(var(--accent-0-rgb),.55)}
+/* Empty label boxes: sleek dark accent-tinted fill, clear dashed accent border and soft shadow */
+@keyframes simgSlotPulse{0%,100%{box-shadow:0 2px 6px rgba(0,0,0,.55),0 0 0 0 rgba(var(--accent-0-rgb),.18)}50%{box-shadow:0 2px 8px rgba(0,0,0,.55),0 0 0 4px rgba(var(--accent-0-rgb),.42)}}
+#studyView .simg-figure .label-slot.open{background:color-mix(in srgb,var(--bg2,#0a0f1c) 82%,var(--accent-0) 18%);border:2px dashed color-mix(in srgb,var(--accent-0) 86%,#ffffff 14%);color:#e2e8f0;box-shadow:0 2px 6px rgba(0,0,0,.55),inset 0 0 0 1px rgba(var(--accent-0-rgb),.22)}
+#studyView .simg-figure.picking .label-slot.open{background:color-mix(in srgb,var(--bg2,#0a0f1c) 68%,var(--accent-0) 32%);animation:simgSlotPulse 1.2s ease-in-out infinite}
+#studyView .simg-figure .label-slot.open.drop-over,#studyView .simg-figure .label-slot.open:focus-visible{background:color-mix(in srgb,var(--bg2,#0a0f1c) 58%,var(--accent-0) 42%);border-style:solid;border-color:var(--accent-0);box-shadow:0 0 0 4px rgba(var(--accent-0-rgb),.35),0 0 16px 4px rgba(var(--accent-0-rgb),.55)}
 
 /* ↺ Reset in the picture header, next to Word bank / Type / Labels, in the same segmented style */
 #studyView .simg-head .simg-head-reset{align-self:center;margin:0;font-family:var(--mono);font-size:.74rem;font-weight:400;letter-spacing:0;padding:6px 12px;border-radius:999px;border:1px solid var(--border-strong,var(--border));background:rgba(var(--accent-0-rgb),.05);color:var(--col-text-main);cursor:pointer;white-space:nowrap;box-shadow:none}
@@ -777,11 +792,11 @@
 @media (max-width:480px){#studyView .simg-head .simg-head-reset{padding:6px 10px;font-size:.7rem}}
 
 /* Boxes placed over names printed on the picture hide that text completely, in every state */
-#studyView .simg-figure .label-slot.open.covers{background:color-mix(in srgb,#fff 86%,var(--accent-0))}
-#studyView .simg-figure.picking .label-slot.open.covers{background:color-mix(in srgb,#fff 76%,var(--accent-0))}
-#studyView .simg-figure .label-slot.covers.given{background:#fff;color:#1b2233}
+#studyView .simg-figure .label-slot.open.covers{background:color-mix(in srgb,var(--bg2,#0a0f1c) 84%,var(--accent-0) 16%)}
+#studyView .simg-figure.picking .label-slot.open.covers{background:color-mix(in srgb,var(--bg2,#0a0f1c) 70%,var(--accent-0) 30%)}
+#studyView .simg-figure .label-slot.covers.given{background:color-mix(in srgb,var(--bg2,#0a0f1c) 88%,#94a3b8 12%);color:#cbd5e1}
 /* Labels mode: names that are not printed on the labelled picture are shown in their boxes */
-#studyView .simg-hot.simg-hot-drawn{background:#fff;border:1.5px solid #334155;color:#111827;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 2px;overflow:hidden;border-radius:4px}
+#studyView .simg-hot.simg-hot-drawn{background:color-mix(in srgb,var(--bg2,#0a0f1c) 88%,var(--accent-0) 12%);border:1.5px solid color-mix(in srgb,var(--accent-0) 65%,#64748b);color:#f1f5f9;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 2px;overflow:hidden;border-radius:4px}
 
 /* Picture Description cards */
 #studyView .md .speak-card{

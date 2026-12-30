@@ -6,81 +6,119 @@
    "images": [
     {
      "id": "p1-01-ph-setup",
-     "title": "pH determination set-up",
-     "alt": "pH determination set-up",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Chemistry-Practical/study/p1-01-ph-setup-labeled.svg",
-     "blank": "banks/Chemistry-Practical/study/blank/p1-01-ph-setup-blank.svg",
+     "title": "pH determination set-up (Lab 3)",
+     "caption": "Place a strip of universal pH indicator paper on a white tile and add one drop of sample with a clean dropper. Compare the resulting color against the 0–14 pH reference scale: red/orange indicates an acid (pH < 7), green indicates neutral (pH 7), and blue/violet indicates a base (pH > 7).",
+     "alt": "Laboratory photographs showing universal indicator color progression across acidic, neutral, and basic solutions alongside a pH 0–14 indicator test strip and reference color scale.",
+     "kind": "labeled-diagram",
+     "width": 1240,
+     "height": 680,
+     "credit": "OpenStax & Michael Krahe, via Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:PH_indicator_paper.jpg",
+     "labeled": "banks/Chemistry-Practical/study/img/p1-01-ph-setup-labeled.png",
+     "blank": "banks/Chemistry-Practical/study/img/p1-01-ph-setup-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "universal pH indicator paper",
-       "accept": [],
-       "x": 21.72,
-       "y": 54.76,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 23.44,
-        "y": 57.38
-       }
-      },
-      {
-       "id": "B",
-       "answer": "clean dropper",
-       "accept": [],
-       "x": 25.16,
-       "y": 37.86,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 26.88,
-        "y": 40.48
-       }
-      },
-      {
-       "id": "C",
-       "answer": "white tile",
-       "accept": [],
-       "x": 21.72,
-       "y": 58.57,
-       "w": 3.44,
-       "h": 5.24,
-       "anchor": {
-        "x": 23.44,
-        "y": 61.19
-       }
-      },
-      {
-       "id": "D",
-       "answer": "sample",
+       "id": "L1",
+       "answer": "Strongly acidic (red, pH ~1)",
        "accept": [
-        "sample (drop of the compound)"
+        "acidic",
+        "strong acid",
+        "red = acid",
+        "pH 1",
+        "HCl"
        ],
-       "x": 61.56,
-       "y": 60.48,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 2.1,
+       "y": 10.0,
+       "w": 20.97,
+       "h": 7.65,
        "anchor": {
-        "x": 63.28,
-        "y": 63.1
+        "x": 6.61,
+        "y": 71.76
        }
       },
       {
-       "id": "E",
-       "answer": "the pH scale (0–14; blue = base, red = acid)",
+       "id": "L2",
+       "answer": "Neutral (yellow-green, pH 7)",
        "accept": [
-        "the pH scale (0–14; blue = base, red = acid)."
+        "neutral",
+        "pH 7",
+        "water",
+        "deionized water"
        ],
-       "x": 45.16,
-       "y": 80.0,
-       "w": 3.44,
-       "h": 5.24,
+       "x": 24.19,
+       "y": 10.0,
+       "w": 20.56,
+       "h": 7.65,
        "anchor": {
-        "x": 46.88,
-        "y": 82.62
+        "x": 25.65,
+        "y": 68.82
+       }
+      },
+      {
+       "id": "L3",
+       "answer": "Strongly basic (blue-violet, pH 13)",
+       "accept": [
+        "basic",
+        "alkaline",
+        "strong base",
+        "blue = base",
+        "NaOH"
+       ],
+       "x": 33.71,
+       "y": 86.18,
+       "w": 24.6,
+       "h": 7.94,
+       "anchor": {
+        "x": 51.77,
+        "y": 71.47
+       }
+      },
+      {
+       "id": "L4",
+       "answer": "pH reference color scale (0–14)",
+       "accept": [
+        "pH scale",
+        "the pH scale",
+        "color chart",
+        "pH color scale"
+       ],
+       "x": 71.77,
+       "y": 9.12,
+       "w": 25.97,
+       "h": 7.06,
+       "anchor": {
+        "x": 91.94,
+        "y": 47.06,
+        "via": [
+         {
+          "x": 94.76,
+          "y": 16.18
+         },
+         {
+          "x": 94.76,
+          "y": 47.06
+         }
+        ]
+       }
+      },
+      {
+       "id": "L5",
+       "answer": "Universal pH indicator strip",
+       "accept": [
+        "universal pH indicator paper",
+        "pH paper",
+        "indicator paper",
+        "pH strip"
+       ],
+       "x": 68.23,
+       "y": 89.71,
+       "w": 26.13,
+       "h": 7.35,
+       "anchor": {
+        "x": 79.44,
+        "y": 76.47
        }
       }
      ]
@@ -92,77 +130,102 @@
    "images": [
     {
      "id": "p1-02-organic-tests",
-     "title": "test-tube organic reactions",
-     "alt": "test-tube organic reactions",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Chemistry-Practical/study/p1-02-organic-tests-labeled.svg",
-     "blank": "banks/Chemistry-Practical/study/blank/p1-02-organic-tests-blank.svg",
+     "title": "Test-tube organic reactions (Lab 13)",
+     "caption": "Classic wet-lab tests distinguish organic functional groups: Tollens' reagent deposits a silver mirror with aldehydes; Fehling's/Benedict's reagent gives a brick-red Cu₂O precipitate with aliphatic aldehydes and reducing sugars; iodoform produces a pale-yellow CHI₃ precipitate with methyl ketones/ethanol; neutral FeCl₃ gives colored complexes with phenols and acids; and Schiff's reagent restores a magenta-pink color with aldehydes.",
+     "alt": "Five real laboratory test-tube photographs showing Tollens' silver mirror, Fehling's brick-red Cu2O precipitate, iodoform yellow precipitate, ferric chloride complex, and Schiff's magenta-pink color.",
+     "kind": "labeled-diagram",
+     "width": 1280,
+     "height": 560,
+     "credit": "Tmv23, Kala Nag, Eugene.negrobov & LHcheM, via Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tollensprobe.jpg",
+     "labeled": "banks/Chemistry-Practical/study/img/p1-02-organic-tests-labeled.png",
+     "blank": "banks/Chemistry-Practical/study/img/p1-02-organic-tests-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "Tollens",
-       "accept": [],
-       "x": 11.09,
-       "y": 40.0,
-       "w": 3.75,
-       "h": 5.71,
+       "id": "L1",
+       "answer": "Tollens' test",
+       "accept": [
+        "Tollens",
+        "Tollens test",
+        "silver mirror test"
+       ],
+       "x": 1.88,
+       "y": 11.43,
+       "w": 17.81,
+       "h": 8.93,
        "anchor": {
-        "x": 12.97,
-        "y": 42.86
+        "x": 10.78,
+        "y": 27.14
        }
       },
       {
-       "id": "B",
-       "answer": "Fehling",
-       "accept": [],
-       "x": 29.84,
-       "y": 40.0,
-       "w": 3.75,
-       "h": 5.71,
+       "id": "L2",
+       "answer": "Fehling's test",
+       "accept": [
+        "Fehling",
+        "Fehling test",
+        "Benedict",
+        "Benedict's test"
+       ],
+       "x": 21.48,
+       "y": 11.43,
+       "w": 17.81,
+       "h": 8.93,
        "anchor": {
-        "x": 31.72,
-        "y": 42.86
+        "x": 30.39,
+        "y": 27.14
        }
       },
       {
-       "id": "C",
-       "answer": "Iodoform",
-       "accept": [],
-       "x": 48.59,
-       "y": 40.0,
-       "w": 3.75,
-       "h": 5.71,
+       "id": "L3",
+       "answer": "Iodoform test",
+       "accept": [
+        "Iodoform",
+        "CHI3 test"
+       ],
+       "x": 41.09,
+       "y": 11.43,
+       "w": 17.81,
+       "h": 8.93,
        "anchor": {
-        "x": 50.47,
-        "y": 42.86
+        "x": 50.0,
+        "y": 27.14
        }
       },
       {
-       "id": "D",
-       "answer": "FeCl3",
-       "accept": [],
-       "x": 67.34,
-       "y": 40.0,
-       "w": 3.75,
-       "h": 5.71,
+       "id": "L4",
+       "answer": "FeCl₃ test",
+       "accept": [
+        "FeCl3",
+        "ferric chloride",
+        "ferric chloride test",
+        "neutral FeCl3"
+       ],
+       "x": 60.7,
+       "y": 11.43,
+       "w": 17.81,
+       "h": 8.93,
        "anchor": {
-        "x": 69.22,
-        "y": 42.86
+        "x": 69.61,
+        "y": 27.14
        }
       },
       {
-       "id": "E",
-       "answer": "Schiff",
-       "accept": [],
-       "x": 86.09,
-       "y": 40.0,
-       "w": 3.75,
-       "h": 5.71,
+       "id": "L5",
+       "answer": "Schiff's test",
+       "accept": [
+        "Schiff",
+        "Schiff test"
+       ],
+       "x": 80.31,
+       "y": 11.43,
+       "w": 17.81,
+       "h": 8.93,
        "anchor": {
-        "x": 87.97,
-        "y": 42.86
+        "x": 89.22,
+        "y": 27.14
        }
       }
      ]
@@ -174,81 +237,149 @@
    "images": [
     {
      "id": "p1-03-separation-distillation",
-     "title": "separation & distillation apparatus",
-     "alt": "separation & distillation apparatus",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Chemistry-Practical/study/p1-03-separation-distillation-labeled.svg",
-     "blank": "banks/Chemistry-Practical/study/blank/p1-03-separation-distillation-blank.svg",
+     "title": "Separation & distillation apparatus (Lab 1)",
+     "caption": "Simple distillation separates liquids with different boiling points: the heat source boils the mixture in the round-bottom flask, the thermometer monitors vapor temperature at the distillation head, cold water enters the lower end of the Liebig condenser and warm water exits the upper end to condense vapor into the receiving flask.",
+     "alt": "Diagram of a simple laboratory distillation apparatus showing the heat source, round-bottom flask, distillation head, thermometer, Liebig condenser with cold water in and warm water out, and receiving flask.",
+     "kind": "labeled-diagram",
+     "width": 1240,
+     "height": 920,
+     "credit": "Quantockgoblin & Slashme, via Wikimedia Commons",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simple_distillation_apparatus.svg",
+     "labeled": "banks/Chemistry-Practical/study/img/p1-03-separation-distillation-labeled.png",
+     "blank": "banks/Chemistry-Practical/study/img/p1-03-separation-distillation-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "Bunsen burner",
-       "accept": [],
-       "x": 48.12,
-       "y": 81.67,
-       "w": 3.75,
-       "h": 5.71,
+       "id": "L1",
+       "answer": "Thermometer",
+       "accept": [
+        "laboratory thermometer"
+       ],
+       "x": 1.77,
+       "y": 16.85,
+       "w": 20.56,
+       "h": 5.65,
        "anchor": {
-        "x": 50.0,
-        "y": 84.52
+        "x": 34.84,
+        "y": 30.54
        }
       },
       {
-       "id": "B",
-       "answer": "round-bottom flask",
+       "id": "L2",
+       "answer": "Distillation head",
        "accept": [
+        "still head",
+        "adapter"
+       ],
+       "x": 1.77,
+       "y": 37.5,
+       "w": 20.56,
+       "h": 5.65,
+       "anchor": {
+        "x": 35.65,
+        "y": 49.89
+       }
+      },
+      {
+       "id": "L3",
+       "answer": "Round-bottom flask",
+       "accept": [
+        "distillation flask",
+        "still pot",
+        "boiling flask",
         "round-bottom flask (mixture)"
        ],
-       "x": 45.0,
-       "y": 65.0,
-       "w": 3.75,
-       "h": 5.71,
+       "x": 1.77,
+       "y": 62.5,
+       "w": 20.56,
+       "h": 5.65,
        "anchor": {
-        "x": 46.88,
-        "y": 67.86
+        "x": 34.84,
+        "y": 76.52
        }
       },
       {
-       "id": "C",
-       "answer": "thermometer",
-       "accept": [],
-       "x": 54.38,
-       "y": 57.86,
-       "w": 3.75,
-       "h": 5.71,
-       "anchor": {
-        "x": 56.25,
-        "y": 60.71
-       }
-      },
-      {
-       "id": "D",
-       "answer": "condenser",
+       "id": "L4",
+       "answer": "Heat source",
        "accept": [
+        "Bunsen burner",
+        "heating bath",
+        "heating mantle",
+        "hot plate"
+       ],
+       "x": 1.77,
+       "y": 86.41,
+       "w": 20.56,
+       "h": 5.65,
+       "anchor": {
+        "x": 34.84,
+        "y": 91.2
+       }
+      },
+      {
+       "id": "L5",
+       "answer": "Warm water out",
+       "accept": [
+        "water out",
+        "cooling water out"
+       ],
+       "x": 77.58,
+       "y": 23.91,
+       "w": 20.56,
+       "h": 5.65,
+       "anchor": {
+        "x": 46.94,
+        "y": 44.35
+       }
+      },
+      {
+       "id": "L6",
+       "answer": "Liebig condenser",
+       "accept": [
+        "condenser",
+        "water condenser",
         "condenser (water jacket)"
        ],
-       "x": 73.12,
-       "y": 34.76,
-       "w": 3.75,
-       "h": 5.71,
+       "x": 77.58,
+       "y": 42.39,
+       "w": 20.56,
+       "h": 5.65,
        "anchor": {
-        "x": 75.0,
-        "y": 37.62
+        "x": 53.06,
+        "y": 57.17
        }
       },
       {
-       "id": "E",
-       "answer": "receiving flask",
-       "accept": [],
-       "x": 90.31,
-       "y": 44.76,
-       "w": 3.75,
-       "h": 5.71,
+       "id": "L7",
+       "answer": "Cold water in",
+       "accept": [
+        "water in",
+        "cooling water in"
+       ],
+       "x": 77.58,
+       "y": 58.7,
+       "w": 20.56,
+       "h": 5.65,
        "anchor": {
-        "x": 92.19,
-        "y": 47.62
+        "x": 63.87,
+        "y": 51.74
+       }
+      },
+      {
+       "id": "L8",
+       "answer": "Receiving flask",
+       "accept": [
+        "collection flask",
+        "distillate flask"
+       ],
+       "x": 77.58,
+       "y": 80.98,
+       "w": 20.56,
+       "h": 5.65,
+       "anchor": {
+        "x": 71.05,
+        "y": 81.96
        }
       }
      ]
@@ -260,66 +391,90 @@
    "images": [
     {
      "id": "p1-04-inorganic-flow",
-     "title": "inorganic unknown: identification scheme",
-     "alt": "inorganic unknown: identification scheme",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Chemistry-Practical/study/p1-04-inorganic-flow-labeled.svg",
-     "blank": "banks/Chemistry-Practical/study/blank/p1-04-inorganic-flow-blank.svg",
+     "title": "Inorganic unknown: identification scheme (Lab 14)",
+     "caption": "Systematic identification of unknown inorganic salts: dilute HCl releases CO₂ effervescence from carbonates (CO₃²⁻) and deposits yellow sulfur (plus white-to-black Ag₂S₂O₃→Ag₂S with AgNO₃) from thiosulfates (S₂O₃²⁻); conc. H₂SO₄/AgNO₃ gives a curdy white AgCl precipitate for chlorides (Cl⁻); and NH₄Cl/NH₄OH gives a reddish-brown Fe(OH)₃ precipitate for Group 3 ferric ions (Fe³⁺).",
+     "alt": "Four real laboratory test photographs illustrating inorganic unknown salt identification: carbonate CO2 gas delivery, thiosulfate white-to-black silver precipitate sequence, curdy white silver chloride precipitate, and reddish-brown iron(III) hydroxide precipitate.",
+     "kind": "labeled-diagram",
+     "width": 1280,
+     "height": 620,
+     "credit": "siegert, Rrausch1974, Luisbrudna & Chemicalinterest, via Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_chloride_(AgCl).jpg",
+     "labeled": "banks/Chemistry-Practical/study/img/p1-04-inorganic-flow-labeled.png",
+     "blank": "banks/Chemistry-Practical/study/img/p1-04-inorganic-flow-blank.png",
      "labels": [
       {
-       "id": "1",
-       "answer": "Step 1: + dilute HCl",
+       "id": "L1",
+       "answer": "Carbonate (CO₃²⁻)",
        "accept": [
-        "Step 1: + dilute HCl (no reaction branch)"
+        "carbonate",
+        "CO3 2-",
+        "Group 1 carbonate",
+        "colourless gas + effervescence"
        ],
-       "x": 47.97,
-       "y": 27.38,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 2.03,
+       "y": 16.45,
+       "w": 22.19,
+       "h": 8.39,
        "anchor": {
-        "x": 50.0,
-        "y": 30.48
+        "x": 13.12,
+        "y": 30.0
        }
       },
       {
-       "id": "2",
-       "answer": "colourless gas + effervescence",
-       "accept": [],
-       "x": 29.22,
-       "y": 45.95,
-       "w": 4.06,
-       "h": 6.19,
+       "id": "L2",
+       "answer": "Thiosulfate (S₂O₃²⁻)",
+       "accept": [
+        "thiosulfate",
+        "thiosulphate",
+        "S2O3 2-",
+        "Group 1 thiosulfate"
+       ],
+       "x": 26.56,
+       "y": 16.45,
+       "w": 22.19,
+       "h": 8.39,
        "anchor": {
-        "x": 31.25,
-        "y": 49.05
+        "x": 37.66,
+        "y": 30.0
        }
       },
       {
-       "id": "3",
-       "answer": "suffocating (burnt-sulphur) smell + yellow ppt",
-       "accept": [],
-       "x": 66.72,
-       "y": 45.95,
-       "w": 4.06,
-       "h": 6.19,
+       "id": "L3",
+       "answer": "Chloride (Cl⁻)",
+       "accept": [
+        "chloride",
+        "Cl-",
+        "Group 2 chloride",
+        "AgCl"
+       ],
+       "x": 51.09,
+       "y": 16.45,
+       "w": 22.19,
+       "h": 8.39,
        "anchor": {
-        "x": 68.75,
-        "y": 49.05
+        "x": 62.19,
+        "y": 30.0
        }
       },
       {
-       "id": "4",
-       "answer": "Step 2: + hot conc. H2SO4; dense white fumes branch",
-       "accept": [],
-       "x": 47.97,
-       "y": 60.48,
-       "w": 4.06,
-       "h": 6.19,
+       "id": "L4",
+       "answer": "Ferric ion (Fe³⁺)",
+       "accept": [
+        "ferric",
+        "Fe3+",
+        "iron(III)",
+        "Group 3 ferric",
+        "Fe(OH)3"
+       ],
+       "x": 75.62,
+       "y": 16.45,
+       "w": 22.19,
+       "h": 8.39,
        "anchor": {
-        "x": 50.0,
-        "y": 63.57
+        "x": 86.72,
+        "y": 30.0
        }
       }
      ]

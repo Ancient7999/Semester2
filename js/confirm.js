@@ -16,22 +16,25 @@
     if (open) open.finish(false);
     return new Promise((resolve) => {
       const danger = !!o.danger;
+      const isRtl = !!(global.ArabicUi && global.ArabicUi.active);
+      const tr = (s) => (typeof global.at === 'function' ? global.at(s) : s);
       const ov = document.createElement('div');
       ov.className = 'study-confirm';
       ov.id = 'studyConfirm';
+      if (isRtl) { ov.setAttribute('dir', 'rtl'); ov.setAttribute('lang', 'ar'); }
       ov.innerHTML =
         '<div class="study-confirm-card' + (danger ? ' is-danger' : '') + '" role="alertdialog" aria-modal="false" aria-labelledby="studyConfirmTitle" aria-describedby="studyConfirmText">' +
         '<span class="sc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" focusable="false">' + (ICONS[o.icon] || (danger ? ICONS.warn : ICONS.info)) + '</svg></span>' +
         '<div class="sc-body"><h3 id="studyConfirmTitle"></h3><p id="studyConfirmText" class="study-confirm-text"></p></div>' +
         '<div class="sc-actions"><button type="button" class="sc-btn" id="studyConfirmNo"></button>' +
         '<button type="button" class="sc-btn ' + (danger ? 'sc-danger' : 'sc-primary') + '" id="studyConfirmYes"></button></div></div>';
-      ov.querySelector('#studyConfirmTitle').textContent = o.title || 'Are you sure?';
+      ov.querySelector('#studyConfirmTitle').textContent = o.title || tr('Are you sure?');
       ov.querySelector('#studyConfirmText').textContent = o.text || '';
       ov.querySelector('#studyConfirmText').hidden = !o.text;
       const yes = ov.querySelector('#studyConfirmYes');
       const no = ov.querySelector('#studyConfirmNo');
-      yes.textContent = o.confirm || 'Confirm';
-      no.textContent = o.cancel || 'Cancel';
+      yes.textContent = o.confirm || tr('Confirm');
+      no.textContent = o.cancel || tr('Cancel');
       const prev = document.activeElement;
       let closing = false;
       const finish = (v) => {
@@ -65,9 +68,14 @@
         if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
           if (document.activeElement !== yes && document.activeElement !== no) return;
           e.preventDefault();
-          // Stay is left (no), Leave is right (yes). No wrap.
-          if (e.key === 'ArrowLeft' && document.activeElement === yes) no.focus();
-          else if (e.key === 'ArrowRight' && document.activeElement === no) yes.focus();
+          // LTR: Stay is left (no), Leave is right (yes). RTL mirrors visually: Stay is right (no), Leave is left (yes).
+          if (isRtl) {
+            if (e.key === 'ArrowRight' && document.activeElement === yes) no.focus();
+            else if (e.key === 'ArrowLeft' && document.activeElement === no) yes.focus();
+          } else {
+            if (e.key === 'ArrowLeft' && document.activeElement === yes) no.focus();
+            else if (e.key === 'ArrowRight' && document.activeElement === no) yes.focus();
+          }
         }
       };
       const onOutside = (e) => { if (!ov.contains(e.target)) finish(false); };

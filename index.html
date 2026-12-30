@@ -10,7 +10,7 @@
 <link rel="icon" type="image/x-icon" href="icons/semester2.ico">
 <link rel="apple-touch-icon" href="icons/semester2.ico">
 
-<script src="js/app-info.js?v=21"></script>
+<script src="js/app-info.js?v=23"></script>
 <script src="js/sem2-offline.js?v=11"></script>
 <script src="js/sem2-dock-stack.js"></script>
 <script src="js/sem2-look.js?v=4"></script>
@@ -1321,7 +1321,7 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
 </style>
 <link rel="stylesheet" href="css/quiz-sem2.css?v=33">
 <link rel="stylesheet" href="css/formula-practice.css?v=6">
-<link rel="stylesheet" href="css/study-sem2.css?v=19">
+<link rel="stylesheet" href="css/study-sem2.css?v=23">
 <link rel="stylesheet" href="css/local-fonts.css">
 <link rel="stylesheet" href="sem2-theme/fonts.css?v=2">
 <link rel="stylesheet" href="sem2-theme/theme-vars.css">
@@ -1329,7 +1329,8 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
 <link rel="stylesheet" href="css/sem2.css?v=18">
 <link rel="stylesheet" href="css/controls.css?v=6">
 <link rel="stylesheet" href="css/sem2-look.css?v=5">
-<link rel="stylesheet" href="css/sem2-site.css?v=8">
+<link rel="stylesheet" href="css/sem2-site.css?v=9">
+<link rel="stylesheet" href="css/arabic-rtl.css?v=2">
 <link rel="stylesheet" href="css/vendor/calculator.css?v=1">
 <link rel="stylesheet" href="css/sem2-calculator.css?v=10">
 <!-- Study Interface math (KaTeX): \( \) inline, \[ \] display -->
@@ -1977,7 +1978,7 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
 
 <script src="js/study-store.js?v=2"></script>
 <script src="js/prefs.js?v=1"></script>
-<script src="js/confirm.js?v=3"></script>
+<script src="js/confirm.js?v=4"></script>
 <script src="js/cursors.js?v=10"></script>
 <script src="js/theme-select.js?v=1"></script>
 <script>
@@ -2154,12 +2155,12 @@ function applyLiveMood(emoji, opts){
   try{ localStorage.setItem('finals_live_mood', m.emoji);
   if(window.StudyCursors && StudyCursors.onMoodChange) StudyCursors.onMoodChange(); }catch(e){}
   try{ document.dispatchEvent(new CustomEvent('finals-mood', { detail: m.emoji })); }catch(e){}
+  if(window.FinalsColor) FinalsColor.moodChanged(!!opts.user);
   streams.forEach((s,i)=>{ const cols=moodFxColors(); s.color = (i%2? cols[0] : cols[3]); });
   if(window.__skinsReady){
     if(typeof applySkin==='function') applySkin();
     if(typeof applyCursorSkin==='function') applyCursorSkin();
   }
-  if(window.FinalsColor) FinalsColor.moodChanged();
   if(opts.skipQuote) return;
   if(window.__timerUiReady && typeof refreshTimerQuote==='function') refreshTimerQuote(true);
 }
@@ -2215,7 +2216,7 @@ document.getElementById('moodTray').addEventListener('click', (e)=>{
   if(!pick) return;
   e.stopPropagation();
   if(typeof moodAutoMode!=='undefined') moodAutoMode = false;
-  applyLiveMood(pick.dataset.mood);
+  applyLiveMood(pick.dataset.mood, { user: true });
   cancelMoodClose();
   openMoodTray(true);
 });
@@ -3300,13 +3301,14 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
   }
 
     async function openMaterial(m, subject){
-    if(!m || !(m.bank || (Array.isArray(m.lectures) && m.lectures.length) || (Array.isArray(m.extraBanks) && m.extraBanks.length))){ portalToast('This material is locked'); return; }
+    if(!m || !(m.bank || (Array.isArray(m.lectures) && m.lectures.length) || (Array.isArray(m.extraBanks) && m.extraBanks.length))){ portalToast(at('This material is locked')); return; }
     __activeMaterial = Object.assign({}, m, { subjectName: subject && subject.name });
+    if(window.ArabicUi) ArabicUi.forMaterial(m);
     if (typeof setFavicon === 'function') setFavicon(m.id);
     const gate = document.createElement('div');
     gate.id = 'bankBootGate';
     gate.style.cssText = 'position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.55);z-index:9999;color:#dff;font-family:var(--sans,system-ui);';
-    gate.innerHTML = '<div style="padding:1.2rem 1.5rem;border-radius:1rem;background:rgba(10,16,28,.9);border:1px solid rgba(120,200,255,.25);font-family:var(--mono,monospace)">Loading question bank…</div>';
+    gate.innerHTML = '<div style="padding:1.2rem 1.5rem;border-radius:1rem;background:rgba(10,16,28,.9);border:1px solid rgba(120,200,255,.25);font-family:var(--mono,monospace)">'+esc(at('Loading question bank…'))+'</div>';
     document.body.appendChild(gate);
     try{
       if(Array.isArray(m.lectures) && m.lectures.length) await loadLectureSet(__activeMaterial);
@@ -3314,27 +3316,35 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
       else await loadBank(m.bank);
       gate.remove();
       if(typeof refreshSetsCards === 'function') refreshSetsCards();
-      document.title = ((__bankMeta && __bankMeta.title) || m.title || 'Exam') + ' · Semester 2';
+      document.title = ((__bankMeta && __bankMeta.title) || m.title || 'Exam') + (window.ArabicUi && ArabicUi.active ? '' : ' · Semester 2');
       const snb = document.getElementById('studyNotesBtn');
+      const isPicOnly = !!(m.study && m.study.images && !(Array.isArray(m.study.chapters) && m.study.chapters.length));
       if(snb){
         snb.hidden = !m.study;
-        snb.textContent = (m.study && m.study.images) ? '📖 Picture study' : '📖 Study notes';
+        snb.textContent = isPicOnly ? at('📖 Picture study') : at('📖 Study notes');
         snb.classList.toggle('finals-dim', !!(m.comingSoon));
+        if(m.lang === 'ar'){ snb.setAttribute('dir','rtl'); snb.setAttribute('lang','ar'); }
       }
       const pnb = document.getElementById('pictureNotesBtn');
       if(pnb){
         const pic = pictureMaterialFor(m);
         pnb.hidden = !pic;
-        if(pic){ pnb.dataset.picture = pic.id; pnb.title = pic.study.title || 'Picture study'; }
+        if(pic){ pnb.dataset.picture = pic.id; pnb.textContent = at('📖 Picture study'); pnb.title = pic.study.title || at('Picture study · '); }
         else delete pnb.dataset.picture;
         window.__activePicture = pic || null;
       }
       if(window.FinalsIntro) FinalsIntro(document.getElementById('setsSub'), 'finalsSetsIntro', m.intro);
       if(window.FinalsExams) FinalsExams.setsNote(m.id);
+      if(window.ArabicUi && ArabicUi.active){
+        const sv=document.getElementById('setsView'); if(sv){ sv.setAttribute('dir','rtl'); sv.setAttribute('lang','ar'); }
+        const pb=document.getElementById('portalBackBtn'); if(pb) pb.textContent=at('← All subjects');
+        const sb2=document.getElementById('studyNotesBtn'); if(sb2 && !sb2.hidden) sb2.textContent=isPicOnly ? at('📖 Picture study') : at('📖 Study notes');
+        const pn2=document.getElementById('pictureNotesBtn'); if(pn2 && !pn2.hidden) pn2.textContent=at('📖 Picture study');
+      }
       showView('setsView');
     }catch(err){
       console.error(err);
-      gate.innerHTML = '<div style="padding:1.2rem 1.5rem;border-radius:1rem;background:rgba(40,10,10,.95);border:1px solid #f66;color:#fee;font-family:var(--mono,monospace)">Failed to load bank.<br><button type="button" id="gateCloseBtn" style="margin-top:12px;padding:8px 14px;border-radius:999px;border:1px solid #8cf;background:transparent;color:#8cf;cursor:pointer">Back to portal</button></div>';
+      gate.innerHTML = '<div style="padding:1.2rem 1.5rem;border-radius:1rem;background:rgba(40,10,10,.95);border:1px solid #f66;color:#fee;font-family:var(--mono,monospace)">'+esc(at('Failed to load bank.'))+'<br><button type="button" id="gateCloseBtn" style="margin-top:12px;padding:8px 14px;border-radius:999px;border:1px solid #8cf;background:transparent;color:#8cf;cursor:pointer">'+esc(at('Back to portal'))+'</button></div>';
       gate.querySelector('#gateCloseBtn').onclick = ()=>{ gate.remove(); showView('portalView'); };
     }
   }
@@ -3354,8 +3364,8 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
     if(!subject) return;
     const extra = subject.subtitle ? ' — ' + subject.subtitle : '';
     labelEl.textContent = subject.locked
-      ? subject.name + extra + ' (locked)'
-      : subject.name + extra + ' · materials';
+      ? subject.name + extra + ' ' + AtRaw('(locked)')
+      : subject.name + extra + ' ' + AtRaw('materials');
     // optional subject intro: intro = [text or {text, href}] pieces, shown once above the cards
     let intro=document.getElementById('subjectIntro');
     if(!intro){ intro=document.createElement('p'); intro.id='subjectIntro'; intro.className='portal-subject-intro'; labelEl.after(intro); }
@@ -3406,34 +3416,37 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
       card.type = 'button';
       card.className = 'portal-card' + (locked ? ' locked' : '') + (!locked && m.comingSoon ? ' finals-dim' : '');
       card.dataset.mat = m.id || '';
+      const raw = m.lang === 'ar' ? AtRaw : at; /* Arabic cards on the English portal render their labels in Arabic */
       let finalsGo = null;
       if(locked){
     card.setAttribute('aria-disabled','true');
     const lb = matBadges(m).filter(b => b.text !== 'Locked'); // ignore any hard-coded Locked badges
-    const lockTip = m.lockTip || (lb.find(b=>b.tip)||{}).tip || 'Semester 2 version, coming soon.';
+      const lockTip = m.lockTip || (lb.find(b=>b.tip)||{}).tip || AtRaw('Semester 2 version, coming soon.');
     if(lockTip) card.title = lockTip;
     card.innerHTML =
-    '<span class="lock-badge" title="' + esc(lockTip) + '">' + esc(m.lockBadge || 'Locked') + '</span>' +
+        '<span class="lock-badge" title="' + esc(lockTip) + '">' + esc(m.lockBadge || AtRaw('Locked')) + '</span>' +
     '<h3>' + esc(m.title) + lb.map(b=>'<span class="note-badge ' + b.tone + (b.cls ? ' ' + b.cls : '') + '" title="' + esc(b.tip) + '" data-tip="' + esc(b.tip) + '">' + esc(b.text) + '</span>').join('') + '</h3>' +
-    '<p class="sub">' + esc(m.subtitle || 'Locked') + '</p>' +
+    '<p class="sub">' + esc(m.subtitle || AtRaw('Locked')) + '</p>' +
     (m.lockNote ? '<p class="badge-note grey">' + esc(m.lockNote) + '</p>' : '') +
-    '<span class="go">Unavailable</span>';
-        card.addEventListener('click', e=>{ e.preventDefault(); portalToast(lockTip ? 'Locked · ' + lockTip : 'This material is locked'); });
+    '<span class="go">'+esc(AtRaw('Unavailable'))+'</span>';
+        card.addEventListener('click', e=>{ e.preventDefault(); portalToast(lockTip ? AtRaw('Locked') + ' · ' + lockTip : AtRaw('This material is locked')); });
       } else {
-        card.innerHTML = (m.comingSoon ? '<span class="lock-badge finals-soon" title="Not the final version yet" data-tip="Not the final version yet. Some questions may still change.">Coming Soon</span>' : '') +
-          '<h3>' + esc(m.title) + (m.draft ? '<span class="draft-badge" title="Unfinished · still being written">Draft</span>' : '') +
+        const raw2 = m.lang === 'ar' ? AtRaw : at; /* Arabic cards on the English portal render their badges in Arabic */
+        card.innerHTML = (m.comingSoon ? '<span class="lock-badge finals-soon" title="'+esc(raw2('Not the final version yet'))+'" data-tip="'+esc(raw2('Not the final version yet. Some questions may still change.'))+'">'+esc(raw2('Coming Soon'))+'</span>' : '') +
+          '<h3>' + esc(m.title) + (m.draft ? '<span class="draft-badge" title="'+esc(raw2('Unfinished · still being written'))+'">'+esc(raw2('Draft'))+'</span>' : '') +
             matBadges(m).map(b=>'<span class="note-badge ' + b.tone + (b.cls ? ' ' + b.cls : '') + '" title="' + esc(b.tip) + '" data-tip="' + esc(b.tip) + '"' + (b.note && b.tip ? ' aria-describedby="badgeNote-' + esc(m.id) + '-' + b.i + '"' : '') + '>' + esc(b.text) + '</span>').join('') + '</h3>' +
             matBadges(m).filter(b=>b.note && b.tip).map(b=>'<p class="badge-note ' + b.tone + (b.cls === 'exam-differs-badge' ? ' exam-differs-note' : '') + '" id="badgeNote-' + esc(m.id) + '-' + b.i + '">' + esc(b.tip) + '</p>').join('') +
           '<p class="sub">' + esc(m.subtitle || '') + '</p>' +
-          '<span class="go">' + (m.finalsEmpty ? 'Coming soon' : studyOnly ? (m.study.images ? 'Picture study →' : 'Quiz coming soon · study notes →') : 'Question banks →') + '</span>';
+          '<span class="go">' + esc(m.finalsEmpty ? raw2('Coming soon') : studyOnly ? ((m.study.images && !(Array.isArray(m.study.chapters) && m.study.chapters.length)) ? raw2('Picture study →') : raw2('Quiz coming soon · study notes →')) : raw2('Question banks →')) + '</span>';
         if(studyOnly) card.classList.add('study-only');
-        finalsGo = ()=>{ if(m.finalsEmpty){ portalToast('This question bank is not ready yet'); return; } if(studyOnly) openStudy(); else openMaterial(m, subject); };
+        finalsGo = ()=>{ if(m.finalsEmpty){ portalToast(raw2('This question bank is not ready yet')); return; } if(studyOnly) openStudy(); else openMaterial(m, subject); };
         card.addEventListener('click', ()=>{ finalsGo(); });
       }
       // Study notes (Finals study interface) sit beside the quiz on the same material
       if(!locked && m.study){
         const wrap = document.createElement('div');
         wrap.className = 'portal-card-wrap';
+        if(m.lang === 'ar'){ card.classList.add('rtl-card'); card.setAttribute('dir','rtl'); card.setAttribute('lang','ar'); wrap.setAttribute('dir','rtl'); wrap.setAttribute('lang','ar'); }
         wrap.appendChild(card);  // always direct child so existing flex CSS applies
 
         // Peek button for Coming Soon cards that also have a Study chip
@@ -3454,8 +3467,9 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
         const sb = document.createElement('button');
         sb.type = 'button';
         sb.className = 'study-chip' + (m.comingSoon ? ' finals-dim' : '');
-        sb.textContent = '📖 Study';
-        sb.title = (m.study.title || 'Study notes');
+        sb.textContent = raw('📖 Study');
+        sb.title = (m.study.title || raw('Study notes · '));
+        if(m.lang === 'ar'){ sb.setAttribute('dir','rtl'); sb.setAttribute('lang','ar'); }
         sb.addEventListener('click', e=>{
           e.stopPropagation();
           openStudy();
@@ -3468,8 +3482,9 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
           const pb = document.createElement('button');
           pb.type = 'button';
           pb.className = 'study-chip picture-chip';
-          pb.textContent = '📖 Picture study';
-          pb.title = (pic.study && pic.study.title) || 'Picture study';
+            pb.textContent = raw('📖 Picture study');
+            pb.title = (pic.study && pic.study.title) || raw('Picture study · ');
+            if(m.lang === 'ar'){ pb.setAttribute('dir','rtl'); pb.setAttribute('lang','ar'); }
           pb.dataset.mat = pic.id;
           pb.addEventListener('click', e=>{
             e.stopPropagation();
@@ -3571,7 +3586,7 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
       (catalog.subjects||[]).forEach(s=>{
         (s.materials||[]).forEach(x=>{
           if(mm) return;
-          if(x.study && x.study.images && (!want || x.id === want)) { mm = x; sub = s; }
+          if(x.study && x.study.images && !(Array.isArray(x.study.chapters) && x.study.chapters.length) && (!want || x.id === want)) { mm = x; sub = s; }
         });
       });
       if(mm && window.StudyNotes) StudyNotes.open(Object.assign({}, mm, { subjectName: sub.name }), { from:'portalView', openQuiz: ()=> openMaterial(mm, sub) });
@@ -3638,19 +3653,20 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
 
 </script>
 <script src="js/subscripts.js"></script>
-<script src="js/quiz-engine.js?v=62"></script>
+<script src="js/arabic-ui.js?v=2"></script>
+<script src="js/quiz-engine.js?v=65"></script>
 <script src="js/formula-gen-sem2.js?v=5"></script>
 <script src="js/practical-lessons.js?v=3"></script>
 <script src="js/sem2-exams.js?v=5"></script>
 <script src="js/formula-diagram.js?v=2"></script>
-<script src="js/formula-practice.js?v=14"></script>
+<script src="js/formula-practice.js?v=15"></script>
 <script src="js/vendor/calculator-core.js?v=3"></script>
 <script src="js/sem2-calculator.js?v=7"></script>
-<script src="js/study-images.js?v=17"></script>
+<script src="js/study-images.js?v=18"></script>
 <script src="js/label-zoom.js?v=3"></script>
 <script src="js/study-symbols.js?v=2"></script>
 <script src="js/study-bone-table.js?v=1"></script>
-<script src="js/study-app.js?v=9"></script>
+<script src="js/study-app.js?v=11"></script>
 <script>
 /* Sets "📖 Study notes" → Finals study interface for the open material */
 document.getElementById('studyNotesBtn').addEventListener('click', ()=>{
@@ -3701,14 +3717,14 @@ document.getElementById('pictureNotesBtn').addEventListener('click', ()=>{
 </script>
 <script src="sem2-theme/particles.js?v=2"></script>
 <script src="sem2-theme/colorizer-theme.js?v=3"></script>
-<script src="js/sem2-color.js?v=2"></script>
+<script src="js/sem2-color.js?v=3"></script>
 <script src="js/sem2-unlocks.js?v=28"></script>
 <script src="js/sem2-bg-bubbles.js?v=1"></script>
 <script src="js/sem2-bg-orbit.js?v=1"></script>
 <script src="js/sem2-bg-scenes.js?v=9"></script>
 <script src="js/sem2-bg.js?v=9"></script>
 <script src="js/sem2-lines.js?v=2"></script>
-<script src="js/app-update.js?v=6"></script>
+<script src="js/app-update.js?v=7"></script>
 <script>
 function setFavicon(materialId) {
   const map = {

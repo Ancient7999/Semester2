@@ -5,6 +5,11 @@
   var V = String(INFO.version), D = String(INFO.revisionDate || '');
   var releases = Array.isArray(INFO.releases) && INFO.releases.length ? INFO.releases : [{ version: V, date: D, changes: INFO.changelog || [] }];
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function liHtml(x) {
+    var s = String(x == null ? '' : x);
+    var rtl = /^\s*[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(s);
+    return '<li' + (rtl ? ' dir="rtl"' : '') + '>' + esc(s) + '</li>';
+  }
   function ls(k, v) { try { if (v === undefined) return g.localStorage.getItem(k); g.localStorage.setItem(k, v); } catch (e) { return null; } }
   function $(id) { return document.getElementById(id); }
 
@@ -56,7 +61,7 @@
     p.style.display = 'flex';
     $('welcome-version-title').textContent = "What's New in Version " + V;
     var ul = $('welcome-changelog-list');
-    ul.innerHTML = (INFO.changelog || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+    ul.innerHTML = (INFO.changelog || []).map(liHtml).join('');
     attachScrollDot(ul, $('welcome-scroll-dot'));
     document.addEventListener('keydown', onKey, true);
     try { $('welcome-close').focus({ preventScroll: true }); } catch (e) {}
@@ -78,7 +83,7 @@
     var list = releases.slice().sort(function (a, b) { return vnum(b) - vnum(a); });
     box.innerHTML = list.map(function (r) {
       return '<div class="cl-release"><div class="cl-ver">v' + esc(r.version) + ' — ' + esc(r.date) + '</div><ul class="changelog-list">' +
-        (r.changes || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
+        (r.changes || []).map(liHtml).join('') + '</ul></div>';
     }).join('');
   }
 

@@ -7,95 +7,143 @@
     {
      "id": "atomic-structure",
      "title": "Atomic structure of ²⁷₁₃Al (Ch 1)",
-     "alt": "Atomic structure of ²⁷₁₃Al (Ch 1)",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Chemistry-General/study/atomic-structure-labeled.svg",
-     "blank": "banks/Chemistry-General/study/blank/atomic-structure-blank.svg",
+     "caption": "Neutral aluminium-27 has atomic number Z = 13 (13 protons and 13 electrons arranged in shells 2, 8, 3) and mass number A = 27, giving A − Z = 14 neutrons in the nucleus.",
+     "alt": "Electron shell diagram of aluminium-27 showing the nucleus, three electron shells (2, 8, and 3 electrons), and nuclide notation with mass number A = 27 and atomic number Z = 13.",
+     "kind": "labeled-diagram",
+     "width": 1220,
+     "height": 820,
+     "credit": "Pumbaa (original work by Greg Robson), via Wikimedia Commons",
+     "license": "CC BY-SA 2.0 UK",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/uk/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electron_shell_013_Aluminium_-_no_label.svg",
+     "labeled": "banks/Chemistry-General/study/img/atomic-structure-labeled.png",
+     "blank": "banks/Chemistry-General/study/img/atomic-structure-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "the nucleus",
+       "id": "L1",
+       "answer": "Nucleus (13 p⁺, 14 n⁰)",
        "accept": [
-        "the nucleus — 13 protons + 14 neutrons (n = A − Z = 27 − 13)"
+        "nucleus",
+        "the nucleus",
+        "13 protons and 14 neutrons",
+        "13 p+, 14 n0"
        ],
-       "x": 38.91,
-       "y": 50.71,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 1.48,
+       "y": 14.63,
+       "w": 19.34,
+       "h": 6.59,
        "anchor": {
-        "x": 40.94,
-        "y": 53.81
+        "x": 45.57,
+        "y": 47.8
        }
       },
       {
-       "id": "B",
-       "answer": "inner shell: 2 electrons",
-       "accept": [],
-       "x": 35.94,
-       "y": 33.1,
-       "w": 4.06,
-       "h": 6.19,
-       "anchor": {
-        "x": 37.97,
-        "y": 36.19
-       }
-      },
-      {
-       "id": "C",
-       "answer": "middle shell: 8 electrons",
-       "accept": [],
-       "x": 51.41,
-       "y": 30.71,
-       "w": 4.06,
-       "h": 6.19,
-       "anchor": {
-        "x": 53.44,
-        "y": 33.81
-       }
-      },
-      {
-       "id": "D",
-       "answer": "outer shell: 3 electrons",
-       "accept": [],
-       "x": 57.34,
-       "y": 72.14,
-       "w": 4.06,
-       "h": 6.19,
-       "anchor": {
-        "x": 59.38,
-        "y": 75.24
-       }
-      },
-      {
-       "id": "E",
-       "answer": "Z = 13",
+       "id": "L2",
+       "answer": "Inner shell (2 electrons)",
        "accept": [
-        "Z = 13 — atomic number = number of protons"
+        "inner shell: 2 electrons",
+        "inner shell",
+        "2 electrons",
+        "K shell"
        ],
-       "x": 75.62,
-       "y": 15.95,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 1.48,
+       "y": 34.15,
+       "w": 19.34,
+       "h": 6.59,
        "anchor": {
-        "x": 77.66,
-        "y": 19.05
+        "x": 39.84,
+        "y": 42.07
        }
       },
       {
-       "id": "F",
-       "answer": "A = 27",
+       "id": "L3",
+       "answer": "Middle shell (8 electrons)",
        "accept": [
-        "A = 27 — mass number = protons + neutrons"
+        "middle shell: 8 electrons",
+        "middle shell",
+        "8 electrons",
+        "L shell"
        ],
-       "x": 66.72,
-       "y": 23.57,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 1.48,
+       "y": 54.27,
+       "w": 19.34,
+       "h": 6.59,
        "anchor": {
-        "x": 68.75,
-        "y": 26.67
+        "x": 33.93,
+        "y": 52.44
+       }
+      },
+      {
+       "id": "L4",
+       "answer": "Outer shell (3 valence e⁻)",
+       "accept": [
+        "outer shell: 3 electrons",
+        "outer shell",
+        "valence shell",
+        "3 electrons",
+        "M shell"
+       ],
+       "x": 1.48,
+       "y": 75.0,
+       "w": 19.34,
+       "h": 6.59,
+       "anchor": {
+        "x": 30.82,
+        "y": 72.93
+       }
+      },
+      {
+       "id": "L5",
+       "answer": "Mass number (A = 27)",
+       "accept": [
+        "A = 27",
+        "mass number",
+        "protons + neutrons"
+       ],
+       "x": 75.41,
+       "y": 41.46,
+       "w": 22.54,
+       "h": 6.59,
+       "anchor": {
+        "x": 77.46,
+        "y": 19.02,
+        "via": [
+         {
+          "x": 72.79,
+          "y": 44.76
+         },
+         {
+          "x": 72.79,
+          "y": 19.02
+         }
+        ]
+       }
+      },
+      {
+       "id": "L6",
+       "answer": "Atomic number (Z = 13)",
+       "accept": [
+        "Z = 13",
+        "atomic number",
+        "number of protons"
+       ],
+       "x": 75.41,
+       "y": 53.66,
+       "w": 22.54,
+       "h": 6.59,
+       "anchor": {
+        "x": 77.46,
+        "y": 27.07,
+        "via": [
+         {
+          "x": 74.1,
+          "y": 56.95
+         },
+         {
+          "x": 74.1,
+          "y": 27.07
+         }
+        ]
        }
       }
      ]
@@ -103,74 +151,87 @@
     {
      "id": "matter-classification",
      "title": "Classification of matter (Ch 1)",
-     "alt": "Classification of matter (Ch 1)",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Chemistry-General/study/matter-classification-labeled.svg",
-     "blank": "banks/Chemistry-General/study/blank/matter-classification-blank.svg",
+     "caption": "All matter is classified by composition into pure substances (elements with one type of atom, or compounds with elements chemically bonded in a fixed ratio) and mixtures (homogeneous mixtures with uniform composition, or heterogeneous mixtures with distinct visible phases).",
+     "alt": "Tree diagram classifying matter into mixtures (homogeneous and heterogeneous) and pure substances (elements and compounds) with their defining properties.",
+     "kind": "labeled-diagram",
+     "width": 1280,
+     "height": 682,
+     "credit": "Emeka Udenze, via Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Classification_of_matter.png",
+     "labeled": "banks/Chemistry-General/study/img/matter-classification-labeled.png",
+     "blank": "banks/Chemistry-General/study/img/matter-classification-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "element",
+       "id": "L1",
+       "answer": "Mixture",
        "accept": [
-        "element — one type of atom (e.g. gold, O₂)",
-        "element — one type of atom (e.g. gold, O2)"
+        "mixtures"
        ],
-       "x": 13.59,
-       "y": 36.9,
-       "w": 4.06,
-       "h": 6.19,
-       "anchor": {
-        "x": 15.62,
-        "y": 40.0
-       }
+       "x": 9.45,
+       "y": 22.73,
+       "w": 22.73,
+       "h": 5.87
       },
       {
-       "id": "B",
-       "answer": "compound",
+       "id": "L2",
+       "answer": "Pure substance",
        "accept": [
-        "compound — 2+ elements in a definite ratio (e.g. H₂O)",
-        "compound — 2+ elements in a definite ratio (e.g. H2O)"
+        "pure substances",
+        "substance"
        ],
-       "x": 36.72,
-       "y": 36.9,
-       "w": 4.06,
-       "h": 6.19,
-       "anchor": {
-        "x": 38.75,
-        "y": 40.0
-       }
+       "x": 65.0,
+       "y": 22.73,
+       "w": 22.73,
+       "h": 5.87
       },
       {
-       "id": "C",
-       "answer": "homogeneous mixture",
+       "id": "L3",
+       "answer": "Homogeneous mixture",
        "accept": [
-        "homogeneous mixture — uniform (e.g. saline solution)"
+        "homogeneous",
+        "homogenous",
+        "solution"
        ],
-       "x": 64.22,
-       "y": 36.9,
-       "w": 4.06,
-       "h": 6.19,
-       "anchor": {
-        "x": 66.25,
-        "y": 40.0
-       }
+       "x": 0.23,
+       "y": 68.77,
+       "w": 16.95,
+       "h": 5.43
       },
       {
-       "id": "D",
-       "answer": "heterogeneous mixture",
+       "id": "L4",
+       "answer": "Heterogeneous mixture",
        "accept": [
-        "heterogeneous mixture — non-uniform (e.g. cloudy urine; settles)"
+        "heterogeneous",
+        "heterogenous"
        ],
-       "x": 86.09,
-       "y": 36.9,
-       "w": 4.06,
-       "h": 6.19,
-       "anchor": {
-        "x": 88.12,
-        "y": 40.0
-       }
+       "x": 23.75,
+       "y": 68.77,
+       "w": 20.39,
+       "h": 5.43
+      },
+      {
+       "id": "L5",
+       "answer": "Element",
+       "accept": [
+        "elements"
+       ],
+       "x": 53.98,
+       "y": 68.62,
+       "w": 19.53,
+       "h": 5.43
+      },
+      {
+       "id": "L6",
+       "answer": "Compound",
+       "accept": [
+        "compounds"
+       ],
+       "x": 79.53,
+       "y": 68.62,
+       "w": 19.53,
+       "h": 5.43
       }
      ]
     }
@@ -182,72 +243,99 @@
     {
      "id": "mole-map",
      "title": "The mole map (Ch 2)",
-     "alt": "The mole map (Ch 2)",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Chemistry-General/study/mole-map-labeled.svg",
-     "blank": "banks/Chemistry-General/study/blank/mole-map-blank.svg",
+     "caption": "The mole (n) is the bridge between the macroscopic lab scale and the microscopic atomic scale. Divide mass (g) by molar mass (MM) to get moles, or multiply moles by MM to get grams; multiply moles by Avogadro's number (Nₐ = 6.022 × 10²³) to count particles, or divide particles by Nₐ to get moles.",
+     "alt": "Mole conversion map linking mass in grams, molar mass, amount of substance in moles, Avogadro's number (6.022 × 10²³), and number of particles.",
+     "kind": "labeled-diagram",
+     "width": 1200,
+     "height": 848,
+     "credit": "Adapted (translated to English) from Jfmelero, via Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mol.svg",
+     "labeled": "banks/Chemistry-General/study/img/mole-map-labeled.png",
+     "blank": "banks/Chemistry-General/study/img/mole-map-blank.png",
      "labels": [
       {
-       "id": "4",
-       "answer": "× MM",
+       "id": "L1",
+       "answer": "Mass (grams)",
        "accept": [
-        "× MM (g/mol) — moles → grams"
+        "mass",
+        "grams",
+        "mass in grams"
        ],
-       "x": 32.34,
-       "y": 29.29,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 63.0,
+       "y": 6.6,
+       "w": 30.83,
+       "h": 8.73
+      },
+      {
+       "id": "L2",
+       "answer": "Molar mass (MM)",
+       "accept": [
+        "molar mass",
+        "MM",
+        "g/mol",
+        "× MM",
+        "÷ MM"
+       ],
+       "x": 54.17,
+       "y": 26.42,
+       "w": 20.83,
+       "h": 6.84,
        "anchor": {
-        "x": 34.38,
-        "y": 32.38
+        "x": 80.5,
+        "y": 29.83
        }
       },
       {
-       "id": "5",
-       "answer": "÷ MM",
+       "id": "L3",
+       "answer": "Amount of substance (moles)",
        "accept": [
-        "÷ MM (g/mol) — grams → moles"
+        "moles",
+        "mole",
+        "mol",
+        "amount of substance",
+        "number of moles"
        ],
-       "x": 32.34,
-       "y": 45.48,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 14.58,
+       "y": 46.7,
+       "w": 52.5,
+       "h": 7.31
+      },
+      {
+       "id": "L4",
+       "answer": "Avogadro's number (6.022 × 10²³)",
+       "accept": [
+        "Avogadro's number",
+        "Avogadro number",
+        "NA",
+        "N_A",
+        "6.022x10^23",
+        "6.02x10^23"
+       ],
+       "x": 49.83,
+       "y": 65.8,
+       "w": 27.17,
+       "h": 7.31,
        "anchor": {
-        "x": 34.38,
-        "y": 48.57
+        "x": 80.5,
+        "y": 69.46
        }
       },
       {
-       "id": "6",
-       "answer": "÷ Nₐ",
+       "id": "L5",
+       "answer": "Number of particles",
        "accept": [
-        "÷ Nₐ (6.022×10²³) — particles → moles"
+        "particles",
+        "atoms or molecules",
+        "number of atoms",
+        "number of molecules",
+        "entities"
        ],
-       "x": 63.59,
-       "y": 29.29,
-       "w": 4.06,
-       "h": 6.19,
-       "anchor": {
-        "x": 65.62,
-        "y": 32.38
-       }
-      },
-      {
-       "id": "7",
-       "answer": "× Nₐ",
-       "accept": [
-        "× Nₐ (6.022×10²³) — moles → particles"
-       ],
-       "x": 63.59,
-       "y": 45.48,
-       "w": 4.06,
-       "h": 6.19,
-       "anchor": {
-        "x": 65.62,
-        "y": 48.57
-       }
+       "x": 19.58,
+       "y": 77.36,
+       "w": 45.0,
+       "h": 8.73
       }
      ]
     }
@@ -259,54 +347,81 @@
     {
      "id": "solution-concentration",
      "title": "Solution concentration (Ch 3)",
-     "alt": "Solution concentration (Ch 3)",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Chemistry-General/study/solution-concentration-labeled.svg",
-     "blank": "banks/Chemistry-General/study/blank/solution-concentration-blank.svg",
+     "caption": "A dilute solution holds a small amount of solute per volume of solvent (pale color), whereas a concentrated solution holds a large amount of solute (deep color). A saturated solution holds the maximum solute possible at that temperature and shows undissolved excess solute at the bottom.",
+     "alt": "Laboratory photographs comparing dilute to concentrated potassium permanganate solutions in test tubes alongside a saturated aqueous solution containing undissolved solute crystals.",
+     "kind": "labeled-diagram",
+     "width": 1240,
+     "height": 680,
+     "credit": "Leiem & Wolcect, via Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potassium_permanganate_solutions_2.JPG",
+     "labeled": "banks/Chemistry-General/study/img/solution-concentration-labeled.png",
+     "blank": "banks/Chemistry-General/study/img/solution-concentration-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "dilute",
-       "accept": [],
-       "x": 17.97,
-       "y": 11.9,
-       "w": 0.86,
-       "h": 3.1,
+       "id": "L1",
+       "answer": "Dilute solution",
+       "accept": [
+        "dilute",
+        "low concentration"
+       ],
+       "x": 2.74,
+       "y": 9.41,
+       "w": 19.35,
+       "h": 7.35,
        "anchor": {
-        "x": 17.97,
-        "y": 14.29
+        "x": 8.71,
+        "y": 52.21
        }
       },
       {
-       "id": "B",
-       "answer": "concentrated",
+       "id": "L2",
+       "answer": "Concentrated solution",
        "accept": [
-        "concentrated (more solute, deeper color)"
+        "concentrated",
+        "high concentration"
        ],
-       "x": 50.0,
-       "y": 11.9,
-       "w": 0.86,
-       "h": 3.1,
+       "x": 39.52,
+       "y": 9.41,
+       "w": 20.16,
+       "h": 7.35,
        "anchor": {
-        "x": 50.0,
-        "y": 14.29
+        "x": 49.35,
+        "y": 52.21
        }
       },
       {
-       "id": "C",
-       "answer": "saturated",
+       "id": "L3",
+       "answer": "Saturated solution",
        "accept": [
-        "saturated — it holds as much solute as it can and shows undissolved excess solute at the bottom."
+        "saturated"
        ],
-       "x": 82.03,
-       "y": 11.9,
-       "w": 0.86,
-       "h": 3.1,
+       "x": 63.39,
+       "y": 9.41,
+       "w": 20.16,
+       "h": 7.35,
        "anchor": {
-        "x": 82.03,
-        "y": 14.29
+        "x": 80.16,
+        "y": 36.76
+       }
+      },
+      {
+       "id": "L4",
+       "answer": "Undissolved excess solute",
+       "accept": [
+        "excess solute",
+        "undissolved solute",
+        "crystals",
+        "precipitate"
+       ],
+       "x": 76.61,
+       "y": 74.41,
+       "w": 20.65,
+       "h": 7.94,
+       "anchor": {
+        "x": 75.81,
+        "y": 64.71
        }
       }
      ]
@@ -319,107 +434,156 @@
     {
      "id": "ph-scale",
      "title": "The pH scale (Ch 4)",
-     "alt": "The pH scale (Ch 4)",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Chemistry-General/study/ph-scale-labeled.svg",
-     "blank": "banks/Chemistry-General/study/blank/ph-scale-blank.svg",
+     "caption": "The pH scale runs from 0 (strongly acidic, high [H⁺]) through 7 (neutral, [H⁺] = [OH⁻] = 10⁻⁷ M) to 14 (strongly basic/alkaline, high [OH⁻]). Each 1-unit change in pH corresponds to a 10-fold change in [H⁺].",
+     "alt": "Color-coded pH scale from 0 (battery acid, HCl) through 7 (neutral water and blood) to 14 (drain cleaner, NaOH) with everyday examples.",
+     "kind": "labeled-diagram",
+     "width": 1100,
+     "height": 1140,
+     "credit": "OpenStax College, via Wikimedia Commons",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:216_pH_Scale-01.jpg",
+     "labeled": "banks/Chemistry-General/study/img/ph-scale-labeled.png",
+     "blank": "banks/Chemistry-General/study/img/ph-scale-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "pH 1",
+       "id": "L1",
+       "answer": "Strong base (pH 13–14)",
        "accept": [
-        "pH 1 — strongly acidic [H⁺] = 10⁻¹ M",
-        "pH 1 — strongly acidic [H+] = 10-¹ M"
+        "pH 14",
+        "pH 13-14",
+        "strong base",
+        "strongly basic",
+        "base"
        ],
-       "x": 13.59,
-       "y": 7.86,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 1.64,
+       "y": 6.32,
+       "w": 24.36,
+       "h": 4.74,
        "anchor": {
-        "x": 15.62,
-        "y": 10.95
+        "x": 35.73,
+        "y": 13.33
        }
       },
       {
-       "id": "B",
-       "answer": "pH 4",
+       "id": "L2",
+       "answer": "Weak base (pH 8–11)",
        "accept": [
-        "pH 4 — weakly acidic [H⁺] = 10⁻⁴ M",
-        "pH 4 — weakly acidic [H+] = 10-4 M"
+        "pH 10",
+        "weak base",
+        "weakly basic",
+        "alkaline"
        ],
-       "x": 32.34,
-       "y": 7.86,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 1.64,
+       "y": 26.75,
+       "w": 24.36,
+       "h": 4.74,
        "anchor": {
-        "x": 34.38,
-        "y": 10.95
+        "x": 35.73,
+        "y": 32.63
        }
       },
       {
-       "id": "C",
-       "answer": "pH 7",
+       "id": "L3",
+       "answer": "Neutral (pH 7)",
        "accept": [
-        "pH 7 — neutral, pure water: [H⁺] = [OH⁻] = 10⁻⁷ M",
-        "pH 7 — neutral, pure water: [H+] = [OH-] = 10-7 M"
+        "pH 7",
+        "neutral",
+        "pure water"
        ],
-       "x": 51.09,
-       "y": 7.86,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 1.64,
+       "y": 47.54,
+       "w": 24.36,
+       "h": 4.74,
        "anchor": {
-        "x": 53.12,
-        "y": 10.95
+        "x": 35.73,
+        "y": 50.44
        }
       },
       {
-       "id": "D",
-       "answer": "pH 10",
+       "id": "L4",
+       "answer": "Weak acid (pH 3–6)",
        "accept": [
-        "pH 10 — weakly basic [OH⁻] = 10⁻⁴ M",
-        "pH 10 — weakly basic [OH-] = 10-4 M"
+        "pH 4",
+        "weak acid",
+        "weakly acidic"
        ],
-       "x": 69.84,
-       "y": 7.86,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 1.64,
+       "y": 65.35,
+       "w": 24.36,
+       "h": 4.74,
        "anchor": {
-        "x": 71.88,
-        "y": 10.95
+        "x": 35.73,
+        "y": 68.33
        }
       },
       {
-       "id": "E",
-       "answer": "pH 12",
+       "id": "L5",
+       "answer": "Strong acid (pH 0–2)",
        "accept": [
-        "pH 12 — strongly basic [OH⁻] = 10⁻² M",
-        "pH 12 — strongly basic [OH-] = 10-² M"
+        "pH 1",
+        "pH 0",
+        "strong acid",
+        "strongly acidic"
        ],
-       "x": 82.34,
-       "y": 7.86,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 1.64,
+       "y": 84.39,
+       "w": 24.36,
+       "h": 4.74,
        "anchor": {
-        "x": 84.38,
-        "y": 10.95
+        "x": 35.73,
+        "y": 86.67
        }
       },
       {
-       "id": "F",
-       "answer": "pH 14",
+       "id": "L6",
+       "answer": "Basic: [OH⁻] > [H⁺]",
        "accept": [
-        "pH 14 — strongly basic [OH⁻] = 1 M",
-        "pH 14 — strongly basic [OH-] = 1 M"
+        "basic",
+        "alkaline",
+        "[OH-] > [H+]",
+        "pH > 7"
        ],
-       "x": 91.72,
-       "y": 7.86,
-       "w": 4.06,
-       "h": 6.19,
+       "x": 73.82,
+       "y": 13.16,
+       "w": 24.55,
+       "h": 4.74,
        "anchor": {
-        "x": 93.75,
-        "y": 10.95
+        "x": 73.73,
+        "y": 16.23
+       }
+      },
+      {
+       "id": "L7",
+       "answer": "Neutral: [H⁺] = [OH⁻] = 10⁻⁷ M",
+       "accept": [
+        "[H+] = [OH-]",
+        "equal H+ and OH-"
+       ],
+       "x": 73.82,
+       "y": 47.54,
+       "w": 24.55,
+       "h": 5.09,
+       "anchor": {
+        "x": 73.73,
+        "y": 50.96
+       }
+      },
+      {
+       "id": "L8",
+       "answer": "Acidic: [H⁺] > [OH⁻]",
+       "accept": [
+        "acidic",
+        "[H+] > [OH-]",
+        "pH < 7"
+       ],
+       "x": 73.82,
+       "y": 81.4,
+       "w": 24.55,
+       "h": 4.74,
+       "anchor": {
+        "x": 73.73,
+        "y": 84.74
        }
       }
      ]
@@ -432,73 +596,105 @@
     {
      "id": "ionic-vs-covalent",
      "title": "Ionic vs covalent bonding via ΔEN (Ch 5)",
-     "alt": "Ionic vs covalent bonding via ΔEN (Ch 5)",
-     "width": 640,
-     "height": 420,
-     "credit": "Original SVG diagram, drawn for the Semester 2 Study Notes",
-     "labeled": "banks/Chemistry-General/study/ionic-vs-covalent-labeled.svg",
-     "blank": "banks/Chemistry-General/study/blank/ionic-vs-covalent-blank.svg",
+     "caption": "Electronegativity difference (ΔEN) classifies chemical bonds: ΔEN ≥ 1.8 transfers electrons completely to form an ionic bond (e.g. Na⁺Cl⁻, ΔEN = 2.1); 0.5 ≤ ΔEN ≤ 1.7 shares electrons unequally in a polar covalent bond (e.g. H–Cl, ΔEN = 0.9, δ⁺/δ⁻); and ΔEN ≤ 0.4 shares electrons equally in a nonpolar covalent bond (e.g. H–H, ΔEN = 0).",
+     "alt": "Comparison of ionic bonding in NaCl (electron transfer), polar covalent bonding in HCl (partial charges δ+ and δ−), and nonpolar covalent bonding in H2 (equal sharing).",
+     "kind": "labeled-diagram",
+     "width": 1240,
+     "height": 820,
+     "credit": "OwlyKnight, BirgitLachner & Jacek FH, via Wikimedia Commons",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ionic_Bond_of_NaCl.svg",
+     "labeled": "banks/Chemistry-General/study/img/ionic-vs-covalent-labeled.png",
+     "blank": "banks/Chemistry-General/study/img/ionic-vs-covalent-blank.png",
      "labels": [
       {
-       "id": "A",
-       "answer": "Na",
+       "id": "L1",
+       "answer": "Sodium atom (Na, loses 1 e⁻)",
        "accept": [
-        "Na — the metal that gives its 1 outer electron"
+        "Na",
+        "sodium",
+        "metal"
        ],
-       "x": 17.5,
-       "y": 21.43,
-       "w": 0.86,
-       "h": 3.1,
+       "x": 3.55,
+       "y": 41.95,
+       "w": 23.39,
+       "h": 6.59,
        "anchor": {
-        "x": 17.5,
-        "y": 23.81
+        "x": 13.06,
+        "y": 24.15
        }
       },
       {
-       "id": "B",
-       "answer": "Na–Cl ionic bond",
+       "id": "L2",
+       "answer": "Na⁺ Cl⁻ ionic bond",
        "accept": [
-        "Na–Cl ionic bond — electrostatic attraction, ΔEN = 2.1 ≥ 1.8"
+        "Na-Cl ionic bond",
+        "Na–Cl ionic bond",
+        "ionic bond",
+        "electrostatic attraction"
        ],
-       "x": 42.5,
-       "y": 22.38,
-       "w": 0.86,
-       "h": 3.1,
+       "x": 37.74,
+       "y": 41.95,
+       "w": 23.39,
+       "h": 6.59,
        "anchor": {
-        "x": 42.5,
-        "y": 24.76
+        "x": 75.16,
+        "y": 24.39
        }
       },
       {
-       "id": "C",
-       "answer": "Cl⁻",
+       "id": "L3",
+       "answer": "Chloride anion (Cl⁻)",
        "accept": [
-        "Cl⁻ — gains one electron (anion)",
-        "Cl- — gains one electron (anion)",
-        "Cl-"
+        "Cl-",
+        "Cl⁻",
+        "chloride",
+        "anion"
        ],
-       "x": 77.81,
-       "y": 21.43,
-       "w": 0.86,
-       "h": 3.1,
+       "x": 71.77,
+       "y": 41.95,
+       "w": 23.39,
+       "h": 6.59,
        "anchor": {
-        "x": 77.81,
-        "y": 23.81
+        "x": 87.74,
+        "y": 24.15
        }
       },
       {
-       "id": "D",
-       "answer": "H–Cl polar covalent",
+       "id": "L4",
+       "answer": "Polar covalent bond (unequal sharing)",
        "accept": [
-        "H–Cl polar covalent — ΔEN = 0.9 (0.5–1.7 band), unequal sharing"
+        "H-Cl polar covalent",
+        "H–Cl polar covalent",
+        "polar covalent",
+        "polar covalent bond"
        ],
-       "x": 39.38,
-       "y": 56.67,
-       "w": 0.86,
-       "h": 3.1,
+       "x": 4.19,
+       "y": 88.78,
+       "w": 41.94,
+       "h": 6.83,
        "anchor": {
-        "x": 39.38,
-        "y": 59.05
+        "x": 25.16,
+        "y": 75.61
+       }
+      },
+      {
+       "id": "L5",
+       "answer": "Nonpolar covalent bond (equal sharing)",
+       "accept": [
+        "nonpolar covalent",
+        "nonpolar covalent bond",
+        "covalent bond",
+        "H-H covalent bond"
+       ],
+       "x": 53.87,
+       "y": 88.78,
+       "w": 41.94,
+       "h": 6.83,
+       "anchor": {
+        "x": 79.44,
+        "y": 71.71
        }
       }
      ]

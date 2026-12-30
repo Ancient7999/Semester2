@@ -4,7 +4,7 @@
    Settings → Accent Color → Lock accent: keep the accent through emoji / automatic colour changes. */
 (function (global) {
   'use strict';
-  var root = document.documentElement, KEY = 'finals_color_owner', busy = false, last = '', ready = false;
+  var root = document.documentElement, KEY = 'finals_color_owner', busy = false, last = '', ready = false, mo = null;
   var MOOD_VARS = ['--cyan', '--cyan-bright', '--teal', '--gold', '--accent', '--border', '--mood-glow', '--bg-glow', '--bg', '--bg2'];
   function accentLocked() { try { return localStorage.getItem('finals_accent_lock') === '1'; } catch (e) { return false; } }
   /* a fresh visit starts with the default accent (Sky); the mood only takes the colour over once an emoji is chosen */
@@ -18,8 +18,9 @@
   }
   function strength() {
     var s = document.getElementById('accent-strength-slider');
-    var v = s ? +s.value : NaN; if (!(v > 0)) { try { v = +localStorage.getItem('atc_accent_strength'); } catch (e) {} }
-    return v > 0 ? v : 62;
+    var v = s ? +s.value : NaN;
+    if (!(v >= 0)) { try { var sv = localStorage.getItem('atc_accent_strength'); v = sv !== null && sv !== '' ? +sv : NaN; } catch (e) {} }
+    return v >= 0 ? v : 20;
   }
   function repaintDeps() {
     try { if (global.StudyCursors && StudyCursors.onMoodChange) StudyCursors.onMoodChange(); } catch (e) {}
@@ -28,15 +29,21 @@
   function clearMoodOverride() { MOOD_VARS.forEach(function (v) { root.style.removeProperty(v); }); }
   /* mood wins: accent palette follows the mood's main colour (skipped while accent is locked) */
   function fromMood() {
-    if (accentLocked()) { repaintDeps(); return; }
+    if (accentLocked()) { fromAccent(); return; }
     busy = true;
     try {
       clearMoodOverride();
       var h = hex(cs('--cyan') || '#22d3ee');
-      if (typeof global.changeAccentColor === 'function') global.changeAccentColor(h, strength());
+      /* Keep mood accents vivid & faithful to the emoji's palette rather than letting a high
+         preset strength (e.g. Maroon/Obsidian 90) wash --accent-0 out toward pale white. */
+      var ms = Math.min(strength(), 18);
+      if (typeof global.changeAccentColor === 'function') global.changeAccentColor(h, ms);
       var pk = document.getElementById('accent-color-picker'), hx = document.getElementById('accent-hex-input');
       if (pk) pk.value = h; if (hx) hx.value = h.toUpperCase();
-    } finally { last = cs('--accent-0'); busy = false; }
+      document.querySelectorAll('.preset-swatches .preset-swatch.active-preset').forEach(function (sw) {
+        if ((sw.dataset.hex || '').toLowerCase() !== h.toLowerCase()) sw.classList.remove('active-preset');
+      });
+    } finally { last = cs('--accent-0'); if (mo) mo.takeRecords(); busy = false; }
     repaintDeps();
   }
   /* accent wins: mood colours follow the accent */
@@ -49,12 +56,14 @@
         '--border': 'rgba(' + rgb + ',.4)', '--mood-glow': 'rgba(' + rgb + ',.26)', '--bg-glow': 'rgba(' + rgb + ',.07)',
         '--bg': '#05070c', '--bg2': '#080c14' };
       Object.keys(set).forEach(function (k) { root.style.setProperty(k, set[k]); });
-    } finally { last = cs('--accent-0'); busy = false; }
+    } finally { last = cs('--accent-0'); if (mo) mo.takeRecords(); busy = false; }
     repaintDeps();
   }
-  function onMood() { if (accentLocked()) { setOwner('accent'); return; } setOwner('mood'); fromMood(); }
-  /* called by the page whenever the mood changes; start-up restores keep the saved winner */
-  function moodChanged() {
+  function onMood() { if (accentLocked()) { setOwner('accent'); fromAccent(); return; } setOwner('mood'); fromMood(); }
+  /* called by the page whenever the mood changes; manual emoji picks always override immediately,
+     while start-up restores before ready keep the saved winner */
+  function moodChanged(userPick) {
+    if (userPick) { onMood(); return; }
     if (!ready) {
       if (accentLocked() || owner() === 'accent') fromAccent();
       else fromMood();
@@ -67,14 +76,17 @@
   function init() {
     setOwner(owner());
     if (accentLocked() || owner() === 'accent') fromAccent(); else fromMood();
-    new MutationObserver(function () {
-      if (busy) return;
-      var a = cs('--accent-0'); if (a && a !== last) {
-        last = a; onAccent();
-      }
-    }).observe(root, { attributes: true, attributeFilter: ['style'] });
-    var arm = function () { setTimeout(function () { ready = true; }, 600); };
-    if (document.readyState === 'complete') arm(); else global.addEventListener('load', arm, { once: true });
+    if (!mo) {
+      mo = new MutationObserver(function () {
+        if (busy) return;
+        var a = cs('--accent-0'); if (a && a !== last) {
+          last = a; onAccent();
+        }
+      });
+      mo.observe(root, { attributes: true, attributeFilter: ['style'] });
+    }
+    /* Arm quickly after DOM ready instead of waiting on external CDN fonts/KaTeX window.load */
+    setTimeout(function () { ready = true; }, 150);
   }
   global.FinalsColor = { moodChanged: moodChanged, onMood: onMood, onAccent: onAccent, owner: owner, accentLocked: accentLocked, init: init };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

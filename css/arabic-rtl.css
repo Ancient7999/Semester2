@@ -1,0 +1,145 @@
+/* RTL + Arabic overrides (0.02).
+   Everything here is scoped to [dir="rtl"] on the three views (#setsView, #quizView,
+   #studyView), .study-confirm[dir="rtl"], or .rtl-card on portal material cards, so
+   English materials keep the original layout. Load after quiz-sem2.css / study-sem2.css. */
+
+/* —— direction of text blocks (note: #quizView and #setsView carry BOTH [dir="rtl"] AND .finals-q on the same element!) —— */
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q){direction:rtl;}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .question,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .options,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .opt,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .step-stem,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .step-prompt,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .feedback,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .explanation,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .results-scroll,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .review-item,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .match-item,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .multi-hint,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .saq-blank-ctx,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .kbd-hint{direction:rtl;text-align:right;}
+
+/* Arabic strings read best with an Arabic-first sans stack (avoids Latin Inter/JetBrains Mono
+   narrow space glyphs squishing Arabic words) plus natural word-spacing and zero letter-spacing. */
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q),
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .opt,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .opt::before,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .elapsed,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .q-count,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .q-nav-btn,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .kbd-hint,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .cat-tag,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .nav-btn,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .fs-btn,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .card-timer,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .card-pct,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .card-meta,
+[dir="rtl"] #studyView,
+#studyView[dir="rtl"],
+#setsView[dir="rtl"],
+#quizView[dir="rtl"],
+.study-confirm[dir="rtl"],
+.study-confirm[dir="rtl"] h3,
+.study-confirm[dir="rtl"] .study-confirm-text,
+.study-confirm[dir="rtl"] .sc-btn,
+.portal-card-wrap[dir="rtl"],
+.portal-card-wrap[dir="rtl"] .sub,
+.portal-card-wrap[dir="rtl"] .go,
+.portal-card-wrap[dir="rtl"] .study-chip,
+.portal-card-wrap[dir="rtl"] .draft-badge,
+.rtl-card,
+.rtl-card h3,
+.rtl-card .sub,
+.rtl-card .go,
+.rtl-card .draft-badge,
+.rtl-card .note-badge{
+  font-family:'Segoe UI',Tahoma,'Noto Sans Arabic',Arial,sans-serif;
+  letter-spacing:0;
+  word-spacing:0.12em;
+}
+#studyView[dir="rtl"] .study-sub,
+#studyView[dir="rtl"] .draft-badge,
+#setsView[dir="rtl"] .sub,
+#setsView[dir="rtl"] .sets-kicker,
+#setsView[dir="rtl"] .card-meta,
+#setsView[dir="rtl"] .draft-badge{
+  font-family:'Segoe UI',Tahoma,'Noto Sans Arabic',Arial,sans-serif;
+  letter-spacing:0;
+  word-spacing:0.12em;
+}
+
+/* —— Latin runs inside Arabic text stay ordered left-to-right on their own —— */
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .opt,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .feedback,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .step-recap-prompt,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .step-recap-text,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .card-sub,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .match-item{unicode-bidi:isolate;}
+
+/* —— MCQ option letter (أ ب ج د) on the right, accent edge flipped —— */
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .opt::before{left:auto;right:14px;font-weight:700;}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .opt{
+  border-left:1px solid var(--border);
+  border-right:3px solid rgba(var(--accent-0-rgb),.35);
+  padding-right:48px;
+  padding-left:16px;
+}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .opt.correct{border-right-color:var(--success);}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .opt.soft-wrong,
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .opt.wrong{border-right-color:var(--accent-0);}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .opt:active:not(:disabled){transform:translateX(-2px) scale(.987);}
+
+/* —— panel / progress accents —— */
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .panel{border-left:none;border-right:3px solid rgba(var(--accent-0-rgb),.5);}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .card::before{left:auto;right:0;}
+
+/* —— SAQ answers popover flips to the left —— */
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .question.has-saq-answers{padding-right:16px;padding-left:46px;}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .saq-answers-btn{right:auto;left:10px;}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .saq-answers-pop{right:auto;left:0;text-align:right;}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .saq-answers-pop ul{padding-left:0;padding-right:18px;}
+
+/* —— multi-blank SAQ rows: number, context, input flow right-to-left —— */
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .saq-blank-row{grid-template-columns:1fr auto auto;}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .saq-input{direction:rtl;text-align:right;}
+
+/* —— matching board: terms column on the right —— */
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .match-board{direction:rtl;}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .match-col h4{text-align:right;}
+
+/* —— question navigator flows right-to-left (١ on the right → ٢ → ٣ ...) —— */
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .q-nav{direction:rtl;justify-content:flex-start;}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .elapsed{direction:ltr;unicode-bidi:isolate;}
+:is([dir="rtl"] .finals-q, [dir="rtl"].finals-q) .kbd-hint{text-align:center;}
+
+/* —— confirm popup in Arabic RTL —— */
+.study-confirm[dir="rtl"] .study-confirm-card{direction:rtl;text-align:right;}
+.study-confirm[dir="rtl"] .sc-ico svg{transform:scaleX(-1);}
+
+/* —— sets view bits —— */
+:is([dir="rtl"] .sets-view, #setsView[dir="rtl"]) .sets-back{flex-direction:row-reverse;}
+:is([dir="rtl"] .sets-view, #setsView[dir="rtl"]) .card{direction:rtl;text-align:right;}
+:is([dir="rtl"] .sets-view, #setsView[dir="rtl"]) .card-sub,
+:is([dir="rtl"] .sets-view, #setsView[dir="rtl"]) .card-meta{text-align:right;}
+
+/* —— study notes (markdown) —— */
+#studyView[dir="rtl"] .study-app{direction:rtl;}
+#studyView[dir="rtl"] .chapter-card{border-left:none;border-right:4px solid var(--accent,rgba(var(--accent-0-rgb),.6));}
+#studyView[dir="rtl"] .chapter-toggle{text-align:right;}
+#studyView[dir="rtl"] .md{direction:rtl;text-align:right;}
+#studyView[dir="rtl"] .md table th,#studyView[dir="rtl"] .md table td{text-align:right;}
+#studyView[dir="rtl"] .md blockquote{border-left:none;border-right:3px solid rgba(var(--accent-0-rgb),.5);padding-left:0;padding-right:12px;}
+#studyView[dir="rtl"] .md ul,#studyView[dir="rtl"] .md ol{margin:8px 22px 8px 0;}
+#studyView[dir="rtl"] .md pre{border-left:none;border-right:3px solid rgba(var(--accent-0-rgb),.4);border-radius:4px 0 0 4px;}
+#studyView[dir="rtl"] .study-header{flex-direction:row-reverse;}
+#studyView[dir="rtl"] .study-actions{flex-direction:row-reverse;}
+#studyView[dir="rtl"] .draft-badge,
+#setsView[dir="rtl"] .draft-badge{margin-left:0;margin-right:10px;}
+
+/* —— portal cards of Arabic materials —— */
+.rtl-card{direction:rtl;text-align:right;}
+.rtl-card .sub,.rtl-card h3,.rtl-card .go{direction:rtl;text-align:right;}
+.rtl-card h3{line-height:1.45;}
+.rtl-card .draft-badge,
+.rtl-card .note-badge{margin-left:0;margin-right:10px;}
+.portal-card-wrap[dir="rtl"] .study-chip{letter-spacing:0;word-spacing:0.08em;}

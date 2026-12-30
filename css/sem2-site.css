@@ -27,6 +27,7 @@
 .changelog-list{margin:10px 0 0 0;padding:0 0 0 18px;color:var(--col-text-muted);font-size:.86em;line-height:1.9}
 .changelog-list li{margin-bottom:2px}
 .changelog-list li::marker{color:var(--accent-0)}
+#welcome-changelog-list li[dir="rtl"],.changelog-list li[dir="rtl"]{direction:rtl;text-align:right;list-style-position:inside}
 
 /* new update notice: a small one-line version of the confirm card */
 .finals-upd{position:fixed;z-index:2147483300;top:max(14px,env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);max-width:calc(100vw - 20px);pointer-events:none;animation:finalsUpdIn .22s cubic-bezier(.2,.8,.2,1);
